@@ -1,0 +1,267 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-345
+IN THE COUNCIL OF THE DISTRICTOF COLUMBIA,
+JULY 2, 2026
+‘To amend theNonprofit Fair Compensation Act of2020 to require grants and contracts
+between the District and nonprofit organizations to compensatenonprofit organizations
+forindirect costs incurred in addition to direct service costs, to establish a de minimis
+indirect cost rateof 15%ofdirect costs, to require the inclusionof @ plain language
+indirect cost compensation clause in all nonprofit contract and grant solicitations and
+awards, to require the Mayorand the OfficeofContracting and Procurement to issue
+guidanceon the calculation, negotiation, award, and payment processofindirect cost
+rates, to require annual trainings foragency staff, to establishtimelines forapplicability
+based on grant and contract amounts, and to establish a reliefgrant program for nonprofit
+organizations.
+BE IT ENACTED BYTHE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+act may be cited as the “Nonprofit Services Preservation Amendment Actof2026”.
+Sec. 2. The Nonprofit FairCompensation Act of 2020, effective March 16, 2021 (D.C.
+Law 23-185; D.C. Official Code § 2-22.01 etseq.), is amended as follows:
+(a) Section 2 (D.C. Official Code § 2-222.01) is amended as follows:
+(1)New paragraphs (1A) and (1B) are addedto read as follows:
+“(IA) "Consumer Price Index" means theaverage ofthe Consumer Price Index
+forAll Urban Consumers for theWashington-Arlington-Alexandria, DC-MD-VA-WV
+Metropolitan Statistical Area (or such successormetropolitan statistical area thatincludes the
+District), or any successorindex, as ofthe close ofthe 12-month periodending on July 31 of
+such calendaryear.
+“(1B) “Cost estimate” means an independent government estimate solicitation or
+similar solicitation cost estimate.”.
+(2) Paragraph (2)is amended to read as follows:
+(2) “Indirect cost”means:
+(A)A costincurredby a nonprofitorganization as a Districtgrantee or
+contractorthat cannot be readilyattributedto a specific program, grant award, orcontract; or
+1
+
+ENROLLED ORIGINAL
+“(B) Expensesconsidered an indirect cost as provided in2 C.F.R. §
+200.56, orany successor regulations.”.
+(b) Section 3 (D.C. Official Code § 2-222.02) isamended as follows:
+(1) Subsection (a) is amended as follows:
+(A) The lead in language is amended by strikingthe phrase “indirect costs
+incurred in provision ofgoods orperformance ofservices” and inserting the phrase “indirect
+costs, in addition to direct service costs and without supplanting any portion ofa grantor
+contract awarded, incurred for theprovision ofgoods or performanceofservices, providedthere
+is funding available,” in its place.
+(B) Paragraph(1) is amended by strikingthe phrase “10% ofall direct
+costs underthe grant or contract” and inserting the phrase “15%, adjusted annually to reflect
+adjustments tothe Consumer Price Index,ofall direct costs under the grant or contract;
+provided, thatan annual CPI adjustmentshallnot be in excess of3% morethanthedeminimis
+rateofthepreviousyear” in its place.
+(C) Paragraph(3) isamended by striking the phrase “2 years; however
+nonprofit organizations may request to renegotiate indirect costrates pursuant to subsection (c)
+ofthis section;” and inserting the phrase “3 years; however, nonprofitorganizations may request
+to renegotiate indirectcost rates with the District pursuant to paragraphs (1), (2), or (4) ofthis
+subsectionorsubsection (b)ofthis section;” in itsplace.
+(D) Paragraph (4) is amended to read as follows:
+“(4) As calculated with a percentage rate and base amount, as determined by:
+“(A)Acertified public accountant using the nonprofitorganization’s most
+recentlycompletedaudited financial statements for a fiscal yearthat concluded notmore than 3
+yearsprior, pursuantto the OMB Uniform Guidance, and certified in writing by the certified
+public accountant; or
+*(B)If anonprofit organization’s annual revenue totals less than $250,000
+andcertified public accountant-conducted audit documents are not available, an independent
+bookkeeping or financial services firm using the nonprofit organization’s end-of-year incomeor
+activities statements from the immediately preceding fiscal year.”.
+(2) A newsubsection (a-1) is added to read asfollows:
+“(a-1)(1)(A) A nonprofit organization’s request for payment based on an unexpired
+NICRA or District-negotiated indirect costrate, as determined pursuant to subsection (a)(2). (3),
+or (4)ofthis section, shall notbe used asthe sole ordeterminative factor in adecisionto deny,
+reduce, orterminate a grantorcontract.
+“(B) When making a grant or contractaward decision, the District shall
+only use a nonprofit organization’srequested or negotiated indirect cost rate as a screening
+criteriaafier assessing that theorganization canmeet the desired quality standards.
+“(2) The Mayormay require a nonprofit organization toprovide reasonable
+financial documentationwhennegotiating with a District agency pursuant to subsection (a)(2),
+(3), or (4)ofthis section, such as:
+2
+
+ENROLLED ORIGINAL
+“(A) Financial auditstatements from the immediately preceding fiscal
+year;
+“(B) End-of-fiscal-year income oractivities statements, dating backnot
+more than 3 years, showing a nonprofit organization’s total revenue and expenditures; or
+“(C) Expense sheets detailing operating costsand salaries that meet the
+definition ofindirectcosts,”.
+(3) Subsection (c) is amended to read as follows:
+“(c)\(1) Each Districtcontractand grant solicitation and award for servicesto be
+performed by anonprofitorganization shall include an indirect costcompensationclause, in
+plain language, that:
+“(A) Obligatesthe District to compensate for indirectcosts in addition to
+direct service costsifthe applicant discloses theirrequested rateamountcalculated pursuantto
+subsection (a)ofthis section intheir application;
+“(B) Fulfills the requirementof subsection (a-1) ofthis section;
+“(C) Provides an awardingagency pointofcontact, email, and phone
+number for agranteeorcontractorto communicate with regarding indirectcost rates,
+negotiations, or appeal processesifan organization believes the District is in violationofthis act;
+and
+“(D) Obligatesthe grantee orcontractorto pay an indirectcost rate to any
+nonprofit organization subcontractoror subgrantee at the same rate the nonprofit organization
+wouldreceive as adirect contractororgrantee with the District.”.
+(4) Subsection(e) isrepealed.
+(c)Newsections 3a, 3b, and 3c are added to read asfollows:
+“Sec. 3a. Implementation.
+“(a)(1) No laterthan 180 business days afterthe applicability dateofthis subsection, the
+Mayor, pursuant to Title Iofthe District ofColumbiaAdministrative Procedure Act, approved
+October 21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 erseq.), shall promulgate rules for
+District agencies to fairly and uniformly calculate, negotiate, award, and pay indirectcostrates
+for nonprofitorganizations receiving District grants.
+“(2) The Mayorshall makeavailable onlinea plain language explanationof the
+regulations. The Mayor shall consultnon-profit stakeholders whendrafting the explanation to
+ensure clarity and readability.
+“(b)(1)No laterthan 180 businessdays after theapplicability date ofthissubsection, the
+Office ofContractingand Procurement (“Office”) shall promulgate rules for District agencies to
+fairly and uniformly calculate, negotiate, award, and pay indirect cost rates to nonprofit
+organizationsreceiving Districtcontracts.
+“(2) The Office shall posta plain language explanationofthe regulations onthe
+Office’s website. The Office shall consult non-profitstakeholders when drafting the explanation
+to ensure clarity and readability.
+
+ENROLLED ORIGINAL
+“(c)(1) Beginning not laterthan90 business days afterthe promulgationofthe rules
+required by subsection (b)ofthis section,the Mayorshall conduct annual training sessions for all
+District agencieson the calculation, negotiation, award, and paymentofgrantand contract
+indirectcost rates for nonprofit organizations. Completionof such trainingon an annual basis
+shall be mandatory for all agency employees directly involved in the solicitation or management
+ofDistrict grants orcontracts with nonprofitorganizations.
+“(2) The Mayor shall develop training sessions for subordinate agencies regarding
+agency compliancewiththe requirementsofthisact, whichshall include:
+(A) Explanation ofcosts eligible to be classified as an indirectcost;
+“(B) Guidance on District procedures regarding fairly calculating or
+negotiating indirect costrates;
+“(C) Explanationofthe District’s appealsprocess related to negotiatingor
+awardingan indirectcost rate; and
+“(D) Other topics deemed appropriate to ensure accurate implementation
+and compliance with this act.
+“(d) No later than 120 businessdays afterthe promulgationofthe rules required by
+subsection (b) ofthis section, District agencies shall include plain language clauses in all grant
+and contract solicitations and awards to nonprofit organizations explaining theirrightto payment
+for indirect cost rates pursuant to section 3.
+“See. 3b. Non-profit reliefgrantmaking,
+“@
+(1) TheMayor may issue general operating relief grants to nonprofit
+organizations involved in the delivery ofhumanservices and other community-based activities in
+the District.
+“(2) Applications for such grants may be open on a rolling basis.
+“(3) The application shall include:
+“(A) A list ofany contracts or grantagreements thatthe applicant is
+seeking or holds with the District government;
+“(B) Expense sheets detailing operating costsand salaries that meet the
+definition ofindirect costs;
+“(C) Explanation oforganizational general operating hardshipand
+intended usesofthe reliefgrant;
+“(D) Financial audit statements from the immediately preceding fiscal
+year; and
+“(E) End-of-fiscal-yearincomeoractivitiesstatements, dating back not
+morethan 3 years, showing anonprofit organization’s total revenue and expenditures.
+“(b)Relief grants issued pursuant to this sectionmay be in the form ofmatching funds
+for organizations thatreceive fundsfromnongovernmental sources to coverindirectcostsand
+other nonprogrammatic organizational expenses.
+4
+
+ENROLLED ORIGINAL
+“(c) For the purposesofthis section, the term “reliefgrants” shall mean agrant issuedby
+the Mayor for thepurposeofstrengthening a nonprofitorganization’s financial viability,
+enablingthe organization to meet indirectcosts when providing services to Districtresidents and
+encouraging private partnership in supportofmeeting nonprofit general operating expenses.
+“Sec. 3c, Rules.
+“The Mayor,pursuant to Title I ofthe District ofColumbia Administrative Procedure
+Act,approved October21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 et seq.), may issue
+rules to implement the provisionsofthis act.
+(d) Section4 (D.C. Official Code § 2-222.03) is amendedto read as follows:
+“Sec. 4. Applicability.
+(a) Section 3(a), (a-1), and (¢) shall apply:
+“(1) For grant and contract solicitations with acost estimate atorbelow$500,000,
+beginningin Fiscal Year 2027;
+“(2) For grant and contract solicitationswith a cost estimate at orbelow$1
+million, but greater than $500,000, beginning onthe first dayofthenew fiscal year following the
+applicability ofparagraph (1)ofthis subsection;
+“(3) For grant and contract solicitations with acostestimate ator below $2
+million, but greaterthan $1 million, beginning on the firstdayof the new fiscal yearfollowing
+theapplicability ofparagraph (2)ofthis subsection;
+“(4) For grant and contract solicitations with a costestimate at or below $5
+million, but greaterthan $2 million, beginning onthe first dayof the new fiscal yearfollowing
+theapplicability ofparagraph (3)ofthis subsection;
+“(5) For grantand contract solicitations withacostestimate at orbelow $10
+million, but greaterthan $5 million, beginning on the first day ofthe newfiscal year following
+the applicability ofparagraph (4)ofthis subsection; and
+“(6) For grant andcontract solicitations with acostestimateabove $10 million
+beginning on the firstdayofthe newfiscal year followingthe applicability ofparagraph (5)of
+this subsection.
+“(b) The provisionsofthisact shall not apply to the disbursementofbusiness
+improvement district taxes pursuant to section 16 ofthe Business Improvement Districts Act of
+1996, effective May 29, 1996 (D.C. Law 11-134; D.C. Official Code § 2-1215.15).”.
+Sec. 3. Applicability.
+(a) This act shall apply upon the date of inclusion ofits fiscal effect in an approved
+budget and financial plan.
+(b) TheChiefFinancial Officer shall certifythedate ofthe inclusionofthe fiscal effect in
+an approved budget and financial plan, and provide noticeto the Budget Directorofthe Council
+ofthecertification.
+(c)(1) The Budget Directorshall cause thenoticeofthecertification to be published in
+the District ofColumbiaRegister.
+5
+
+ENROLLED ORIGINAL.
+(2) The dateofpublication ofthe notice ofthe certification shall not affect the
+applicability ofthisact.
+Sec. 4. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Cod§e 1-301.47a).
+Sec. 5. Effective date.
+This act shall take effect following approval bythe Mayor(or inthe eventof veto by the
+Mayor, action by the Council to override the veto) and a 30-day period ofcongressional review
+as provided in section602(c)(1) ofthe District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1))
+me
+‘Chairman
+Councilofthe District ofColumbia
+UNSIGNED
+Mayor
+Oia Seco
+
+COUNCILOFTHE DISTRICT OF COLUMBIA
+WASHINGTON, DC, 20004
+Docket No. 826-0249
+[DX]ITEMONCONSENTCALENDAR,
+[XJACTION FirstReading,CC
+[VOTEDATE May 5,2026
+[x]VOICEvoTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE~Resutt
+(CouncilMember ‘CounciiMember [Aye |Nay|NV [AB [Rec|GounciMember [Aye [Nay |NV [AB [Rec
+Chaiman Mendelson) X Frumin x Pinto x
+A len x Henderson x R. White
+B onds x LewisGeorge | X T.White x
+C rawford x Nadeau x
+F elder x Parker x
+X--Indicate Vote i _AB-Absent NVPresNeotnVotti,ng
+CERTIFICATION RECORD
+Seek bak
+Seatsi a
+DocketNo. 526.0249,
+(XJTEMONCONSENTCALENDAR
+[XJACTION FinalReading,CC
+[qVOTEDATE ‘J2u,2n02e6
+[XIVOICEVOTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE—Resutt
+‘ CouncilMember__[aye [Nay NV. |AB [Rec|CounciiMember_[Aye [Nay [NV [AB |Rec|CounciMember [Aye Rec
+CChaieman Mendelson) x Frumin x Pinte
+‘Allen x Henderson x R.White
+B onds x LewisGeorge | x T.white
+Crawiord x Nadeau x
+Felaer x Parker x
+faewe se ree ivan
+CERTIFICATIONRECORD
+= Ee =< g Dats

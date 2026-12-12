@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-606
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7 _____________________
+8
+9
+10
+11
+12 To amend An Act To relieve physicians of liability for negligent medical treatment at the scene
+13 of an accident in the District of Columbia to provide liability protection to persons
+14 authorized to administer vaccines for certain claims arising from, or related to, the
+15 administration of vaccines; and to amend the District of Columbia Health Occupations
+16 Revision Act of 1985 to allow dentists to administer immunizations and vaccines.
+17
+18 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+19 act may be cited as the “Vaccine Administration Protection Amendment Act of 2026”.
+20 Sec. 2. An Act To relieve physicians of liability for negligent medical treatment at the
+21 scene of an accident in the District of Columbia, approved November 8, 1965 (79 Stat. 1302;
+22 D.C. Official Code § 7-401 et seq.), is amended by adding a new section 5 to read as follows:
+23 “Sec. 5. Limitation on liability for administering vaccinations.
+24 “A health professional authorized to prescribe, dispense, order, furnish, or administer
+25 vaccines, or the entity employing or contracting with the health professional, shall not be liable
+26 in civil damages for any act or omission in the course of prescribing, dispensing, ordering,
+27 furnishing, or administering a vaccine or other immunizing agent, including from the residual
+28 effects of the vaccine or immunizing agent, if the act or omission is authorized by District law,
+1
+
+ENGROSSED ORIGINAL
+29 accords with official guidance issued by the Advisory Committee on Immunization Practices
+30 within the Centers for Disease Control and Protection, the Department of Health, or a medical or
+31 public health organization designated by the Director of the Department of Health pursuant to
+32 sections 102 and 755 of the District of Columbia Health Occupations Revision Act of 1985,
+33 effective March 25, 1986 (D.C. Law 6-99; D.C. Official Code §§ 3-1201. 02 & -1207.55) and
+34 section 2 of the Consent for Vaccinations of Minor Amendment Act of 2022, effective March 10,
+35 2023 (D.C. Law 24-312; D.C. Official Code § 7-1653.01), and does not otherwise constitute
+36 willful misconduct or gross negligence.”.
+37 Sec. 3. Section 102(5)(I) of the District of Columbia Health Occupations Revision Act of
+38 1985effective January 28, 1986 (D.C. Law 6-99; D.C. Official Code § 3-1201.02), is amended to
+39 read as follows:
+40 “(I) The performance of any of the clinical practices included in the
+41 curricula of accredited dental schools or colleges or qualifying residency or graduate programs,
+42 including the administration of immunizations and vaccinations when certified by the Board of
+43 Dentistry to do so; or”.
+44 Sec. 4. Fiscal impact statement.
+45 The Council adopts the fiscal impact statement in the committee report as the fiscal
+46 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+47 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+48 Sec. 5. Effective date.
+2
+
+ENGROSSED ORIGINAL
+49 This act shall take effect following approval by the Mayor (or in the event of veto by the
+50 Mayor, action by the Council to override the veto) and a 30-day period of congressional review as
+51 provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December 24,
+52 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+3

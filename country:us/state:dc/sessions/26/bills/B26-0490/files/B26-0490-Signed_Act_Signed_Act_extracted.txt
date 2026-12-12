@@ -1,0 +1,177 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLEDORIGINAL
+AN ACT
+D.C.ACT26-327
+IN THE COUNCIL OF THE DISTRICTOF COLUMBIA
+MAY 28, 2026
+‘To amendAn Act To establishand provide forthe maintenance oaf freepublic library and
+reading room in the DistrictofColumbiato prohibit theDistrictofColumbiaPublic
+Library from enteringinto orrenewing licensing agreementswithpublishersofelectronic
+literary materialsthatrestrict Districtresidents’ access tobooks.
+BEIT ENACTED BYTHE COUNCIL OF THEDISTRICT OFCOLUMBIA, Thatthis
+act may be citedasthe “Library E-BookLicensing Fairness AmendmentAct of2026”.
+Sec. 2. AnAct To establishand provide forthe maintenanceof a free public library and
+readingroom in the District ofColumbia, approved June 3, 1896 (29 Stat. 244; D.C. Official
+amended by adding a new section 18 to read as follows:
+ions on licensingagreements forelectronic materials.
+“(a) For purposesofthis section, the term:
+(1) “Aggregator”means any personin the business oflicensingaccess to
+electronic literary material collections that include electronic literary materialfrommultiple
+publishers.
+“(2) “All accesscollection” mean apre-packagedselectionofelectronic literary
+materials, including electronic books,digital audiobooks,magazines, comics, and graphicnovels
+available simultaneously forpatronusage forone flat fee.
+“@3) “Borrower” means apersonororganization, includinganother library, to
+whom the library loans mediaofany sort.
+“(4) “Digital audiobook”means asound recording ofareading ofany literary
+materialthathas been convertedinto orpublished in adigital audiofilethat may be listenedto
+on an electronic device.
+“(5) “Electronic book” means atextdocumentthathasbeen convertedinto or
+publishedin a digital formatthatmay be read onan electronic device.
+“(6)“Electronic literary material” means any digitalaudiobook orelectronic
+book.
+“(7) “Library”meanstheDistrictofColumbia Public Library.
+
+ENROLLED ORIGINAL
+“(8) “Loan” meansthecreationandtransmission by alibraryto a borrowerofa
+copy ofany electronic literary material andthe library’s removal oftheborrower's access to that
+copy upon the expiration ofthe loanperiod.
+“(9) “Loanperiod” meansthe time period commencing with the library’screation
+and transmissionof acopy ofany electronic literary materialto aborrower and concludingwith
+the library’s deletion ofthatcopy,
+“(10) “Publisher” means any person in thebusinessofthe manufacture,
+promulgation, license, or sale ofbooks, audiobooks,journals, magazines, newspapers, or other
+literary materials, including those in the formofelectronic literary materials, and includes any
+aggregator who enters into acontract with any library forthe purpose ofproviding materialsfor
+purchase or license.
+#(11) “Subscription-based literary platform” means any platform whichcharges
+‘users a recurringfeeto gain ongoing access to a collectionofliterary content, including
+educational materials, electronicbooks, digital audiobooks, and serialized stories.
+“(12) “Technological protection measure” means any technology thatenhances
+the security ofloaning or circulatingelectronic literary materialsbya library.
+*(b) Onceper quarter, the ExecutiveDirectoroftheLibrary (“Director”) shall report to
+theBoard ofLibraryTrustees (“Board”) whether any states have enacted laws substantially
+similar to this section. IftheBoarddetermines thatalaw substantially similartotheprovisions
+ofthis section has been enacted in 10 ormore states, not includingtheDistrictofColumbia, and
+theaggregate population ofsuch states equalsto at least 50 millionpeople, as enumerated in the
+most recent United States decennial census, the Board shall direct the Director topublishnotice
+ofthe Board's determination in theDistrictofColumbia Register(“Register”).
+“(c)Not laterthan 30 days afterthe publication inthe RegisteroftheBoard’s
+determinationundersubsection (b)of this section, the Director shall electronically notifythe
+Council ofsuchdetermination and the datethe requirements ofsubsection (4) ofthis section are
+projected to take effect,
+“(@) Beginning on the 60th day afterpublication in theRegisterofthe Board’s
+determinationundersubsection(b) ofthis section,the Library shall notenterinto or renew any
+contract witha publisher that limits the Library’s loaningofdigital materials to borrowers,
+including any provision that:
+“(1) Prohibits the Library from loaning any electronic literary material, including
+through any interlibrary loan system;
+“(2) Restricts the numberoftimes the Library may loan any electronic literary
+material overthe courseofthe contractifsuch contract also restricts the library’s loan period for
+electronic library material;
+“(3) Limitsthe numberofelectronic literary material licenses the Library may
+purchase onthe same date such electronic literary material ismadeavailablefor purchase by the
+public;
+
+ENROLLED ORIGINAL.
+“(4) Requires the Library to acquire licenses for electronic literary materials at a
+price the Board finds to beunconscionable duetothe gross disparity between the price ofthe
+electronic literary material sold or leased and thevalueofan electronic literary material
+measured by the price atwhicha similarelectronic literary material is readily obtainable in
+transactions by likebuyers;
+“(5) Restricts the Library from disclosing thetermsofthe contract or license
+agreementto any otherlibrary;
+“(6) Restricts the durationofthecontract or license agreement for electronic
+literary material unless the library also has theoptionofa contractorlicense agreement on
+commercially reasonableterms inconsiderationofthe library’s mission thateither:
+“(A) Isbasedona pay-per-use model; or
+“(B) Provides for the perpetual public useoftheelectronic literary
+material;
+“(7) Provides thatthe contract isnot severable from any provisionwithinsuch
+contract that is found to be prohibited by this subsection; or
+“(8) Allowsthe enforcementofany oftheprovisions prohibited by this subsection
+otherthanin ajudicial forum.
+*(@) Subsection (d)ofthis section shallnotbe construed to preclude theLibrary’s
+entrance into acontract with apublisherthat:
+“(1) Contains:
+“(A) A limitation on thenumberofborrowers the Library may allowto
+have simultaneous access to any electronic literary material; or
+*(B) Aprovisionconcerning the Library’s reasonable useofany
+technological protectionmeasure that prevents aborrower from:
+“() Maintaining access to any electronic literary material beyond
+the access period specified in thecontract or license agreement; or
+“Gi) Providing otherborrowers withaccess to any electronic
+literary material; or
+(2) Permits:
+“(A) The Library orDistrictto arrange orparticipate ina local, regional,
+ornationwide eventthat requires simultaneous access by multiplepatronsto the same electronic
+literary material, provided thatthe contract does notrestrict electronic literary material otherthan
+thematerial that is the subject oftheevent under subsection (d)ofthis section;
+“(B) The Library to provide patronaccess to a subscription-based literary
+platform; or
+“(C) The Library to provide electronic literary materials viaan all-access
+collection ofmaterials; provided, thatthe contract doesnot restrictelectronic literary material
+outside oftheall-access collection undersubsection(d) ofthis section.”.
+
+ENROLLED ORIGINAL
+Sec. 3. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4a ofthe General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 4. Effective date.
+This act shall takeeffect after approval by the Mayor (or inthe eventofveto by the
+Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+as provided in section 602(c)(1) ofthe District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code§ 1-206.02()(1)).
+Le) Mow—e
+Chairman
+Councilofthe District ofColumbia
+District ofColumbia
+APPROVED
+May 28, 2026
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA,
+WASHINGTON, DC, 20004
+DockstNo, 826-0490
+[XJ ITEMONCONSENT CALENDAR
+[XTACTION. FirstReading,CC
+[DaVOTE DATE March31, 2026
+{X]VOICE VOTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ JROLLCALLVOTE~Result
+Counc!Member __[Aye'|Nay|NV [As |Rec| Counct!Member [Aye Nay NV [AB |Rec| Counctt Member [Aye |Nay| NV [AB [Reo|
+ChairmanMendelson X Frumin x Pinto x
+Alen x Henderson x R.wnite x
+B onds x LewisGeorge _| x T.White x
+C rawford x Nadeau x
+F elder x Parker x
+X-IndicateVote ‘AB~Absent NV-Present, NotVoting Rec-Recused
+CERTIFICATION RECORD
+CDW
+‘SecretarytotheCouncil Date
+DocketNo, 826-0490
+[X]ITEM ONCONSENT CALENDAR
+[XTACTION FinalReading,CC
+DX1VOTEDATE, May5,2026
+[x]VOICEVOTE ‘Approved
+RECORDEDVOTE ONREQUEST
+ASSENT .
+[ JROLLCALLVOTE—Result
+CouncilMember. ‘Aye|Nay |NV_|.AB|Rec|CouncilMember_|Aye|Nay|NV_|-AB |Rec|CouncilMember |Aye|Nay |NV“| AB|Rec
+Chairman Mendetso>| x Frunin x Pinto
+‘Alen x Henderson |X R.White
+Bonds x LowsGoowe_|x Tete
+Crawiors x Nadeau x
+Fotler x Parker x
+X-tndieateVote AB Absent ‘ NV--Present, NotVoting _ Ree+Recused
+CERTIFICATIONRECORD
+cx10theCound 42

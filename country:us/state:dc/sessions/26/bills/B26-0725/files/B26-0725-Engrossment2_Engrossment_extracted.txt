@@ -1,0 +1,210 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-725
+4
+5
+6 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+7
+8 _______________
+9
+10
+11 To amend the Student Health Care Act of 1985 to standardize the certificate of health form that
+12 students are required to submit at the beginning of the school year and to include lead
+13 poisoning testing results and date of last dental exam, to require the Department of Health
+14 to create a digital system for receiving certificates of health for students attending public
+15 and private schools from health care providers, to authorize the Mayor to change the
+16 cadence of the certificate of health form requirement one year after the digital system is
+17 implemented, and to prohibit health care providers from charging for a certificate of
+18 health; to amend the Student Access to Treatment Act of 2007 to establish epinephrine as
+19 an undesignated emergency medication and to transfer the management of student access
+20 to epinephrine in public schools from the Office of the State Superintendent of Education
+21 to the Department of Health; to amend the Community Health Omnibus Amendment Act
+22 of 2018 to repeal the establishment of the Perinatal and Infant Health Advisory
+23 Committee; to amend the National Poison Control Center Designation Act of 2020 and
+24 the Pesticide Operations Act of 1977 to designate the Maryland Poison Center of the
+25 University of Maryland School of Pharmacy as the District of Columbia’s poison control
+26 center; and for other purposes.
+27
+28 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+29 act may be cited as the “School Health Certificate Modernization Amendment Act of 2026”.
+30 Sec. 2. The Student Health Care Act of 1985, effective December 3, 1985 (D.C. Law 6-
+31 66; D.C. Official Code § 38-601 et seq.), is amended as follows:
+32 (a) Section 2 (D.C. Official Code § 38-601) is amended by adding a new paragraph (1A)
+33 to read as follows:
+1
+
+ENGROSSED ORIGINAL
+34 “(1A) “Certificate of health” means the form prescribed by the Mayor to report
+35 information on a student’s physical health.”.
+36 (b) Section 3 (D.C. Official Code § 38-602) is amended as follows:
+37 (1) The section heading is amended to read as follows:
+38 “Sec. 3. Examination requirements; certificates of health.”.
+39 (2) Subsection (a) is amended to read as follows:
+40 “(a)(1) Except as provided in section 4, each student attending prekindergarten through
+41 grade 12 in a public, public charter, private, or independent school in the District shall furnish the
+42 school annually with a certificate of health completed and signed by a physician, advanced
+43 practice nurse, or physician’s assistant who has examined the student during the 12-month period
+44 immediately preceding the first day of the school year or the date of the student’s enrollment in
+45 the school, whichever occurs later.
+46 “(2) The health examination required by paragraph (1) of this subsection shall
+47 cover all items applicable to the student required by the certificate of health.
+48 “(3) Notwithstanding paragraph (1) of this subsection, beginning School Year
+49 2029-2030 or one year after implementing the digital platform required by subsection (f) of this
+50 section, whichever is later, the Mayor may change the submission requirement for certificates of
+51 health to be less frequent than annually; provided, that the Mayor establishes a method for a
+52 responsible person to affirm on an annual basis that certain health information provided in the
+53 certificate of health has not changed since the last certificate of health was submitted.”.
+2
+
+ENGROSSED ORIGINAL
+54 (3) Subsection (a-1) is amended by striking the phrase “pre-kindergarten,
+55 kindergarten or first grade in a public or private school in the District, the student shall furnish
+56 the school with a certificate of testing for lead poisoning.” and inserting the phrase “the student
+57 shall furnish the entity with a certificate of health.” in its place.
+58 (4) Subsection (b) is repealed.
+59 (5) Subsection (c) is amended to read as follows:
+60 “(c) The Mayor shall develop a standard form for the certificate of health, which shall
+61 require the reporting of such information as the Mayor considers appropriate and may vary by
+62 age, grade level, or such other factors as the Mayor considers appropriate; provided, that the
+63 certificate of health shall require the reporting of a student’s blood lead levels at specific ages or
+64 grade levels and the date of the student’s last dental exam. The form shall be posted on the
+65 Department of Health’s (“Department”) website.”.
+66 (6) New subsections (e), (f), and (g) are added to read as follows:
+67 “(e) The Mayor may require certification from a dental provider of the student’s last
+68 dental exam be provided as part of the certificate of health.
+69 “(f) Health care providers shall not charge a fee for a certificate of health, including a
+70 certification of dental exam, or any other health certificate required by the Mayor for a student to
+71 attend school.
+3
+
+ENGROSSED ORIGINAL
+72 “(g)(1) Before the start of School Year 2028-2029, the Department shall develop and
+73 implement a digital platform for health care providers to submit certificates of health directly to
+74 the Department.
+75 “(2) The digital platform shall not require the student’s parent or guardian to play
+76 an active role in the transferring, downloading, emailing, or otherwise submission of the
+77 certificate; except, that, the parent or guardian may be required to sign a consent form for their
+78 student’s health information to be submitted through the portal.
+79 “(3) The Department shall provide public and private school administrators with a
+80 digital list, updated monthly, of students enrolled in the school who have submitted a certificate
+81 of health through the digital platform.
+82 “(4) The Department shall not require a private or independent school which
+83 maintains its own digital system that collects and organizes electronic student health data to
+84 participate in the Department’s digital platform.
+85 (c) Section 4 (D.C. Official Code § 38-603) is amended to read as follows:
+86 “Sec. 4. Exemption for religious beliefs.
+87 “A certificate of health shall not be required under this act if a minor student’s parent or
+88 guardian or an adult student submits in good faith a written notarized statement to the principal
+89 or other appropriate school official affirming that the examination in question would violate the
+90 established tenets and practices of the parent’s, guardian’s or student’s church or religious
+91 denomination.”.
+4
+
+ENGROSSED ORIGINAL
+92 (d) Section 5(a) (D.C. Official Code § 38-604(a)) is amended by striking the phrase
+93 “certificate of health, testing for lead poisoning or dental health” each time it appears and
+94 inserting the phrase “certificate of health” in its place.
+95 (e) Section 6 (D.C. Official Code § 38-605) is repealed.
+96 (f) Section 8 (D.C. Official Code § 38-607) shall be amended as follows:
+97 (1) Subsection (a) is amended by striking the phrase “The Board of Education,
+98 with respect to public school students, and the Mayor, with respect to private school students,
+99 shall establish” and inserting the phrase “The Mayor shall establish” in its place.
+100 (2) Subsection (b) is amended by striking the phrase “all certificates of health and
+101 dental health” and inserting the phrase “certificate of health” in its place.
+102 Sec. 3. The Student Access to Treatment Act of 2007, effective February 2, 2008 (D.C.
+103 Law 17-107; D.C. Official Code § 38-651.01 et seq.), is amended as follows:
+104 (a) Section 2 (D.C. Official Code § 38-651.01) is amended as follows:
+105 (1) Paragraph (1) is repealed.
+106 (2) Paragraph (5D) is amended as follows:
+107 (A) Subparagraph (B) is amended by striking the phrase “; and” and
+108 inserting a semicolon in its place.
+109 (B) A new subparagraph (B-i) is added to read as follows:
+110 “(B-i) Epinephrine; and”.
+111 (3) Paragraphs (6) and (7) are repealed.
+5
+
+ENGROSSED ORIGINAL
+112 (b) Section 5 (D.C. Official Code § 38-651.04) is amended as follows:
+113 (1) A new subsection (a-1) is added to read as follows:
+114 “(a-1) By July 1, 2027, the Department of Health shall develop and implement a separate
+115 epinephrine administration training program to provide training and certification of employees
+116 and agents of a public school on the storage and emergency use of medication in emergency
+117 circumstances to a person suffering an episode of anaphylaxis. This subsection shall not preclude
+118 the Mayor from including epinephrine administration in its medication administration training
+119 program.”.
+120 (c) Section 5a (D.C. Official Code § 38-651.04a) is repealed.
+121 (d) Section 7(h) (D.C. Official Code § 38-651.06(h)) is repealed.
+122 (e) Section 10(a) (D.C. Official Code § 38-651.09(a)) is amended by striking the phrase
+123 “Except as provided in section 5a, a school” and inserting the phrase “A school” in its place.
+124 Sec. 4. Title III of the Community Health Omnibus Amendment Act of 2018, effective
+125 April 11, 2019 (D.C. Law 22-290; D.C. Official Code § 7-858.01 et seq.), is amended as follows:
+126 (a) Section 301(1A) (D.C. Official Code § 7-858.01(1A)) is repealed.
+127 (b) Sections 305 and 306 (D.C. Official Code §§ 7-858.05 & -858.06) are repealed.
+128 Sec 5. The District of Columbia Health Occupations Revision Act of 1985, effective
+129 March 25, 1986 (D.C. Law 6-99; D.C. Official Code § 3-1201.01 et seq.), is amended as follows:
+130 (a) Section 409 (D.C. Official Code § 3-1204.09) is amended as follows:
+6
+
+ENGROSSED ORIGINAL
+131 (1) Subsection (a) is amended by striking the phrase “Except as provided in
+132 subsection (b) of this section, the” and inserting the word “The” in its place.
+133 (2) Subsection (b) is repealed.
+134 (b) Section 505 (D.C. Official Code § 3-1205.05) is amended by adding a new subsection
+135 (a-1) to read as follows:
+136 “(a-1) Beginning one year after the effective date of this subsection, the Mayor shall
+137 adjust the fees required by subsection (a)(2) of this section informed by the regional average
+138 salary and fees from surrounding jurisdictions for each health occupation; except, that, if that
+139 information is not available, the Mayor may adjust the fees based on other factors, as determined
+140 by the Mayor.”
+141 Sec. 6. Conforming amendments.
+142 (a) Section 2 of the Poison Control Center Designation Act of 2020, effective June 24,
+143 2020 (D.C. Law 23-120; D.C. Official Code § 7-731, note), is amended by striking the phrase
+144 “The National Capital Poison Center” and inserting the phrase “The Maryland Poison Center of
+145 the University of Maryland School of Pharmacy” in its place.
+146 (b) Section 4a(a)(5) of the Pesticide Operations Act of 1977, effective June 5, 2008 (D.C.
+147 Law 17-168; D.C. Official Code § 8-403.01(a)(5)) is amended by striking the phrase “National
+148 Capital Poison Control Center” and inserting the phrase “The Maryland Poison Center of the
+149 University of Maryland School of Pharmacy” in its place.
+7
+
+ENGROSSED ORIGINAL
+150 (c) Subsection 2211.1(e) of Title 20 of the District of Columbia Municipal Regulations
+151 (20 DCMR 2211.1(e)) is amended by striking the phrase “The National Capital Poison Control
+152 Center” and inserting the phrase “The Maryland Poison Center of the University of the
+153 University of Maryland School of Pharmacy” in its place.
+154 (d) Section 2(f)(69) of the Confirmation Act of 1978, effective March 3, 1979 (D.C. Law
+155 2-142; D.C. Official Code § 1-523.01(f)(69)), is repealed.
+156 Sec. 6a. Applicability.
+157 (a) Amendatory subsection 3(g) within section 2(b)(6) shall apply on the date of
+158 inclusion of its fiscal effect in an approved budget and financial plan.
+159 (b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal
+160 effect in an approved budget and financial plan, and provide notice to the Budget Director
+161 of the Council of the certification.
+162 (c)(1) The Budget Director shall cause the notice of the certification to be published
+163 in the District of Columbia Register.
+164 (2) The date of publication of the notice of the certification shall not affect the
+165 applicability of the provision identified in subsection (a) of this section.
+166 Sec. 7. Fiscal impact statement.
+167 The Council adopts the fiscal impact statement in the committee report as the fiscal
+168 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+169 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+8
+
+ENGROSSED ORIGINAL
+170 Sec. 8. Effective date.
+171 This act shall take effect following approval by the Mayor (or in the event of veto by the
+172 Mayor, action by the Council to override the veto) and a 30-day period of congressional
+173 review as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved
+174 December 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+9

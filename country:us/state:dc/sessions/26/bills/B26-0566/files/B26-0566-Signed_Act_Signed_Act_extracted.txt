@@ -1,0 +1,103 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-256
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+JANUARY 28, 2026
+To amend, on an emergencybasis, theDistrictofColumbia Election Codeof1955 to require
+candidatenominationpetitionaffidavits to statethatthecirculatorhas not altered signer
+information ona petition after a signerhas signedthe petition, prohibit anyone from
+altering signerinformation provided by thepetition signer, except in cases where the
+signerrequests assistancein signing thepetitionbeforesigningthepetition,require
+initiative, referendum, andrecall petition affidavits to statethat thecirculatorhas not
+altered signer informationona petition after a signerhas signedthepetition, andprohibit
+anyone from alteringsigner information provided by thepetition signer on an initiative,
+referendum, orrecall petition, except in cases where the signerrequests assistancein
+signing thepetition before signing thepetition.
+BE IT ENACTED BY THE COUNCIL DISTRICT OF COLUMBIA, That this act maybe
+cited as the“Petition Administration Clarification Emergency Amendment Actof2026”.
+Sec. 2. The District ofColumbiaElection Code of 1955, approved August 12, 1955 (69
+Stat. 701; D.C. Official Code § 1-1001.01 etseq.), is amended as follows:
+(a) Section8 (D.C. Official Code 1-1001.08) is amended as follows:
+(1) Subsection (b)(3) is amended as follows:
+(A) Subparagraph (B) is amended by strikingthe phrase “; and” and
+inserting asemicolon in its place.
+(B) Subparagraph (C) is amended by striking theperiod and insertingthe
+phrase “; and”in its place.
+(C) A new subparagraph (D)is added to read as follows:
+“(D) Not written, altered, corrected, clarified, orobscured information on the
+petition about the signerofthepetition afterthesigner affixed theirsignatureto thepetition.”.
+(2) A newsubsection (n-1) is added to read as follows:
+“(n-1) No person other than thepetition signermaywrite, alter, correct, or clarify, on a
+nominatingpetition any information about thepetition signerunless thesigner requests assistance
+in writing, altering, correcting, or clarifyingon the petition, any information about the signerbefore
+the signer affixes their signature. The useofcorrectiontape or fluid is prohibited.”
+(b) Section 16 (D.C. Official Code § 1-1001.16) is amended as follows:
+1
+
+ENROLLED ORIGINAL
+(1) Subsection (h)is amendedby adding anew paragraph (3A) toreadas follows:
+“@A) Thatthe circulatorofthe petition sheethasnotwritten, altered, corrected,
+clarified, or obscured information on thepetition about the signerofthepetition after thesigner
+affixed theirsignature to thepetition;”.
+(2) A new subsection(h-1) is added toreadas follows:
+“(h-1) No personotherthanthe petition signermay write, alter, correct, or clarify,on a
+petition sheetforan initiativeorreferendum unless the signerrequests assistance inwriting,
+altering, correcting,or clarifying on thepetition, any information aboutthepetition signerbefore
+thesigner affixes theirsignature. The useofcorrection fluid or tape is prohibited.”.
+(©) Section 17 (D.C, Official Code § 1-1001.17) is amendedas follows:
+(1) Subsection (f) is amended by adding anew paragraph (3)toreadas follows:
+“@A) Thatthecirculator ofthepetitionsheethasnot written, altered, corrected,
+clarified, or obscuredinformation on thepetition aboutthe signerofthe petitionafterthe signer
+affixed theirsignature to thepetition;”.
+(2) A new subsection (f-1) is addedtoreadas follows:
+“(E-1)Noperson otherthanthepetition signermay write, alter, correct, orclarify, ona
+petition sheet forarecallpetitionunless the signerrequestsassistance in writing, altering,
+correcting, or clarifying onthepetition, any information aboutthepetition signerbefore the signer
+affixes theirsignature. Theuseofcorrectionfluid ortape isprohibited.”.
+Sec. 3. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report forthe Petition
+Administration ClarificationAmendment Act of2026,passedon 2nd reading onJanuary6, 2026
+(Enrolledversion ofBill 26-233), as the fiscal impact statementrequired by section 4aof the
+General Legislative Procedures Act of1975, approved October 16, 2006 (120 Stat. 2038; D.C.
+Official Code § 1-301.47a).
+Sec. 4. Effectivedate.
+‘This act shalltake effect following approval bytheMayor(orintheeventofveto bythe
+Mayor, actionby theCouncilto override theveto), and shallremainineffect nolongerthan 90-
+days,as provided for emergency acts oftheCouncil ofthe DistrictofColumbia in section 412(a)
+
+ENROLLED ORIGINAL,
+ofthe District ofColumbia HomeRule Act, approved December 24, 1973 (87 Stat. 788; D.C.
+Official Code § § 1-204.12(a)).
+hairman
+Council ofthe District ofColumbia
+Distridt ofCokynbia
+APPROVED
+January 28,2026
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+[ ]TEM ONCONSENTCALENDAR
+[ACTION FinalReading
+UX]VOTEDATE January6,2026
+[X1VOICEvoTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE~Result
+incl Member t9¢|CouncilMember |
+Chairman Mendelson) X Henderson
+‘Alen x LewisGeorge
+Bonds x
+Felder
+Frumin x
+[Ketnleate Vole
+CERTIFICATIONRECORD
+=‘Secretary fo {<
