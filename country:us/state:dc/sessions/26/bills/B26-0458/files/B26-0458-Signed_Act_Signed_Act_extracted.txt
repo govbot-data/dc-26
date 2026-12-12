@@ -1,0 +1,563 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+ACT 26-217
+IN THE COUNCIL OF DISTRICT OF COLUMBIA
+DECEMBER 30, 2025
+To amend, on a temporary basis, certain provisions ofChapter 18ofTitle47 ofthe District of
+Columbia Official Code so that theyno longerconform to corresponding provisions of
+the Intemal Revenue Code of 1986 and to makeothertechnical and conforming changes.
+BE IT ENACTED BY THE COUNCIL OFTHE DISTRICT OF COLUMBIA, That this
+act may be cited as the“D.C. Incomeand Franchise Tax Conformity and RevisionTemporary
+Amendment Act of2025”.
+Sec. 2. Chapter 18ofTitle47 ofthe District of ColumbiaOfficial Code is amended as
+follows:
+(a) The table ofcontents is amended as follows:
+(1)The section designation forsection47-1803.03 is amended to read as follows:
+“47-1803.03. Gross income— Corporation, financial institution, unincorporated
+business, and partnership deductions.”.
+(2) A new section designation is added toread as follows:
+“47-1803.04. Gross income — Individual, estate, and trustdeductions.”
+(3) The section designation forsection 47-1806.02 is amended to read as follows:
+“47-1806.02. Tax on residents and nonresidents —Personal exemptions. [Repealed]."”
+(b) Section47-1801.04 is amended as follows:
+(1) A new paragraph (3A) is added to read as follows:
+“@A)(A) “Basic standard deduction” means:
+“(i) Forthetaxable year ending December31, 2025:
+“(D In thecaseof a returnfiled by a single individualor
+married individual filing a separate return, $15,000;
+“(ID In thecaseof a return filed by aheadofhousehold,
+$22,500; and
+“(IND In the caseofa return filed by married individuals
+filing ajoint return, separate on acombined return, ora surviving spouse, $30,000; and
+“(ii) For taxable years beginningafter December 31, 2025:
+1
+
+ENROLLED ORIGINAL
+“(1 In the caseof a return filed by a single individual or
+married individual filing aseparate return, $15,000, increased annually pursuantto the cost-of-
+living adjustment(iftheadjustment does not result in a multiple of$50, rounded down to the
+next multiple of$50);
+“(ID In the case of a return filed by a headofhousehold,
+$22,500, increased annually pursuant to thecost-of-living adjustment(ifthe adjustment does not
+result in amultiple of$50, rounded down to the next multipleof$50); and
+“(ILD In the caseof a return filed by married individuals
+filing ajointreturn, separateon a combined return, or a surviving spouse, $30,000 increased
+annually pursuant to the cost-of-living adjustment(ifthe adjustment does not result in a multiple
+of$50, rounded down to the next multiple of$50).
+“(B) Forpurposesofthis paragraph, the term “cost-of-livingadjustment”
+shall have the same meaning as set forth in paragraph (11) ofthis section; except, thattheterm
+“base year” shall mean the calendaryearbeginning January 1, 2025, orthe calendaryear
+beginningone calendaryear before thecalendaryearin whichthe newdollaramountofthe basic
+standard deductionshall become effective, whicheveris later.”.
+(2) Paragraph (11)(A) is amended by strikingthe phrase“ofthis section or §§ 47-
+1806.02(f)(1)(A) and (i)” and inserting the phrase “ofthis section” in its place.
+(3) Paragraph (44) isamended as follows:
+(A) Subparagraph(A) is amendedas follows:
+(i) Sub-subparagraph (iii) is amended by strikingthe phrase“; or”
+and inserting asemicolon in itsplace.
+(ii) Sub-subparagraph (iv) is amended to read as follows:
+“(iv) For taxable years beginning afterDecember 31, 2017, but
+before January 1, 2025, the standard deduction as prescribed in section 63(c)ofthe Internal
+Revenue Code of1986; or”
+(iii)Anewsub-subparagraph (v) is addedto read as follows:
+“(v) For taxable years beginning afterDecember31, 2024, the term
+“standard deduction” means the sum of:
+“() The basic standard deduction as defined in paragraph
+(3A)ofthis section; and
+“(II The additionalstandard deduction as prescribed in
+section 63(c)(3) ofthe Internal Revenue Codeof 1986.”.
+(B) Subparagraph (B) is amended as follows:
+(i) Sub-subparagraph (iii) is amended by strikingthe phrase“; or”
+and inserting asemicolon in itsplace.
+(ii) Sub-subparagraph (iv) is amended to read as follows:
+“(iv) Fortaxable years beginning after December31, 2017, but
+beforeJanuary 1, 2025, the standard deduction as prescribed in section 63(c) ofthe Internal
+Revenue Code of1986; or”
+
+ENROLLED ORIGINAL
+(iii) A new sub-subparagraph (v) is added to read as follows:
+“(v) For taxable years beginningafter December31, 2024, the term
+“standard deduction” means the sum of:
+“()) The basic standard deduction as defined in paragraph
+(3A)ofthis section; and
+“(II) The additional standard deduction as prescribed in
+section 63(c)(3) ofthe Internal Revenue Code of 1986.”.
+(C) Subparagraph (C) is amended as follows:
+(i) The lead-in language isamended by striking the phrase
+“married individuals” and inserting thephrase “married individuals or registered domestic
+partners”in its place,
+(Gi) Sub-subparagraph (iii) is amended by striking the phrase “;
+and insertinga semicolon in its place.
+(iii) Sub-subparagraph (jv) is amended to read as follows:
+“Giv) Fortaxable years beginning afterDecember 31, 2017, but
+before January 1, 2025, thestandard deduction as prescribed in section 63(c) ofthe Internal
+Revenue Code of1986; or”
+(iv) A new sub-sub-subparagraph (v) isaddedto read as follows:
+“(v) Fortaxable years beginning after December31, 2024, the term
+“standard deduction” meansthe sum of:
+“()) The basie standard deduction as defined in paragraph
+(BA) ofthis section; and
+“(II) The additional standard deduction as prescribed in
+section 63(c)(3) ofthe Intemal Revenue Code of 1986.”.
+(c) Section47-1803.02(a) is amended by adding new paragraphs (IB) and (1C) to read as
+follows:
+“(1B) For taxable years beginning afterDecember 31, 2024, individuals, estates,
+and trusts who did not elect to itemize shall include any income deducted or otherwise excluded
+pursuant to § 170(p)ofthe Internal Revenue Code of1986 for thattaxable year.
+“(1C) For taxable years beginning after December 31, 2024, individuals, estates
+and trusts shall include any income orgainexcluded from their federal grossincome pursuant to
+§ 1202(a)ofthe Intemal Revenue Codeof 1986 forthattaxable year.”.
+(@) Section 47-1803.03 is amended as follows:
+(1) The section heading is amended to read as follows:
+“§ 47-1803.03. Gross income— Corporation, financial institution, unincorporated
+business, and partnership deductions.”.
+(2) Subsection (a) is amended as follows:
+(A) Paragraph (1) is amended to read as follows:
+
+ENROLLED ORIGINAL
+“(1) Expenses. — All the ordinary and necessary expenses paid orincurred during,
+the taxable year in carryingon any trade or business which are deductible under the provisions of
+§ 162(a) ofthe Interal Revenue Code of 1986; except, that:
+“(A) Fortaxyears beginning afterDecember31, 2021, the deduction
+allowed fordomestic research and experimental expenditures under § 174Aofthe Internal
+RevenueCode of 1986 shall be:
+“(i) Charged to the capital account; and
+Gi) Allowed as an amortization deductionofsuch expenditures
+ratably over the 5-yearperiod beginningwith the midpointofthe taxable year inwhich such
+expenditures are paid or incurred;
+“(B) No taxpayershall be allowed the election to amenda tax return
+pursuant to § 174A(£)(L) ofthe Internal Revenue Codeof 1986; and
+“(C)No taxpayer shall beallowed the election under § 174A(D(2)ofthe
+Internal Revenue Code of 1986.”.
+(B) Paragraph (2) is amended to read as follows:
+(2) Interest. — All interestpaid or accrued within the taxableyearon
+indebtedness which is deductible under the provisionsof § 163 ofthe Internal Revenue Codeof
+1986; except, that:
+(A) In computing the limitation on business interest, as allowed under §
+163 ofthe Internal Revenue Code of 1986, “adjusted taxable income” meansthe adjusted taxable
+income determined under § 163()(8)(A)ofthe Internal Revenue Code of 1986; except, that §
+163()(8)(A)(w) shall not apply; and
+“(B) “Floor plan financing interest”, as defined under § 163())(9)of the
+Internal Revenue Code of1986, shall notapply.”.
+(C) The lead-in language ofparagraph (4)(A) is amended by strikingthe
+phrase“Losses sustainedduring the taxable year and notcompensated for by insurance or
+otherwise:” and inserting thephrase “Losses sustained during the taxable year and not
+compensated for by insuranceorotherwise which are deductible under the provisionsof § 165 of
+the Internal Revenue Code of1986:” in its place.
+(D) Paragraph (7) is amended to read as follows:
+“(7(A) Depreciation. — A reasonable allowance forexhaustion, wear, and tear of
+property used in the trade or business, includinga reasonable allowance forobsolescence, and
+including in the caseofnatural resources, allowances fordepletionas permitted by reasonable
+rules that the ChiefFinancial Officermay promulgate. The basis upon which such allowances
+are to be computed shall be the basis provided for in § 47-1811.04.
+“(B)Notwithstandingthe provisionsofsubparagraph (A)ofthis
+paragraph:
+“@)No deduction shall be allowed for the special depreciation
+allowance under § 168(k)ofthe Internal Revenue Code of1986:
+
+ENROLLED ORIGINAL
+“(ii) There shall beallowed as a deduction forthe cost ofproperty
+elected to be treated as notchargeable to capital account under § 179 ofthe Intemal Revenue
+Codeof 1986 an amount ofequal to the lesserof$25,000 or the actual cost ofthe property for
+the yearthe property is placed in service;
+“(iii) No deduction shall beallowed forthe special depreciation
+allowance under § 168(n) of the Intemal Revenue Code of1986; and
+“(iv) A depreciationdeduction may be allowed foran investor ina
+shared equity financingagreement as provided in § 47-3507.
+(B) Paragraph(8) isamendedby strik ingthe phrase “Forpurposes ofthis,
+section, the term “actually paid”,when used withreference to the District ofColumbia, includes
+compensation waived under § 1-611.15.” and insertingthe phrase “For purposesofthis section,
+theterm “actually paid”, when used withreference to the DistrictofColumbia, includes
+compensation waivedunder § 1-611.15, and no charitable contributions may becarried forward
+under this paragraph.” in its place.
+(F) Paragraph (18)(A) is amended by striking the phrase“section 179of
+the Internal Revenue Codeof 1986” and insertingthe phrase “§ 179ofthe Internal RevenueCode
+of1986” in its place.
+(G) Paragraph (20) is amended follows:
+(i) The lead-in language is amended by striking the phrase “Capital
+Gains”and insertingthe phrase“Qualified Opportunity FundCapital Gains” inits place.
+(ii) Subparagraph (A) is amended by striking the semicolon and
+inserting aperiod in its place.
+(ii) Subparagraph (B) is amended as follows:
+(1) The existing text is designated as sub-subparagraph (i).
+(Il) A new sub-subparagraph (ii) is added to read as
+follows:
+“(ii) Foramounts invested in aQOF afterDecember 31, 2026, the
+reductionof capital gains tax liability through a 10% step-up basis, ifinvested in aQOF for5
+years, pursuant to § 1400Z-2(b) ofthe Internal Revenue Code of 1986, shall be realized only if,
+the taxpayer invests in a QOF thatmeets thecriteria set forth in subparagraph (D)ofthis
+paragraph.”.
+(iv) Subparagraph (C) is amended as follows:
+(1) The existing text is designated assub-subparagraph (i).
+(11) A newsub-subparagraph(i) is added to readas.
+follows:
+“Gii) For amounts invested in a QOF after December 31,2026, the
+abatement ofcapital gainstax on an investmentofcapital gains held in a QOF forat least 10
+years, pursuant to § 1400Z-2(c)ofthe Internal Revenue Code of 1986, shall be realized only if
+the taxpayer invests in aQOF that meets the criteria set forth in subparagraph(D)ofthis
+paragraph”.
+
+ENROLLED ORIGINAL
+(3) Subsections (b), (b-1), (b-2), (b-3), and (b-4) are repealed.
+(4) Subsection (d)(6) is amended to read as follows:
+“(6) Expenses incurred to produce income which is either exempt or not subject to
+taxation underthis chapter.”.
+(5) Subsection (e) isrepealed.
+(e) A newsection 47-1803.04is added to read as follows:
+“§ 47-1803.04. Gross income— Individual, estate, and trust deductions.
+“(a) Deductions allowed — Generally.
+“(1) Individuals. An individual is allowed either the standard deductionor
+itemized deductions (including the additional deductions set forth in subsection (e)ofthis
+section, ifapplicable) as set forth in this section.
+“(2) Estates andTrusts. An estateortrust isallowed the itemized deductions
+(including the additional deductions set forth in subsection(e)ofthis section, ifapplicable) and
+any deductions allowed under § 47-1809.05.
+“(b) Standard deduction. Ifan individual elects to claim the standard deduction onthe
+individual’s federal income tax return, the individual must claim thestandarddeduction as
+defined in § 47-1801.04(44), and no itemized deductionsandotheradditions to the standard
+deduction are allowed, except asotherwiseprovided in this chapter.Ifan individualelectsto
+claim any itemized deductions onthe individual’s federal return, the individual must claim the
+itemized deductionsas allowed underthis section and thestandard deduction is not allowed. For
+married individuals ordomestic partners, ifthe net income ofone ofthe spousesorregistered
+domesticpartners is determined by itemizingdeductions on aseparate return, neither ofthe
+‘spouses or registered domestic partners is allowed the standard deduction.
+“(c) Itemized deductions.
+“(1) Except as otherwise provided inthis section, incomputing net income, an
+individual, estate, ortrust is allowed the following deductions:
+“(A) Any deductionallowed underthe Internal Revenue Codeof1986,
+andtothe same extent, on a federal individual orfiduciary incometax return; except, thata
+deduction for stateor local taxesunder § 164ofthe Internal Revenue Code of1986 (except as
+otherwise provided insubsection (d)(1) and (2) ofthis section) isallowed without regard to the
+applicable limitation amounts set forth in § 164(b)(6)ofthe Internal Revenue Code of 1986.
+“(2)(A) Inthe case ofan individual whose District ofColumbia adjusted gross
+income exceeds the applicableamount, the amountofthe itemized deductions otherwise
+allowable for the taxable yearshall be reduced by 5%oftheexcessofthe District ofColumbia
+adjusted gross income over the applicable amount.
+“(B) For the purposesofthis paragraph, theterm:
+“(i) “Applicable amount” means $200,000 ($100,000, married
+filingseparately); and
+“Gi “Itemized deductions” does not include the deduction:
+6
+
+ENROLLED ORIGINAL
+“(1) Under § 213ofthe Internal Revenue Code of 1986
+relatingto expenses such as, forexample, medical ordental;
+“(ID Forinvestmentinterest, asdefined in § 163(d)ofthe
+Internal Revenue Code of 1986; and
+“(IID) Under § 165(a) ofthe Internal Revenue Code of
+1986, forcasualty ortheft losses describedin § 165(c)(2) and (3) ofthe Internal Revenue Code
+of1986, or for losses described in § 165(d) ofthe Internal Revenue Codeof 1986.
+“(C) This subsection shall be applied afterthe applicationofany other
+limitationon the allowanceofany itemized deduction.
+“(D) This subsection shall not apply to any estate ortrust.
+“(a) Deductions not allowed, No deductions shall be allowed forthe following:
+“(1) Income taxes;
+“(2) Franchise taxes imposed by this chapter;
+“(3) S corporation income. Any deductionpassing to astockholder ina small
+businesscorporation as defined in § 1371 ofthe Internal Revenue Codeof 1954, making an
+election unde§r 1372(a)of the Internal Revenue Code of1954, oran S Corporationas defined in
+§ 1361(2) and (b)ofthe Internal Revenue Codeof 1986, making an election under § 1362(a) of
+the Internal Revenue Code of 1986, that is otherwise deductible underthe provisions of
+subsection (a) of this section and that was allowable in determining the taxable income ofthe
+small business corporation or S Corporation subject totax under the provisionsofsubchapter VII
+ofthis chapter;
+““(4) Qualified business income. Adeduction allowed under § 63(b)(3) or § 199A
+of the Internal Revenue Code of1986;
+(5) Business deductions, Any deduction not allowed under § 47-1803.03 orin
+excess ofadeduction allowed but limited under § 47-1803.03;
+“(6) Qualifiedtips. Any deduction allowed forqualified tips under § 224 ofthe
+Internal Revenue Code of1986;
+“(7) Qualified overtime compensation, A deduction allowed for qualified
+overtime compensation under § 225ofthe Internal Revenue Code of 1986;
+“(8) Personal car loan interest. Any deduction forpersonal car loan interest
+allowed under § 163(h)(4) ofthe Internal Revenue Code of1986; and
+“(9) Senior deduction. Any deduction foran enhanced seniordeductionallowed
+under § 151(d)(5)(C)ofthe Internal Revenue Codeof1986.
+(©) Additional deductions allowed. The following additional deductions areallowed as
+deductions from gross income in computing net incomeofany individual, estate, ortrust, as the
+case may be:
+“(1) Classroom teacherexpenses.
+“(A) For taxable years beginning on orafter January 1, 2006, an individual
+who has been aclassroom teacher in a public school orpublic charter school in the Districtof
+Columbia fortheentire year for which the individual is filing or fortheentire year priorto the
+7
+
+ENROLLED ORIGINAL
+year for whichtheindividual is filing and is approved for teaching by the District ofColumbia
+Public Schoolsmay deduct fromgross income:
+“(i) Theamount the individual paid during theyear for basic
+classroom materials and supplies necessary for teaching; provided, thatthededuction shall not
+exceed $500 peryear, per individual, whetherthe individual files individually or jointly; and
+“(ii) The amount the individual paid during the yearas tuition and
+fees for post-graduate education, professional development, or state licensing examination and
+testing required for, or relatedto, improving teacher credentials ormaintainingprofessional
+certification; provided, that thededuction shall notexceed $1,500 peryear, per individual,
+whether the individual files individuallyorjointly.
+*(B) The deductions undersubparagraph (A)ofthis paragraph shall not be
+allowed to theextentthe same expenses were claimed by theindividual in computing federal
+adjusted gross income forthe same taxable year underthe Internal Revenue Code 1986.
+(2) Capital Gains from a Qualified Opportunity Fund. The capital gains
+deduction for investing in aqualified opportunity fund inthe samemanner asset forth in § 47-
+1803.03(a)(20).
+(£) Section47-1805.02 is amended as follows:
+(J) Paragraph (1) is amended by striking thephrase“Every nonresident ofthe
+District receiving income subject to tax pursuantto this chapterand every resident ofthe District,
+except afiduciary, who is required to file a federal returnunderthe provisionsof§ 6012of the
+Internal Revenue Code of1986.”and inserting thephrase “Every individual having for the
+taxableyear, gross income which equals or exceeds theapplicable basic standarddeduction as
+definedunder § 47-1801.04(3A).” in its place.
+(2) Paragraph(2) is amended as follows:
+(A) Subparagraph (A) is amended to read as follows:
+(A) Every fiduciaryofa trust that has gross income of$100 ormore for
+the taxable year; and”.
+(B) Subparagraph (B) is amended to read as follows:
+“(B) Every fiduciary of an estate that has gross incomeof $1 ormore for
+the taxable year.”,
+(C) Subparagraphs (C) and (D) are repealed.
+(g) Section47-1806.01 is amended by striking the phrase “in excess ofthe personal
+exemptions and credits fordependents allowedby § 47-1806.02 and” and insertingthe phrase
+“in excess of” in itsplace.
+(h) Section47-1806.02 isrepealed.
+(i) Section47-1806.04 is amended as follows:
+(1) Subsection (c)(1) is amended as follows:
+(A) The existingtext isdesignated as subparagraph (A).
+
+ENROLLED ORIGINAL
+(B) Subparagraph (A) isamended by strikingthe phrase “after December
+31, 1988,” and inserting the phrase“after December 31, 1988, butbeforeJanuary 1, 2025,” in its
+place.
+(C) A newsubparagraph (B) is added to read as follows:
+“(B)If a return is filed for afull calendaror fiscal yearbeginning after
+December 31, 2025, an individual who incurs household anddependent care services necessary
+to engage in gainful employmentand who isallowed acredit under § 21ofthe Internal Revenue
+Codeof1986, shallbe allowed, against the tax imposed by this chapterfor thetaxable year, an
+amount equal to 24.25% ofthe credit allowed under § 21 ofthe Internal Revenue Code of 1986,
+regardless ofthe amount ofthe creditactually usedtooffset federal tax liability.”.
+(2) Subsection(£)(1) is amended as follows:
+(A) Subparagraph (B-2) is amended by strikingthe figure “85%” and
+inserting the figure “100%” in its place.
+(B) Subparagraph (B-3) isrepealed.
+(j) Section 47-1806.17 is revived as ofOctober 1, 2024, andamended to readas follows:
+“§ 47-1806.17. Child tax credit.
+“(a) Fortaxable years beginning after December 31, 2025, there shall beallowed acredit
+against the tax imposedby this chapter for each qualifying childof the taxpayerfor which the
+taxpayer is alloweda deduction under § 151ofthe Internal Revenue Codeof1986.
+“(b)(1) The amountofthecredit shall becalculated as follows:
+“(A) Forthe taxable yearbeginning January 1, 2026, $1,000 for each
+qualifying child who has notreachedtheage of 18 years by December31, 2025; and
+“(B) Fortaxable years beginning afterDecember31, 2026, $1,000 for
+each qualifying child whohas notreachedthe ageof18 yearsby December31 ofthe taxable
+year, increased annually pursuantto the cost-of-living adjustment(if theadjustment does not
+result in a multipleof$5, roundeddown tothe nextmultipleof $5).
+“(2) The amountofthe credit shall be reduced by $50 for each $1,000 (or fraction
+thereof) by which the taxpayer’s adjusted gross incomeexceeds the threshold amount; except,
+thatthe reductions cannot reduce the credit belowzero.
+“(3) In the case ofareturn made for a fractional part ofataxable year, the credit
+allowable under thissection shall be reduced to an amount that bearsthe same ratio to the full
+creditprovided as the numberofmonths in theperiod for which the return is made to 12 months.
+“(c) Thecredit claimed underthis section ina taxableyear may exceed the taxpayer's tax
+liability under this subchapter forthattaxable yearand shall be refundable to thetaxpayer
+claiming the credit. Any refunds paid to the taxpayerpursuant to this section shall not be
+considered income for the purposeofdetermining eligibility fororbenefit amountofpublic
+assistance.
+“(d)Notwithstanding any other provisionof this section, ataxpayer shall not be eligible
+to receive a creditif:
+
+ENROLLED ORIGINAL
+(1) The taxpayer does not claim the qualifyingchild as a dependentonthe
+taxpayer’s federal and District income taxreturns for that taxable year; or
+“(2) Thetaxpayer was nota residentofthe District fortheentire calendaryear
+precedingtheyear in which a claim for this credit is filed.
+“(e) For the purposesofthis section, theterm:
+“(1) “Base year”means thecalendaryearbeginning January 1, 2026, orthe
+calendar year beginning one calendaryear before the calendaryear in which the new dollar
+amountof the credit amount oreligibility income threshold amount shall becomeeffective,
+whichever is later.
+“(2) “Consumer Price Index” means theaverageofthe Consumer Price Index for
+All Urban Consumers for the Washington-Arlington-Alexandria DC-MD-VA-WV Metropolitan
+Statistical Area (or such successor metropolitan statistical areathat includesthe District), orany
+successorindex, as ofthe closeofthe 12-month period endingonJuly 31 ofsuch calendaryear.
+“(3) Cost-of-livingadjustment”means an amount, forany calendaryear, equal to
+a dollar amount set forthin this section multiplied by the difference between the Consumer Price
+Index forthe preceding calendaryear and theConsumerPrice Index forthe base year, divided by
+the ConsumerPrice Index forthe base year.
+“(4) “Dependent” shall havethe same meaning as set forthunder § 152ofthe
+Internal Revenue Code of1986.
+“(5) “Qualifyingchild” shall have the samemeaning as set forthunder § 152(c) of
+the Internal Revenue Code of1986.
+“(6) “Threshold amount” means the adjustedgross income reported onthe
+taxpayer’sreturn in the following amounts:
+“(A) Forthetaxableyear beginningJanuary 1, 2026:
+“(i) $55,000 inthecase ofan unmarried individual filing as single,
+head ofhousehold, or qualifying widow(er);
+“(ii) $70,000 in the caseof married individuals or registered
+domestic partners filingeitherjointly orseparately on 2combined return; or
+“(iii) $35,000 in the caseofan individual filing asmarried filing
+separately.
+“(B) For taxable years beginning afterDecember 31, 2026, increased
+annually pursuant to the cost-of- li vingadjustment (ifthe adjustmentdoes not result in amultiple
+of $100, rounded down to the next multipleof$100):
+“(i) $55,000 inthe caseofan unmarried individual filing as single,
+headofhousehold, orqualifyingwidow(er);
+“(i) $70,000 inthe case ofmarried individuals or registered
+domestic partners filing citherjointly orseparately ona combined return; or
+“(iii) $35,000 in the case ofan individual filing as married filing
+separately.”.
+(k) Section 47-1809.05 is amended as follows:
+10
+
+ENROLLED ORIGINAL
+(1) The lead-inlanguage is amended by strikingthephrase “except as to the
+personal exemptionsand credits for dependents, and except that:”and inserting the phrase
+“except that.” in its place.
+(2) Paragraph (3) is amended by strikingthe phrase“creatingthe trust;” and
+insertingthe phrase “creating thetrust; and” inits place.
+(3) Paragraph (4) is repealed.
+(1) Section 47-1811.04 is amended as follows:
+(1) The lead-in language is amended by striking the phrase “§ 47-1803.03(a)(7)
+and (b-3)" and inserting the phrase “§§ 47-1803.03(a)(7) and 47-1803.04(¢)(3)” in its place
+(2) New paragraphs (3) and (4) are added to read as follows:
+“() The amount ofspecial depreciation allowance under section 168(n) ofthe
+Internal Revenue Code of 1986; and
+*(4) Adepreciation deduction may be allowed foran investor in a shared equity
+financing agreement as provided in § 47-3507.”.
+(m) Section47-1812.08 is amended as follows:
+(1) Subsection(a) is amended as follows:
+(A) Strike the phrase“the Council ofthe District ofColumbia” and insert
+the phrase “the ChiefFinancial Officer” in its place.
+(B) Strike the phrase “the Mayor” both times it appears and insertthe
+phrase“the ChiefFinancial Officer” in its place.
+(C) Strike the phrase “5% of” and insertthe phrase “the highest applicable
+rate oftax set forth in § 47-1806.03 applied to” in its place.
+(2) Subsection (6) is amended as follows:
+(A) Paragraph (1) is amended by striking thephrase “the Mayor” and
+inserting the phrase “the ChiefFinancial Officer” in its place
+(B) Paragraph (1) is amended to read as follows:
+“(1A) For the purposes ofthis subsection, the terms“allowance”and “exemption”
+shall havethe same meaning.”.
+(C) Paragraph (2) is amended as follows:
+(i) The lead-in language ofsubparagraph (D) is amended by
+striking the phrase “The Council oftheDistrict ofColumbia” and inserting thephrase “The
+ChiefFinancial Officer” in its place.
+(ii) Subparagraph (B) is repealed.
+(3) Subsection (c)(2) is amended by strikingthephrase “the Councilofthe
+District ofColumbia” and inserting the phrase “the ChiefFinancial Officer” in its place.
+(4) Subsection (e) is amended as follows:
+(A) Paragraph (1) isamended by strikingthe phrase “the Mayor” and
+insertingthe phrase “the ChiefFinancial Officer” in its place.
+(B) Paragraph(5) is amended by striking thephrase “the Mayor” and
+inserting the phrase “the ChiefFinancial Officer” in its place.
+11
+
+ENROLLED ORIGINAL
+(C) Paragraph (7) is amended by striking the phrase“the Council ofthe
+District ofColumbia” and inserting the phrase “the ChiefFinancial Officer” in its place.
+(D) A new paragraph (8A) is added to readas follows:
+“(8A) Forperiods beginning afterDecember 31, 2017, an employee shall be
+entitled to additional withholding exemptions underthis subsection with respect to payment of
+‘wages equal to the employee’s estimated itemized deductions divided by an amount promulgated
+by the ChiefFinancial Officer.”.
+(E) The lead-in language ofparagraph(9) is amended by striking the
+phrase “the Mayor” and inserting the phrase “the ChiefFinancial Officer” in its place.
+(F) Paragraph (10) isamended by striking the phrase “the Mayor” both
+times itappears and insertingthe phrase “the ChiefFinancial Officer” in its place.
+(5) Subsection (£)(2) is amended by striking the phrase “theMayor” wherever it
+appears and insertingthe phrase “theChiefFinancial Officer” in itsplace.
+(6) Subsection (g) is amended as follows:
+(A) Paragraph (1)(B) is amended by striking the phrase “the Council ofthe
+District ofColumbia” and inserting the phrase “the ChiefFinancial Officer” in its place.
+(B) Paragraph (2) is amended by striking the phrase “The Councilofthe
+District ofColumbia” and inserting thephrase “TheChiefFinancial Officer” in itsplace.
+(7) Subsection (h) is amendedby striking the phrase“the Mayor” and inserting
+the phrase “the ChiefFinancial Officer” in its place.
+(8) Subsection (i) is amended as follows:
+(A) Paragraph (2)(D) is amended by strikingthephrase “the Council of
+the District ofColumbia”and inserting thephrase “the ChiefFinancial Officer” in its place.
+(B) Paragraph (4) is amended by strikingthephrase “the Mayor” and
+inserting the phrase “the ChiefFinancial Officer” in itsplace.
+(C)Paragraph (5) is amended by strikingthephrase “the Councilofthe
+District ofColumbia” and inserting the phrase “the ChiefFinancial Officer” in its place.
+(D) The lead-in language ofparagraph (6) is amended by striking the
+phrase“the Council ofthe District ofColumbia” andinserting the phrase “the ChiefFinancial
+Officer” in itsplace.
+(E) Paragraph (7) is amended by striking the phrase “The Councilofthe
+DistrictofColumbia” and insertingthe phrase “The ChiefFinancial Officer” in its place.
+(9) Subsection (k) is amended by strikingthe phrase “ofone and onehalf percent
+permonth”and inserting thephrase “set forth in § 47-4201” in its place.
+Sec. 3. Conforming Amendments.
+(a) The Child Tax Credit Amendment Act of2025, enacted on September 4, 2025 (D.C.
+Act 26-148; 72 DCR 9825), is repealed.
+(b) The Child Tax Credit Emergency Amendment Act of2025, effective September3,
+2025 (D.C. Act 26-146; 72 DCR 9623). is repealed.
+12
+
+ENROLLED ORIGINAL.
+(c) The Child Tax Credit Congressional Review Emergency Amendment Actof2025,
+effective November24, 2025 (D.C. Act 26-210; 72 DCR ), is repealed.
+Sec. 4. Applicability.
+Except as otherwise provided, this act shall apply as of January 1, 2025.
+Sec. 5, Fiscal impact statement.
+The Council adopts the fiscal impact statementofthe Chief Financial Officer as the fiscal
+impact statement required by section4a ofthe General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Code § 1-301.47a).
+Sec. 6. Effective date.
+(a) This act shall take effect following approval by the Mayor (orin the event ofveto by
+the Mayor, action by the Council to override the veto) and a 30-day periodofcongressional
+reviewas provided in section 602(c)(1)ofthe DistrictofColumbia Home Rule Act, approved
+December24, 1973 (87 Stat. 813; D.C. Official Cod§e 1-206.02(c)(1)).
+(b) This act shall expire after 225 daysofits having taken effect.
+‘hairman
+Councilofthe District ofColumbia
+UNSIGNED
+Mayor
+District ofColumbia,
+December 19, 2025
+13
+
+COUNCIL OF THE DISTRICTOFCOLUMBIA.
+WASHINGTON, DC, 20004
+[ITEMON CONSENTCALENDAR
+[x1AcTION FirstReading
+[x]voTE pate Novembe4r,2025
+(x1VoIce voTE Approved
+RECORDEDVOTE ONREQUEST
+‘ABSENT
+[ ]ROLLCALLVOTEResult
+[CouncilMember |aye[Nay|nv AB[Rec|CounciMember [Aye[Nay|NV[AB[Rec]CouncitMember [Aye[Nay[A|B[NReVc
+ChairmanMendetson| X Henderson x Pinto x
+A llen x LewisGeorge _| x R.White x
+B onds x M cDuffie x T.White x
+Felder x Nadeau x
+Frumin x Parker x
+X-IndicateVote AB~Absent INV.-Present,NotVoting Rec-Recused
+CERTIFICATIONRECORD
+x? bsre
+‘SecretarytotheCouncil Date
+DocketNo, 826-0458
+[DXTITEMON CONSENT CALENDAR
+DACTION FinalReadingC,C
+DCVOTE DATE Decembe2r,2025
+DgVoice voTE ‘Approved
+RECORDEDVOTEONREQUEST
+‘ABSENT
+[ ]ROLLCALLVOTE-Resutt
+[counciiMember [aye[Nay|NV[AB [Rec|CouncitMember [Aye|Nay|NV[AB[Rec]CounciMember [Aye[Nay[NV [AB[Rec
+‘ChairmanMendelson) x Henderson |x Pinto
+Alen x LewisGeorge |x R. White
+Bonds x Mebute x T.White
+Felder x Nadeau x
+Frumin x Parker x
+X-IndicateVoto AB Absent NY -Present,NotVoting Rec-Recused
+(CERTIFICATIONRECORD
+1y- 3 -e
+‘SecretatroytheCounal
+Date

@@ -1,0 +1,176 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL {
+AN ACT
+D.C. ACT 26-361
+IN THE COUNCILOF THEDISTRICTOF COLUMBIA
+JULY 14, 2026
+To amend the OpenMeetings Act to clarify the definition ofmeeting, to provide fora public
+body’s ability tobebriefed about potential terrorist or public health threats solong as no
+official action is taken, to exempt from the act meetings between the Council andthe
+Mayor provided that noofficial action istaken atsuchmeetings, and to provide that a
+meeting shall bedeemed opento the public ifthepublic body takes steps reasonably
+calculated to allow thepublic to view orhearthe meeting while themeeting istaking
+place, or, if doing so isnottechnologically feasible,as soon thereafter as reasonably
+practicable,
+BE ITENACTED BYTHE COUNCILOFTHE DISTRICTOF COLUMBIA, Thatthis
+actmaybecited as the“Open Meetings Clarification Amendment Actof 2026”.
+Sec. 2. The Open Meetings Act, effective March 31, 2011 (D.C. Law 18-350;D.C.
+Official Code § 2-571 etseq.), is amended as follows:
+(a) Section 404 (D.C. Official Code § 2-574) is amended as follows:
+(1) Paragraph (1) is amended to read as follows:
+“(I(A) “Meeting” means any gathering ofa quorum ofthemembers ofa public
+body, including hearings and roundtables, whether formal orinformal, regular, special, or
+emergency, atwhich the members consider, conduct, oradvise onpublic business, including
+gathering information, taking testimony, discussing, deliberating, recommending, and voting,
+regardless whether held in person, by telephone, electronically, or by othermeans of
+communication.
+“(B)The term “meeting” shall not include:
+“@Achanceor social gathering; provided, that itis notheld to
+avoid theprovisionsofthis paragraph; or
+“@i) A pressconference.
+“(C) Forthepurposesofthe Councilofthe District ofColumbia
+(“Council”), theterm “meeting” means aregular or additional legislative meeting, and
+committee meetings wherevotes are taken.”.
+(2) Paragraph (3) is amended asfollows:
+
+ENROLLED ORIGINAL
+(A) Subparagraph (E) is amended by striking the phrase “; or”and
+inserting asemicolon in its place;
+(B) Subparagraph(F) isamended by strikingthe period and inserting the
+phrase “ its place.
+(C) Anew subparagraph (G) is added to read as follows:
+*(G) The Criminal Justice Coordinating Council.”.
+(b) Section405 (D.C. Official Code § 2-575) is amended as follows:
+(1) Subsection(a) is amended as follows:
+(A) Paragraph (2) isamended by strikingthephrase“; or” andinserting a
+semicolon in its place.
+(B) Paragraph (3) isamended bystriking the phrase “televised.” and
+inserting thephrase "televised; or” in its place.
+(C)Anewparagraph (4) is addedto read asfollows:
+“(4) The publicbody takes steps reasonably calculated toallow the public to view
+or hearthe meeting while the meeting istakingplace, or, ifdoing so is nottechnologically
+feasible, as soon thereafter as reasonably practicable.”,
+(2) Subsection(b)(8) is amendedto readas follows:
+“(8)To discuss andtake action regardingspecificmethodsandprocedures to
+protect the public or a public body from existingorpotential terrorist activity orothersubstantial
+dangers to public health and safety, or to receive briefings bystaffmembers, legal counsel, law
+enforcement officials, oremergency serviceofficials concerning these methodsand procedures;
+provided, that disclosure could endangerthepublic orthe public body;”
+(3) Subsection (f)is amended to readasfollows:
+“() Notwithstanding any provision ofthis act, the Council may adopt its own rules to
+ensure the District’s openmeetings policy, as established in section 402, is met with respectto
+gatherings of councilmembers; provided, that unless the Council adopts rules pursuantto this
+subsection, this title shall apply tothe Council.”
+(4)A newsubsection (h) is added to read asfollows:
+“(h) This title shall notapply to a meeting betweenmembersoftheCouncil and the
+Mayor; provided, that no official action is decided at the meeting.”.
+(c) Section406 (D.C. Official Code § 2-576) isamendedas follows:
+(1) The existing text is designated as subsection (a).
+(2) Subsection (a) is amended as follows:
+(A) Paragraph (1) is amended by strikingthe phrase“Except for
+emergency meeti a public body shall provide” and inserting the phrase“A public body shall
+attemptto provid in its place.
+(B) Paragraph (3) is amended by striking thephrase "Notwithstanding the
+notice requirement ofparagraph (2) ofthis subsection,except” and inserting the word “Except”
+in its place.
+
+ENROLLED ORIGINAL
+(C) Paragraph (4) is amendedby strikingthephrase “urgent matter,” and
+inserting thephrase “urgent matter, andnotwithstandingparagraphs(1) and (3) ofthis
+subsection,” in itsplace.
+(3)Anew subsection (b) is added to read as follows:
+*(b)(1) Forthe purposesofthe Council, theappropriate officerofthe Council shall
+provide notice pursuantto paragraph (3) ofthis subsection when a gathering ofaquorumofthe
+Council that is nototherwise required by law orrule to benoticed in advance took place, at
+which Councilmembers consideredpublic business, regardless whetherthe gathering was held in
+person, by telephone, or by video conference, and the gathering ofCouncilmembers was not
+noticed in advance.
+“(2) The convenerof agatheringofCouncilmembersthat meets the notice
+requirement in paragraph (1) ofthis subsection shall notify theappropriate Council officer within
+24 business hoursafterthegathering and provide the information required by paragraph (3)(B)
+ofthis subsection.
+(3) Notice provided pursuantto paragraph (1)ofthis subsection shall:
+“(A) Be posted by the Council on the website ofthe Council no laterthan
+24 businesshours afterreceiving notice thata gathering ofCouncilmembers took place; and
+“(B) Include thedate and approximate time the gathering of
+Councilmembers took place, and the topicofthe gathering.”.
+(d) Section407 (D.C. Official Code § 2-577) isamended as follows:
+(1) Subsection (a) is amended as follows:
+(A) Paragraph (1) is amended to readas follows:
+“(1) Reasonablearrangements aremade toaccommodate the public’s right to
+attend themeeting, or steps are taken that are reasonablycalculated to allow the public to view or
+hear the meeting while the meeting is taking place, or ifdoing so is not technologically feasible,
+as soon thereafter as reasonably practicable;”.
+(B) Paragraph (3) is amended by strikingthe phrase “takenby roll call”
+and inserting the word “recorded” in its place.
+(2) Subsection (c) is amended by striking the phrase“E-mail exchanges” and
+insertingthe phrase “E-mail exchanges and text messages” in itsplace.
+(e) Section 409(a) (D.C. Official Code § 2-579(a)) is amended by strikingthe phrase
+“Council meetings” and inserting the phrase “meetings and gatheringsof councilmembers” in its
+place.
+Sec. 3. Fiscal impact statement.
+The Council adopts the fiscal impactstatement in the committee report as the fiscal
+impact statement required by section 4aofthe General Legislative ProceduresAct of 1975,
+approved October 16,2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 4. Effective date.
+
+ENROLLED ORIGINAL
+This act shall take effect following approval of the Mayor (or in the eventofveto by the
+Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+as provided in section 602(c)(1)ofthe District ofColumbia Home RuleAct, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+OllE—
+‘hairman
+Councilofthe District ofColumbia
+UNSIGNED
+Mayor
+District of Columbia
+JULY 1, 2026
+
+COUNCIL OFTHE DISTRICT OFCOLUMBIA
+WASHINGTON, DC, 20004
+Docket No. 826-0208
+[ ]TEMONCONSENTCALENDAR:
+[x]ACTION FirstReading
+DQVOTE DATE ‘ June 2,2028
+DevoicevoTE ‘Approved
+RECORDEDVOTEONREQUEST Allon,andLewisGeorge
+ABSENT Parker
+[ JROLLCALLVOTE—Result
+CouncilMember Aye |Nay |NV_|AB |Rec|CouncilMember |Aye |Nay|NV_|AB [Rec|CouncilMember|Aye |Nay |NV_|AB_|Rec
+ChairmanMendeison| x Framin x Pinto
+Alen x Henderson |X White
+Bonds x LewisGeorge x white
+C raword x Nadeau x
+Felder x Pater x
+X--Indicate Vote AB Absent NY Present,NotVoting Rec-Recused
+CERTIFICATIONRECORD
+Ls Bo Uh
+SreeToteCouned Date
+DocketNo, B26-0208
+[ ]ITEMONCONSENTCALENDAR
+[action FinalReading
+[X]VOTE DATE June23,2026
+[X]VOICEvoTE Approved
+RECORDEDVOTE ONREQUEST Allen, andLewisGeorge
+ABSENT
+[ ]ROLLCALLVOTE -Result
+CouncilMember [Aye [Nay NV [AB [Rec] Counc Member [Aye [Nay [NV [AB [Reo[GounciMember [Aye [Nay [NV [AB [Ree
+Chairman Mendelson) X Frumin x Pinto x
+A llen x Henderson |x R. White x
+B onds x LewisGeorge x T. White x
+Crawford x Nadeau x
+Felder x Parker
+X -IndicateVote ‘AB~Absent NV-Present, NotVoting R-oRecucsed
+CERTIFICATION RECORD
+L.32-%
+=
+ety 0The Coane
