@@ -1,0 +1,351 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-410
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+AUGUST 10, 2026
+To amend Title 28ofthe District ofColumbia Official Code to protect artists, venues, and
+consumers in the Districtfrom unfairand deceptivepractices inlive event ticketpurchases
+by clarifyingaticket issuer’s, reseller’s, and secondary ticketexchange’s existing
+consumer protectionobligation underChapter39, like in all industries, toclearly and
+conspicuously disclose upfront certain informationregarding ticketpricing, to prescribe
+procedures governing the provision ofrefunds, toprohibit the saleofspeculative tickets,
+to prohibit a ticket issuer from restricting thetransferability of a ticket unless the terms
+and conditionson transferability are clearly disclosedtothe consumerpriorto purchase, to
+permitticketissuers to maintain andenforce policiesandconditions orrequirementsfor
+ticket purchase withrespect to conduct, behavior,public health and safety, or age at the
+venue orevent, and establish limits ontheamount oftickets that can bepurchased,to
+require a ticketissuer or secondary ticket exchange to maintain reasonabletechnology to
+prevent anymachine, device, computerprogram, or computer software, with or without
+human assistance, from bypassing security measures oraccess control systems designed to
+limitthe numberoftickets that can be purchased by a person on a marketplace for initial
+purchase or secondary ticketexchange, to require the Mayorto issuerules, andto provide
+for civil penalties ; andto amend Chapter 28 ofTitle 47ofthe District ofColumbia
+Official Codetorequirea reseller thatresells oroffers to resell 50 ormore ticketsa yearto
+obtain a license and maintaina suretybondof$25,000, to clarifythat secondary ticket
+exchanges shall obtain a basic business license, and to outline licensingandreporting
+requirements for the Department ofLicensing and ConsumerProtection, resellers, and
+secondary ticket exchanges.
+BEIT ENACTED BYTHE COUNCIL OF THE DISTRICTOF COLUMBIA,Thatthis
+act may be citedasthe“Restricting Egregious Scaiping Against Live Entertainment(RESALE)
+AmendmentAct of2026”.
+Sec. 2. Title 28 ofthe DistrictofColumbia Official Code is amended as follows:
+(a) The tableof contents is amended byaddinga new chapter designation to read as
+follows:
+“55, Sale and Resale ofLive EventTickets.”.
+(b) Anew Chapter 55 isadded to read as follows:
+1
+
+ENROLLED ORIGINAL
+“55. Sale and Resale ofLive EventTickets.”.
+(b) A newChapter 55 isadded to readas follows:
+“Chapter 55.
+“Sale and Resale ofLive Event Tickets.
+“28-5501. Definitions.
+“28-5502. Ticket disclosure and refund requirements.
+“28-5503. Prohibition onthe sale orresaleofspeculative tickets.
+“28-5504. Transferabilityoftickets.
+“28-5505. Requirementofreasonable technology for a ticketissuer and secondary ticket
+exchange.
+“28-5506. Requirements for resaleoftickets.
+“28-5507. Rules.
+“28-5508. Penalties and enforcement.
+“28-5509. Prohibition on surveillance-based price discrimination.
+“§ 28-5501. Definitions.
+“Forthe purposesofthis chapter, the term:
+“(1) “Department” means the Department ofLicensing and ConsumerProtection.
+“(2) “Resale” means the second orsubsequent sale ofa ticketby any method,
+including in-persontransactions, telephone,mail, e-mail, facsimile, or electronic means through
+a website or mobile application.
+“(3) “Reseller”means apersonengaged intheresale oftickets.
+“(4)“Secondary ticket exchange” meansan electronic marketplace thatenables a
+person to sell, purchase, and resell tickets.
+“(5)“Speculative ticket”means aticket that is not inthe actual or constructive
+possession of a resellerat the timeoflisting, sale, resale, or advertisement, includingtickets that
+arenotownedby the resellerandticketsthatare undercontractto be transferred to the reseller.
+“(6) “Ticket” meansany formofphysical, electronic, orother evidence thatgrants
+the possessor oftheevidence license to enter a placeofentertainment for oneormore events,
+including live concerts, theatrical performances, shows, or similarly scheduled liveactivities, at a
+specified date and time; provided, that the eventis not a sporting event organized by a
+professionalor intercollegiate sports team located in the District or professional athletic
+association withanevent located in the District; provided further, that the event is not a motion
+picture screening,
+“(7) “Ticket issuer” means a person or theiragent who issues tickets for initial
+sale, including musicians, venues, promoters, theatercompanies, and marketplaces for initial
+purchases.
+“§ 28-5502. Ticket disclosure and refund requirements.
+“(a) The listing for aticket and each stepofa transaction topurchase aticket shall clearly
+and conspicuouslydisclose:
+
+ENROLLED ORIGINAL
+“(1) The total price ofthe ticket, includingall feesand taxesotherthan shipping
+coststhat are not determinable at astep inthetransaction;
+“(2) An itemized listingofall charges that comprise the total price ofthe ticket,
+includingall fees and taxes; and.
+“(3) The seat number, zone, and section, tothe extentapplicable to the seatand
+venue.
+“(b)(1) Thetotal priceof a ticketdisclosed pursuant to subsection(a)ofthissection may
+be increased in a noninitial step of a transactionby theamount of reasonable shippingcosts for
+physically delivered tickets.
+“(2) The shipping costs allowed underparagraph (1)ofthis subsection may vary
+with theconsumer’s location relativeto the shipment’s locationoforigin and the delivery
+method selected by the consumer.
+“(3)Thetotal price ofthe ticket, includingall fees, taxes, and shippingcosts, shall
+be clearly andconspicuously disclosed priortofinal purchaseofthe ticket.
+“(c)(1) Aticket issuer, secondary ticketexchange, or reseller directly engaged in a
+transaction with a consumer shall provide a full refund, including all fees andtaxes, if:
+“(A)Theticketis counterfeit;
+“(B) The eventis canceled; or
+“(C) The ticketdoes notconform to the description provided atthetime of
+purchase.
+“(2) Refunds shall be issuedwithin 10 daysofthe event’scancellation or
+discovery ofnon-conformance.
+*(3) Notwithstandingparagraphs (1) and (2) ofthis subsection, anonprofit,
+corporationorganized underChapter 4ofTitle 29of the District ofColumbiaOfficial Code shall
+not be required toprovide a refund ifaconsumerelectsto donate the costoftheirticket.
+“§ 28-5503. Prohibition on the saleorresale ofspeculative tickets.
+“A reselleror a secondary ticket exchange shall not sell, resell, oroffer to sell orresell
+speculative tickets,
+“§ 28-5504. Transferabilityoftickets.
+“(a) A ticketissuershall not restrict the transferability oafticket sold unlessthe terms
+and conditions on transferability areclearly and conspicuously disclosed to the consumer prior to
+purchase and the consumeracknowledges receiptofsuch disclosurepriortopurchase.
+“(b) A ticket issuer may, subject to applicable District or federal law:
+“(1) Maintain and enforcepoliciesandconditions orrequirements forticket
+purchase with respect to conduct, behavior, public healthand safety, or age at the venue orevent;
+and.
+“(2) Establish limits on the quantity oftickets that may be purchased.
+“§ 28-5505. Requirementofreasonable technology fora ticketissuer and secondary
+ticket exchange.
+
+ENROLLED ORIGINAL
+“A ticketissuer and secondary ticketexchange, to the extentapplicable and underthe
+totality ofthe circumstances, shall implement and maintainreasonable technologyto prevent any
+machine, device, computerprogram, orcomputer software, with or without human assistance,
+from bypassingsecurity measuresoraccesscontrol systems designed to limit the numberof
+tickets that can be purchased by aperson onaprimary orsecondary ticket exchange.
+“§ 28-5506. Requirements forresaleoftickets.
+“(a) A secondaryticket exchangeshall,priorto aticketbeing resoldorofferedto be
+resold:
+“(1) Verify thattheresellermeets all licensure and bondingrequirements
+established in § 47-2890.02; and
+(2) Disclose the original purchase priceofthe ticket, including all fees and taxes
+in connection with the initial purchase priceofthe ticket.
+“(b) Exceptasprovided in subsection (c)ofthis section, areseller or secondary ticket
+exchange shall not sell orofferto sell aticketthat exceeds the total priceofthe initial ticket,
+including all fees and taxes in connection with the initial ticket, plus up to 10%ofthe total price
+ofthe initial ticket, includingall feesand taxes in connection with theinitial ticket.
+“(c) A secondary ticketexchangemay charge a fee fortheserviceofproviding a
+marketplace for the resale ofa ticket, whichmay be in additionto any feesdescribed in
+subsection (b) ofthis section; provided, that the fee shall not exceed 10%ofthetotalpriceof the
+initialticket, including all fees and taxes in connection with the initial ticket.
+“§ 28-5507. Rules.
+“(a) The Mayor, pursuant to § 2-501 ef seg., shall issue rulesto implement the provisions
+ofthis chapter.
+“(b) Notwithstanding subsection (a) ofthis section, theMayor may adjust the price and
+fee restrictionsimposed in § 28-5506(b) and (c) by rulemaking noearlierthan January 1, 2028:
+except, that the Mayor shall not:
+“(1) Restrictthe saleoroffering for saleof a ticket belowthetotal priceofthe
+initial ticket, includingall fees and taxes in connection with the initial ticket, or more than 20%
+above the total priceof the initial ticket, including all fees and taxes in connection withtheinitial
+ticket; or
+“(2) Reduce afeethat a secondary ticket exchange may charge for the service of
+providing a marketplace for the resale ofa ticketto below 5% ormore than 20% ofthe total
+priceofthe initial ticket, includingall fees and taxes inconnection with the initial ticket.
+“(c) Proposed rules issued pursuant to this section shall be submitted to the Council for a
+45-day periodofreview, excluding Saturdays, Sundays, legal holidaysand days ofCouncil
+recess.Ifthe Council does not approve or disapprove the proposed rules, in whole or in part, by
+resolution within this45-day period, the proposed rules shall be deemed approved.
+“§ 28-5508. Penalties and enforcement.
+
+ENROLLED ORIGINAL
+“(a) A violationofthis chaptershall be a Class 2 civil infractionand subject to fines
+pursuant to section 3201ofTitle 16of the DistrictofColumbia Municipal Regulations (16
+DCMR§3201).
+“(b) Failure to comply with the requirementsofthis chaptershall be an unlawful trade
+practice under § 28-3904.
+“(c) The civil penalty imposed pursuant to subsection (a) ofthis section shall be in
+additionto the remedies available to the Attorney General pursuant to § 28-3909.
+“§ 28-5509. Prohibition on surveillance-basedpricediscrimination.
+“(a) Except as provided insubsection (c)ofthissection, aticket issuer, reseller, or
+secondary ticketexchange shall not use personally identifiable information collected through
+electronic surveillance technology, technological methods, systems,o tools, including sensors,
+cameras, device tracking, biometric monitoring, orother formsofobservation ordatacollection
+capable ofgathering personally identifiableinformation abouta consumer’s behavior,
+characteristics, location, or otherpersonal attributes, whetherin physical or digital environments,
+to set aprice, fee, or discountfor aticketcovered underthischapter.
+“(b) For the purposesofthis section, the term “personally identifiable information”
+means informationthatcan beusedto distinguish ortracean individual’s identity, eitheralone or
+when combined with otherpersonal or identifying information that is linked orlinkable to a
+specific individual,
+“(c)(1) Theprohibition described in subsection (a)ofthis section shall notapply where a
+reduction inthe price or fees for a ticket covered underthis chapter is:
+“(A) Setbased onpublicly available eligibility criteria that any consumer
+cansatisfy on equal terms, including, voluntarily:
+“(i Signing up fora mailing list;
+Enrolling ina loyalty,membership, orrewards program;
+Registering forpromotional communications; or
+“(iv) Participating in a promotional event;
+“(B) Provided to members ofabroadly defined group, such as teachers,
+active orretired military, seniorcitizens, students, membersof a loyalty ormembership program,
+or group purchasers, so long as consumers voluntarily and knowingly provide information
+sufficient to identify theirmembership in such group, including presentation ofa studentor
+military identification card; or
+“(C) Provided to recipients ofa publicly established need-based program.
+(2) Notwithstanding paragraph (1)ofthis subsection, any reduction in theprice
+orfees pursuant to paragraph (1) ofthis subsection fora ticket covered under this chapter shall
+be:
+
+ENROLLED ORIGINAL
+“(A) Specified in terms and eligibility criteria that are clearly and
+conspicuously disclosed; and
+“(B) Provided to a consumer without the use ofpersonally identifiable
+information other thanthe use ofpersonally identifiable information permitted under this
+subsection.
+“(@) The prohibition in subsection (a) ofthis section shall not prohibit the use oflocation
+data to determinejurisdiction specificrequirements foroffering or providing consumers
+with a ticket covered underthis chapter, includingto calculate taxes.”.
+Sec. 3. Subchapter IV ofChapter28 ofTitle47 ofthe DistrictofColumbia Official Code
+is amended as follows:
+(a)Thetableofcontents is amended by addinga newdesignation forpart H to read as
+follows:
+“PartH.
+“Ticket Resellers and Secondary Ticket Exchanges.
+“47-2890.01. Definitions.
+“47-2890.02. Ticketresellers.
+“47-2890.03. Secondary ticket exchanges.
+“47-2890.04. Reporting requirements.
+“47-2890.05. Penalties and enforcement.”.
+(b) A new partH is addedto read as follows:
+“PartH.
+“Ticket Resellers and SecondaryTicket Exchanges,
+“§ 47-2890.01. Definitions.
+“Forthe purposes ofthis chapter,terms shall have the samemeaning as set forth in § 28-
+5501.
+“§ 47-2890.02. Ticket resellers.
+“(a)(1) No resellerthatposts 50 ormore ticket resalelistings in ayear shall operate inthe
+District withoutobtaining alicense from the Department.
+“(2) Ifa reseller lists asingleticket for resale across multiple secondary ticket
+exchangeplatforms, thetotalnumberoflistings for the ticketshall count toward thethreshold
+provided in paragraph (1) ofthis subsection.
+“(b) An applicant for licensure shall provide the following information to the
+Department:
+“(1) Their full legal nameand any aliases orusernames used in the resale of
+tickets;
+“(2) Theircontact information, includingaphysical streetaddress, email address,
+and phone number;
+“(3) All associated entities involved in the resale oftickets;
+6
+
+ENROLLED ORIGINAL
+“(4) Proofofcurrent surety bond as required by subsection(d)ofthis section; and
+“(5) Any additional information required by the Department.
+“(c) All entities undercommonownership orcontrolof aperson shall be consideredone
+resellerforthe purposes ofthe licenserequirements imposed under this section.
+“(@(1)Areseller that lists 50 ormore tickets for resale in ayearshall maintain a surety
+bond of$25,000 to ensure compensationto consumers in caseswhere the resellerfails to deliver
+purchased tickets or engages infraudulentactivities.
+“(2)The surety bondshall cover compensation for lost funds by the consumer,
+including travel expenses incurred by the consumer ifthe resellerfailsto deliver the purchased
+tickets.
+“(3)The Departmentmay adjustthe surety bond requirements by rulemaking.
+“g 47-2890.03. Secondaryticket exchanges.
+“A secondary ticket exchange shall obtain a basic business license to operate inthe
+District in accordance with § 47-2851.02.
+“§ 47-2890.04. Reporting requirements.
+“(a) The Department shall maintaina listoflicensed resellers andmakethe list available
+to the public viathe Department's website. The listshall:
+“(1) Include the legal name, aliases, and associated entitiesofall registered
+resellers;
+“(2) Be updated atleast quarterly; and
+“(3) Include information on any violationsofthis partand Chapter 55ofTitle28,
+ofthe District ofColumbia Official Code withinthe past5 years.
+“(b) A licensed reseller shall retain for 3 years:
+“(1) The total number oftickets resold by the licensed reseller;
+“(2)Theoriginal purchase price ofeach ticketpurchased by thelicensed reseller
+within the previousyear; and
+“(3) Thefinalresale priceofeach ticket resold by the licensedreseller.
+“(c) A secondary ticket exchange shall:
+“(1) Maintain records for 3 yearsofall licensed resellers and all ticketsresales in
+the District onits platform for inspectionand uponrequest bythe Department at least annually,
+inchiding:
+“(A) The total number ofticketsresoldby a licensed reseller on its
+platform;
+“(B)The original purchase priceofeach ticket resold bya licensed
+reseller; and
+“(C) The final resale priceofeach ticket resold by alicensed reseller; and
+“(2) Reportany unlicensed ornon-compliant resellers that sell, offerto sale, or
+listtickets to an event beingheld in the District to the Department.
+“§ 47-2890.05. Penalties and enforcement.
+7
+
+ENROLLED ORIGINAL
+“(a) The Department may suspend, revoke, or deny the license ofany secondary ticket
+exchange or reseller found to be in violationofthispartand Chapter55 ofTitle 28ofthe District
+ofColumbia Official Code.
+“(b) Failureto comply with the requirements ofthispart shall bean unlawful trade
+practice under § 28-3904.”,
+Sec. 4. Applicability.
+This act shall apply asof January 1, 2027.
+Sec. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4aofthe General Legislative Procedures Actof 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Cod§e 1-301.47a).
+Sec. 6. Effective date.
+This act shall takeeffect afterapproval by the Mayor (or inthe eventofveto by the
+Mayor, action by the Council to override the veto) and a 30-day periodof congressional review
+as provided in section 602(c)(1) ofthe District ofColumbia Home RuleAct, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+(Wje e
+Chairman
+Council ofthe District ofColumbia
+Mayor
+District
+APPROVED?
+AUGUST 10, 2026
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC,20004
+DocketNo,826-0224
+{ ]ITEMONCONSENTCALENDAR
+[XJACTION
+FirstReading
+(x1vorepare June30,2026,
+(3Voicevore Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+RWhite
+(TROLLCALLVOTE~Result
+CoundMember [aye [Nay Coun Member [Res|CoundMember |
+ChatrmanMendelson] x Frumin Pino
+Allen x Henderson R. Wiite x
+Bonds x LewisGeorge T.Wnite x
+Craord x Nadeou
+Felder x Parker
+X-IndicateVote (AB—Absent _NV. P resent,NoVte
+CERTIFICATIONRECORD
+CESthe:re O
+DocketNo. 826-0224
+[ JITEMONCONSENTCALENDAR
+[X]ACTION Final Reading
+UXTVOTE DATE uly14,2026
+(x1VoWcevor ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ JROLLCALLVOTE Resutt
+j lMember Rec|¢
+ChairmanMendelson
+Allen
+Bonds
+Crawford
+Felder
+CERTIFICATIONRECORD
+is ts Goul ee

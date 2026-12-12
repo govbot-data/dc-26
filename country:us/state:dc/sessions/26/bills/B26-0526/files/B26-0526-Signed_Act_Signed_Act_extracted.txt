@@ -1,0 +1,346 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-368
+IN THECOUNCIL OF THE DISTRICT OFCOLUMBIA
+JULY 2, 2026
+ToamendAn ActTocreateaDepartmentofCorrections in theDistrictofColumbiatodesignate
+the DepartmentofCorrections as theDistrictagencyto provide a free appropriate public
+education underthe IndividualswithDisabilities Education Act andDistrict lawto
+certain individualsin its custody and detained in its secure facilities,toexpand eligibility
+forspecialeducationassessmentsforindividualsinitscustody, andtorequire that the
+DepartmentofCorrections establishanonline portal and tracking system for grievances
+and short-term and long-term servicerequests; torepealpartsofsection 3001 ofSubtitle A
+ofTitle 5 ofthe District ofColumbiaMunicipalRegulations; to amend Chapter3 ofTitle
+14 ofthe Districtof ColumbiaOfficial Codeto clarify that certain provisions only apply
+toa victim who is undertheageof18; and forotherpurposes.
+BEITENACTED BYTHECOUNCILOFTHEDISTRICTOF COLUMBIA,Thatthis
+act may becitedasthe “Leading Education Access for Reentry and Necessary Success
+(“LEARNS”)AmendmentAct of2026”.
+Sec 2. AnActTocreate aDepartmentofCorrections intheDistrictofColumbia, approved
+June27, 1946(60 Stat. 320; D.C. Official Code § 24-211.01 efseg.),isamendedasfollows:
+(@) Section2(b)(D.C. Official Code § 24-21 1.02(b))isamendedasfollows:
+(1)Paragraph (9) is amendedbystrikingthephrase “; and”andinserting a
+semicolon initsplace.
+(2)The firstparagraph(10) isamendedbystrikingtheperiodandinserting a
+semicolon inits place.
+(3)Thesecondparagraph(10)isredesignatedasparagraph(11).
+(4) Paragraph(11)is amended by strikingthe periodandinsertingthe phrase“;
+and”initsplace.
+(5)Anewparagraph(12) isaddedtoread as follows:
+(12)Duringeach school year:
+“(A) Provideafreeappropriatepublic educationunderthe IDEA and
+Districtlaw,to individuals withdisabilitieswhoarein itscustodyanddetainedin its secure
+facilitiesfromtheageof 18 throughthe endoftheindividual’s eligibility forspecial educationand
+related servicesundertheIDEA and Districtlaw; and
+
+ENROLLED ORIGINAL
+“(B) Following arequest forevaluation by the individual oraperson
+authorized torequest an evaluationpursuantto 5-A DCMR § 3004,shall evaluate individuals in its
+custody anddetained in its secure facilities, who are age 18 throughthe endofthe individual’s
+eligibility for special education and related services under the IDEA andDistrictlaw,and who
+‘werenotpreviously assessed forspecial education services, to determineifthe individual isachild
+withadisability.”.
+(b) New sections 11a, 11b, and 11care addedtoreadas follows:
+“Sec. 11a. Educationservices.
+“(a) The DepartmentofCorrections, asthe agency responsible for ensuring a free
+appropriate public education, shall make a free appropriate public education available to all
+students witha disability from age 18 throughthe endofthe individual's eligibility for special
+educationandrelated services underthe IDEAand District law who are in the custody ofthe
+DepartmentofCorrections, including students who, in the last educationalplacement priorto
+their incarceration inanadultcorrectional facility, werenot identified as beinga child witha
+disability inaccordance withChapter30ofSubtitle A ofTitle 5 ofthe District ofColumbia
+Municipal Regulations (S-A DCMR § 3001 efseg.) (“Chapter30”), or who did not have an
+individualized education program inaccordance with Chapter 30.
+“(b) The Department ofCorrectionsshall contract for the delivery ofeducation services
+necessary to provide free appropriate public education to students eligible under this section. The
+contracted education providershall, ata minimum:
+“(1) Have experience andexpertise in providing education in the District;
+*(2) Manage and runa high school diplomaprogram within the Department of
+Correctionsthatoffers credit-bearing courses and post-secondary planning and preparation;
+“(3) Beableto provide in-person instructionto every eligible student, including
+those in segregated or restricted housing and on medical units;
+“(4) Understand the uniquesocial, emotional, and learning needsofincarcerated
+students; and
+“(5) Beableto implementevery student's individualized education program.
+“Sec. 11b. Grievance and servicerequest tracking system.
+“(a) BeginningJanuary 1,2027, the DepartmentofCorrections (“Department”) shall.
+establishand maintainonits website anonlineportal, which shall include agrievanceand service
+request tracking system,thatshall:
+“(1) Be accessibleto individuals in the Departmentscustody forthepurpose of
+submitting,tracking, andreceiving updates onservicerequests,grievances,and complaintsthrough
+the trackingsystem;
+(2) Provide apublic facing,view-only interface that allowsmembersofthepublic
+to searchandviewaggregateinformationfrom the tracking system, butdoesnotpermitthe public
+to submit, modify, orotherwise inputservicerequests, grievances, orcomplaints;
+“(3) Provide individualsin the Department’s custody withaccess
+v
+
+ENROLLED ORIGINAL
+“(A) Contact information for the Director, Deputy DirectorofEducation,
+Programs,and CaseManagement, Deputy DirectorofOperations,andotheragency leadership
+responsible forreceiving,tracking, and resolvinggrievances, aswellastheCorrections Information
+Counciland Council Committee withoversightofthe Department;
+“(B) Informationregarding the numberofservice requests,grievances,or
+complaintsto staffmade by the individual in the Department's custody, includingthose relatedto
+Council proceedings, availableresources, and access tothe Advisory Neighborhood
+Commissioner;
+“(C)Alistofthe rightsof each individual residinginthe correctional
+facility; and
+“(D) Instructionsonhow individualsinthe Department’scustody may
+submit aservicerequest, grievance, orcomplaintand tracktheservicerequest, grievance,or
+complaintinthetrackingsystem, including viewing real-time updates posted bythe Department
+to the trackingsystem.
+“()(1) By July 1, 2027,the Departmentshall assigneach service request, grievance, or
+complaint submitted tothe tracking system a uniqueticket number.
+*(2) Eachticketshall be searchable through the tracking system described in
+subsection (a) ofthis section by ticket number, date ofsubmission, status, and thenatureofthe
+service request, grievance, orcomplaint.
+“(3)The public-facing portal shall allowmembers ofthepublic to search and view
+aggregate ticketdataincluding theticket number, dateofsubmission, and statusand natureofthe
+service request, grievance, orcomplaint, but shall notallow the public to access personally
+identifiable informationorto submit, alter, orinteract with any ticket.
+“(4) The tracking system shall provide foreach submission:
+“(A) The natureofthe servicerequest, grievance, or complaint;
+“(B) The dateofsubmission;
+“(C) The currentstatusoftheservicerequest, grievance, orcomplaint;
+“(D) Whetherornottheservice request, grievance, orcomplaint is open or
+closed; and
+“(E) Informationonhow the individual ortheirfamily member maycontact
+the Departmentto receiveadditionalinformationonthe statusor resolutionof theservice request,
+grievance, orcomplaint.
+(5)The Department mayprescribe theformatinwhichsubmissionstothe tracking
+system are to bemade; provided, thatthe Department shallaccept submissions made by individuals
+inthe Department’s custody in writing and via oralcommunication.
+“(c) Within30 daysafterthelaunch ofthe trackingsystem pursuant to subsection (b)(1) of
+this section, theDepartment shall inputinto the trackingsystemall service requests, grievances, and
+complaints received by the Department inthe preceding6monthsthatare open.
+“See. Llc. Definitions.
+“For the purposesofthis act, the term:
+
+ENROLLED ORIGINAL
+“(1)“Free appropriatepublic education”shall havethe same meaning asprovided
+in section 101(3)ofthe Placement ofStudents with Disabilities in Nonpublic Schools
+AmendmentAct of2006, effective March 14,2007 (D.C, Law 16-269; D.C. Official Code § 38-
+2561.01(3)).
+“(2) “IDEA” shall havethe samemeaning as provided in section 101(4)ofthe
+Placement ofStudents with Disabilities in Nonpublic SchoolsAmendment Actof2006, effective
+March 14, 2007 (D.C. Law 16-269; D.C. Official Code § 38-2561.01(4))..
+“(3) “Individualized educationprogram”means a writtenplanthat specifiesthe
+special education programs and services to be provided to meettheunique educational needsof a
+child with adisability, as requiredunder section 614(d) ofthe IDEA (20 U.S.C. § 1414(4)).”.
+See. 3. Section3001 ofSubtitle AofTitle 5ofthe DistrictofColumbiaMunicipal
+Regulations (5-ADCMR§3001), isamended asfollows:
+(a) Subsection 3001.16 isrepealed.
+(b) Subsection 3001.17is repealed.
+Sec. 4, Chapter 3ofTitle 14ofthe District of Columbia Official Code is amended
+as follows:
+(a) Section 14-310(b)(4) is amended as follows:
+(1) Subparagraph (B) isamended by strikingthephrase “whom the victim has”
+and inserting thephrase “whom avictim under 18 years ofage has” inits place.
+(2) Subparagraph (C) is amended by striking the phrase “the victim”and inserting
+thephrase “avictim who is under 18 years ofage” in its place.
+(b) Section 14-311(b)(4) is amended as follows:
+(1) Subparagraph (B) is amendedby strikingthe phrase “with whom the victim
+has” and insertingthe phrase “with whom a victim under 18 years ofage has” in its place.
+(2) Subparagraph (C) is amended by striking the phrase “the victim” and inserting
+the phrase “a victim who is under 18 yearsof age” in its place.
+(©) Section 14-312(b)(5) is amended as follows:
+(1) Subparagraph (B) is amended by strikingthephrase “with whom the sexual
+assault victimhas” and inserting the phrase “withwhom asexual assault victim under 18 years
+ofage has” in its place.
+(2) Subparagraph (C) is amended by striking the phrase “thesexual assault
+victim” and inserting the phrase “a sexual assaultvictim who is under 18 years ofage” in its
+place.
+Sec. 5. Title 20ofthe District ofColumbiaOfficial Code is amended as follows:
+(a) Section 20-311 is amended to read as follows:
+“§ 20-311. Nature ofproceeding,
+“(a) An abbreviatedprobateproceeding is aproceeding forprobateof a will or a
+determination ofa decedent's intestacy and for the appointmentof a personal representative.
+4
+
+ENROLLED ORIGINAL.
+This proceeding is instituted when an interested person filesa petition for anabbreviated probate
+proceeding with the Courtinaccordance with the provisionsof § 20-304. This proceedingmay
+be conducted withoutthe prior notice required for formal probate under § 20-323.
+“(b) The finality ofabbreviatedprobate shall be governed by § 20-331.”.
+(b) Section20-312 is amended toread as follows:
+“§ 20-312. Action on petition.
+“(a) General. —Upon a request for abbreviated probate filed in accordance § 20-304, the
+Court orthe RegisterofWills shall appointone or morepersonal representatives, except as
+provided in § 20-322. The appointment oafpersonal representative shall constitute an Order for
+unsupervisedadministration, unless the Orderspecifically provides forsupervised administration
+asprovided in § 20-402. In no event, however, shallthe appointment of apersonal representative
+bedelayed pending theCourt’s decision with regard to whetherthe administrationwill be
+supervised or unsupervised.
+“(b) Wills. — Inthecaseof a petitionto admit a will to abbreviated probate, due
+executionofthe will shall bepresumed and the Court orthe RegisterofWills may admita will
+to probate either:
+“(1)Ifthewill appears to have been duly executed andcontains arecitalby
+attesting witnessesoffacts constituting dueexecution; or
+(2) Upon theverified statementofany person with personal knowledge ofthe
+circumstancesofexecution, whether ornot the person was in fact an attesting witness, reciting
+facts showing dueexecutionofthe will.
+“(c)AdditionalProof. — TheRegisterofWills may require additional verified proof,
+which shall be filed in the proceeding. Ifthe RegisterofWills requires additional proof, the
+mattermay be referred to the Court to determine ifoneormore personal representatives shall be
+appointed and whether the will should be admitted to probate.”.
+(c) Section20-323(a) is amendedby striking the phrase “legal periodical ofgeneral
+circulation in the District”and inserting thephrase “legal periodical ornewspaperofgeneral
+circulation in the District” in its place.
+(d) Section20-343(a) is amended by striking the phrase “legal periodical ofgeneral
+circulation in the District” and inserting thephrase “legal periodical or newspaperofgeneral
+circulation in the District” in its place.
+(c) Section 20-361(a)(4) is repealed.
+( Section 20-704(a) is amended by striking the phrase “legal periodical ofgeneral
+circulation in the District” and inserting thephrase “legal periodical ornewspaper ofgeneral
+circulation in the District” in its place.
+Sec. 6. Section 7 ofthe StrengtheningProbateAdministration AmendmentActof2024,
+effective March 21, 2025 (D.C. Law 25-302; 72 DCR 780), is amended by adding a new
+subsection(d) to readas follows:
+“(d) Thisact shall applyto estates ofdecedentswho died onorafter March 21, 2025.”.
+
+ENROLLED ORIGINAL
+Sec. 7. Section 3ofthe Volunteers Services Act of 1977, effectiveJune 28, 1977 (D.C.
+Law 2-12; D.C. Official Cod§e 1-319.02), is amended by striking the phrase “District of
+Columbia Boardof Education”and inserting the phrase “Office ofthe State Superintendent of
+Education, Attorney General for the District ofColumbia,”in itsplace.
+Sec. 8. The Criminal Justice Coordinating Council for the District ofColumbia
+Establishment Act of2001, effective October 3, 2001 (D.C. Law 14-28; D.C. Official Code § 22-
+4231 etseq.), is amended as follows:
+(a) Section 1505 (D.C. Official Code § 22-4234) isamended as follows:
+(1) Subsection (b-9) is amended as follows:
+(A) The lead-in language is amended by striking thephrase “no laterthan
+180 days aftertheapplicability date ofsection 30(f), (g), and (h) of the Secure DC Omnibus
+AmendmentAct of2024, passed on 2nd readingon March 5, 2024 (Enrolled versionofBill 24-
+345) (“Secure DC Omnibus”)” and inserting the phrase“no laterthan September30, 2026” in its
+place.
+(B) Paragraph (2) is amended by strikingthe phrase“and afterthe
+effectivedateofthe Secure DC Omnibus” and insertingthe phrase “, after the effective date of
+the Prioritizing Public Safety Emergency, and afierthe effective date ofthe Secure DC
+Omnibus” in its place.
+(C) Paragraph (3) is amended by striking the phrase “and afterthe
+effective date ofthe SecureDC Omnibus”and inserting the phrase “,afterthe effectivedate of
+the Prioritizing Public Safety Emergency, and aftertheeffective dateofthe Secure DC
+Omnibus” in its place.
+(D) Paragraph (4) is amended by striking the phrase “and afterthe
+effective dateof the Secure DC Omnibus” and inserting the phrase “afterthe effective date of
+the Prioritizing Public Safety Emergency, and aftertheeffectivedateofthe Secure DC
+Omnibus” in its place.
+(2) Subsection (b-10) is amended as follows:
+(A) The lead-in language is amended by striking the phrase “forjuveniles”
+and insertingthe phrase “forjuveniles, no laterthan September 30, 2026” in its place.
+(B) Paragraph (2) is amended by strikingthephrase“and after the
+applicability dateof section 28 ofthe Secure DC Omnibus” and insertingthe phrase“after the
+effective dateofthe Prioritizing Public Safety Emergency, and afterthe effective dateofthe
+Secure DC Omnibus” in its place.
+(C) Paragraph (3) is amended by striking the phrase “andafterthe
+applicability dateof section 28ofthe Secure DC Omnibus”and inserting the phrase “afterthe
+effectivedateofthe PrioritizingPublic Safety Emergency, and afterthe effectivedateofthe
+Secure DC Omnibus” in its place.
+(D) Paragraph (4) is amended by striking the phrase“and afterthe
+applicability date ofsection 28ofthe Secure DC Omnibus” and inserting the phrase “, afterthe
+6
+
+ENROLLED ORIGINAL.
+effective date ofthe Prioritizing Public Safety Emergency, andafterthe effective date ofthe |
+Secure DC Omnibus” in its place. |
+|
+(B) Paragraph (5) isamended by striking the phrase “and afterthe
+applicability date ofsection 28 ofthe Secure DC Omnibus”and inserting the phrase “,after the
+effectivedateofthePrioritizing Public Safety Emergency, and afterthe effective dateofthe
+Secure DC Omnibus” in its place.
+(®) Paragraph (6) is amended by striking the phrase“andafterthe
+applicability date ofsection 28ofthe Secure DC Omnibus” and insertingthephrase “, afterthe
+effective dateofthe PrioritizingPublic Safety Emergency, and afterthe effectivedateofthe
+Secure DC Omnibus” in its place.
+(G) Paragraph(7) is amended by striking the phrase “and afterthe
+applicability date ofsection 28ofthe SecureDC Omnibus” and inserting the phrase “, afterthe
+effective date ofthe Prioritizing Public Safety Emergency, and afierthe effectivedate ofthe
+Secure DC Omnibus” in its place.
+(b) Section 1507 (D.C. Official Code § 22-4237) is amended as follows:
+(1) Subsection (g) is amended by striking thephrase “Within3 monthsafter
+the applicability dateofsection 29 ofthe Secure DC Omnibus Amendment Act of2024, passed
+on 2nd readingon March 5, 2024 (Enrolledversion ofBill 25-345),”and inserting thephrase
+“No laterthan June 2025,” in its place.
+(2) Subsection (h) is amended by strikingthe phrase “Within one year after
+the applicability dateofsection 29 ofthe Secure DC Omnibus Amendment Act of2024, passed
+on 2nd readingon March 5, 2024 (Enrolled version ofBill 25-345),” and inserting thephrase
+“No laterthan July 31, 2026,” in its place.
+Sec. 9. Section 3ofthe Safe Passage Trainingand School Engagement AmendmentAct
+of 2025, effective September 10, 2025 (D.C. Law 26-40; 72 DCR 8170). is repealed.
+Sec. 10. Applicability.
+(a) Sections 2 and 3 shall apply upon the date ofinclusionoftheirfiscal effect in an
+approved budget and financial plan,
+(b)The Chief Financial Officer shall certify the date ofthe inclusionofthe fiscal effect in
+an approved budget and financial plan, and provide noticeto the Budget Directorofthe Council
+ofthe certification.
+(©)(1) The BudgetDirector shall cause the noticeofthe certification to be published in
+the District ofColumbia Register.
+(2) The dateofpublicationofthe noticeofthe certification shall not affectthe
+applicability ofthe provisions identified in subsection (a)ofthis section.
+(d) Section 8(a) shall apply as ofJanuary 1, 2025.
+See. 11. Fiscal impact statement.
+
+ENROLLED ORIGINAL.
+‘The Council adopts the fiscal impact statement in thecommitteereportas the fiscal impact
+statement required by section4aofthe General Legislative Procedures Actof 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a)
+Sec. 12. Effective date.
+This act shall take effect following approval by the Mayor (or in the event ofveto by the
+Mayor, action by theCouncil to overridethe veto) and a 60-day periodofcongressional review
+as provided in section 602(c)(2)ofthe District ofColumbiaHome Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code§ 1-206.02(c)(2)).
+ale
+‘hairman.
+Council ofthe * ~olumbia
+UNSIGNED
+Mayor
+District ofColumbia
+JULY1, 2026
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 826.0526,
+[DX]ITEMONCONSENTCALENDAR,
+(XTACTION FirstReading,CC
+[DdVOTE DATE May 5,2026
+[X1VOIcEVOTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[JROLLCALLVOTE~Result
+CouncitMember [aye |Nay|NV [AB [Rec] Counc Member [Aye [Nay|NV [AB [Rec|Council Member [Aye |Nay|NV [AB [Reo
+C hairmanMendelson]x Frumin x Pinto
+A llen x Henderson x R. White
+B onds x LewisGeorge | X T.White
+Crawford x Nadeau x
+F older x Parker x
+X-IndicateVote AB Absent NV.-Present,Not Voting Ree-Recused
+CERTIFICATION RECORD
+Gare,
+te"heCouenel Dats
+DocketNo,826-0526
+{X]ITEMONCONSENTCALENDAR
+[xXJACTION FinalReading,CC
+[x]VoTeDATE Ju2,n20e26
+[LX]VOICEvoTE Approved
+RECORDEDVOTEONREQUEST
+‘ABSENT
+[TROLLGALLVOTE—Result
+CounciiMember [Aye [Nay [Nv [AB [Rec|GounciMember [Aye [Nay [NV [AB [Ree|CouncilMember [Aye [Nay [NV [AB [Reo
+Chairman Mendelson]X Fein x Pinto
+Allen x Henderson x R. White
+Bonds x LewisGeorge | x T. mite
+Crawford x Nadeau x
+Felder x Parker x
+X--IndlcateVote ‘AB~Absont NV--Present,NotVeting ReeRecused
+CERTIFICATION RECORD
+EOTotieCounell 2
