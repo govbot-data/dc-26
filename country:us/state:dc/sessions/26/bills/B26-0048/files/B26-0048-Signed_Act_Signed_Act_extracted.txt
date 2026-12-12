@@ -1,0 +1,101 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-111
+INTHE COUNCILOF THE DISTRICTOF COLUMBIA.
+JULY 21, 2025
+‘To amend the District ofColumbiaAdministrativeProcedureAct to codify agencydeference as
+itexisted priortothe SupremeCourt’s decision inLoperBrightEnterprises v. Raimondo
+while permittingthecontinued developmentofthe lawofdeference, andto clarify thata
+reviewing tribunal shall deferto an agency’s reasonable interpretationofa statute or rule
+it administers when thestatuteor rule is silent orambiguous with respect to a specific
+issue so longas that interpretation is notplainly wrong orinconsistentwitheitherthe
+statute's or rule’s languageorthe legislature’sor agency’s intent.
+BE IT ENACTED BY THE COUNCIL OFTHE DISTRICTOF COLUMBIA, Thatthis
+act maybe cited asthe “ReviewofAgency Action Clarification Amendment Actof2025”.
+Sec. 2. Section 110ofthe District of Columbia Administrative ProcedureAct, approved
+October21, 1968 (82 Stat. 1209; D.C. Official Code § 2-510), is amended as follows:
+{(a) Subsection (a)(1) is amended by striking thephrase“So faras necessary” and
+inserting the phrase “Subject to subsections(c), (d), and (e)ofthis section and so far as
+necessary” in its place.
+(b)New subsections (c), (d), and (e) areaddedto read as follows:
+“(© In reviewing an order ordecision ofan agency inany courtor administrative
+proceeding, including proceedings undersubsection (a) ofthis section, the reviewingtribunal
+shall deferto the agency's reasonable interpretationof a statute or rule itadministers, when the
+statute or rule issilentor ambiguous with respect to aspecific issue; provided,thatthe
+interpretation is notplainly wrong or inconsistentwitheitherthe statute's or rule’s language or
+the legislature’s oragency's intent.
+“(@) In reviewingarule adoptedby an agency,the reviewing tribunal shall deferto the
+agency’sreasonable interpretationof a statute itadministers, when thestatute is silentor
+ambiguous with respecttoa specific issue; provided, that the interpretation is notplainly wrong
+or inconsistentwith eitherthestatute’s language or the legislature's intent.
+“(6) In determining whether an interpretation by anagency is reasonable undersubsection
+(©) or(@)ofthis section, the reviewing tribunal may consider, amongother factors:
+
+ENROLLED ORIGINAL
+““(1) Whether the interpretation provided by an agency has beenconsistentand
+longstanding;
+“(2) Whether the specific issue is withinthe scopeofthe agency's subjectmatter-
+expertise; and
+“(3) The thoroughness and formalityoftheagency’s consideration.”.
+Sec. 3. Fiscal impact statement.
+The Council adopts the fiscal impact statement inthe committee report as the fiscal
+impact statementrequired by section 4aofthe General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code§ 1-301.47a).
+Sec. 4. Effective date.
+This actshall take effect following approval by the Mayor(or in the event ofveto by the
+Mayor, action by the Council to override the veto) and a30-day periodof congressional review
+as provided in section 602(c)(1)ofthe District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+fo
+Chairman
+Councilofthe DistrictofColumbia
+Dist ffColumbia
+JULY 21, 2025
+
+COUNCILOFTHE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+(X] ITEMON CONSENTCALENDAR
+FirstReading,CC
+[LX]ACTION,
+June3,2025
+[X]VOTEDATE
+(X] VOICEvoTE ‘Approved
+RECORDEDVOTE ON REQUEST
+ABSENT Pinto
+[ ]ROLLCALLVOTE-Result
+CouncilMember /Aye|Nay|NV_|AB|Rec|CouncilMember|Aye|Nay|NV_|AB|Rec|CouncilMember_|Aye|Nay|NV|AB|Rec
+caimanMendetson| x Henderson | x Pinto x
+Allen x LewisGeorge x R. White x
+Bonds x McDuff x
+Fels x Nadeau x
+Frumin x Parker x
+X--IndicateVote AB ~Absent NV-Present,NotVoting Rec-Recused
+CERTIFICATION RECORD
+7-9 -T
+SecretarytheCounc Date
+DocketNo, B26-0048
+[ IITEM ONCONSENTCALENDAR,
+UXTACTION FinalReading
+1x] VOTE DATE July 4, 20285
+[X]VOICEVOTE Approved
+RECORDED VOTE ONREQUEST
+‘ABSENT
+[ ]ROLLCALLVOTE —Result
+[counciMember [Aye[Nay[Nv [AB[Rec[Counc Member [Aye[Nay NV[AB [Rec[GounciMember [Aye[Nay[NV[AB[Rec
+Chairman Mendelson] x Henderson |x Pinto
+‘Alen x Lewis George |x White x
+Bonds x Mebutie x
+Feler x Nadeau x
+Frumin x Parker x
+IndicateVote ‘AB ~Absent [NV-Prsent,NotVoting Rec-Recused
+CERTIFICATION RECORD
+SecrteothteCaorunyc 7:4 x
