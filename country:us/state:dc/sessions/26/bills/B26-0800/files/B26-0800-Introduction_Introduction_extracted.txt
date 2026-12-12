@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -33,41 +35,40 @@ I urge the Council to take prompt and favorable action on the enclosed legislati
 Sincerely,
 Muriel Bowser
 
-~
 1
-2 Cliairman Phil Mende]son
-3 at the 1,equ.est o,f the Mayor
+2 ~ ~ endelson
+3 at the request of the Mayor
 4
-j
+5
 6
-1
-g, ABU.L
+7
+8 A BILL
 9
 10
 11
 12
-13 IN THE OOUNCIL OF THE DISTRICT OF COLU11dBIA
+13 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 14
 15
 16
 17
-l& 1'0 declare fire existence ofm emerg,encyv.;ith respect to 1he need to approve M,odificatiolll No.
-19 :M003 to Contract No. DCIL-2026-C-0024 uinh Crawford Comuling md Mem.al Health
-20 Service~ Inc. to provide oommwrity-based1esidential and social services and to authorize
-21 payment fm·t he services received under these modifications.
+18 To declare the existence of an emergency with respect to the need to approve Modification No.
+19 M003 to Contract No. DCRL-2026-C-0024 with Crawford Consulting and Mental Health
+20 Service, Inc. to provide community-based residential and social services and to authorize
+21 payment for the services received under these modifications.
 22
-23 BE IT ENAC'fED BY TIIE 1 00UNCil..O F THE DISTRICT OF OOLUMBIA~T hat tms
-24 act :may be cited as the •1AodiJfication No. IvlOOJ to Coo.tract No. DCRL-2026-C-0024 ·wifu
-25 Crawford Ccmmlting: and Menml Health. Service, Inc. A.ppmvaill md Payment Authorization
-26 Emergency Ad of 2026".
-27 Sec. 2. Pursuant to sectiicm. 451 o:f tti.e Di.strict o,f Co]umbia Hom.e Rule A.ct~ apprm."eldl
-28 Deoeo:iber 24 .• 1973 (87 Stat 803; D:C. Official Code § 1-204.:51). md nahvithstmding the
-29 requirements ofs edion 202 of the Piocurement Plactice.s.R eform Act of 201 O. effective April 8.,
-30 2011 (D.C. La11v 1&-371; D.C. Official Code § 2-.352a02), the Council approves proposed
-31 Modification No.. M003 to Contract No. DCR.L-2026-C-0024 u'lll Crawford Co:ns'Wtmg and
-32 :Mental Healfu Servicie, Tue. ·to pmvide communiity-baised! res:i:deotiial and social seAiroes irn fire
-33 tma] not-to--e.:meed amount of $1,774,850.&4 for the services 1eceived under the proposed
-34 modmcatiom.
+23 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+24 act may be cited as the "Modification No. M003 to Contract No. DCRL-2026-C-0024 with
+25 Crawford Consulting and Mental Health Service, Inc. Approval and Payment Authorization
+26 Emergency Act of 2026".
+27 Sec. 2. Pursuant to section 451 of the District of Columbia Home Rule Act, approved
+28 December 24, 1973 (87 Stat. 803; D.C. Official Code§ l-204.51), and notwithstanding the
+29 requirements of section 202 of the Procurement Practices Reform Act of 2010, effective April 8,
+30 2011 (D.C. Law 18-371; D.C. Official Code § 2-352.02), the Council approves proposed
+31 Modification No. M003 to Contract No. DCRL-2026-C-0024 with Crawford Consulting and
+32 Mental Health Service, Inc. to provide community-based residential and social services in the
+33 total not-to-exceed amount of $1,774,850.84 for the services received under the proposed
+34 modification.
 
 35 Sec. 3. The Council adopts the fiscal impact statement provided by the Chief Financial
 36 Officer as the fiscal impact statement required by section 4a of the General Legislative

@@ -1,0 +1,1062 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL,
+AN ACT
+D.C. ACT 26-150
+IN THE COUNCIL OF THE DISTRICTOF COLUMBIA,
+SEPTEMBER 25, 2025
+To authorize, on an emergency basis, bond issuances, to establish special funds, to specify the
+applicationofvariousprovisions oflaw, and to establish conditions on the issuanceof
+bonds and expenditure of bond proceeds to facilitateredevelopment and managementof
+the approximately 180 acres ofwaterfront property located at theformerRobert F.
+Kennedy Memorial Stadium site.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICTOF COLUMBIA, That this
+actmaybe cited as the“Robert F. Kennedy CampusRedevelopment Emergency Amendment Act
+of2025”.
+Sec. 2, Definitions,
+For thepurposes ofsections 2 through 15, theterm:
+(1) “Authorized Delegate” means the Deputy Mayor forPlanning and Economic
+Development, the ChiefFinancial Officer, theTreasurer, or any officer oremployeeofthe
+executtiveofficeoftheMayor towhom the Mayorhas delegated anyof the Mayor's functions
+under this act pursuant to section 4226)of the Home RuleAct (D.C. Official Code § 1-
+204.22(6)).
+(2) “Bonds” meansDistrictrevenuebonds, notes, or other obligations (including
+bonds, notes, and otherobligations) in one ormore series, authorizedto be issued pursuant to
+section490 of the Home Rule Act (D.C. Official Code § 1-204.90) and this act.
+(3) “Certified business enterprise” shall havethe samemeaningas provided in
+section 2302(1D)ofthe Small and Certified Business Enterprise Development and Assistance
+Act of2005, effective October20, 2005 (D.C. Law 16-33; D.C. Official Code § 2-218.02(1D)).
+(4) “ChiefFinancial Officer” means the ChiefFinancial Officer established by
+section424(a)(1) ofthe Home Rule Act (D.C. Official Code § 1-204.24a(a)).
+(5) “Closing Documents” means all documents and agreements, other than
+Financing Documents, that may be necessary and appropriate to issue, sell, and deliverthe
+Bonds, and includes agreements, certificates, letters, opinions, forms,receipts, and other similar
+instruments.
+1
+
+ENROLLED ORIGINAL
+(6)“Commercial Development” shall have the same meaning as provided in the
+Term Sheet.
+(7)“Declaration ofCovenants” means the Declaration ofCovenants Regarding
+theTransferofJurisdiction ofthe Robert F. Kennedy Memorial Stadium Campus (Reservation
+343F), dated asofJanuary 14, 2025, andrecorded in the land records ofthe District ofColumbia
+on February 4, 2025, as InstrumentNo. 2025012660.
+(8)“Debt Service” means principal, premium,ifany, and interest onthe Bonds.
+(9) “Developer” means Pro-Football LLC, oraffiliates ordesignees ofPro-
+Football LLC approved by the Mayor.
+(10) “Development and Financing Agreement” meansthe agreement governing
+the terms and conditionsofthe District’s funding forthe RFKCampus and the Developer’s
+obligation to construct the Stadium Project.
+(11) “Development Site” meanstheportions ofthe RFK Campus thatarethe
+subjectof the Term Sheet.
+(12)(A) “District Event” meansany Stadium use for a District-sponsored, non-
+commercial public or community event, such as a graduation, high school football game, or
+similar use, evenifsuch eventcharges fees for attendance; and
+(B) Any other eventagreed to be a District Eventjointly by the Team and
+the Mayor.
+(13) “Financing Documents” meansthe documents thatrelate to the financingor
+refinancingoftransactions to be effectuated through the issuance, sale, and delivery ofthe
+Bonds, including any offeringdocument, and any required supplements to any such documents.
+(14) “Home Rule Act” means the District ofColumbiaHome Rule Act, approved
+December24, 1973 (87 Stat. 774; D.C. Official Cod§e 1-201.01 etseg.).
+(15) “Net Parking Revenues” means all parking revenues collected at the Parking
+Facilities less 15% for operating costs.
+(16) “Parking Facilities” means theparking facilities constructed pursuant to the
+Development and Financing Agreement.
+(17)“Personal Seat License” meansa license, location right, orothersimilar
+instrument for seats in the Stadium issued to aperson for the right to purchase seasontickets to
+gamesandtickets to othereventsatthe Stadium.
+(18)“RFK Campus” meanstheparcels ofland thatare the subject ofthe Transfer
+ofJurisdiction Plat recorded inthe Surveyors Officeof the District ofColumbia on February 5,
+2025, onpage 13 ofsubdivision book 223, together with any public streets within or adjacent to
+such parcels that may be closed from time to time.
+(19) “RFK Campus Infrastructure Fund” means the RFKCampus Infrastructure
+Fundestablished by section 2052ofthe RFK Campus Infrastructure Fund Establishment Actof
+2025, enacted on September 4, 2025 (D.C. Act 26-148; 72 DCR 9825).
+(20) “RFK Campus Infrastructure Project” means:
+2
+
+ENROLLED ORIGINAL
+(A) The financing, refinancing, or reimbursing ofcosts incurred in the
+development, design, and construction ofthe horizontal improvements and eligible capital costs
+as definedin the Term Sheet;
+(B) The fundingofany requireddeposit to a debt servicereserve fund or
+capitalized interestforthe Bonds issued pursuant to section 12(a); and
+(C) The paymentofcertain costs ofissuance ofthe Bondsissued pursuant
+to section 12(a), such as fees and premiums for any bond issuance orcredit enhancement.
+(21) “RFK Campus Parking Facilities Fund” means the RFK Campus Parking
+Facilities Fund establishedby section 10.
+(22) “RFK Campus Parking Facilities Project” means:
+(A) The financing, refinancing, or reimbursingofcosts incurred in the
+development, design, and constructionof the Parking Facilities and horizontal improvements and
+eligible capital costsasdefined in theTerm Sheet;
+(B) The funding ofany requireddeposit to a debt service reserve fund or
+capitalized interest forthe Bonds issued pursuantto section 12(b); and
+(C) The paymentofcertain costsof issuanceofthe Bonds issued pursuant
+to section 12(b), such as fees and premiums for any bond issuance orcredit enhancement.
+(23)“Small business enterprise” shall have the same meaning as provided in
+section 2302(16)ofthe Small and Certified Business Enterprise Development and Assistance
+Act of2005, effective October 20, 2005 (D.C. Law 16-33: D.C. Official Code § 2-218.02(16)).
+(24)“Sportsplex” means a public sports and recreationfacility to be developed on
+the Development Site.
+(25) “Stadium” meansthe stadium to be constructed by the Developer and owned
+by the Districtona portion ofthe Development Site, as described in the Term Sheet.
+(26)“Stadium Event Day” means the Stadium Event Day Interval on eachday on
+which any Team Event is scheduledto be held at all or any part ofthe Stadium (including
+periods aftermidnight forany suchTeam Event thatextends past that hour).
+(27) “Stadium Event Day Interval” means the period beginning 10 hours before
+the scheduled start time forcommencement ofany Team Eventand terminating4 hours
+following the conclusion ofsuchTeam Event.
+(28) “Stadium MaintenanceFund” means the special fund established by section
+ul.
+(29) “Stadium Project” meansthedevelopment ona portion ofthe Development
+Siteto include the construction ofthe Stadium, the Parking Facilities, administrative offices, and
+other ancillary improvements by the Developer, as described in theTerm Sheet.
+(30) “Stadium Seat Right” means the right to sell, license, or otherwise transfer
+certain rights to use and occupy seats in the Stadium, including aPersonal Seat License.
+
+ENROLLED ORIGINAL.
+(31) “Team” means the professional football franchise that is a memberclub of
+the National Football League known as the Washington Commanders, or a suecessormember
+club.
+(32) “Team Event” means any Team home game, any NFL sponsoredevent, and
+any othereventatthe Stadium that is not a DistrictEventand that is attended by 5,000 ormore
+visitors, including any unticketed such event.
+(33) “Term Sheet”means the Term Sheet for the Redevelopmentof a Portion of
+the RFK Stadium Campus between the Districtand Pro-Football LLC, dated April 28, 2025, that
+memorializes thetermsofthe disposition and developmentofthe Development Site.
+(34) “Transaction Document” meansany documententered into under the Term
+Sheetthat implements the terms ofthe disposition and developmentofthe Development Site,
+including the Development and Financing Agreement and any leases entered into by the parties.
+(35) “Transportation Improvement Fund”means the special fund established by
+section9u ofthe Department ofTransportation Establishment Act of2002, passed on emergency
+basis on September 17, 2025 (Enrolled versionofBill 26-352).
+Sec. 3. Findings.
+The Council findsthat:
+(1) The RFK Campus consists ofapproximately 180 acres ofwaterfrontproperty
+located in the District within Reservation 343F, as shownon thetransferof jurisdiction plat
+recorded in the Surveyor’s Office on February 5, 2025, on page 13 ofsubdivision book 223. The
+District has been unable to redevelopthe siteoverthe lastdecade dueto federal restrictions on
+development atthe site, and the sitehas remained vacant, blighted, and fallow. Overthe course
+ofthe last decade, the District has worked to gain broader controlofthe site andto remove the
+federal development restrictions so that a new, multi-use future for thearea could be realized.
+(2) With bipartisansupport from Congress, the President signed the D.C. Robert
+F. Kennedy Memorial Stadium Campus Revitalization Act, approved on January 6, 2025 (Pub.
+L. No. 118-274; 138 Stat. 3234), into law. Pursuant tothis law, theNational Park Service
+transferred administrativejurisdiction over the RFKCampusto the District. The Council
+approved the transferofjurisdiction pursuantto theTransferofJurisdiction Overthe Robert F.
+Kennedy Memorial Stadium Campus Emergency Approval Resolutionof 2025, effective
+February4, 2025 (Res. 26-16; 72 DCR 1436).
+(3) The District nowhasaonce-in-a-generation opportunity to continue to
+revitalize the Anacostia Waterfront, catalyze growth, and develop avibrant, mixed-use
+development featuring community sports, professional sports, public recreation, public park
+space, and cultural amenities. The development will provide the District with significant
+economic, cultural, social, and financial benefits,
+(4) Since gaining administrativejurisdiction over the RFKCampus, the District
+‘government has undertaken acomprehensive public engagement process, consideringthe
+4
+
+ENROLLED ORIGINAL
+specific interests ofcommunities nearthe RFK Campus, economicdevelopment opportunities,
+thecapacity of the campus to generatejobs for Districtresidents and opportunities for District
+businesses, park, open space, and recreational options, riveraccessoptions, potential community
+amenities, opportunities to create newhousing units, and environmental and historical factors,
+among otherconsiderations, todetermine the best uses for the site.
+(5) Considering thepublic inputreceived, the existing infrastructure ofthe
+campus, and thepossibility ofa catalytic investment in the District, it was determined thatthe
+construction and operation ofa new first-class, state-of-the-art, sports stadium with supporting
+facilities, including parking, and infrastructure, foruseby theTeam and an adjacent Sportsplex
+would be ofconsiderable public benefitto the District as the first stage ofthe redevelopment and
+revitalization ofthe entire campus.
+(6) To ensure deliveryofthe Stadium, supporting facilities, and Sportsplex by
+2030, a limited zoning exemption is necessary for portions ofthe RFK Campus.
+(7) Planning for other residential and commercial development at theRFK
+Campus, in addition to other uses permitted by the transferofjurisdiction and the Declaration of
+Covenants, will continue as the Stadium and Sportsplex projects move forward, and will inform
+the ComprehensivePlan rewrite (DC2050).
+(8) The District intends for the comprehensive redevelopmentofthe RFK
+Campus to create a vibrant, multi-use community and destination that will create newjobs,
+business opportunities, housing, community amenities, and neighborhood-serving retail and
+achieve the 5 Anacostia WaterfrontFramework Plan themes of:
+(A) A clean and activeriver;
+(B) Gaining access to, along, and across theriver;
+(C)A great riverfrontpark system;
+(D) A riverfront ofdistinct places and cultural destinations; and
+(E) Building and sustaining strong waterfront neighborhoods.
+(9) The District and Developer have entered into the Term Sheet for the
+developmentofthe Stadium and supporting faci li ties and theredevelopmentof a portion ofthe
+RFK Campus that sets forth the terms and conditions upon which the parties are willing to
+undertake the projects.
+(10) The Teamhas made additional commitments regarding the redevelopment of
+the RFK Campus in aJuly 29, 2025, letterto the Council.
+(11) The Team has committed to executing a Project LaborAgreement and Labor
+Peace Agreement for the construction ofthe Stadium Project and hotels on the Development
+Site.
+(12) The construction, development, and revitalizationofthe RFK Campus and
+the public ownershipof the Stadium, for use forathletic and entertainment events, is a municipal
+usethat is in the interest of, and forthe benefit of, Districtresidentsbecause such apublicly-
+
+ENROLLED ORIGINAL
+owned Stadiumwill contribute to the social and economic well-beingofDistrict residents and
+significantly enhance economic developmentand employment opportunities in the District.
+(13)To furtherthatinterest, itisappropriate forthe District to take certain actions
+with respectto theredevelopmentofthe RFK Campus, as further set forth in thisact.
+Sec. 4. Applicability ofcertain laws toTransaction Documents, Development Site,
+easements over the RFK Campus, and the sale ofStadium Seat Rights.
+(a) Neither the Procurement Practices Reform Act of2010, effeetive April 8,2011 (D.C.
+Law 18-371; D.C. Official Code § 2-351.01 efseq.), nor thePublic-Private Partnership Act of
+2014, effectiveMarch 11, 2015 (D.C. Law20-228: D.C. Official Code § 2-271.01 efseq.), shall
+apply to theTransaction Documents nor any other agreement the Mayormay enterinto under the
+‘Term Sheet; provided, thatthe preconditions for the issuance ofbonds and the expenditure of
+bond proceeds set forthin section 6 havebeen met.
+(b) Nothing inthis section shall be construedto purport to waive section 451ofthe Home
+Rule Act (D.C. Official Code § 1-204.51).
+(c) Notwithstanding An Act Authorizing the sale ofcertain realestate in the Districtof
+Columbia no longer required forpublic purposes, approved August 5, 1939 (53 Stat. 1211; D.C.
+Official Code § 10-801 e¢seq.) theMayormay:
+(1) Disposeofthe Development Site by leasepursuantto thetermsofthe Term
+Sheet; provided, that thepreconditions forthe issuanceofbonds and theexpenditure ofbond
+proceedsset forth in section 6 havebeen met;
+(2) Sell Stadium Seat Rightsto the Developer pursuant tothe terms ofthe Term
+Sheet; and
+(3) Granteasements over the RFK Campusto suchpersons as the Mayor
+determines appropriate in furtheranceoftheredevelopmentofthe RFKCampuss; provided,that
+the preconditions forthe issuanceofbonds and the expenditure ofbond proceeds set forth in
+section 6 havebeen met.
+(d)(1) Section 104aofthe Urban Forest Preservation Act of2002, effectiveJuly 1, 2016
+(D.C. Law 21-133; D.C. Official Code § 8-651.04a) (“Urban ForestPreservation Act”), shall not
+apply to the Development Site; provided, that a fee calculated at the rate applicable for special
+treespursuantto section 104(b)(3) ofthe Urban Forest PreservationAct (D.C. Official Code § 8-
+651.04(b)(3)), shall be paid foreach Heritage Tree removed fromthe Development Site;
+(2) The waiverofsection 104aofthe Urban Forest Preservation Act (D.C.
+Official Code § 8-651.04a) set forth in paragraph (1) ofthis subsection shall not apply to the
+Anacostia Commons riparian area.
+(e) The utility and site preparation work related to the Stadium Project and construction
+ofthe Stadium Project shall not besubject to section 9b ofthe Historic Landmarkand Historic
+District Protection Act of 1978, effective November 16, 2006(D.C. Law 16-185; D.C. Official
+Code § 6-1108.02).
+
+ENROLLED ORIGINAL
+(£)(1) The Developer shall provide affordable housing fortheDevelopment Site inan
+amount that equals orexceeds 30%ofthe residential units, with 1/2 ofthe affordable units set
+aside for households earning equal to or less than 60% of the median family income(“MFI”) and
+1/2ofthe affordable units set aside for households earningequal to or lessthan 30%ofthe MFI
+(“Affordable Dwelling Unit Requirement”).
+(2) The Affordable Dwelling Unit Requirement shall be calculated based on the
+total numberofdeveloped units ratherthanon a perbuilding basis.
+(3) Inclusionary zoning requirements shall not beapplicable to the Development
+Site.
+(4) To provide flexibility to deliver all housing types inan expedited and efficient
+manner, all other details (such as duration ofaffordability, lottery, and the certification process
+for theaffordable dwelling units) regarding the implementationofthe AffordableDwelling Unit
+Requirement shall be as setforth in the Transaction Documents.
+Sec. 5. Local hiring, equity, and subcontracting requirements.
+(a) Sections 2, 4(a),(b), (€), (€)(1), (1C), (2). 3), (4), and (5), and 4a ofthe First Source
+EmploymentAgreement Act of1984, effectiveJune 29, 1984 (D.C. Law 5-93; D.C. Official
+Code §§ 2219.01, 2-219.03(a). (b), (c), (€)(1), (LC), (2), (3), (4), and (5), and 2-219.03a), shall
+apply to the construction obligationsof the Stadium Project and the Commercial Development
+(collectively “the Project”); provided, that good faith effortswill be required to ensure that 51%
+ofall newhires forthe Project are District residents; provided further, that residentsofWards 7
+and 8 receive ahiringpreference for at least 20% ofthe newjobs created in connection with the
+Project.
+(b) Section 5of theAmendments to AnAct To Provide for Voluntary Apprenticeship in
+the DistrictofColumbia Act of 1978, effective March 6, 1979 (D.C. Law 2-156; D.C. Official
+Code § 32-1431) (“Apprenticeship Act”), shall apply to the construction obligations ofthe
+Project; except, that 10%, with a goal of 35%, ofall apprenticeship hours performed pursuant to
+apprenticeshipprograms required by section 5(a) ofthe ApprenticeshipAct shall be performed
+by District residents and the Department ofEmployment Services may only impose finesfora
+failureto achieve the 10% requirement.
+(c) The Small and Certified Business Enterprise Development and Assistance Act of
+2005, effective October20, 2005 (D.C. Law 16-33: D.C. Official Code § 2-218.01 ef seq.), shall
+apply to the construction obligationsofthe Project, including professional services rendered in
+furtheranceofthe Project; except, that:
+(1) The Developer shall require at least 20% equity, excluding debt financing,
+mezzanine financing, orother equity contributions by limited or institutional investors, and 20%
+developmentparticipation from certified business enterprises; and
+(2) Forty percent, with a goalof 50%, ofthe adjusted developmentbudget, as
+defined in the CBE Agreement referenced in section 6(a), shall be subcontractedto small
+7
+
+ENROLLED ORIGINAL
+business enterprises, with a preference for at least 10%ofthe small business enterprises to be
+located in, by orderofpriority, Wards 7, 8, 5, and 6; or,ifthereare insufficientqualified small
+business enterprises to completely fulfill the 40% requirement orthe 50% goal, then the
+subcontracting requirement orgoalmay be satisfied by subcontracting the 40% requirement or
+50% goaloftheadjusted development budgetto any qualified certified business enterprises, with
+a preference for at least 10%ofthecertified businessenterprises located in, by orderofpriority,
+Wards 7, 8, 5, and 6; provided, thatall reasonable effortsshall be made to ensure that qualified
+small businessenterprises are significant participants intheoverall subcontracting work.
+Sec. 6. Conditions forthe issuanceofbondsand theexpenditureofbond proceeds.
+(a) No bondsmay be issuedpursuantto this actortheproceeds ofthose bonds expended,
+unlessthe following conditionshave been met:
+(1) The TransactionDocuments shall include terms imposing the following
+requirements:
+(A) Subjectto capital reservesdescribed in any capital improvements plan
+with respect to theParking Facilities,the District shall have the right to all Net Parking Revenues
+arising from or related to the use, occupancy, oroperationofthe Parking Facilities otherthan
+during Stadium Event Days;
+(B) The Developer and the District shall enter into at least one parking
+operations agreement regarding operationsof the Parking Facilities, including acapital
+improvements plan;
+(C) The Developer shall locate aTeam sales office, with senior leadership,
+in the District by a dateset forth inthe Transaction Documents;
+(D) The Developer shall:
+(@ Construct the Stadium using methods and materials ina manner
+feasibly consistent with the objectiveofVersion5 LEED Platinum level forNew Construction.
+and Major Renovations (“LEED: BD+C v5”), as defined by the U.S. Green Building Council;
+(fi) Maintain the Stadium in amanner feasibly consistent with the
+objectiveofVersion 5 LEED Platinum level for Operations and Maintenance (*LEED: O+¥M
+v5”) as defined by the U.S. Green Building Council;
+(iii) Construct, orcauseto be constructed, the Commercial
+Development, as defined inthe Term Sheet, otherthan any residential development within the
+Commercial Development, in amannerfeasibly consistentwith the objective of Version 5 LEED
+Gold level for NewConstruction and Major Renovations (“LEED: BD+C v5”), as defined by the
+USS. Green Building Council; and
+iv) Construct orcauseto beconstructed the residential
+developmentwithin the Commercial Development ina mannerfeasibly consistent withthe
+objectiveofVersion 5 LEED Silver level forNew Construction and Major Renovations
+(“LEED: BD+C v5”), as defined by the U.S. Green Building Council;
+8
+
+ENROLLED ORIGINAL
+(E) The Developer shall enter into CBE, Apprenticeship, and First Source
+Agreements with the District thatreflect therequirements set forth at section 5; and
+(F) Ifthe Developerfailstocomplete constructionoftherequired amount
+ofsquare footageof a stage ofdevelopment by the outside completion date, all asset forth in the
+development milestone chart setforth in subsection (b) ofthis section, then theyear in which the
+rent payable underthe Commercial Development Lease, as defined inthe Term Sheet, is reset to
+the Fair Market Rent Amount, as defined inthe Term Sheet, shall beaccelerated by one year for
+each missed outside completiondate, unless the missed outside completion date isdueto force
+majeure or federal review delays solely due to the reviewing agency (to be defined inthe
+Transaction Documents); provided, that the amountso accelerated shall be equal to the Fair
+Market Rent Amountmultiplied by apercentage determined by dividing the sum ofthe square
+footage thatthe Developer fails to deliverby theapplicable outside completion date by the
+aggregate square footage to be delivered pursuant to the development milestonechartsetforth in
+subsection (b)ofthis section; provided further, thatthe acceleration, underthisparagraph, from
+the rent payable under the Commercial Development Lease to the Fair MarketRent Amount rent
+shall not exceed 10 years; and
+(2)The Team, oran affiliate thereof, shall enterinto a Community Benefits
+Agreement with theMayor, orany Districtinstrumentality orauthority designatedby the Mayor,
+and the Council, within 90 days afterthe effective dateofthis act, which shall reflect the terms
+contained in, and be negotiated, executed, and administered consistent with theprovisions of,
+section 9.
+(b) Thedevelopmentmilestone chartreferred to in subsection (a)(1)(F)ofthissection is
+as follows:
+Stage ofDevelopment Required Square Footage Outside Completion Date
+One 415,000 3 years
+Two 567,000 5 years
+Three 342,000 6 years
+Four 342,000 Tyears
+Five 735,000 8 years
+Six 885,000 9 years
+Seven 735,000 10years
+Eight 735,000 11 years
+Nine 960,000 12years
+Ten 735,000 13 years
+(©)(1) For the purposesofthe developmentmilestone chart set forth in subsection (b)of
+this section, and except as provided in paragraph(2) ofthis subsection, the outside completion
+date shall be calculated beginningasofthe effective dateofthe zoning orderwhereby the
+9
+
+ENROLLED ORIGINAL
+Zoning Commission shall have included the Plaza District Commercial Parcel (as defined in the
+‘Term Sheet) in the zoning map and regulations forthe District. Should the zoning order be
+judicially challenged, the outside completion date shall be calculated beginning one yearafter the
+effective date ofthe zoningorder.
+(2) Should the zoningregulationestablished forthe PlazaDistrict Commercial
+Parcel require design revieworfurther processing by either theZoning Commission or the Board
+of Zoning Adjustment,the outside completion date forstage one shall be calculated beginning as
+ofthe effective date ofthe zoningorderapproving the design reviewor further processing
+Should this zoning order bejudicially challenged, the outside completion datefor stageone shall
+becalculated beginning one year afier the effectivedate ofthis zoningorder. In either instance
+the outside completion date foreach subsequent stage ofdevelopment shall becalculated
+beginningasofthe date applicable to stage one.
+Sec. 7. Cap on District obligations.
+(a) The District’s contributionto the Stadium budgetand the expenditureoffunds forthe
+constructionofthe Stadium shall not exceed$500 million.
+(b) The contribution from the Districtand its instrumentalitiesto the purchaseofthe
+parking garages and the expenditureoffunds forthe purchase oftheparking garages shall not
+exceed $175 million from the District and $181 million from EventsDC.
+(©) The District’s contributionto Stadium maintenance, repairs, and capital expenses
+shall be limited tothe amount offunds available in the Stadium Maintenance Fund.
+(d) The District shall not provideadditional taxabatements, tax exemptions, orsubsidies
+fordevelopmentofthe remainder ofthe Development Site; provided, that the foregoing
+prohibition shall not be deemed to restrict the utilization oftax-exempt bond financing, federal
+low-income housing taxcredits, or housing vouchers for the Development Site.
+Sec. 8. Assignmentand transfer ofStadium, Parking Facilities, and Stadium Seat Rights.
+(a) The Mayor may assign or transferto an instrumentality orauthority ofthe District:
+(1) Ownership ofthe Stadium and the Parking Facilities; and
+(2) The authority to sell Stadium Seat Rightstothe Developerpursuant to the
+terms oftheTerm Sheet.
+(b) Any revenue received by the District from the sale ofthe Stadium Seat Rights,
+including revenue received by an instrumentality or authority ofthe District pursuant to an.
+assignment or transferof the authority to sell Stadium Seat Rightspursuant to subsection (a) of
+thissection, shall be dedicated to and expended only for the purposes for which such revenue
+may be expended underthe Term Sheet.
+Sec. 9. Community benefits and Community ReinvestmentFund.
+10
+
+ENROLLED ORIGINAL,
+(a)The Community Benefits Agreement (“CBA”) required pursuant to section 6(a)(2)
+shall:
+(1) Require the Team, or an affiliate thereof, to invest no less than $50 million
+over 30years incommunity benefits forthe Districtin accordance with its negotiatedterms;
+(2) Be executed by theMayor, the Chairmanofthe Council, and the Team, or
+theirdesignees, afterall 3 signatoriesto the CBA, ortheir designees, meet togetherno fewerthan
+3 times to negotiateits terms; and
+(3) Include initiatives that promote the following:
+(A) Local economic development andjob creation;
+(B) Community access andactivation ofthe RFK Campus;
+(C) Youth education, includingyouthsports team support, workforce
+development, and housing stability;
+(D) Health equity and environmental sustainability; and
+(E) Public safety and cultural heritage atand surrounding the RFK
+Campus incoordinationwith Districtagencies and community stakeholders.
+(b)(1) A Community Benefits Oversight Committee (“CBOC”) shall monitorthe
+implementationof the CBA.
+(2) The CBOC shall consistof9members, who shall be appointed within one
+monthoftheexecutionof the CBA, asfollows:
+(A) The Councilmember that represents the Ward inwhichthe Stadium is
+located shall appoint 3 members;
+(B) Each Councilmemtbheart represents a Ward contiguousto the Ward
+in which the Stadium is located shall appoint onemember;
+(C) The Chairmanofthe Council shall appointone member; and
+(D) The Mayorshall appoint2members.
+(3) The CBOC shall be subject to the terms established in the CBA.
+(4) The CBOC shall request, review, and publishtimely progress reports,
+provided by the Team, in accordance with thereporting requirements established in the CBA.
+(c)(1) There is established as aspecial fund, the Community ReinvestmentFund, which
+shall be administeredby the Mayor, DMPED, orany District instrumentality orauthority
+designated by the Mayor or designated by law, with oversight by theCBOC, in accordance with
+paragraphs (2) and (3)ofthissubsection.
+(2) The Community Reinvestment Fund shall consist of:
+(A) Any monetary donations from the Team to the District, asnegotiated
+in the CBA;
+(B) Excess RFK Campus Infrastructure Funds, up to $2 million annually,
+pursuant to section 2052(d)(2) ofthe RFK Campus Infrastructure Fund EstablishmentActof
+2025, enacted on September 4, 2025 (D.C. Act 26-148; 72 DCR 9825).
+Il
+
+ENROLLED ORIGINAL
+(3)(A) Any money deposited inthe Community Reinvestment Fund pursuant to
+paragraph (2)(A)ofthis subsection shall be used to financethe community benefits outlined in
+the CBA and this section.
+(B) Funds deposited in the Community Reinvestment Fund pursuant to
+paragraph (2)(B)ofthis subsection shall be disbursedto census tracts within Wards 5, 6, 7, and 8
+identified asalow-income community, as thatterm is defined in26 U.S.C. § 45D(e), with a
+priority givento communities most directly impactedby Stadium operations and redevelopment.
+‘These funds shall be used forthe following purposes:
+(i) Displacement prevention, includingrental assistance, utility
+assistance, legal representation inevictionproceedings, propertytax reliefforlong-term
+homeowners, and homebuyerassistance;
+(ii) Blight revitalization andhousing stabilization, including grants
+orlow-interest loans for the rehabilitationofvacant or blightedproperties and stabilizationofat-
+risk housing stock;
+(iii) Small business and community wealth programs, inchiding
+micro-grants for minority owned small business, workforce training programs tied to stadium
+operations, and community based development initiatives; and
+(iv) Public health programs, including grants to fund neighborhood
+beautification projectsand otheremerging health needs.
+(4)(A) The money deposited into the Community Reinvestment Fund but not
+expended ina given fiscal yearshall not revert to the unassigned fund balanceofthe General
+Fundofthe District ofColumbia at theendofa fiscal year, oratany othertime.
+(B) Subject to authorization inanapproved budget and financial plan, any
+funds appropriated inthe Community Reinvestment Fund shall be continually availablewithout
+regard to fiscal year limitations.
+Sec. 10. RFK Campus Parking Facilities Fund.
+(a) There is established as a special fund the RFK Campus Parking Facilities Fund, which
+shall beadministeredby the Mayorpursuantto subsections (c) and (d) ofthis section.
+(b) The following revenue shall be deposited intothe RFK Campus Parking Facilities
+Fund:
+(1) All receipts from thetaxes imposedby D.C. Official Code § 47-2002.08(b),
+including penalty and interest charges; and
+(2) All receipts from the taxes imposed by D.C. Official Code § 47-2002 and §
+47-2202on the sale ofor charges for tickets to public eventsto be performed atthe Stadium, as
+defined in D.C, Official Code § 47-2002.08, including penalties and interest charges.
+(©) Money in the RFK Campus Parking Facilities Fund shall beused to:
+12.
+
+ENROLLED ORIGINAL
+(1) Pay the Debt Service, including principal and interest, costs of issuance, and
+creditenhancements, and any costsofdefeasance onthe Bonds issued pursuant to section 12(b)
+and making any otherpaymentsrelated to such Bonds; and
+(2) Fund reserves for the Bonds issued pursuant to section 12(b).
+(d) After issuanceofthe Bonds described in section 12(b), any funds in excess ofthe
+amounts required to bepaid from orreserved in the RFK Campus Parking Facilities Fund
+pursuant to subsection (c)ofthissection (“Excess Stadium Revenue Funds”), as determined by
+theChiefFinancial Officer, shall be transferred to the Stadium Maintenance Fund established by
+section 11.
+(e) The Mayor, or any instrumentality or authorityofthe District that has been designated
+by the Mayor, may pledge andcreate asecurity interest in the funds in the RFK Campus Parking
+Facilities Fund forthepayment ofthe Debt Service on any Bonds issuedpursuant to section
+12(b), any fees and charges incurred in connection therewith, and any payments owing underany
+document or instrumententered into in connection with such indebtedness in accordance with
+the provisions ofthe documents entered into by the District inconnection with the issuance of
+such Bonds.
+(O(1) The money deposited into the RFKCampus Parking Facilities Fund shall not revert
+to the unrestricted funds balanceofthe General Fundofthe District ofColumbiaatthe end ofa
+fiscal year, orat any other time.
+(2) Subject to authorization in an approved budget andfinancial plan, any funds
+appropriated in the RFK CampusParking Facilities Fund shall becontinually availablewithout
+regard to fiscal yearlimitation.
+Sec. 11. Stadium Maintenance Fund.
+(a) There is established as aspecial fund the Stadium Maintenance Fund, which shall be
+administered by the Mayor, or any District instrumentality orauthority designated by the Mayor,
+inaccordance with subsection (c)ofthis section.
+(b) Excess Stadium Revenue Funds, as provided in section 10(d), shall be deposited into
+the Stadium Maintenance Fund.
+(c) Money inthe StadiumMaintenanceFund shall be used to pay maintenance, repair,
+and capital expenses ofthe Stadium. Any maintenance, repair, and capital expenses in excess of
+available funds in the Stadium Maintenance Fund shall be the responsibility ofthe Developer.
+(d)(1) The money deposited into the Stadium Maintenance Fund shall notrevert to the
+unrestricted fund balanceofthe General Fundofthe District ofColumbia atthe end oaf fiscal
+year, orat any othertime.
+(2) Subject to authorization inan approved budget and financial plan, any funds
+appropriated in the Stadium Maintenance Fund shall be continually available without regardto
+fiscal year limitation.
+13
+
+ENROLLED ORIGINAL
+(e) The Mayorshall submit to the Council an annual reportof the fundsdeposited in and
+expended fromthe Stadium Maintenance Fund.
+Sec. 12. RFK Campus infrastructure and parking facilities bond authorizations.
+(a)(1) The Mayor, orany Districtgovernment instrumentality orauthority designated by
+the Mayor, may issue, no earlier than October 1, 2025, one ormore series ofBonds inatotal
+principal amount not to exceed $759 million or such lesser amount as necessary in order to
+generatenetproceeds of$500million for paymentofthecosts ofthe RFKCampus
+Infrastructure Project. The District hereby declares its intent to issue Bonds intheamount
+authorized in this subsection and to use theproceedsto pay or reimburse expenditures forthe
+costsofthe purposes or improvements described in this act. This subsection is a declaration of
+intent within the meaningof, and forpurposes described in,Treasury Regulation 1.150-2 (26
+CER. § 1.150-2).
+(2) The Mayor, or any District government authority orinstrumentality designated
+by the Mayor, may allocate to the Bondsauthorized by paragraph (1)ofthis subsection the fands
+inthe RFK Campus Infrastructure Fund.
+(b)(1) The Mayor, or any District government instrumentality or authority designated by
+the Mayor, may issue, no earlierthan October 1, 2031, one ormore series ofBonds in atotal
+principal amount not to exceed $210 million or such lesseramount as necessary in order to
+generate net proceedsof$175 million for paymentofthe costsofthe RFK Campus Parking
+FacilitiesProject. The District hereby declares its intent to issue Bonds in the amount authorized
+in this subsection and use the proceedstopayor reimburse expenditures for the costsofthe
+purposes or improvements described inthisact. This subsectionisa declaration ofintent within
+the meaning of, and for purposes described in, Treasury Regulation 1.150-2 (26 C.F.R. § 1.150-
+2).
+(2) The Mayor, orany District government authority orinstrumentality designated
+by the Mayor, may allocateto the Bonds authorized by paragraph (1) ofthis subsection the funds
+inthe RFK Campus Parking Facil i t ies Fund.
+(c) The Mayorand each Authorized Delegate may take any action necessary or
+appropriate in accordance with this act in connection with the preparation, execution, issuance,
+sale, delivery, security for, and paymentof the Bondsofeach series, including determinations of:
+(1) The final form, content, designation, and termsofthe Bonds, including a
+determination that the Bondsmay be issued in certificated or book entry form;
+(2) The principal amount ofthe Bondsto be issued and the denominationsofthe
+Bonds;
+(3) The rate or rates ofinterest on, and the method ormethodsofdetermining the
+rate orratesofinterest on, the Bonds;
+(4) The dateor datesofissuance, sale, and deliveryofthe paymentofintereston,
+and the maturity dateor dates of, the Bonds;
+14
+
+ENROLLED ORIGINAL
+(5) Whetherthe Bondsareto be sold at a competitiveornegotiated sale and the
+terms and conditionsofthe sale;
+(6) The terms underwhichthe Bonds may be paid, optionally ormandatorily
+redeemed, accelerated, tendered, called or put for redemption, repurchase, or remarketing before
+their respective stated maturities;
+(7) Provisions forthe registration, transfer, andexchange ofeach series ofthe
+Bonds and the replacement ofmutilated, lost, stolen, ordestroyed Bonds;
+(8) The creation ofany reserve fund, sinking fund, orother fund with respect to
+the Bonds and the determinationofthe priority thereof;
+(9) The time and place ofpaymentofthe Bonds;
+(10) Whetherthe Bonds will be taxable,tax-exempt, or a combination thereof
+(11) Procedures for monitoring the use ofthe proceeds received from the sale of
+the Bonds to ensure thatthey are properly applied to the RFK Campus Infrastructure Project or
+RFKCampus Parking Facilities Projectand used to accomplish thepurposes ofthis act;
+(12) Actions necessary to qualify the Bonds under the blue sky laws ofany
+jurisdictionwhere the Bonds are marketed:
+(13) Theterms andtypes ofcredit enhancementunder which the Bonds may be
+secured; and
+(14) Theselection ofthe underwriter for the Bonds.
+(d) The Bonds shall contain a legend, which shall providethat the Bondsare special
+obligationsofthe District, are without recourse to the District, are not a pledge of, and do not
+involve,the faith and credit orthe taxing poweroftheDistrict (otherthan the payments from the
+RFK Campus Infrastructure Fund orRFK Campus Parking Facilities Fund or any othersecurity
+authorized by this act), do not constitute a debtofthe District, and do not constitute lending of
+thepublic credit forprivateundertakings as prohibited by section 602(a)(2) ofthe Home Rule
+Act (D.C. Official Code § 1-206.02(a)(2)).
+(c)The Bondsshall be executed in the nameofthe District and on itsbehalf by the
+‘manual or facsimile signature ofthe Mayor. The Mayor's execution and delivery ofthe bonds
+and any necessary ancillary documents shall constituteconclusiveevidence ofthe Mayor’s
+approval onbehalfof the Districtofthe final form andcontentof the Bonds andany necessary
+ancillary documents.
+(f)Ifrequired, the official seal ofthe District, or a facsimile ofit, shall be impressed,
+printed, or otherwise reproduced onthe Bonds.
+(@ The Bondsmay be issued atany time or from time to time in one ormore issues and
+‘oneormore series and may be sold at public or private sale. A series ofBonds may be secured
+by atrustagreement ortrust indenture between the District and acorporate trustee havingtrust
+powers or other instrument or instruments by meansofwhich the District may:
+(1) Make and enterinto any and all covenantsand agreements with thetrustee or
+the holders ofthe Bonds thatthe District may determine to benecessary or desirable relating to:
+15
+
+ENROLLED ORIGINAL
+(A) The application, investment, deposit, use, and dispositionofthe
+proceedsof the Bonds and the otherfunds, securities, and propertyofthe District;
+(B) The assignmentby the Districtofits rights inany agreement;
+(C) The terms and conditions upon whichadditional Bondsofthe District
+may be issued;
+(D) The appointmentofa trustee to act on behalfofbondholders and
+abrogating or limiting the rightsofthe bondholdersto appoint a trustee; and
+(E) The vesting in a trustee for thebenefitof the holders ofthe Bonds, or
+in the bondholdersdirectly, such rights and remedies as the District shall determine to be
+necessary ordesirable;
+(2) Pledge, mortgage orassign monies, agreements, property or otherassets ofthe
+District, either in hand orto be received in the future, or both;
+(3) Provide forbond insurance, lettersofcredit, interestrate swaps, orother
+financial derivativeproducts or otherwise enhancethecreditofand security for the paymentof
+the Bonds or reduce or otherwisemanage the interest costsofthe bonds and provide security
+therefore; and
+(4) Provide for any othermattersoflike or different characterthatin any way
+affect thesecurityforor payment on the Bonds.
+(h) The Bonds are declared to be issued for essential public and governmental purposes.
+The Bonds, the interestthereon, theincometherefrom, and all monies pledged oravailable to
+pay orsecure thepaymentofthe Bondsshall atall times be exempt from taxation by the District,
+except for estate, inheritance, and gifttaxes.
+(i) The Districthereby pledges and covenants and agrees with the holdersofthe Bonds
+that, subject tothe provisions ofthe financing documents, the District will not limit oralterthe
+revenues pledged to secure the Bondsorthe basison whichthe revenues are collected or
+allocated, will notimpairthe contractual obligationsofthe Districtto fulfill the termsofany
+agreement made with the holders ofthe Bonds, will not in any way impair the rights or remedies
+ofthe holders ofthe Bonds, and will notmodify inany way, with respect to the Bonds, the
+exemptions from taxation provided for in thisact,until the Bonds, togetherwith interestthereon,
+with interest onany unpaid installment ofinterest and all costsandexpenses inconnection with
+any suit, action, or proceeding by or on behoaflthfe holders ofthe Bonds, are fully met and
+discharged. This pledgeand agreement for the Districtmay be included as part ofthe contract
+withtheholdersofthe Bonds.
+(i) Consistent with section490(a)(4)(B) ofthe Home Rule Act (D.C. Official Code § 1-
+204,90 (a)(4)(B)), and notwithstandingArticle 9ofSubtitle IofTitle28ofthe District of
+Columbia Official Code:
+(1) A pledge made andsecurity interest created in respect of the Bonds or
+pursuant to any relatedfinancing document shall be valid, binding, and perfected from the time
+16
+
+ENROLLED ORIGINAL
+the security interestis created, with orwithout physical delivery ofany fundsorany property
+and with or without any further action;
+(2) The lien ofthepledge shall be valid, binding, and perfected as against all
+parties having any claimofany kind in tort, contract, orotherwise againstthe District, whether
+ornot the party has notice; and
+(3) The security interest shall be valid, binding, and perfected whether ornot any
+statement, document, or instrument relating to the security interest is recorded or filed.
+(k)Ifthere shall be a default in the paymentofthe principal of, orinterest on, any Bonds
+ofa series after the principal or interest shall become due and payable, whether at maturity or
+upon call forredemption, or ifthe District shall fail or refuse to carry outand perform the terms
+ofany agreement with the holdersofany ofthe Bonds, the holders ofthe Bonds, or the trustee
+appointed to act onbehalf of the holder ofthe Bonds, may, subject tothe provisionsofthe
+Financing Documents, do the following:
+(1) By action, writ, or otherproceeding, enforceall rightsofthe holdersof the
+Bonds, including the right to require the District to carry out and perform the terms ofany
+agreement with the holdersof the Bonds orits duties under this act;
+(2) By action, require the Districtto accountas if it were the trustee ofan express
+trust;
+(3) By action, petition to enjoin any actsorthings that may be unlawful orin
+violation ofthe rightsof the holdersofthe Bonds; and
+(4) Declare all the Bondstobedue and payable,whether ornot in advance ofor
+at maturity and,ifall defaults be made good, annul the declaration and itsconsequences.
+())(1) The elected or appointed officials, officers, employees, or agentsofthe District
+shall not be personally liable onthe Bonds by reasonoftheir issuance.
+(2) Notwithstandingany otherprovisionofthis act, the Bonds shall not be general
+obligations ofthe District and shall not be a debt orliability ofthe District within the meaning of
+any debt or other limit prescribed by law. The faith and credit orthe general taxing powerofthe
+District (otherthan funds inthe RFK Campus Infrastructure Fund or RFK Campus Parking,
+Facilities Fund) shall not be pledged to secure the paymentofthe Bonds.
+Sec. 13. Bond Financing and Closing Documents.
+(a) The Mayormay prescribe the final form and contentofall Financing Documents and
+all Closing Documents towhich the District is aparty that may be necessary orappropriate to
+issue, sell, and deliverthe Bonds.
+(b) The Mayormay execute, inthe nameofthe Districtand on its behalf, the Financing
+Documents and any Closing Documents to which the Districtis aparty by the Mayor's manual
+or facsimile signature.
+17
+
+ENROLLED ORIGINAL
+(©) If required, the official seal oftheDistrict, ora facsimile ofit, shall be impressed,
+printed, orotherwise reproduced on the Financing Documents and the Closing Documents to
+which the District is aparty.
+(d) The Mayor's execution anddeliveryofthe Financing Documents andthe Closing
+Documentsto which the District is aparty shall constituteconclusiveevidenceofthe Mayor's
+approval, onbehalfof theDistrict,ofthe final form and contentoftheexecuted Financing
+Documentsand the executed Closing Documents,
+(e) The Mayor may deliver theexecuted and sealed Financing Documents and Closing
+Documents,on behoaflthfe District, prior to or simultaneously with the issuance, sale, and
+deliveryoftheBonds, and to ensurethedueperformanceofthe obligationsofthe District
+contained inthe executed, sealed, anddelivered Financing Documents and Closing Documents.
+Sec. 14. Traffic Operations and Parking Plan requirement.
+(a) The District Department ofTransportation (“~DDOT”), in collaboration with Advisory
+Neighborhood Commissions 7F, 7D, 6A, 6B, and SD, and the Developer, shall develop aTraffic
+Operations and Parking Plan (“TOP”) forthe Stadium Project and surrounding neighborhood
+blocks.
+(b)The TOPPrequired by subsection (a)ofthis section shall provide guidance fortransit
+riders, drivers, ride sharers, pedestrians, and cyclists to safely travel to and from the Stadium and
+surrounding neighborhood, with a particular focus on minimizing negative impacts on the
+surrounding communities.
+(c) DDOT shall issueregulations to ensure theDistrictenforces parking-meterand
+residential-parking-permit restrictions within the Stadium Project and surrounding neighborhood,
+includingon Sundays and holidays.
+Sec. 15. Required reports.
+(a)The Mayor shall provide tothe Council and post online the following information
+associated with the RFK Campus Redevelopment:
+(1) All Transaction Documents, within 30 days ofexecution;
+(2) All modifications totheTransaction Documents forthe durationofthe lease,
+within 30 daysof execution;
+(3) Beginning June 1, 2026, and quarterly thereafter until construction on the
+Stadium Projectiscomplete, a report regarding the development, design, and construction
+progressofthe StadiumProject, including:
+(A) Financial information, detailing hard and soft costs by initial expected
+budgets, revised budgets, amount expended inthe reportingmonth, and amount expended to
+date; and
+(B)A timetine forcompletion ofthe Stadium and any parking facilities;
+18
+
+ENROLLED ORIGINAL
+(4) Beginning October 1, 2026, theMayor shall transmit, at leastquarterly, a
+report to theCouncil detailing all First Source compliance information required to be submitted
+bythe Team or the Developer to the Department ofEmployment Services and all small business
+enterprise and all certified business enterprise compliance documentationrequiredto be
+submitted by the Teamorthe Developer to the DepartmentofSmall and Local Business
+Development, with any personally identifiable information redacted; and
+(5) Beginning January 1, 2030, a semi-annual report on the activity onthe RFK
+Campus, including:
+(A) Event data, as follows:
+(i) Numberofevents hosted atthe Stadium, identifying ifthey are
+‘Team Eventsornon-Team Events;
+(ii) Numberofeventshostedonthe RFK Campus; and
+(ii) Numberoftickets sold and numberofattendees per event:
+(B) Commercial space data, as follows:
+(i Total rentable square feet ofcommercial space, broken down by
+type(includingapartment/multifamily, office, hotel, and retail);
+(ii) The vacancy rate ofeach type of commercial space;
+(iii) Foreachapariment/multifamily space, thenumber ofunits
+with acertificate of occupancy, perbuilding; and
+(iv) Foreach hotel, the numberofkeys and revenue peravailable
+room;
+(C) The total numberofemployees ofthe Team, any Team subsidiary, and
+theTeam’s corporate parent whoseprimary worksite is in the District, including:
+(i) Numberoffull-time, part-time, and temporary positions; and
+(Gi) The stateofresidenceofthose employees; and
+(D) The total number ofemployees working inthe Stadium, including:
+(i) Numberoffull-time, part-time, and temporary positions;
+(ii) The state ofresidenceofthose employees and, forDistrict
+employees, wardofresidence; and
+(iii) Numberofvacant positions.
+(b) No soonerthan July 1, 2032, the District DepartmentofTransportation, in
+collaboration with the Team, shall submit areport to the Council analyzingthe need for a third
+parking garage to accommodate traffic associated with the developmentofthe RFK Campus.
+(©)(1) The Mayor, in collaboration with theTeam, no laterthan January 1, 2028, shall
+produce a reportto the Council that includesa site survey, feasibility study, and financial
+assessment forthe inclusion ofa new engine and ladder company within the Development Site
+and as partof the phased construction plans.
+(2) The report shall include an estimate ofthe District fundingneeded, potential
+site locations on the RFK Campus,co-location opportunities with planneddevelopment sites,
+19
+
+ENROLLED ORIGINAL,
+and anassessmentofthe Fire and Emergency Medical Services Department's needs forthe
+additional apparatus and full staffing.
+Sec. 16. RFK Campus parking facility bonds; Washington Convention and Sports
+Authority bond authority.
+Title I ofthe WashingtonConventionCenter Authority Act of1994, effective September
+28, 1994 (D.C. Law 10-188; D.C. OfficialCode § 10-1202.01 erseq.), isamended as follows:
+(a) Section204 (D.C. Official Code § 10-1202.04) is amended by adding anew
+subsection (a-2) to read as follows:
+“(a-2) Notwithstanding the provisionsofsubsection (a) ofthis section, the Authority
+may, without submission to the Council, adoptinducement resolutions or resolutions authorizing
+the issuance ofbonds and may issue bonds ina total principal amountnot to exceed $284 million
+orsuch lesser amount as necessary in orderto generate netproceeds of$181 million to finance
+theconstruction ofthe parking facilities approved by the Mayor on the RFK Campus.”.
+(b) Section210(a) (D.C. Official Code § 10-1202.10(a)) is amended by striking the
+phrase “or certain costsof the newconvention center hotelor a District sports or entertainment
+facility hotel.” and inserting in the phrase “, certaincosts ofthe newconvention centerhotel ora
+District sportsorentertainment facility hotel, or parking facilities approved by the Mayoronthe
+RFK Campus.” in its place.
+Sec. 17. Property, possessory interest, and recordation tax exemptions.
+(a) Section 302 ofthe DistrictofColumbia Deed Recordation Tax Act, approved March
+2, 1962 (76 Stat. 11; D.C. Official Code § 42-1102), isamended as follows:
+(1) Paragraph (36)(B) is amended by striking the phrase “; and” and inserting a
+semicolonin its place.
+(2) Paragraph (37) is amended by striking the phrase “2024.” and inserting the
+phrase“2024; and” in its place.
+(3) A new paragraph (38) is added to read as follows:
+“(37) Deeds with respect to the real property (and any improvements thereon) on
+which the stadium, as defined by § 47-2002.08(a)(2), and standalone parking facilities that serve
+the stadium are constructed ortobe constructed, to the extentsuch deeds convey an interest
+betweenthe Districtand Pro-Football LLC, or an affiliate ofPro-Football LLC, pursuant to the
+leases authorized by section 4(c)(1)ofthe Robert F. Kennedy Campus Redevelopment
+Emergency Amendment Actof2025.”.
+(b) Chapter 10ofTitle 47ofthe District ofColumbia Official Code is amended as
+follows:
+(1) Section 47-1002 isamended as follows:
+(A) Paragraph (34) is amended by strikingthe phrase “; and” and inserting
+a semicolon in its place.
+20
+
+ENROLLED ORIGINAL.
+(B) Paragraph (35) is amended by striking the periodand inserting the
+phrase “; and” in its place.
+(C) Anewparagraph (36) is added to read as follows:
+(36)“Each parcel (and the improvements thereon) onthe RFK Campus, as
+defined by § 47-2002.0 8( a)(1), on which the stadium, as defined by § 47-2002.08(a)(2), and
+standalone parking faci li ties that serve the stadium are constructed orto be constructed, so long
+as the leases authorized by section4(c)(1) of the Robert F. Kennedy Campus Redevelopment
+Emergency Amendment Actof2025 between the District and Pro-Football LLC oran affiliate of
+Pro-Football LLC for the stadium and standalone parking facilities remain ineffect.”.
+(2) Section 47-1005.01 is amended by adding a newsubsection (c-3) to read as
+follows:
+“(¢-3) This sectionshall not apply to the real property (and any improvements thereon)
+on the RFK Campus, as defined by § 47-2002.08(a)(1), on which the stadium, asdefinedby §
+47-2002.08(a)(2), and standalone parking facilities that serve thestadium are constructed orto be
+constructed, for so long asthe leases authorized by section 4(c)(1)ofthe RobertF. Kennedy
+CampusRedevelopment Emergency AmendmentAct of2025 between the Districtand Pro-
+Football LLC, or an affiliate of Pro-Football LLC, forthe stadium and the standalone parking
+facilities remain in effect.”.
+Sec. 18, Football stadium sales taxes.
+Chapter 20 ofTitle 47 ofthe District ofColumbiaOfficial Code is amended as follows:
+(a) The tableofcontents is amended by adding anew sectiondesignation to read as
+follows:
+“47-2002.08. Football stadium additional sales taxes.”,
+(b) Anewsection 47-2002.08 is added to read as follows:
+“§ 47-2002.08. Football stadium additional sales taxes.
+“(a) For the purposesofthis section, the term:
+“(1) “RFKCampus” meansthose parcelsofJandthat are the subject ofthe
+‘TransferofJurisdiction Plat recorded in the Surveyor’sOffice on February 5, 2025, on page 13
+ofsubdivision book 223.
+“(2) “Stadium” meansthestadium constructed on the RFKCampus after October
+1, 2025, to beowned by theDistrict, as described in the Term Sheet.
+“(3) “Term Sheet” shall have the meaning set forth in section 2(33) ofthe Robert
+F. Kennedy Campus Redevelopment Emergency AmendmentAct of2025, passed on emergency
+basison September 17, 2025 (Enrolled versionofBill 26-352).
+“(4) “Ticket”meansany physical, clectronie, or other formof a certificate,
+documents, ortoken showing that a fare, admission, orlicense feeforarevocable right to enter
+the Stadium has beenpaid.
+2i
+
+ENROLLED ORIGINAL
+“(b) Notwithstanding any otherprovisionofthischapter, there is imposed an additional
+sales tax of4.25%onthe grossreceipts ofany person from the sale ofor charges for tickets to
+any public event to be performed at the Stadium subject to the gross sales tax underchapter20 or
+the compensating-use tax underchapter 22.
+“(c) Notwithstanding any otherprovisionofthischapter, there is imposed an additional
+salestax of4.25% on the gross receipts ofanyperson from the sale at the Stadiumoftangible
+personal property orservices otherwise taxable under the provisions ofthis chapter, except for
+the gross receipts from:
+(1) The sales offood and beverages subjectto thetax imposed by § 47-2002(3);
+and
+“(2) The saleoforcharge for the serviceofparking motorvehiclessubject to the
+tax imposed by § 47-2002(a}(1).”.
+“(d) TheChiefFinancial Officer shall promulgate regulationsas may be necessary or
+appropriate to carry outthe provisionsofthis section, includingregulations relating to the
+determinationofDistrict gross receipts and electronic filing and payment ofsalestaxes and
+fees.”.
+(©) Section 47-2005 is amended as follows:
+(1) Paragraph (38)(B) is amended by strikingthe period and inserting asemicolon
+in its place.
+(2) Paragraph (39)(B) is amended by strikingthe period and inserting asemicolon
+in its place.
+(3) Paragraph (40) is amended by strikingthe period and inserting asemicolonin
+its place.
+(4) Paragraph (41) is amended by strikingthe period and inserting the phrase “
+and” in itsplace.
+(5) A newparagraph (42) is added to read as follows:
+“(42)(A) Sales ofPersonal Seat Licenses atthe Stadium for the termofthe lease
+between the District and Pro-Football LLC, or an affiliateofPro-Football LLC, forthe Stadium.
+“(B) Forthe purposes ofthis paragraph, the term:
+“(i) “Personal Seat License” meansalicense, location right, or
+othersimilar instrament for seats inthe Stadium issued to a person for the rightto purchase
+season tickets to games and tickets to otherevents atthe Stadium.
+“(ji) “Stadium” shall have the same meaning as set forth in § 47-
+2002.08(a)(2).”.
+Sec. 19. RFK Transportation Improvement Fund.
+‘The Department ofTransportation Establishment Act of2002, effective May 21, 2002
+(D.C. Law 14-137; D.C. Official Code § 50-921.01 etseq.), is amended by adding anew section
+9u to read as follows:
+22
+
+ENROLLED ORIGINAL
+“Sec. 9u. RFK Transportation Improvement Fund.
+“(a) There isestablished as a special fund the Transportation Improvement Fund, which
+shall be administered by the Mayorpursuant to subsection (c)ofthis section.
+“(b) Excess RFK Campus Infrastructure Funds up to $20 million annually, pursuantto
+section 2052(d)(2) ofthe RFK Campus Infrastructure Fund Establishment Act of2025, enacted
+on September 4, 2025 (D.C. Act26-148; 72 DCR 9825), shall be deposited into the
+‘Transportation Improvement Fund.
+“(c)(1) Money inthe Transportation Improvement Fund shall be used to supportpublic-
+transit related improvements for the RFK Campus, including Metrorail and Metrobus, related
+infrastructure, Metrorail stations and roadways, and investments to improvetransportation access
+to the RFK Campus; provided, thatany roadway improvements are directly related to an
+improvementto public transit access onthe RFK Campus.
+“(2)Expenditures forthe purposes set forthin paragraph (1)ofthis subsection
+may include both operating and capital costs, but may not be expended for the maintenance or
+construction ofnew roadways unless the expenditure is directly related to an improvement to
+public transitaccess.
+“(d)(1) Themoney deposited into the Transportation Improvement Fund shall not revert
+to the unrestricted fund balanceofthe General Fundofthe District ofColumbia attheend ofa
+fiscal year, orat any other time.
+“(2) Subject to authorization inan approved budget and financial plan, any funds
+appropriated in the TransportationImprovement Fund shall be continually available without
+regardto fiscal yearlimitation.
+“(e) For purposes ofthis section, the term “RFK Campus” shall have the meaning set
+forth in section 2(18)ofthe Robert F. Kennedy Campus Redevelopment Emergency Amendment
+Actof2025, passed on emergency basis on September 17, 2025 (Enrolled versionofBill 26-
+352).".
+Sec. 20. Limited zoning exemption.
+Section 7(a) ofthe District ofColumbia Comprehensive PlanAct of1984 Land Use
+Element AmendmentAct of 1984, effective May 23, 1990 (D.C. Law 8-129; D.C. Official Code
+§ 1-306.07(a)), is amended as follows:
+(a) Paragraph(1) is amended by strikingthephrase “and (4)” and insertingthephrase
+(4), and (5)” inits place.
+(b) A newparagraph (5) is added to read as follows:
+“(5) The usesofgovernment land for amulti-purpose stadium to serve as avenue
+foraNational Football League team in the District, anaccessory office building, accessory
+parking facilities, and apublic sports and recreation facility on aportionofthe RFK Campus, as
+defined by D.C. Official Code § 47-2002.08(a)(1), shall notbe subject to zoning until, with
+23
+
+ENROLLED ORIGINAL
+respect to each structure constructed for suchuses, aftersuchtime asafinal certificate of
+occupancy is issued for the structure.”.
+Sec. 21. Lease ofthe Development Site.
+(@) Section 1(a)(1) ofAn ActAuthorizing the saleofcertain real estate in the District of
+Columbia no longer required for public purposes, approved August 5, 1939 (53 Stat. 1211; D.C.
+Official Code § 10-801(a)(1)), is amended by striking thephrase “owned in fee simple by the
+District” and inserting the phrase“owned in fee simple by the District or, in the case ofreal
+property disposed ofby lease, under thejurisdictionofthe District” in its place.
+(b) Section 1(c)ofAnActTo grant additional powers to the Commissionersofthe
+District ofColumbia, and for otherpurposes, approved December20, 1944 (58 Stat. 819; D.C.
+Official Code § 1-301.01(c)), is amended as follows:
+(1) Theexisting text is designated as paragraph (1).
+(2) A newparagraph (2) isaddedto read as follows:
+“(2) The Mayormay not exercise his or her authority under this subsection with
+respect to the parcels oflandthat are the subject ofthe Transferof Jurisdiction Plat recorded in
+the Surveyor’s Officeofthe District ofColumbiaon February 5, 2025, on page 13ofsubdivision
+book 223, togetherwith any public streets within or adjacent to such parcels that may be closed
+fromtime to time; except, thatthe Mayormay lease suchparcels, on the condition that the
+preconditions forthe issuance ofbonds and the expenditureofbondproceeds set forth in section
+6ofthe Robert F. Kennedy Campus Redevelopment Emergency Amendment Act of2025,
+passed on emergency basis on September 17, 2025 (Enrolledversion ofBill 26-352), have been
+met.”.
+Sec. 22. Establishmentof Stadium District Entertainment Area.
+Section N101.20 ofTitle 12Aofthe District ofColumbia Municipal Regulations (12-A
+DCMR § N101.20) is amendedby adding a new paragraph (g) to tead as follows:
+“(g)(1) Stadium District Entertainment Area. The Stadium District Entertainment Area is
+the real property comprisingthe Stadium, Stadium DistrictParcel, and Plaza District
+Commercial Parcel portionsofthe RFK Campus, as identified in theTerm Sheet. Designated
+Entertainment Area Sign Permitsmay be allowed in the Stadium District EntertainmentArea
+subject to the requirementsofthis subsection.
+“(2) Forthe purposes ofthisparagraph, theterm “Term Sheet” shall have the
+meaning set forth insection 2(33)oftheRobert F. Kennedy Campus RedevelopmentEmergency
+‘Amendment Actof 2025, passed on emergency basis on September 17, 2025 (Enrolled version
+ofBill 26-352).”.
+Sec, 23, Anacostia Waterfront environmental standards.
+24
+
+ENROLLED ORIGINAL
+Section 459ofthe National Capital Revitalization Corporation and Anacostia Waterfront
+Corporation Reorganization Act of2008, effective March 26, 2008 (D.C. Law 17-138; D.C.
+Official Code § 2-1226.39), is amended by adding a newsubsection (d) to read as follows:
+“(a)(1) For any project onthedevelopment site, as defined in section 2(11)ofthe Robert
+F. Kennedy Campus Redevelopment Emergency AmendmentAct of2025, passed on emergency
+basison September 17, 2025 (Enrolled version ofBill 26-352), DDOE may grant an exemption
+pursuant to subsections (a) and (b) ofthis section; except, that DDOE shalll transmit the
+exemption to the Council for approval, fora 30-day periodofreview, excluding days ofCouncil
+recess,
+“(2) The Council shall be deemed to have approved theexemption under this
+subsection if, duringthe 30-day period, no memberintroduces a resolution disapproving the
+exemption. Ifamember introduces aresolution disapproving the exemption withinthe 30-day
+period,the Council shall have an additional 30 days, excludingdaysofCouncil recess, to
+disapprove the exemption by resolution, or itwill be deemed approved.”.
+Sec. 24. Washington Convention and Sports Authority compliance monitoring.
+Title Il ofthe Washington Convention CenterAuthority Act of1994,effective September
+28, 1994 (D.C. Law 10-188; D.C. Official Code § 10-1202.01 etseq.), isamended as follows:
+(1) Section203 (D.C. Official Code § 10-1202.03) is amendedas follows:
+(A) Paragraph (13) is amendedby striking thephrase “; and” and inserting
+a semicolon in itsplace.
+(B) Paragraph (14) is amended by striking the period and inserting the
+phrase “; and” in its place.
+(C) A new paragraph (15) isadded to read as follows:
+“(15)(A) To retain an independent consultantto monitortheredevelopment ofthe
+Robert F. Kennedy Campus, including compliance with all requirements ofthe Robert F.
+Kennedy Campus Redevelopment Emergency Amendment Actof 2025, passed onemergency
+basison September 17, 2025 (Enrolledversion ofBill 26-352), the termsofthe Development
+and Financing Agreement, and all related Transaction Documents.
+“(B) Beginning October 1, 2026, the Authority shall submit aquarterly
+report to the Council on the monitoringactivities and the compliance findings.
+“(C) Forthe purposes ofthisparagraph, the term:
+(i) “Development and FinancingAgreement” shall have the same
+meaning as set forth in section 2(10)ofthe Robert F. Kennedy Campus Redevelopment
+Emergency Amendment Act of2025, passed on emergency basison September 17, 2025
+(Enrolled versionofBill 26-352).
+“(ii) “Transaction Document” shall have the same meaningas set
+forthin section 2(33) ofthe Robert F. Kennedy Campus Redevelopment Emergency Amendment
+25
+
+ENROLLED ORIGINAL
+Act of2025, passed onemergency basis on September 17, 2025 (EnrolledversionofBill 26-
+352).".
+(2) Section 204(m) (D.C. Official Code § 10-1202.04(m)) is repealed.
+Sec. 25, Excess RFK Campus Infrastructure Fund disbursement.
+Section 2052(d)(2) ofthe RFK Campus Infrastructure Fund Establishment Act of2025,
+enacted on September 4, 2025 (D.C. Act 26-148; 72 DCR 9825), is amended to read as follows:
+(2) Iftheamount ofan annual deposit to the RFK Transportation Improvement
+Fundpursuantto paragraph (1)(C)ofthis subsection would exceed $20 million, $20 million shall
+bedeposited in the RFK Transportation Improvement Fund, the next$2 million shall be
+deposited intothe Community Reinvestment Fund, established by section 9(c) ofthe Robert F.
+Kennedy Campus Redevelopment AmendmentAct of2025, passed on emergency basis on
+September 17, 2025 (Enrolledversion ofBill 26-352), and any amount over $22 million shall be
+deposited in the General Fund ofthe District ofColumbia.”.
+Sec. 26, Fiscal impact statement.
+The Council adopts the fiscal impact statementofthe ChiefFinancial Officer as the fiscal
+impact statement required by section 4aof theGeneral LegislativeProcedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 27. Effectivedate.
+This act shall take effect following approval by the Mayor (orin the eventofveto by the
+Mayor, action by the Council to override the veto), and shall remain in effect for no longerthan
+90 days, as provided for emergency actsofthe Council of the DistrictofColumbia in section
+26
+
+ENROLLED ORIGINAL
+412(a) ofthe District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+Chee
+hairman
+Council ofthe District ofColumbia
+District\of Columbia
+APPROYED
+September 25, 2025
+27
+
+COUNCIL OFTHE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+[ ]ITEMONCONSENTCALENDAR,
+[ACTION FinalReading
+[VOTEDATE ‘September17, 2025
+[X1VOICEvoTE Approved
+RECORDEDVOTEONREQUEST Nadeau,andR.White
+ABSENT
+[JROLLCALLVOTE -Result
+‘CounciiMember__|Aye [Nay|NV AB|RRec|Counc Member[Aye[NayNV[AB[Rec|CouncilMember Aye[Nay|NV[AB[Rec
+ChairmanMendetson| x Henderson Pinto x
+‘ Alen x LewisGeorge R. White
+B onds x McDuffie T.White x
+F elder x Nadeau x
+F rumin x Packer x
+X-IndicateVote ‘AB Absent NV-Present,NotVoting Rec -Recused
+CERTIFICATIONRECORD
+GS 22> 27
+‘SecretaryTotheCouncil Date

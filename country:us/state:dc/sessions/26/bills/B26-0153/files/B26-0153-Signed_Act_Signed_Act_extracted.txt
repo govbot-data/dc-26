@@ -1,0 +1,73 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-35
+INTHECOUNCIL OF THE DISTRICT OF COLUMBIA
+MARCH 21, 2025
+To amend, on an emergency basis, due to congressional review, the Autonomous Vehicle Act of
+2012 to prohibit driverless testing of autonomous vehicles (“AV”) on District roadways
+without an AV testing permit and to require any person or entity testing AVs with a test
+operator before an AV testing permit becomes available to provide notice to the District,
+Department ofTransportation.
+BE IT ENACTED BY THE COUNCILOFTHE DISTRICT OF COLUMBIA, Thatthis
+actmay be cited as the “Autonomous Vehicle Testing Permit Requirement Congressional
+Review Emergency AmendmentAct of2025”.
+Sec. 2. The Autonomous Vehicle Actof2012, effectiveApril 23, 2013 (D.C, Law 19-
+278; D.C. Official Code § 50-2351 etseq.), is amended as follows:
+(a) Section 3a(4) (D.C. Official Code § 50-2352.01 (d)) is amended to read as follows:
+“(d) A personorentity shall nottest oroperate an autonomous vehicle on a District
+roadway without an AV testing permit, unless the Department has not yet made an AV testing
+permit application available and:
+“(1) There is atest operatorphysically present in the vehicle who is performing
+thedynamic driving taskorisprepared to take over the dynamic driving task from the
+autonomous driving system;
+(2) The personorentity is in compliance with other local and federal lawsand
+regulations; and
+(3) The personorentity providesthe Department withelectronic notification at
+least 10 businessdays priorto commencing testing oroperating inthe District, including the
+following information with respectto operations in the District, the:
+“(A)Number ofautonomous vehicles;
+“(B) Model, make, and typeofautonomousvehicles;
+“(C) Operator training and license information;
+“(D) Geographic testing or operation locations; and
+“(E) Time periodoftesting or operation.”.
+
+ENROLLED ORIGINAL.
+(b) Section 3e (D.C. Official Code § 50-2352.05)isrepealed.
+(c) Section 34(a)(1) (D.C. Official Code § 50-2352.06(a)(1)) isamended by striking the
+phrase “An AV testing entity” and inserting thephrase “A personor entity” in itsplace.
+Sec. 3. Fiscal impact statement.
+TheCouncil adopts the fiscal impactstatementofthe Budget Director asthe fiscal impact
+statementrequired by section 4aofthe General Legislative Procedures Actof 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 4. Effectivedate.
+This act shall take effect following approval by the Mayor(or in the eventofveto by the
+Mayor, action by the Council to override the veto), and shall remain in effect forno longerthan
+90 days, as provided foremergency actsofthe Council ofthe District ofColumbia in
+section 412(a)ofthe District ofColumbia Home Rule Act, approved December24, 1973 (87
+Stat. 788; D.C. Official Code § 1-204.12(a)).
+Doine —
+‘Chairman
+Councilofthe District ofColumbia
+MARCH 21, 2025
+
+COUNCIL OFTHE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+DocketNo,826-0153,
+[X]ITEMONCONSENTCALENDAR
+[iX]VOICEVOTE Approved
+[ ] ROLLCALLVO—TResEult
+a a a a
+anne =e =
+he aoe te =
+—— aE
+X-IndicateVote AB-Absent NV -Present,NotVoting Rec -Recused
+SEO Bios
