@@ -1,0 +1,205 @@
+Title: 
+Official Title: 
+Source: versions - Enrollment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+________________
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+________________
+To amend the District of Columbia Applications Insurance Implementation Act, the Green
+Building Act of 2006, the District Department of the Environment Establishment Act of
+2005, and various other acts to make changes to the reporting requirements established by
+those acts, including by replacing requirements to transmit reports to the Council with
+requirements to publish and maintain the reports on the agency website, adjusting
+reporting deadlines, reducing the frequency of reports, adjusting the timeframe a report
+covers, consolidating certain reports, repealing outdated or duplicative reporting
+requirements, and making conforming amendments.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+act may be cited as the “Department of Energy and Environment Reporting Requirements
+Amendment Act of 2026”.
+Sec. 2. Section 6 of the District of Columbia Applications Insurance Implementation Act,
+effective May 26, 1976 (D.C. Law 1-64; D.C. Official Code § 6-505), is repealed.
+Sec. 3. Section 10 of the Green Building Act of 2006, effective March 8, 2007 (D.C. Law
+16-234; D.C. Official Code § 6-1451.09), is amended as follows:
+(a) Subsection (f) is amended as follows:
+(1) Strike the phrase “issue an annual report of its recommendations.” and insert
+the phrase “issue a report of its recommendations once every 2 years.” in its place.
+(2) Strike the phrase “be distributed to all members of the Council and the Mayor
+and made available to the general public within 30 days after its issuance.” and insert the phrase
+“be transmitted to DOEE and published and maintained on DOEE’s website to be available to
+the general public.” in its place.
+(b) Subsection (g) is amended as follows:
+(1) The lead-in language is amended by striking the phrase “the annual report”
+and inserting the phrase “the biennial report” in its place.
+(2) Paragraph (1) is amended by striking the phrase “past fiscal year, separated by
+category;” and inserting the phrase “past 2 fiscal years; and” in its place.
+1
+
+ENROLLED ORIGINAL
+(3) Paragraph (2) is amended by striking the phrase “past fiscal year, referencing
+that year’s annual green plan’s goals; and” and inserting the phrase “past 2 fiscal years.” in its
+place.
+(4) Paragraph (3) is repealed.
+Sec. 4. The District Department of the Environment Establishment Act of 2005, effective
+February 15, 2006 (D.C. Law 16-51; D.C. Official Code § 8-151.01 et seq.), is amended as
+follows:
+(a) Section 108 (D.C. Official Code § 8-151.08) is amended as follows:
+(1) Paragraph (1) is repealed.
+(2) Paragraph (6) is amended by striking the semicolon and inserting the phrase “;
+and” in its place.
+(3) Paragraph (7) is repealed.
+(b) Section 109d (D.C. Official Code § 8-151.09d) is amended as follows:
+(1) Subsection (b)(2)(A) is amended to read as follows:
+“(2)(A) To achieve the reduction required by paragraph (1) of this subsection, the
+Mayor shall establish a task force to prepare, by December 20, 2025, an action plan for carbon
+neutrality for District government operations by 2040, including the estimated funding and
+timeline for each action identified, which shall be submitted to the Council no later than
+September 30, 2026.”.
+(2) The lead-in language of subsection (d) is amended by striking the phrase
+“Beginning on July 1, 2025, and on July 1 of each year thereafter, DOEE shall submit an annual
+report to the Council which summarizes progress on” and inserting the phrase “Beginning on
+September 30, 2027, and by September 30 of each year thereafter, DOEE shall submit an annual
+report to the Council that summarizes progress during the previous year on” in its place.
+(c) The lead-in language of section 113a(e) (D.C. Official Code § 8-151.13a(e)) is
+amended by striking the phrase “Within 60 days after the end of each fiscal year, DOEE shall
+transmit to the Mayor and the Council and publicly post on the DOEE” and inserting the phrase
+“By June 1 of each year, DOEE shall publish and maintain on its” in its place.
+(d) Section 151 (D.C. Official Code § 8-152.01) is amended as follows:
+(1) Subsection (c) is amended by striking the phrase “In coordination with the
+submission of the report required by subsection (f) of this section, the” and inserting the word
+“The” in its place.
+(2) Subsection (f) is repealed.
+Sec. 5. Section 5 of the District of Columbia Office of Energy Act of 1980, effective
+March 4, 1981 (D.C. Law 3-132; D.C. Official Code § 8-171.04), is amended as follows:
+(a) Subsection (e)(8) is amended by striking the phrase “3 years” both times it appears
+and inserting the phrase “5 years” in its place.
+(b) Subsection (i) is repealed.
+2
+
+ENROLLED ORIGINAL
+Sec. 6. Section 4(c) of the Commission on Climate Change and Resiliency Establishment
+Act of 2016, effective February 18, 2017 (D.C. Law 21-185; D.C. Official Code § 8-181.03(c)),
+is repealed.
+Sec. 7. Title I of the Sustainable Solid Waste Management Amendment Act of 2014,
+effective February 26, 2015 (D.C. Law 20-154; D.C. Official Code § 8-1031.01 et seq.), is
+amended as follows:
+(a) Section 112d(d) (D.C. Official Code § 8-1031.12d(d)) is amended by striking the
+phrase “provide a report to the Mayor and the Council” and inserting the phrase “publish and
+maintain on its website a report” in its place.
+(b) Section 124 (D.C. Official Code § 8-1041.10) is amended as follows:
+(1) Subsection (a) is amended as follows:
+(A) Strike the phrase “submit a report to the Council” and insert the phrase
+“publish and maintain on the website required by section 120(b), a report” in its place; and
+(B) Strike the phrase “section 116. The annual reports shall be posted on
+the Mayor’s website by April 1 of each year.” and insert the phrase “section 116.” in its place.
+(2) Subsection (b) is repealed.
+(c) Section 133(c) (D.C. Official Code § 8-771.06(c)) is amended by striking the phrase
+“and provide this report to the Council and” and inserting the phrase “and publish and maintain
+this report” in its place.
+Sec. 8. Section 18 of the District of Columbia Hazardous Waste Management Act of
+1977, effective March 8, 1991 (D.C. Law 8-229; D.C. Official Code § 8-1316), is repealed.
+Sec. 9. Section 10 of the District of Columbia Soil and Water Conservation Act of 1982,
+effective September 14, 1982 (D.C. Law 4-143; D.C. Official Code § 8-1709), is amended as
+follows:
+(a) The section heading is amended to read as follows:
+“Sec. 10. Cooperative agreements; documentary function; public hearings.”.
+(b) Subsection (e) is repealed.
+Sec. 10. Section 403 of the CleanEnergy DC Omnibus Amendment Act of 2018, effective
+March 22, 2019 (D.C. Law 22-257; D.C. Official Code § 8-1772.33), is amended by striking the
+phrase “The Department of Energy and Environment shall submit an annual report to the Mayor
+and the Council on” and inserting the phrase “By March 1 of every even-numbered year, the
+Department of Energy and Environment shall publish and maintain on its website a report on” in
+its place.
+3
+
+ENROLLED ORIGINAL
+Sec. 11. Title II of the Clean and Affordable Energy Amendment Act of 2008, effective
+October 22, 2008 (D.C. Law 17-250; D.C. Official Code § 8-1774.01 et seq.), is amended as
+follows:
+(a) Section 205 (D.C. Official Code § 8-1774.05) is amended as follows:
+(1) Subsection (j) is repealed.
+(2) Subsection (k) is amended to read as follows:
+“(k) The DOEE shall commission, on an annual basis, an independent review of
+expenditures of the SEU and may commission, before the end of each contract cycle, an
+independent review of the performance of the SEU. The DOEE shall provide the results of each
+review to the Board and the Council within 6 months after the completion of the review.”.
+(b) The lead-in language of section 210(e) (D.C. Official Code § 8-1774.10(e)) is
+amended by striking the phrase “shall submit to the Council a quarterly” and inserting the phrase
+“shall, by June 30 of each year, publish and maintain on its website an annual” in its place.
+(c) The lead-in language of section 211(e) (D.C. Official Code § 8-1774.11(e)) is
+amended by striking the phrase “shall submit to the Council a quarterly” and inserting the phrase
+“shall, by June 30 of each year, publish and maintain on its website an annual” in its place.
+(d) Section 216(f) (D.C. Official Code § 8-1774.16(f)) is amended to read as follows:
+“(f) By June 30 of each year, DOEE shall publish and maintain on its website an annual
+report on:
+“(1) The expenditure of the funds allocated to the Program, the amount of
+progress toward achieving the benchmarks established in subsection (e)(1)(C) of this section, and
+the number of solar systems installed pursuant to this section in the previous fiscal year;
+“(2) The number of qualified certified business enterprises that received loans,
+grants, rebates, and other financial incentives from the Renewable Energy Development Fund
+(“REDF”) established by section 8 of the Renewable Energy Portfolio Standard Act of 2004,
+effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34-1436), and the eligible
+project or projects for which the certified business enterprise received funding; and
+“(3) All other expenditures from the REDF and the performance of all other
+programs or projects funded by the REDF.”.
+(e) Section 217(c) (D.C. Official Code § 8-1774.17(c)) is amended by striking the phrase
+“calendar year” both times it appears and inserting the phrase “fiscal year” in its place.
+Sec. 12. The Smart Lighting Study Act of 2009, effective March 3, 2010 (D.C. Law 18-
+111; D.C. Official Code § 8-1776.01 et seq.), is repealed.
+Sec. 13. Section 8(e) of the Wildlife Protection Act of 2010, effective March 8, 2011
+(D.C. Law 18-289; D.C. Official Code § 8-2207(e)), is repealed.
+Sec. 14. Section 8 of the Renewable Energy Portfolio Standard Act of 2004, effective
+April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34-1436), is amended as follows:
+4
+
+ENROLLED ORIGINAL
+(a) Subsection (b)(2) is repealed.
+(b) Subsection (f) is repealed.
+Sec. 15. The Lead Service Line Priority Replacement Assistance Act of 2004, effective
+December 7, 2004 (D.C. Law 15-205; D.C. Official Code § 34-2151 et seq.), is amended as
+follows:
+(a) Section 6019e (D.C. Official Code § 34-2162) is repealed.
+(b) Section 6019f (D.C. Official Code § 34-2163) is amended as follows:
+(1) Subsection (a) is amended as follows:
+(A) Strike the phrase “and the Department of Energy and Environment
+(“DOEE”) shall separately” and insert the word “shall” in its place.
+(B) Strike the phrase “DC Water’s report” and insert the phrase “The
+report” in its place.
+(2) Subsection (b) is amended by striking the phrase “DC Water and DOEE shall
+transmit the reports” and inserting the phrase “DC Water shall transmit the report” in its place.
+Sec. 16. Section 5-301(f) of the Retail Service Station Act of 1976, effective April 19,
+1977 (D.C. Law 1-123; D.C. Official Code § 36-304.01(f)), is repealed.
+Sec. 17. The Fees for Clinical Services and Asbestos Abatement Act of 1984, effective
+March 15, 1985 (D.C. Law 5-173; D.C. Official Code § 44-731 et seq.), is amended as follows:
+(a) Section 2(b)(1)(C) (D.C. Official Code § 44-731(b)(1)(C)) is amended by striking the
+phrase “in accordance with recommendations of the Task Force on Asbestos Abatement and”
+and inserting the phrase “in accordance with” in its place.
+(b) Section 3 (D.C. Official Code § 44-732) is repealed.
+(c) Section 4 (D.C. Official Code § 44-733) is amended by striking the phrase
+“regulations, in accordance with recommendations of the Task Force, to” and inserting the
+phrase “regulations to” in its place.
+Sec. 18. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 19. Effective date.
+This act shall take effect following approval by the Mayor (or in the event of veto by the
+Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+5
+
+ENROLLED ORIGINAL
+as provided in section 602(c)(l) of the District of Columbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(l)).
+___________________________________
+Chairman
+Council of the District of Columbia
+_________________________________
+Mayor
+District of Columbia
+6

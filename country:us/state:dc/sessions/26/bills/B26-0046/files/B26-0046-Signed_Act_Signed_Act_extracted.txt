@@ -1,0 +1,176 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLEDORIGINAL,
+AN ACT
+D.C. ACT 26-74
+INTHE COUNCIL OF THE DISTRICTOF COLUMBIA.
+MAY 28, 2025
+‘To amend section 8fof the Homeless Services ReformAct of2005 torequire specific
+documentation from tenants establishingeligibility forEmergency Rental Assistance
+Funds, to clarify the definitionof a qualifying emergency situation,and torequirethe
+Mayorto issue regulations implementingthe amended provisions ofthat section; and to
+amend section 501 ofthe Rental HousingAct of 1985 to permit a courttoenterastay,
+ratherthan requireacourtto enter a stay, when a tenant submitsdocumentation to the
+courtdemonstratingthatthetenanthas a pending Emergency RentalAssistance Program
+application, to require housingprovidersto reschedule evictions in certain circumstances
+involving approved Emergency RentalAssistance Program applications, andto create an
+affirmative defense in evictioncases on the basis ofhousing providers” noncompliance
+withthe Emergency Rental Assistance Program application process.
+BE IT ENACTED BYTHE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+act maybecitedasthe “EmergencyRentalAssistance Program Reform AmendmentActof2025”.
+Sec. 2. Section 8fofthe Homeless Services ReformAct of 2005, effective March 10,
+2023 (D.C. Law24-287; D.C. Official Code § 4-753.08), is amendedas follows:
+(a) Subsection (a) isamended as follows:
+(1) Paragraph (2)(A) is amended as follows:
+(A)The lead-in language is amended to read as follows:
+“(2\(A) To qualify for Emergency Rental Assistance Funds, an applicant unitshall
+berequired todocument:”.
+(B) Sub-subparagraph (iv) is amended by striking the phrase “;and” and
+inserting a semicolon in its place.
+(C) Sub-subparagraph (v) is amended by strikingthe phrase“for
+payment.” and inserting the phrase “for payment; and” in its place.
+(D)A new sub-subparagraph (vi) is added to read as follows:
+“(vi) The nature oftheemergency situation; provided,that ifthe
+nature oftheemergency situation precludes documentation, an unsworn declaration made under
+
+ENROLLED ORIGINAL
+penalty ofperjury explaining boththe emergency situation andthe reason why the applicant unit
+doesnot possess documentation regarding the natureofthe emergency situation may be
+considered sufficient documentation ofprooffor this elementofan application.”.
+(2) Paragraph (3) is repealed.
+(b) Subsection(4) is amended as follows:
+(1) Paragraph(3) is amended to read as follows:
+“(3) “Emergency situation” means asituation inwhich immediateaction is
+necessary to avoid homelessness oreviction,tore-establisha rental home, or otherwise to
+preventdisplacement fromarental home, which isthe resultofan unforeseen or unusual event,
+such asthe lossofajob orhigh medical costs, that impacts the applicant unit’s ability to pay rent
+andthat cannot be resolved without financial assistance.”.
+(2) Anewparagraph (3A) is addedto read as follows:
+(c)Anewsubsection (e) isadded to read asfollows:
+“(@) The Mayor shall issueregulations to implementthe provisionsofthis section.”.
+Sec. 3. The Rental HousingAct of 1985, effective July 17, 1985 (D.C, Law 6-10; D.C.
+Official Code § 42-3501.01 etseg.), isamended as follows:
+(a) Section 103 (D.C. Official Code § 42-3501.03) is amendedasfollows:
+(1)Anew paragraph (12A) is added to read as follows:
+“(12A) “ERAPprovider” means avendor thatprocesses applications for
+Emergency RentalAssistance Fund:
+(2A)newparagraph (23A) isadded toread as follows
+“(23A) “Payment information” means documents orin formation that identify the
+owneror managerofarental unit, identify the balance ofrentowed byatenant, or facilitate the
+paymentofthe ownerormanagerofa rental unit, and that are necessary to perfect an application
+for Emergency Rental Assistance Funds, which may include personal identification, aW-9 form,
+a basic business license, proooffaSocial SecurityNumber, aproperty managementagreement,
+ora rent ledger, butwhich shall not include thecontentof, or information associated with, a
+paymentplan.”.
+(b) Section 501 (D.C. Official Code § 42-3505.01) is amended as follows:
+(1) Subsection (1) is amended to read as follows:
+“(O(1) Thecourt may stay any proceedingadjudicating aclaim brought by a housing
+providertorecover possession ofa rental unit fornonpayment ofrentif a tenantsubmits
+documentationto the court demonstratingthathe or she hasapending Emergency Rental
+Assistance Program (“ERAP”) application; provided, that the court may stay aproceeding under
+this subsection only onceduringthe pendencyofthecase.
+“(2) Paragraph (1) ofthis subsection shall not be construed to limita court's
+discretion to extenda stay.
+
+ENROLLED ORIGINAL
+“(3) Whenan eviction based solely on aclaim fornonpaymentofrent has been
+authorized by the court andthetenantnotifies the housing provider, no laterthan 48 hours prior
+to thescheduleddate and time ofthe eviction, thatthetenanthas an approved ERAPapplication
+thatwould pay the full amount necessary to redeemthe tenancy, the housing providershall
+cancel the eviction.Ifthe housing providerthenreschedulesthe eviction, the housing provider
+shall reschedule theeviction foradate no soonerthan3 weeks from theearlier-scheduled
+evictiondate,
+“(4A) housing providerthat cancelsaneviction underparagraph (3) ofthis
+subsectionshall have leave to file analias writ (“writ”), and no further leaveofcourt shall be
+required forthe next-requested issuanceofawrit followingthe cancellation ofthe originally
+scheduledeviction. This paragraphshall notapply if'ajudgment is permanently stayed by a
+tenant's redemption ofatenancy.”.
+(2) New subsections (s) and(t) are added to read as follows:
+“(s) In any matteradjudicating aclaim brought by ahousing providerto recover
+possessionofa rental unit fornonpaymentofrent in which the tenant alleges, at orbefore an
+initial hearing, thatthe housingprovider is withholding payment informationrequested by an
+ERAPprovider, the courtmay orderthe housing providerto comply withany pendingrequests
+for the payment information from an ERAPprovider.
+“(Q(1) In any matteradjudicating aclaim brought by a housingprovider to recover
+possessionoaf rental unit fornonpaymentofrent in which the court finds, attrial or uponthe
+resolutionof a dispositive motion resolvingthe entire matter,that the housingproviderfailed to
+provide payment informationrequested by an ERAPprovider formore than45 daysafter
+receiving a request for thepayment information froman ERAP provider, the court may orderthat
+theamountofrent that would have been redeemed by a successful ERAP application be deemed
+waived and shall not be recoverable by the housingprovider.
+*(2) The court shall not waive rentunderparagraph (1) ofthis subsectionifthe
+housing providershowsthat:
+“(A) Compliance with a requestfor payment informationnecessary to
+perfect an ERAPapplication was delayed by athird party notunderthe controlofthe housing
+provider;
+“(B) Good causeotherwise exists forthehousingprovider's non-
+compliance; or
+“(C)The housingprovider has, sincethe dateofthe relevant requestfor
+payment information, received payment from ERAP onbehalf of the tenant.
+“(3)A waiverofrent under paragraph (1)ofthis subsection shall apply to any
+fatureproceeding in whichthehousingproviderseeks from the tenant:
+“(A) The recovery ofpossessionoftherental unit the rent for which was
+waived under paragraph (1)ofthissubsection; or
+“(B)Amoneyjudgmentfor the waived rent.
+
+ENROLLED ORIGINAL
+“(4) Nothing inthis subsection shall limitatenant’s ability to assert any defense
+to an outstanding rent balance sought by ahousing provider.”.
+Sec. 4, Fiscal impact statement.
+TheCouncil adoptsthe fiscal impact statement inthecommittee report as the fiscal
+impactstatement required by section 4aofthe General Legislative ProceduresAct of1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code§ 1-301.47a).
+Sec. 5. Effective date.
+Thisact shall take effect following approval by the Mayor(or inthe eventofveto by the
+Mayor, action by the Council to override the veto) and a 30-day period ofcongressional review
+as provided in sections 602(c)(1) ofthe District ofColumbiaHome RuleAct, approved
+December 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+‘hairman
+Council ofthe District ofColumbia
+District ofColumbia
+APPROVED
+MAY 28, 2025
+
+COUNCILOFTHE DISTRICT OF COLUMBIA
+WASHINGTON, DC, 20004
+[LIITEM ON CONSENTCALENDAR,
+[XJACTION FirstReading
+(X]VOTEDATE ‘April,2025
+[x1 voicevore ‘Approved
+RECORDEDVOTEON REQUEST
+‘ABSENT
+[RCALOLVOTLE—ReLsult
+‘CouncMember [Aye[Nay Nv[AB[Rec|CounciMember[Aye[Nay[NV[AB[Rec]CounciMember[Aye[Nay
+ChairmanMendelson] X Henderson Pinto
+‘ Allen LewisGeorge |x R. White
+Bonds MeDutfie
+Felder Nadeau x
+Frumin x Parker
+X-IndicateVote ‘AB~Absent NY-Present,NotVoting Rec -Recused
+CERTIFICATION RECORD
+= =Secret ca Some
+Docket No, 826-0046,
+[ ]ITEMONCONSENTCALENDAR
+[DdACTION FinalReading
+[DD VoTEDATE M6a,20y25
+[DgVOICEvoTe ‘Approved
+RECORDEDVOTEONREQUEST LewisGeorge
+ABSENT
+[JCARLLVOOTEL~ReLsutt
+CouncitMember [Aye[Nay Nv[AB[Rec|CounciMember[Aye[Nay[NV[AB|Rec|CouMenmcbeir[Aye[Nay
+‘ChairmanMendelson) x Henderson x Pinto
+Allen x LewisGeorge x R. White
+B onds x McDuffie
+F elder x Nadeau
+Frumin x Parker
+X-IndicateVote AB~Absent NV--Present,NotVoting R-eRecucsed
+= ) CERTIFICATIONRECORD
+yo ce
+nyToe Counc

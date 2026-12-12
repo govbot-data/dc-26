@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 
 ================================================================================
 
@@ -31,39 +33,38 @@ I urge the Council to take prompt and favorable action on the enclosed legislati
 Sincerely,
 Muriel Bowser
 
-1
-~~
+1 ~
 2
-3 ;:::, ifuiMendellson
-4 a1l the 1,equ.est of th.e Mayor
+Chairrrum
+3 PhilM endelson
+4 at the request of the Mayor
 5
 6
-7 A PllOPOSED RESOLUTION
-g
+7 A PROPOSED RESOLUTION
+8
 9
-10 IN mE COUNCII. OF mE DISTRICT OF COLUMmA
+10 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 11
 12
 13
 14
-15 To declare the e-Xistence ofm emergency uritb. respeclt to the·n eed to approve Modification Nos.
-16 M0007 and MOOOB to Contract No. C\Vl 10321 uriith Miles A,1ia.y Charter, ll.C, md to
-17 amhori2e paymmt for the goods md services 1,ecen-red and m be ·received.m id.er the
-18, modific1tioms.
+l5 To declare the existence of an emergency with respect to the need to approve Modification Nos.
+16 M0007 and M0008 to Contract No. CWl 10321 with Miles Away Charter, LLC, and to
+17 authorize payment for the goods and services received and to be received under the
+18 modifications.
 19
-20 RESOLVED~B Y THE COUNCil. OF THE DISTRICT OF COLUMBIA. That this
-21 resolution ma.y 'be cited .as Ire '"Modification Nos. M0007 and MOOOB, to Comraci: No.
-22 C\Vl 1'0121 with Miles A,v.'iIY Charter, LLC Approval and Payment .Anthorizati.on Emerg:ency
-23 Declara1lion Resolution of 2026".
-24 Sec. 2. (a) Theie exists an immediate need to app1ov,e Modification.N os. M0007 md
-25 MOOO~ to Contract No. CWl 10121 ui:iitih Miles A'l111.ay Cb.mter, LLC, md to autirori.ze payment
-26 for the goods md sen'ioes 1eceii,.ied and! to be received under the modifications.
-27 (b) By Modification No. M0007~t he Office ofC cmtracting and Procmanem, on behalf of
-28, the Office of1lhe State Superimendem ofE.d.ucatiom, ,exercised a pamal optionofophon year
-29 thJ,ee of Conbact No. C\Vl 10321 wifih. Mile.s Aw.ay Charter, LLC to provide transportation
-30 sen.rices to stud~ uriifih. disabilhties in the not-to~exceed amount of $89,91® for the period o,f
-31
-1
+20 RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+21 resolution may be cited as the "Modification Nos. M0007 and M0008 to Contract No.
+22 CWI 10321 with Miles Away Charter, LLC Approval and Payment Authorization Emergency
+23 Declaration Resolution of 2026".
+24 Sec. 2. (a) There exists an immediate need to approve Modification Nos. M0007 and
+25 M0008 to Contract No. CW 110321 with Miles Away Charter, LLC, and to authorize payment
+26 for the goods and services received and to be received under the modifications.
+27 (b) By Modification No. M0007, the Office of Contracting and Procurement, on behalf of
+28 the Office of the State Superintendent of Education, exercised a partial option of option year
+29 three of Contract No. CW 1 I 0321 with Miles Away Charter, LLC to provide transportation
+30 services to students with disabilities in the not-to-exceed amount of $89,910 for the period of
+31 August 23, 2026, through September 30, 2026.
 
 32 (c) Proposed Modification No. M0008 will exercise the remainder of option year three
 33 and increase the not-to-exceed amount by $1,375,290 to a total not-to-exceed amount of

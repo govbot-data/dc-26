@@ -1,0 +1,290 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-358
+INTHE COUNCIL OF THEDISTRICTOF COLUMBIA
+SULY 2, 2026
+To amend the Compulsory/No-Fault Motor Vehicle Insurance Actof1982 to increase the
+mandatory minimum privatepassengermotorvehicle insurance requirements for
+property damage liability and third-party liability coverage, to requireinsurers to provide
+enhanced underinsured privatepassengermotorvehiclecoverage undera passenger
+vehicle liability insurancepolicy, and to increasethe mandatory minimumprivate
+passenger motorvehicle insurance requirements forproperty damage liability, third-party
+liability, underinsured motor vehicle and enhanced underinsured motorvehicle coverage
+by assetincrement beginningon January 1, 2037, and on January Ist of every 10 years
+afterJanuary 1, 2037.
+BE IT ENACTED BYTHE COUNCIL OFTHE DISTRICTOF COUMBIA, Thatthis
+act may be cited asthe“MotorVehicle Insurance Modernization Amendment Act of2026”.
+Sec. 2. The Compulsory/No-Fault MotorVehicle Insurance Actof1982,effective
+September 18, 1982 (D.C. Law 4-155; D.C, Official Code § 31-2401 efseq.), is amended as
+follows:
+(a) Section 7 (D.C. Code § 31-2406) isamended as follows:
+(1) Subsection (a)(1)(D) is amended bystriking thephrase “and (iii) uninsured
+motoristprotection. In addition, each insurer shall offer optional personal injury protection
+insurancerequired by section 5 and underinsured motorvehicle coverage asrequired by this
+section”and insertingthe phrase “(iii)enhanced privatepassengerunderinsuredmotorist
+protection or underinsured private passengermotoristprotection; and (iv) uninsured private
+passenger motoristprotection. Inaddition, each insurer shall offeroptional personal injury
+protection insurance required by section 5” in its place.
+(2) Subsection(b) is amendedby strikingthephrase “$10,000 forproperty
+damage inany 1 accident” and insertingthephrase“$20,000 forproperty damage inany one
+accident” in itsplace.
+(3) Subsection(c) is amendedby strikingthephrase “be $25,000 perperson
+injured inany 1 accident and $50,000 forall persons injured in any | accident” and inserting the
+
+ENROLLED ORIGINAL
+phrase “be $50,000 perperson injured in any one accidentand $100,000 for all persons injured
+in any one accident” in its place.
+(4) Subsection (c-1) is amended as follows:
+(A) Strike the phrase “, except forthe operationofmotorcycles and motor-
+driven cycles, optional underinsured motor” and insert thephrase “underinsured motor” in its
+place.
+(B) Strikethe phrase “. The insurershall not be requiredto obtain or
+maintain written rejectionsofthe underinsured motorvehicle coverage.” and insert a period in its
+place.
+(©) Strike the phrase “Insurance that includes underinsured motorvehicle
+coverage may include terms and conditions thatpreclude stackingof underinsuredmotor vehicle
+coverage.” and insertthe phrase“Insurance thatincludes only underinsured motor vehicle
+coverage, and notenhanced underinsured motor vehicle coverage, may include terms and
+conditions thatpreclude stackingofunderinsured motorvehicle coverage.” in its place.
+(5) Subsection (f) is amended as follows:
+(A) Paragraph (2) is amended by striking the phrase “amounts of$25,000
+perperson injured in any 1 accident, or $50,000 forall persons injured in any 1 accident, and
+coverage forproperty damage in an amountof$5,000 for property damage in any 1 accident”
+and insertingthe phrase “amounts of$50,000 perperson injured in any one accident, or
+$100,000 forall persons injured in any one accident, and coverage forproperty damage in an
+amountof$20,000 forproperty damage in any one accident” in its place.
+(B) Paragraph (4) isamended by strikingthe phrase “in any 1 accident”
+both times it appears and insertingthe phrase “inany one accident” in its place.
+(6) A new subsection (f-1) is added to readas follows:
+“(E-1) Enhanced underinsured motorist protection.
+“(1) Enhanced underinsured motorist protection is for theprotectionofan insured
+who is legally entitled to recoverdamages fromthe owner oroperatorofan underinsured motor
+vehicle.
+“(2)(A) The limit ofliability foran insurerthatprovides enhanced underinsured
+motor vehicle coverage is the amount ofthatcoverage without any reduction for the amountpaid
+to the insured, that exhausts any applicable liability insurance policies,bonds, and securities on
+behalfofany person that may be held liable forthe bodily injuries or deathofthe insured.
+“(B)A policy providingexcess coverage may include enhanced
+underinsured motorvehicle coverage, in anamount equal to but not greaterthan the excess
+coveragein the policy. A policy that, as its primary purpose, provides coverage in excess of
+other valid and collectible insurance orqualified self-insurance may include the enhanced
+underinsured motor vehicle coverage.
+“(C) An insured may not haveenhanced underinsured motorist protection
+and underinsured motoristprotectioncoverage simultaneously.
+2
+
+ENROLLED ORIGINAL
+“(D) An insured may waive enhanced underinsuredmotoristprotection
+coverage individually or collectively.
+“(3)(A) Unless waived inaccordance with this subsection, each insurer selling
+motorvehicle insurance in the District with respect to any motor vehicle registered orprincipally
+garaged in the District shall includecoverage forenhanced underinsured motorvehicle
+insurance.
+“(B) The amount ofenhanced underinsuredmotorist coverage provided
+under a private passenger motor vehicle liability insurance policy shall not exceed the amount of
+uninsured motoristcoverage provided under thepolicy.
+“(C) Such policy shall contain coverage for damages, subject to the policy
+limits, that:
+“(i The insured is entitled to recoverfrom the owner oroperatorof
+an underinsured motorvehicle becauseofbodily injuries sustained in a motor vehicle accident
+arising outoftheownership, maintenance, or use ofthe underinsured motorvehicle; and
+“(ii) A survivor ofthe insured is entitled to recoverfrom the owner
+oroperatorofan underinsuredmotor vehicle because theinsureddied as theresult ofamotor
+vehicle accident arisingout oftheownership, maintenance, oruse oftheunderinsured motor
+vehicle.
+“(D) An insurer may exclude from the enhanced underinsured motor
+vehiclecoverage benefits:
+“(i) The named insuredora family memberofthe named insured
+who resides in thenamed insureds household for an injurythat occurs when thenamedinsured
+orfamily memberis occupying or is struckas a pedestrian by anunderinsured motorvehicle that
+isownedby the named insured or an immediate family member ofthe named insured who
+resides in the named insured’shousehold; and
+“Gi) The named insured, a family memberofthe named insured
+who resides in the named insured’s household, and any otherindividual who has otherapplicable
+motor vehicle insurance for an injury that occurs when the named insured, family member, or
+other individual is occupying or is stuck as a pedestrian by the insured motor vehicle while the
+motorvehicle isoperated orused by an individual who isexcluded from coverage underDistrict
+law.
+“(4)(A) Ifthe first named insured does not wish to obtain the enhanced
+underinsured motorist coverage under this section, the firstnamedinsured shall makean
+affirmative written statementwaiving the coverage, as provided by thisparagraph.
+“(B) A waiver made underthis subsection shall not be effective unless
+waiver is made afterthe insurer provides the firstnamed insured written notice ofthe nature,
+extent, benefit, and costof the level ofthe enhanced underinsured motorist coverage being
+waived.
+“(C) Awaivermade underthis subsection shall be made on a form that the
+Commissioner requires. The form:
+
+ENROLLED ORIGINAL
+“() May be partofthe insurance contract;
+“(ii) Shall clearly explain thatifthe first named insured choosesto
+waive enhanced underinsured motorist coverage, the firstnamed insured shall have the option to
+selecttraditional underinsured motorist coverage or no underinsured motoristcoverage; and
+(iii) Shall clearly and concisely explain in at least 12-point
+boldface type:
+“() Thenature, extent, benefit, andcostofthe level ofthe
+enhanced underinsured motorist coverage that wouldbe provided underthepolicy ifnotwaived
+by the first named insured;
+“(I1) That a failureofthe first named insured to make a
+waiverrequires the insurer to provide enhanced underinsured motoristcoverage;
+“(il) That the insurermay notrefuse to underwritea
+person because the person refuses to waivethe enhanced underinsuredmotorist coverage under
+this subsection; and
+“(LV) That awaiver made underthis subsection must be an
+affirmative written waiver.
+“(D) Electronic communication satisfyingthe requirementsofthis,
+subsection shall be an acceptable formofwritten waiver.
+“(5)Ifthe first named insured does not make an affirmative written statement
+waiving the enhanced underinsured motorist coverage, the insurer shall provide the coverage
+underthis section.
+“(6) Unless the firstnamed insured affirmatively makesa change in writing, the
+election not to waiveenhanced underinsured motoristcoverage applies to all subsequent
+renewals ofcoverage and to all otherpolicies or endorsements thatextend, change, supersede, or
+replace an existingprivatepassenger motor vehicle insurance policy issued tothe first named
+insured. At the first, and each subsequent, insurancerenewal followingthe applicability date of
+theMotorVehicle Insurance Modernization Amendment Act of2026, passedon 2nd reading on
+June 2, 2026 (Enrolled version ofBill 26-57), an insurer shall include on the form required
+pursuanttoparagraph (4) ofthis subsectio:
+“(A) Applicable waiver options foran insured who does notchooseto
+maintainenhanced underinsured motoristcoverage; and
+“(B) Theoptiontoadd orreinstate enhanced underinsured motoristor
+traditional underinsured motoristcoverage for an insured who has previously waived it.
+“(7) A provision in apassenger motorvehicle liability insurance policy issued on
+orafterthe applicability date ofthe Motor Vehicle InsuranceModernization Amendment Actof
+2026, passed on 2nd reading on June2, 2026 (Enrolled versionofBill 26-57), aboutcoverage for
+damages sustained by the insured as a result ofthe operationofan underinsured motor vehicle
+that requires adispute between the insured and the insurer tobe submitted to binding arbitration
+is prohibited.
+
+ENROLLED ORIGINAL
+“(8) Subsection (f)(5) and (6)ofthis section shall apply to persons whoare
+insurers andthe insured underthis subsection.”.
+(7) New subsections (i), (j), and (k) are added to read as follows:
+“()(1) Beginning onJanuary 1, 2037,and onJanuary 1st ofevery 10 years afterJanuary
+1, 2037, the amounts provided in subsections (c) and (f)ofthis section shal! increase as follows:
+“(A) The amount per person injured in any one accidentshall increase by
+$5,000;
+“(B) The amount for all persons injured in anyone accident shall increase
+by $10,000; and
+“(C) The amount of coverage for propertydamage in any one accident
+shall increase by $2,000.
+“(2) The amounts described in subparagraphs (A), (B), and (C) ofparagraph (1)
+shall apply to causesofaction arising betweenJanuary Ist on theyear ofthe increase and
+December31st ofthe year priorto the nextincrease.
+“@) The Commissioner shall publish notice ofany increase under subsection (i) ofthis
+section on the Department’s websiteand inthe District ofColumbiaRegisterat least 12 months
+priorto the effective date ofany such increase.
+“() Study.—
+“(1) The Commissionershall conduct astudy on the impact to consumers ofthe
+provisions ofthe MotorVehicle Insurance Modernization AmendmentAct of2026, passed on
+2nd reading onJune 2, 2026 (Enrolled versionofBill 26-57).
+“(2) The study shall include:
+“(A) An analysisofthe impact on premiums ofthe increaseoffinancial
+responsibility limits from $25,000, $50,000, and $10,000 to $50,000, $100,000, and $20,000,
+respectively, and from the offering ofenhanced underinsured motoristcoverage as a default
+selection forcoverage;
+“(B) To the extentinformation is available, an analysis ofthe impact of
+the increase in financial responsibility limitsand the offering ofenhanced underinsured motorist
+coverage as a defaultoption on compensation for damages resulting from motor vehicle
+accidents, including the impact on out-of-pocketcosts incurred by insureds for damages
+exceedingpolicy limits;
+“(C) To the extent information is available, an analysis ofthe impacton
+the District’suninsured motorist populationfromthe increase in financial responsibility limits
+from $25,000, $50,000, and $10,000 to $50,000, $100,000, and $20,000, respectively, and from
+the offering ofenhanced underinsuredmotoristcoverage as a default selection for coverage; and
+“(D) Any other relevant matter relating tothe increase in minimum
+financial responsibility limits and the offering ofenhanced underinsuredmotorist coverage by
+private passenger motor vehicle liability insurers.
+
+ENROLLED ORIGINAL
+“(3\(A) On or before December31, 2030, the Commissioner shall submit an
+interim reportto the Council that includes initial findingsand recommendations fromthe study
+required under this subsection.
+“(B) On orbeforeDecember 31, 2032, the Commissioner shall submita
+final report to the Council that includesthe findings and recommendationsfrom the study
+required under this subsection. The final report shall includearecommendation on Council
+actionwith respect to subsections (i) and (j)ofthissection.”.
+(b) Section 12 (D.C. Official Code § 31-2411), is amended by adding a new subsection
+(e-1) to read as follows:
+“(e-1) Priority ofcoverage for rented motorvehicles.—
+“(1) Fora motorvehicle rented pursuant to awrittenrental agreement, any valid
+and collectiblemotor vehicle liability insurance, self-insurance, or other financial responsib i lity
+coverage availableto the renter or authorizeddrivershall be primary for claims arising out ofthe
+use, operation, or possessionofthe rented motor vehicle duringthe rental period.
+“(2) Any motor vehicle liability insurance, self-insurance, orother financial
+responsibi lity coverage maintained by therental company or its affiliate shall be secondary or
+excessto the coverage described in paragraph (1) ofthis subsection, unless the rental company
+expressly agrees in writing to provideprimary coverage.
+“(3) Nothing inthis subsection relieves a rental company from maintaining
+insurance, self-insurance, or proof of financial responsibility required by District law.
+“(4)Nothingin this subsection limits liability arising fromthe rental company’s
+ownnegligence, criminal wrongdoing, negligent entrustment, failureto maintain required
+insurance, or other independent act or omission.
+“*(5)This subsection shall beconstrued consistently with 49 U.S.C. § 30106.”.
+Sec. 3. Applicability.
+This act shall apply as ofOctober 1, 2027.
+Sec. 4. Fiscal impact statement.
+‘The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section4aofthe General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+This act shalltake effect followingapproval by the Mayor (or in the eventofveto by the
+Mayor, action by theCouncil tooverride the veto) and a30-day periodofCongressional review
+
+ENROLLED ORIGINAL
+as provided in section 602(c)(1)ofthe District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1))..
+Ld Dawe
+Chairman
+Councilofthe District ofColumbia
+UNSIGNED
+Mayor
+District ofColumbia
+JUNE 24, 2026
+
+COUNCIL OF THE DISTRICTOF COLUMBIA,
+WASHINGTON, DC, 20004
+DocketNo. 826-0057
+[ 1;TEMONCONSENTCALENDAR
+[XJACTION FirstReading
+{X)VOTEDATE May5,2026 |
+[x1VOICEVOTE, ‘Approved |
+RECORDEDVOTEONREQUEST T.White
+ABSENT
+[ JROLLCALLVOTE Result
+‘CounciiMember [Aye [Nay [NV [AB [Rec[Counc Member [Aye |Nay|NV [AB |Rec| CouncilMember [aye |Nay|NV AB [Rec
+ChairmanMendelson) X Frumin x Pinto x
+A llen x Henderson x R.White
+B onds x LewisGeorge | X T.White x
+C rawford x Nadeau x
+F elder x Parker x
+X-IndicateVote ‘AB—Absent NV--Present,NotVoting R-eRecucsed
+CERTIFICATIONRECORD
+‘SecretarytotheCouncit
+DocketNo.826.0057,
+[ ]TEMONCONSENTCALENDAR:
+[XTACTION FinalReading
+[DXIVOTEDATE Ju2,n20e26
+{X]VOICEVOTE Approved
+RECORDEDVOTE ONREQUEST 7.White
+ABSENT
+[}ROLLCALLVOTE~Result
+[CounciliMember__[Aye [Nay |NV [AB [Rec [CouncilMember [Aye |Nay|NV [AB [Rac|CounciMember [Aye [Nay|NV [AB [Reo
+Chairman Mendelson] x Frumin x Pinto x
+‘ Allen x Henderson x R.White x
+Bonds x LewisGeorge _| T. white x
+Crawford x Nadeau x
+Felder x Patker x
+X=IndicateVoto AB Absent NV-Present, Not Voting Rec-Recused
+CERTPICATIONRECORD
+Sertr0 2be
+timo
