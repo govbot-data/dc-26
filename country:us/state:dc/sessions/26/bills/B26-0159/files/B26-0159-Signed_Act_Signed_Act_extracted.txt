@@ -1,0 +1,206 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-277
+IN THE COUNCIL OFTHE DISTRICTOF COLUMBIA
+MARCH 20, 2026
+‘To amend theProhibition of Discrimination in the Provision ofInsuranceAct of1986 toprohibit
+healthbenefit plans and health insurers from factoring theuse ofHIV prevention
+treatment in decisionsrelatedto theissuanceofdisability, life, or long-termcare
+insurancepolicies, imposingcost sharing, prior authorization, ormedicallyunnecessary
+restrictions on HIVprevention services, PEP, or any formulationofPrEP, and using
+prescriptioninformation forHIVpreventiontreatment formedical underwriting for
+individual patients; and to amend theDepartment ofHealthFunctions Clarification Act
+of2001 to establish a non-lapsing DC Health and Wellness CenterFund to collect,
+revenue from insuranceand out-of-pocket costs paid for services provided bythe DC
+Health and Wellness Center and affiliated clinics, and to require thefinds be spent solely
+on theoperationsofthe DC Healthand Wellness Center and affiliated clinics.
+BE IT ENACTED BYTHE COUNCIL OF THE DISTRICT OF COLUMBIA,Thatthis
+act maybe cited as the“PrEP DC Amendment Actof2026”.
+Sec. 2. TheProhibitionofDiscrimination in the Provision ofInsurance Act of 1986,
+effectiveAugust 7, 1986 (D.C. Law 6-132; D.C. Official Code § 31-1601 efseg.), is amended as
+follows:
+(a) Section 2 (D.C. Official Code § 31-1601) isamended as follows:
+(1)New paragraphs (2A) and (2B) areadded to read as follows:
+(2A) “Baselineassessment” means any testing, as recommended by theU.S.
+Centersfor Disease Control and Prevention, to be completed before prescribing HIV prevention
+medication, including screening tests forchlamydia, gonorrhea, syphilis, kidney function
+assessments, hepatitis B virus serology, and lipid profiles.
+“(2B) “Commissioner” means theCommissioneroftheDepartment ofInsurance,
+Securities, and Banking.”
+(2) A new paragraph (3B) is added to read as follows:
+“(@B) “Health benefitplan” shallhave the samemeaning as provided in section
+101(20)of the Health InsurancePortability and Accountability Federal Law Conformity and No-
+1
+
+ENROLLED ORIGINAL
+FaultMotorVehicle Insurance Actof 1998, effective April 13, 1999 (D.C. Law 12-209; D.C.
+Code § 31-3301.01(20)).”.
+(3) Newparagraphs (5A) and (5B) are added to read as follows:
+“(SA) “HIV prevention services”meansmedical servicesto prevent HIV and
+AIDS, including baseline assessments, initial and follow-up appointmentsand services,
+medication forthe management ofside effects associated withPrEP andPEP, and medication
+self-management or adherence counseling.
+“(5B) “HIV prevention treatment”meansmedical treatment used to prevent HIV,
+including PrEP, PEP, and HIV prevention services.”.
+(4) New paragraphs (7A) and (7B) are addedto read as follows:
+“(7A) “PrEP” meanspre-exposure prophylaxis antiretroviral medicationapproved
+by the U.S. Food and Drug Administration (“FDA”) used to preventHIV in apersonwithout
+HIV.
+(7B) “PEP”means post-exposureprophylaxis antiretroviralmedication approved
+by the FDAused to prevent HIV in a person without HTV who may have been recently exposed
+to HIV.”.
+(b) Section4 (D.C. Official Code § 31-1603) is amended as follows:
+(1) Subsection (b) is amended to read as follows:
+“(b)(1) In determiningwhetherto issue, cancel,orrenew insurance coverage, aninsurer
+may not:
+“(A) Use age, marital status, geographic areaofresidence, occupation,
+sex, sexual orientation, gender identity orexpression, orany similar factor orcombination of
+factors for thepurpose ofseeking to predictwhether any individual may inthe future develop
+AIDS or ARC; or
+“(B)Take into considerationan individual’s use ofHIV prevention
+treatment when takenpursuant to avalidprescriber’s order.
+“(2) Indetermining rates, premiums, dues, assessments, benefitscovered, or
+expenses reimbursable, or inany other aspect ofinsurance marketing or coverage, an insurer
+may not:
+“(A) Use age, marital status, geographicarea ofresidence, occupation,
+sex, sexual orientation, gender identity orexpression, or any similarfactor or combination of
+factors for the purpose ofseekingto predict whether any individual may in the future develop
+AIDS orARC; or
+“(B)Take into consideration anindividual’s use ofHIV prevention
+treatment when taken pursuant to avalid prescriber’s order.”.
+(2) Subsection(c) is amended to read as follows:
+“(c) No health ordisability insurance policy orcontract shall contain any exclusion,
+reduction, other limitationofcoverage, deductibles, orcoinsurance provisions related to HIV
+prevention treatment orthe care and treatmentofAIDS, ARC, HIV infection, or any illness or
+2
+
+ENROLLED ORIGINAL
+disease arisingfromthese medical conditions, unless the provisions apply generally to all
+benefits underthe policy or contract.”
+(c) Section 5 (D.C. Official Code § 31-1604) is amended as follows:
+(1) Subsection (a) is amendedas follows:
+(A)Paragraph (1) is amended by strikingthephrase “District ofColumbia
+CommissionerofPublic Health (“Commissioner”)” andinsertingthephrase “Directorofthe
+Department ofHealth (“Director”)” in its place.
+(B) Paragraph (2) is amended by striking the word “Commissioner” and
+inserting the word “Director” in itsplace.
+(2) Subsection (b) is amended as follows:
+(A) Paragraph (1) is amendedto read as follows:
+“(b)(1) Anamed insured who tests positiveunderthetesting protocol certifiedby the
+Directormay appeal to the Commissionerto reviewthetesting procedures andresults, andmay
+present additional medical evidence, includingthe results ofsimilar tests for exposure to the
+probable causative agent ofAIDS thatthenamed insured independently obtains,to rebutthe
+positive test results.Ifthe Commissionerdetermines thattheresultofthe testof the proposed
+insured is nota truepositive, the Commissioner shall orderthe insurer from which theapplicant
+soughtcoverage to disregardthe positive test result. The Commissionershall, when necessary,
+request theadvice ofthe Director in making this determination.”.
+(B) Paragraph (3) is amended by striking the word“Commissioner” and
+inserting the word “Director” in itsplace.
+(@) Section 9 (D.C. Official Code § 31-1608) is amended by adding a new subsection (b-
+1) to read as follows:
+“(b-1)Any person who violates section 4 shallbe fined notless than $1,000, andnot
+more than $10,000 for eachviolation.”.
+(e) Section 10 (D.C. Official Code § 31-1609) isamended asfollows:
+(1) The existingtext is designated as subsection(2).
+(2) Anew subsection(b) is addedto readas follows:
+“(b) The Mayor, pursuant to TitlIe ofthe DistrictofColumbiaAdministrative Procedure
+Act, approved October 21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 efseq.), may issue
+rulesto implement the provisions ofsection 12.”.
+(f) A newsection 12 is addedto read asfollows:
+“Sec. 12. Coverage forHIV prevention treatment.
+“(a)(1) Exceptas otherwiseprovided in subsection (b) ofthis section, for health benefit
+plans issued or renewed onor after January 1, 2027, an insurermay notimpose cost sharing,
+requirepriorauthorization, or imposeany medically unnecessary restrictions or delays for the
+coverageofHIV prevention services, PEP, orany formulation ofPrEP. _“(b) Subsection (a) of
+this section shall not apply to the extentthat coverage withoutcost-sharing woulddisqualify an
+individual receiving coverage undera high deductible health planfrom eligibility for ahealth
+3
+
+ENROLLED ORIGINAL
+savings accountpursuant to 26U.S.C. § 223.
+“(c) No healthbenefit plan or insurermay use prescription information indicatingthe use
+ofHIV prevention treatment to medically underwrite premiums for specific enrollees.
+“(d) Forthepurposes ofthis section, the term “medically unnecessary restrictions” means
+step therapy,waiting periods, or preexisting condition exclusions.”
+Sec. 3. The Department ofHealthFunctions Clarification Act of2001, effective October
+3, 2001 (D.C. Law 14-28; D.C, Official Code § 7-731 efseq.), is amended by adding anew
+section 4907gto read as follows:
+“Sec, 4907g. DC Health and Wellness CenterFund.
+“(a) There is established as a special fund the DC Health and Wellness CenterFund
+(“Fund”), which shall be administered by theDepartment of Healthin accordance with
+subsection(¢)ofthis section.
+“(b) All payments made for services rendered atthe DC Health and Wellness Center and
+affiliatedclinics shall be depositedin theFund, including:
+“(1) Payments received from third-party insurance reimbursements;
+“(2) Out-of-pocketpayments collectedfrom individuals; and
+“(3) Othercollections.
+“(c) Money in the Fund shall beused solely to support the operationsof the DC Health
+and Wellness Centerand affiliatedclinies.
+“(d)(1) The money deposited intothe Fund, includingany interestearned, butnot
+expended in a fiscal year shall not revertto theunassigned fundbalanceofthe General Fund of
+the District ofColumbia attheendof fiscal year, or at any other time.
+(2) Subject to authorization in an approvedbudget and financial plan, any funds
+appropriatedin the Fund shall be continually available without regard to fiscal yearlimitation.”.
+Sec. 4, Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report asthe fiscal
+impact statementrequired by section 4a ofthe General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5, Effective date.
+This act shall take effect afterapproval by the Mayor(or inthe eventofveto by the
+
+ENROLLED ORIGINAL
+Mayor, actionby the Council to override the veto) and a 30-day periodofcongressional review
+as provided in section 602(c)(1)oftheDistrictofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+LP
+CounciloftheDistrictofColumbia
+DistrictlofColumBia_
+APPROVED
+MARCH 20, 2026
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DockstNo,826-0159
+[]ITEMONCONSENT CALENDAR
+[XTACTION FirstReading
+[Da voTE DATE February3,2026
+[x7VOICEVOTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ] ROLLCALLVOTE -Resuit
+‘Counc Member [Aye [Nay ww [AB [Ree|Counc Member |Aye [Nay [NW ]AB [Rec |Counct! Member [Aye [Nay |NV [AB [Ree
+Chairman Mendelson] x Frumin x Pinto x
+‘Alen x Henderson |X .Wie x
+Bonds x Lewis Geowe |X Tite x
+Craword x Nadeau x
+Folder x Parker x
+X-Indleate Vote A=Absent “ONV=Presont,NotVoting
+CERTIFICATIONRECORD
+2a aera
+Seoreian oteCounet Date
+DocketNo. B26-0159
+UX]ITEMONCONSENTCALENDAR:
+[LX]ACTION FinalReading,CC
+[X1VOTEDATE March3,2028
+[LX]VOICEVOTE Approved
+RECORDEDVOTE ONREQUEST
+ABSENT
+[JROLLCALLVOTE~Resuit
+GounciMember’-. [Aye [Nay[NV[AB [Rec[CounaiMember: [Aye [Nay [NV [AB [Ree[GouncitMember [Aye [Nay|Nv [AB [Reo
+Ghalrman Mendelson) Frain x Pinto
+‘ Alen x Henderson x R.wite
+B onds x LewisGeorge _| x T.wnite
+C rawtord x Nadeau x
+x Parker x
+eae -NV=PresNeotnVotti,ng
+CERTIFICATION RECORD
+SecretarytotheCounal

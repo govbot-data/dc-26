@@ -1,0 +1,31 @@
+Title: 
+Official Title: 
+Source: versions - Enrollment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENROLLED ORIGINAL
+A CEREMONIAL RESOLUTION
+26-238
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+November 10, 2026
+To recognize Shanel Wilson for her excellent service as Deputy Chief of Staff to Councilmember
+Robert C. White, Jr., including staff management, communications, constituent services,
+and community events.
+WHEREAS, Shanel Wilson served as Deputy Chief of Staff and managed staff and office
+operations in support of the Councilmember’s work;
+WHEREAS, she brought communications skills and an established network of media and
+communications contacts to the office;
+WHEREAS, she supported constituent services by helping the office respond to
+residents’ concerns and requests for assistance; and
+WHEREAS, she helped plan community events that created opportunities for residents to
+engage with the Councilmember’s office.
+RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+resolution may be cited as the “Shanel Wilson Recognition Resolution of 2026.”
+Sec. 2. The Council recognizes Shanel Wilson for her service and contributions in staff
+management, communications, constituent services, and community engagement.
+Sec. 3. This resolution shall take effect immediately.
