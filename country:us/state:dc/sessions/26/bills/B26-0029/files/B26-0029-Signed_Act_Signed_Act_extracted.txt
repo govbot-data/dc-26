@@ -1,0 +1,492 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-59
+IN THE COUNCILOF THE DISTRICT OF COLUMBIA.
+AP! 25, 2025
+To require institutionsof highereducation inthe District to retain at least 2 confidential resource
+advisors, to require amnestyprotections forstudent codeofconduct violations under
+certain circumstances, to require institutions make reasonable efforts to require every
+undergraduate student to complete sexual misconducttrainingsthat conform with
+minimum criteria, to require institution personnel involved in an institution’s sexual
+misconduct investigative and disciplinary processes to receive annual training inhandling
+sexual misconduct complaints and in the operationsofthe institution'sdisciplinary
+process, to require confidential resource advisors, Title IX coordinators, and institution
+public safety personnel tobe educated in trauma-informed responses, to establish
+minimumcriteriafor institutions’ sexual misconduct policies, torequire institutionsto
+prepareand submitto theHigherEducation Licensure Commission andpublish ontheir
+websites areport with dataaboutconfidential resource advisor andTitle IX office
+outcomes attheinstitution, and to establishpenalties for institutionsthatdo notcomply
+with this act; and tomakeconforming amendments.
+BE IT ENACTED BY THE COUNCIL OFTHE DISTRICTOF COLUMBIA, Thatthis
+actmaybe cited as the “InstitutionofHigher Education Sexual Misconduct Reportingand
+ResourceAccessibility Act of 2025”.
+Sec. 2. Definitions.
+Forthepurposesofthisact, theterm:
+(1) “Assistedparty” meansa student at, oran employee of, an institution who
+seeksthe services ofaconfidential resource advisor.
+(2) “Confidential communication”means oral orwritten information exchanged
+between a confidential resourceadvisorand an assisted party whilethe confidential resource
+advisorisperforming theduties required orauthorized underthis act.
+(3) “Confidential resourceadvisor” means anindividual whom an institution has
+designatedto provide emergencyand ongoing support to an assistedpartypursuant to section 3
+
+ENROLLED ORIGINAL
+and who is notempowered to institute corrective measures onbehalfof the institution in
+responseto a report ofsexual misconduct.
+(4) “Employee” means an individual employedby an institution.
+(5) “Institution” means an entity orpersonincorporated, chartered,orestablished
+in theDistrict, including by Council or congressional act, thatoffers postsecondary or graduate
+degrees, and thatoperates, keeps, ormaintains afacility inthe District.
+(6) “Student”means an individual who isenrolled atan institution atthe time of
+alleged sexual misconduct.
+(7) “Sexual misconduct” shall have the same meaning as sex-based harassment, as
+that term is defined in 34 C.F.R. § 106.2;
+(8) “Sexual misconduct resource provider” meansa:
+(A) Domestic violence counselor, as that termisdefined in D.C. Official
+Code § 14-310(a)(2);
+(B) Humantrafficking counselor, as thatterm isdefined in D.C. Official
+Code § 14-311(a)(2); or
+(C) Sexual assaultcounselor, as that term is defined inD.C. Official Code
+§ 23-1907(10).
+(9) “Supportive measures” shall have the same meaning as provided in 34 CF.R.
+§ 106.2.
+(10) “Title IX” meansTitleIX ofthe Education Amendmentsof1972, approved
+June 23, 1972 (86 Stat. 373; 20 U.S.C. § 1681 ef seq.).
+(11) “Title IX Coordinator”means theemployee designated by an institutionto
+perform the functions required by 34 C.F.R. § 106.8(a).
+(12) “Trauma-informed response” means a response to a report ofsexual
+misconduct involving an understandingofthe complexitiesofsexual misconductthrough
+trainingcentered ontheneurobiological impact oftrauma, the influenceof myths and stereotypes
+surrounding the causes and impacts oftrauma, perpetration methodology pertainingto sexual
+misconduct, and methodsto conduct investigationsofsexual misconduct.
+Sec. 3. Confidential resource advisor role and responsibilities.
+(a)(1) Each institution shall employ orcontract for at least 2 confidential resource
+advisors to serve asconfidential resources for students and employees seeking resources
+pertaining to sexual misconduct.
+(2) An institution shall notify all students and employees, in writing,ofthe
+identities, contact information for, and availability of its confidential resource advisors.
+(b) Confidential resource advisors shall provideall institution studentsand employees
+with resources related to sexual misconduct in written orelectronic format, which may include
+website links, pamphlets, handouts, and information packets. An institution may authorize its
+
+ENROLLED ORIGINAL
+Title IX Coordinatorto approve the resources to be provided by confidential resourceproviders
+before disseminationto ensureaccuracy and institutional consistency.
+(c) Confidential resourceadvisors may provide resources and information to assisted
+parties in addition to those provided pursuantto subsection (b) ofthis section, including:
+(1) Options forreporting sexual misconductto the institution’spublic safety
+personnel, District or federal law enforcement, orthe institution’s Title IX Coordinator, andthe
+processes required formaking acomplaint to eachentity;
+(2) Information pertaining to free and low-cost legal and sexual misconduct
+response services available through local legal services providers, sexual misconduct resource
+providers, and theDistrict’s Crime Victim Compensation Program:
+(3) Information pertaining to securingprotection ornocontact orders, restraining
+orders, orsimilar lawful orders issued by acriminal orcivilcourt;
+(4) Information pertaining to theassisted party’srights and the institution’s
+responsibilities regarding protection orders, nocontact orders, and any otherlawful orders issued
+by the institution or by a court oflaw;
+(5) The investigative processes ofDistrict and federal law enforcementagencies
+and legal processesofDistrictjudicial bodies pertainingto sexual misconduct;
+(6) Medical and health services available through the institution and atfacilities
+that are unaffiliated withthe institution, including free medical forensic examsavailable through
+local sexual assaultnurse examinerprograms;
+(7) Counseling andmental health services available through the institutionand
+available through local providersoutside the institution;
+(8) Forstudentsconsidering changes in theirenrollment status such thatthe
+housing arrangements, healthcare, or insurance coverage available through the institution would
+‘bedisrupted or terminated, rentassistance resources, healthcare resources, and insurance
+resources available outside the institution;
+(9) The formal and informal resolutionprocesses pertaining to sexual misconduct,
+available at the institution and available outside the institutionthroughsexual misconduct
+resource providers;
+(10) A description ofthe supportive measures available attheinstitution,
+including through the institution’s TitleIX office and disabilities services office;
+(11) Information about theTitle IXCoordinator’s role in providing students with
+supportive measures and in assisting students with maintaining academic progress, such as
+withdrawing from or taking an incomplete grade in a class; and
+(12) For students considering changes in theirenrollment status, referrals to loan
+counseling servicespertaining to loan deferment, loan default, forbearance, orotherstudent loan
+orgrant programs.
+(d) Confidential resource advisorsshall inform assisted parties oflimitations in providing
+privacy or confidentiality, including informingthe assisted partythat information shared with the
+
+ENROLLED ORIGINAL
+confidential resource advisor could be disclosed in limited circumstances, including in response
+to acourtorderorsubpoena.
+(e)The confidential resource advisor may provide guidance tothe assisted party
+regarding how to access supportive measures and indeciding the type ofsupportive measuresto
+request.
+(®) Within 3 months afterbeing designated as a confidential resource advisor, in
+coordinationwith the institution's Title IX Coordinator,a confidential resource advisor shall
+establish andmaintain regularcommunication with the federally designated state sexual assault
+coalition for the District and the federally recognized statewide coalition of domestic violence
+programs forthe District.
+(g) A confidential resource advisor may, ifappropriate andif directed by theassisted
+party, support theassisted party in contacting the institution’s public safety personnel or local or
+federal law enforcement to makea report of sexual misconduct.
+(h) A confidential resource advisor may attend an administrative or institution-based
+adjudication proceeding as theadvisor forthe assisted party.
+(i)(1)Notwithstanding section 2 ofAnAct To provide for the mandatory reporting by
+physicians and institutions in theDistrict ofColumbiaofcertain physical abuseofchildren,
+approved November6, 1966 (80 Stat. 1354; D.C. Official Code § 4-1321.02), when an
+individual is acting in the individual’s capacity as aconfidential resourceadvisor, an assisted
+party’s communications with the confidential resource advisor relating to an incident ofsexual
+misconduct shall be confidential, may not be disclosed to theinstitution or lawenforcement
+authorities, and shall be privileged againstdisclosure inany legal or administrativeproceeding
+unless:
+(A) Disclosureofinformation is necessary for the institutionto comply
+with section485(f)ofthe Higher Education Actof 1965, approved October 17, 1986 (104 Stat.
+1454; 20 U.S.C § 1092(f);
+(B)A party admits tocommitting what the confidential resource advisor
+reasonably believesto be a crime ofviolence, as theterm is defined in D.C. Official Code § 23-
+1331(4), or a dangerous crime, as theterm is defined inD.C. Official Code § 23-1331(3);
+(©) The confidential resource advisor deemsdisclosure necessary to
+protect the assisted party or another individual from a substantial risk ofimminentand serious
+injury;
+(D) Theparty theconfidential resource advisor assisted provided written
+consentforthe confidential resource advisor to disclose information the confidential resource
+advisor received from the party; or
+(E) Disclosure is otherwise required by a Districtor federal statute or by a
+court oflaw.
+(2) To the extent the disclosureofinformation covered inparagraph (1) ofthis
+subsection would not be permitted under the Family Educational Rights and Privacy Act of
+
+ENROLLED ORIGINAL
+1974, approved August 21, 1974 (88 Stat. 571; 20 U.S.C. § 1232g ef seq.), and its implementing
+regulations (34 C.F.R Part 99), the exceptions to confidentiality in paragraph (1)ofthis
+subsection shall not apply.
+(1) Ifaconfidential resourceadvisoris required by statute orby acourtoflaw to
+disclose aconfidential communication, theconfidential resource advisor shall inform the student
+oremployee who made the confidential communicationofthe requirement to disclose at least 7
+calendardays inadvanceofdisclosure, unless prohibited by law, acourtorder, or subpoena from
+disclosing the requirementto disclose information.
+(2)Ifthe assisted party notifies the confidential resource providerthat the
+individualhas filed amotion for aprotective orderoramotion to quash priorto the date
+disclosureisdue, the confidential resourceprovider shall notdisclose the required information
+until there is a ruling by the court on such motion and shall only make thedisclosureas
+determined by thecourt,
+(1) An institutionmay contractwith avictimadvocacy organizationto provide
+confidential resource advisorsas required underthis section.
+(2) An institution thatenrolls fewer than 1,000 residential students may partner
+with anotherinstitution orsexual misconduct resource providerintheDistrictto providethe
+services requiredunderthissection.
+(3) An institution shall ensure that any contract entered into under this subsection
+shall result ina confidential resource advisor being available within a reasonable distance from
+the institution orby electronic means.
+(1)Noticeto a confidential resource advisorofan alleged act ofsexual misconductora
+confidential resource advisor’s performanceofa service underthis section shall not be
+considered actual orconstructive noticeofan allegation ofsexual misconductto the institution at
+which a confidential resource advisor is employed orprovidescontracted services.
+(m) The Metropolitan Police Departmentorthe institution shall notdiscipline, penalize,
+orotherwise retaliateagainst a confidential resource advisor for lawful actions taken inthe
+courseofrepresenting the interestsoftheassisted party.
+(n) The services provided to assistedpartiesby aconfidential resource advisorshall be
+free of charge.
+Sec. 4. Confidential resource advisor qualifications and training.
+(@A confidential resource advisor:
+(1) Shall:
+(A) Have undergone training thatconforms with the requirementsofD.C.
+Official Code § 23-1907(10)(B);
+(B) Be appointed based on the individual’ professional experience and
+trainingto providesupportto students and employees;
+(C) Complete yearly trainings in:
+
+ENROLLED ORIGINAL
+(i) Sexual misconduct awareness and prevention:
+(ii)Title IXpoliciespertaining to sexual misconduct;
+(iii) Trauma-informedresponses;
+(iv) District laws pertaining to sexual misconduct survivorrights
+andresources; and
+(v) Ifemployed by an institution,the institution’spolicies
+pertaining to student conduct, sexual misconduct, and sexual relationships;
+(2) Shall not:
+(A) Provide mental healthorbehavioral healthcounseling services or
+therapy tothe assisted party while providing confidential advisorservices;
+(B) Provide servicesto parties involved inthesameallegation of sexual
+misconduct;
+(C) Attheinstitution thathasdesignated theindividual asaconfidential
+resource advisor be:
+(i)An undergraduate student, except for a faculty orstaffmember
+enrolled in oneundergraduatecourse for aterm; or
+Gi)A full-time graduate ordoctoral student;
+(D) Be theTitle [X Coordinator;
+(E) Be an authorized administratorofdisciplinary processes on behalfof
+the institution;
+(F) Be a memberofthe institution'spublic safety personnel; or
+(G) Have employmentresponsibilitiesthatmay create aconflict ofinterest
+betweenthe duties ofa confidential resource advisor andthe employee's otherjob
+responsibilities, includingemployment by the institution as:
+(i) General counsel;
+(ii) A religious orspiritual authority;
+(iii) Directorofathletics;
+(iv) Dean ofstudents; or
+(v)An employee who serves onastudent oremployeeconduct
+judicial or heating boatd orto whom an appeal might be made; and
+(3) May beasocial worker, psychologist, psychotherapist, professionalclinical
+counselor,psychiatrist, or mental healthcounselor licensed inthe District; provided, that ifa
+confidential resource advisor is actively serving the assisted party as a mental or behavioral
+health counseloror therapist at the time the assistedparty seeks confidential resourceadvisor
+services,the confidential resource advisor cannot serve the assisted party in both capacities,
+Sec. 5. Amnesty protections.
+(a) Astudent or awitnessto an incident ofsexual misconduct who reportsan incident of
+sexnal misconduct toan institutionorto local or federal law enforcementshall not be subjectto a
+
+ENROLLED ORIGINAL
+disciplinary proceeding or sanction fora violationofthe institution'spolicies governing students
+or thestudent code ofconduct for voluntary use orpossessionofillegal drugsor alcohol or for
+consensual sexual activity that occurred immediately preceding, during, or immediately
+followingthe incident ofsexual misconduct unless the institution determines that the report was
+not madeingood faith or that the violation putat immediate risk the health and safety ofother
+individuals.
+(b) Notwithstanding an institution’s policies governing students or a student code of
+conduct, an institution shall not take disciplinary actionagainstany student for consensual sexual
+activity related to an incident orallegation ofsexual misconduct orfor otherconsensual sexual
+activity revealed during an investigationof a report ofsexual misconduct,
+(c) This section shall notapply to an institutionif the application would be inconsistent
+witha sincerely held religiousbeliefof the institution.
+Sec. 6. Sexual misconductawareness and preventiontrainings.
+(a) An institution that provides undergraduate education shall make reasonable efforts to
+requireevery undergraduate student to complete 2 sexual misconduct primary preventionand
+awareness trainings that are trauma-informed and gender-inclusive, oneofwhich shall occur
+before the beginning ofthe 2nd yearof a student’s undergraduate education, and the 2nd before
+the beginning ofthe 4th yearof a student's undergraduate education; provided that an institution
+will bedeemedto have complied with this sectionifa student enrolled in a 2-year degree
+program receives onetraining before the beginning ofthe student’s 2nd year. Thetraining shall
+include:
+(1) Anexplanationofconsent in reference to sexual activity and sexual
+relationships;
+(2) Examplesofphysical and mental incapacitation, such as when an individual is
+asleep, unresponsive,unconscious, vomiting, unableto walk unassisted or dress orundress
+without assistance, incoherently communicating, or displaying a lack ofawareness;
+(3) The role thatdrugsand alcohol play in an individual's ability to consent;
+(4) Information in writing about:
+(A)The importanceofpreservingevidence to document sexual
+misconduct;
+(B) Procedures to reportan incident ofsexual misconduct, including
+confidential and anonymousdisclosure, and astatement that the institution’s ability to respondto
+confidential oranonymousdisclosure may be limited; and
+(C) Informationon the institution's procedures for resolving sexual
+misconductcomplaints, including informal resolution options, and the rangeofsanctions the
+institution may impose on studentsand employees found responsible forsexual misconduct;
+(5)Thename and contact information ofthe institution’s confidential resource
+advisors andthe limitations oftheconfidentiality ofthis role;
+
+ENROLLED ORIGINAL
+(6 Safe and positive strategies forbystander interventionthatmay be carried out
+by anindividual to preventharmor reduce risk ofsexual misconduct;
+(7) The institution’sresponsibilities regarding orders ofprotection, no contact
+orders, restraining orders, or similar orders issued by a criminal or civil court;
+(8) Opportunitiesfor ongoing sexual misconductprevention and sexual
+misconductawareness training and programming; and
+(9) A list ofoff-campus sexual misconduct resource providers, updated annually
+by the institution in consultation with the District’s federally designated state sexual assault
+coalition and federally recognized statewidecoalition ofdomestic violence programs.
+(b) Institutions shall ensure that sexual misconduct prevention materials such as
+handouts, posters, websitelinks, and information packets are prominently displayed and readily
+availableto students and staffinall institutionbuildings where studentsarepermitted, including
+in dormitories,academicbuildings, office buildings, libraries, athletic facilities, laboratories,
+student centers, and dining halls.
+Sec. 7. Training for individuals involved in sexual misconduct response processes.
+(a) An individualwho participates in the implementationofan institution'ssexual
+misconduct investigative and disciplinary processes shallreceiveannual training inhandling
+sexual misconduct complaints and in theoperationsofthe institution'sdisciplinary process,
+which shall include:
+(1) Information about working withandinterviewing individuals involved inan
+allegation ofsexual misconduct;
+(2) Information about types ofconduct thatconstitute sexual misconduct;
+(3) Information about consent and the role drugs and alcohol may play in an
+individual's ability to consent;
+(4)The effectsoftrauma, including neurobiological and physical manifestations
+oftraumain an individual;
+(5) Howto avoid making assumptions aboutculpability based onprotected
+categories andsocial identities; and
+(6)Techniques to communicate sensitivelyand compassionately with individuals
+involved in an allegationofsexual misconduct.
+(b) An institution shall ensure thatits confidential resource advisor, Title IXoffice
+personnel, and public safety personnel employed orcontracted by the institution areeducated in
+trauma-informed responses.
+Sec. 8. Minimum criteria for institutional sexual misconductpolicies.
+(a)An institution shall ensure that the institution’s sexual misconductpolicy includes:
+(1) Information on where victimsofsexual misconduct can receive immediate
+emergency assistance following an incidentof sexual misconduct, which shall include:
+
+ENROLLED ORIGINAL
+(A) The name, location, and contact informationofmedical facilities
+where an individual may request that amedical forensic exam be administered bya trained
+sexual assault forensic healthcare provider:
+(B) Descriptions and contact informationforsexual misconduct resource
+providers and a descriptionofthe servicesprovidedby such providers;
+(C)The telephonenumberand website for a nationaland local 24-hour
+sexual misconductresponse hotline; and
+(D) Information onanyprogramsthatmay provide financial assistance to
+a student withthe cost ofemergency medical assistance orrelated travel; and
+(2) Information regardingthe legal and institutional obligationsoftheTitle IX
+Coordinator and employeesoftheTitle IX office; and
+(3) Descriptions ofthe rolesand responsibilitiesandcontact information forthe
+institution's confidential resourceadvisors and TitleTX Coordinator.
+(b) Each institution shall distribute the information required under subsection (a)ofthis
+section by electronic or postal mail to students and employees ofthe institutionorshall maintain
+the informationon its website.
+Sec. 9. Data reporting requirements.
+(a) Beginning on June 30, 2029, and every 3rd calendaryear thereafter, institutions shall
+prepare and submitto the Higher Education Licensure Commission and publish on the
+institution’s website areport with data aboutconfidential resource advisorand Title IX office
+outcomesfor the previous 3 calendar years. The report shall not include personal identifying
+informationofstudentsorstaffwho accessed the institution’s sexual misconduct resources or
+any information thatby itself or in combinationwith other publicly available informationcould
+identify a particularperson. Demographic datamay be aggregated, and any counts ordatapoints
+with fewerthan 10 reports shall be suppressed. The report shall include:
+(1) Forthe institution’s Title IX office:
+(A) Sexual misconductreports to the institution’sTitle IX office by
+academicterm foreachacademic year, broken down by dating violence,domesticviolence,
+stalking, sexual assault, and sexual harassment;
+(B) Sexual misconductcomplaints to the institution's Title IX office by
+academic term for eachacademic year, broken down by dating violence, domestic violence,
+stalking, sexual assault, and sexual harassment;
+(C)The locationof a reported incident ofsexual misconduct;
+(D) The complainant's status as a student oremployeeofthe institution;
+(E) The sourceof a report, such as adesignated reporter or a complainant;
+(F) The number ofcomplainants who requestedsupportive measures;
+(G)The number ofcomplainants who received supportive measures:
+
+ENROLLED ORIGINAL
+(H) The numberofcomplainants thatdid not respond to outreach
+undertakenby the Title IXoffice;
+(1) The number ofcomplainants that met with aTitle [X Coordinator but
+did not request supportive measures;
+(J) The number ofcomplainants that pursued formal resolution and the
+number that pursued alternative resolution;
+(K)Thenumberofcomplaints dismissed;
+(L) The numberofcomplaintsthatresulted in afinding infavorofthe
+complainant;
+(M) The number ofnon-Title IX related reportsreferred bytheTitle IX
+officeto the institution office that oversees student conduct standards;
+(N) The numberofreports to which the institution's TitleIX office could
+not respond because ofinsufficientinformation; and
+(0) Thenumberofanonymous reports; and
+(2) For confidential resource advisors:
+(A) The names and titles of confidential resource advisors employed by
+the institution during thereporting period, including additional roles or employment
+simultaneously held at the institution, or, ifthepositions are contracted orshared with another
+institution, the nameofthe organization or partner institution providing confidential resource
+advisor services for the institution;
+(B) The numberoftimes confidential communications were disclosed
+pursuant to section 3(j), and thereason fordisclosure;
+(C)Alist ofthetrainingsthatthe institution’sconfidential resource
+advisors underwenteach year, asrequired by section 4(a)and section 7;
+(D) Adescriptionofcommunicationswith the federally designated state
+sexual assaultcoalition for the Districtand the federally recognized statewide coalition of
+domestic violenceprograms for the District required by section 3(f);
+(E) The number ofindividuals that accessed the institution's confidential
+resource advisors; and
+(F) The number ofindividuals thatwere referred to the institution’sTitle
+IXoffice ortheinstitution’s disability services office to receive supportive measures or to filea
+complaint.
+(b) Institutions may provide additional narrative information inthereports, which may
+include trend analysis, explanations thatprovide context to raw data, and descriptionsofthe
+institution’s sexual misconductresponse processes.
+(c) Beginning in the calendaryearafter the online survey for campus safety is first
+administeredpursuant to section 1507 ofthe Keeping Children Safe From Family Violence Act,
+approved March15,2022 (136 Stat. 959; 20 U.S.C. § 11611-6), institutiinotnhse District shall
+10
+
+ENROLLED ORIGINAL
+submitthe results ofthe online survey for campus safety to the Higher Education Licensure
+Commission and publish the results on the institution’s website.
+Sec. 10. Enforcement.
+Upon determination, after reasonable notice and opportunity for ahearing, that an institution has
+materially violated orfailed to carry outany provisionofthisact, the Higher Education
+Licensure Commission may impose acivil fine upon an institution foreach violationnotto
+exceed $59,000, or one percent ofan institution’s annual operatingbudget, whichever is lower.
+Revenues generated from collecting civil penalty fines shall be directed to the Office ofVictims
+Services and Justice Grants to allocateto sexual misconduct resource providers.
+Sec. 11, Section 14-307(b)oftheDistrictofColumbia Official Code is amended as
+follows:
+(a) Paragraph (7) is amended by strikingthephrase “; and” and inserting a semicolon in
+its place.
+(b) Paragraph (8) is amended by strikingtheperiod and insertingthe phrase “; and” in its
+place.
+(©) A new paragraph (9) is addedto read as follows:
+(9) Confidential resourceadvisors, as that term is defined in the Institution of
+HigherEducation Sexual MisconductReporting and Resource Accessibility Act of2025, passed
+on 2nd reading on April 1, 2025 (Enrolled versionofBill 26-29).”.
+Sec. 12. Applicability.
+(a) This act shall apply as of June 30, 2026.
+(b)(1) Notwithstanding subsection (a)ofthis section, this act shall apply to the University
+ofthe District ofColumbiaon the date ofinclusion ofits fiscal effect onthe University ofthe
+District ofColumbia in an approved budgetandfinancial plan or as ofJune 30, 2026, whichever
+is later.
+(2) The ChiefFinancial Officer shall certify the date ofthe inclusion ofthe fiscal
+effect in an approved budget and financial plan, andprovide notice to theBudget Director ofthe
+Council ofthe certification,
+(3)(A) The Budget Directorshall cause the notice ofthecertificationtobe
+published in the District ofColumbia Register.
+(B) The dateofpublication ofthe notice ofthe certification shall not affect
+theapplicability ofthis actto the University ofthe District ofColumbia.
+Sec. 13. Fiscal impact statement.
+i
+
+ENROLLED ORIGINAL
+‘The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4aof the General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 14. Effective date.
+This act shall takeeffect following approval by the Mayor (or in the eventofveto by the
+Mayor, action by the Council to override the veto) and a30-day period ofcongressional review
+as provided in section 602(c)(1) ofthe District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813: D.C. Official Code § 1-206.02(c)(1)).
+lye—
+hairman
+Council ofthe District ofColumbia
+———___UNSIGNEDW_______
+Mayor
+District ofColumbia
+April 24,2025
+12
+
+COUNCILOF THE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 826-0029
+[0]ITEMONCONSENTCALENDAR
+[X]ACTION FirstReading,CC
+<qVOTEDATE M arch4,2025
+{xIVOICEvoTE Approved
+RECORDEDVOTEON REQUEST
+ABSENT
+[TROLL CALLVOTE -Result
+Counc Member [Aye[Nay[NV[AB [Rec|CouncitMember [Aye[Nay|NV [AB|Rec|CouMenmcbeir [Aye[Nay|NV[AB [Rec
+ChairmanMendelson]X Henderson |X Pinto
+A len x Lewis George | x R. White
+Bonds x MeDute x
+Felder x Nadeau x
+Frumin x Parker x
+X-IndicateVote AB Absent NV--Present, NotVoting Roo-Recused
+. CERTIFICATION RECORD
+Aves
+Secretarytothe Gaon Date
+Docket No, 826-0029
+[XIITEMONCONSENTCALENDAR
+IxyacTion FinalReading,CC
+[X]VOTEDATE ‘April,2025
+(x1VOICEVOTE ‘Approved
+RECORDEDVOTE ON REQUEST
+ABSENT
+[TROLLCALLVOTE -Resut
+CounciMember [Aye [Nay NV[AB[Rec|CounciMember[Aye[Nay|Nv [AB [Rec|Counc Member[Aye[Nay[Nv[AB [Rec
+Chairman Mendelson] X Henderson |x Pinto
+Allen x Lewis Geowe [x R. White
+B onds x M ebutfie x
+Felder x Nadeau x
+Frumin x Parker x
+X -IndicateVote ‘AB Absent NV- Present,NotVoting Rec-Recused
+CERTIFICATION RECORD
+Secretarytothe

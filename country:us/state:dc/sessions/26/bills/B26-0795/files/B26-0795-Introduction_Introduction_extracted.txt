@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -32,37 +34,36 @@ I urge the Council to take prompt and favorable action on the enclosed legislati
 Sincerely,
 Muriel Bowser
 
-i
-~~
-4 a1: the 1equ.est of the Mayor
-.s
-6 ABILL
+~ ~~
+4 at the request of the Mayor
+5
+6 A BILL
 7
-;g
+8
 9
 10
-11 INi THE COUNCIL OF IBB DIS1RICT OF COLtThlliBIA
+11 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 12
 13
 14
 15
 16
 17
-1:8; To app:rove, on anemmgencybuis, ModmcationNos. :M:0007 and M:0008 to Conb,acl
-19 C\Vl 10321 'tVi1h :Miles k1ivay Charter, LLC, md to nfhome,p ayment for the· goods md
-20 services received md to be :r,ece:v.'ed under the modifications.
+18 To approve, on an emergency basis, Modification Nos. M0007 and M0008 to Contract
+19 CWl 10321 with Miles Away Charter, LLC, and to authorize payment for the goods and
+20 services received and to be received under the modifications.
 21
-22 B.E IT ENACTED' BY THE COUNCil. OF THE DISTRICT OF COI.UlmIA.. That this
-23 act may be cited .as the ..M odm.cation Nos. M0007 and MOO~ to Comra.ct No. CW'l l 0321 with
-24 Miles Away Charler~I LC App:m:ov.al and Payment Autho:rizati.on Emergency Act of 200.6".
-25 Sec . .2. Pursuant m,s ection 4:51 of the District ofC olumbia.H ome Rule Act, approved.
-26 Decemba·2 4, 1973 ,(87 Stat. :803; D.C. Officiall Code § 1-204.:51). and ·nomriflutandmg the
-27 reqlliremam of section 202 of the ProcmememPnctices R.efcmnAct of2010~e ffectn-reApril :&.
-28, 2011 (D.C. :Lal\r 18-371; D.C. Official Code·§ 2-3:52.02), the CmmciJl .appro,;"'eS.Modification
-29 Nos. M0007 and MOOO& to Comract No. CVll l 0321 v.ri.th l\filles A~ray Charter, I.LC. and
-30 amhori:zies pa:ymem in thenot-to~ex.ceed ammmt of$1,465,200 fo:rfhe goods and,s.ervices
-31 received and to be·r eceived m11der the modmcatiom ..
-32 Sec. 3. F:ilscal impact mitemem..
+22 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+23 act may be cited as the "Modification Nos. M0007 and M0008 to Contract No. CWl 10321 with
+24 Miles Away Charter, LLC Approval and Payment Authorization Emergency Act of 2026".
+25 Sec. 2. Pursuant to section 451 of the District of Columbia Home Rule Act, approved
+26 December 24, 1973 (87 Stat. 803; D.C. Official Code§ 1-204.51), and notwithstanding the
+27 requirements of section 202 of the Procurement Practices Reform Act of 2010, effective April 8,
+28 2011 (D.C. Law 18-371; D.C. Official Code§ 2-352.02), the Council approves Modification
+29 Nos. M0007 and M0008 to Contract No. CWI 10321 with Miles Away Charter, LLC, and
+30 authorizes payment in the not-to-exceed amount of $1,465,200 for the goods and services
+31 received and to be received under the modifications.
+32 Sec. 3. Fiscal impact statement.
 1
 
 33 The Council adopts the fiscal impact statement of the Chief Financial Officer as the fiscal

@@ -1,0 +1,390 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGIN.
+AN ACT
+D.C. ACT 26-360
+INTHECOUNCIL OF THEDISTRICTOF COLUMBIA
+JULY 2, 2026
+‘Toamendthe District ofColumbia Public Assistance Actof 1982 to establish the District
+Workerswith Disabilities program to allow employed individuals with disabilitieswho
+meet eligibility requirements to enroll in Medicaid.
+BE ITENACTED BY THE COUNCIL OFTHE DISTRICT OF COLUMBIA, Thatthis
+actmay becited as the “Judith Heumann Memorial Workers with DisabilitiesAmendment Act.
+of2026”.
+Sec2. The District ofColumbia PublicAssistance Actof 1982,effective April 6, 1982
+(D.C. Law 4-101; D.C. Official Code § 4-201.01 passim), isamended by addinga newtitle IV-A.
+to read as follows:
+“TITLE IV-A ~DISTRICTWORKERS WITH DISABILITIES PROGRAM
+“Sec. 411. Definitions.
+“Forthe purposes ofthis title,theterm:
+“(1) “Certification period” means the periodofenrollmentfortheprogram, which
+shall begin on the date ofapproval and end on thedate by which eligibility must be
+redetermined.
+“(2) SDHCF”meansthe DepartmentofHealth CareFinance.
+“@) “Disability” shall have the same meaning as in section 1614(a)(3)(A)ofthe
+Social Security Act, approved October 30, 1972 (86 Stat. 1471;42 U.S.C. § 1382c(a)(3)(A)).
+except fortheprovision ofsubstantial gainful activity.
+“(4) “Employed”:
+“(A) Shall have the same meaning as provided in section 1905(v)(2)ofthe
+Social Security Act, approved July 30, 1965 (79 Stat. 351; 42 U.S.C. § 1396d(v)(2)); or
+“(B) Ifself-employed, meansthe individual hasengaged inpaid work,
+subjectto verification withapplicable District and federal employmentand taxrequirements.
+“(6)“Enrollee” meansan individual who isenrolled in the program and provided
+coverageunder Medicaid.
+“(6)“Program” means the DistrictWorkers with Disabilities Program established
+by thistitle.
+I
+
+ENROLLED ORIGINAL
+“Sec. 412. Establishmentofthe District Workers with Disabilities Program.
+“(a)(1) No earlierthan October 1, 2027,there shall be establishedthe District Workers
+with Disabilities Program, to be administered by the Department of Health Care Finance, to
+provide eligible individuals with disabilitieswith Medicaidcoverage, as authorized by section
+1902ofthe Social Security Act, approvedJuly 30, 1965 (79 Stat. 344; 42 U.S.C. § 1396a)
+“(2) Within 6 monthsoftheapplicabledate ofthis title, DHCF shall submitfor
+approval from the Centers for Medicare and Medicaid Services an amendment to the Medicaid
+state planto authorizethe Medicaid paymentsdescribed inthis title.
+“(b) An individual shall be eligible forthe programif they:
+*(1) Are 16 years old orolder;
+“(2) Area residentofthe District;
+“(3) Are employed, which may be verified by providing one or moreofthe
+following:
+“(A) Recent pay stub;
+“(B) A letter from theiremployer verifyingemployment;
+“(C) Bank statement showing deposit ofearnings;
+“(D) Federal and District income taxretums from the most recentyear for
+which returns are available;
+“(E) Evidence of paymentofestimated taxes,ifselfemployed; or
+“(P) Business ledgers,if self-employed:
+“(4) Have adisability; and
+(5) Are not:
+(A) Residing in amedical institutionorlong-term care facility, such as a
+nursing facility or intermediate care facility for individuals with intellectual disabilities;
+“(B) An inmateofa public institution;
+“(C) An inpatient inan institution formental illness; provided, that an
+individual shall bedeemed ineligible solely because ofa temporary inpatient admission for
+behavioral health treatment; or
+“(D) Enrolled in:
+“(@) Medicaid;
+“(ii) The DC Healtheare Alliance;
+“Giii) The DC Healthy Families program; or
+“(iv) The Child and Adolescent Supplemental Security Income
+Program.
+“(¢) An applicantshall be deemed disabled forpurposes ofsubsection (b)(4)ofthis
+section ifthey:
+“(1) Receive Social Security Disability Insurance (“SSDI”) benefits;
+“(2) Previously received SSDI or Supplemental Security Income, but lost
+eligibility fora reason other than medical improvement; or
+2
+
+ENROLLED ORIGINAL
+“(3) Are determined tobe disabled by DHCF in accordance with this title and
+implementing regulations.
+“(d) DHCF may conduct periodically reviewsofan enrollee’sdisability status and
+establish intervals forsuch reviews by rulemaking; provided,thatthe intervals are reasonable
+and consistent with federal law.
+“Sec, 413. Application process.
+“(a) DHCE shall poston its website and provide, upon request,written information about
+the program, includin;
+“(1) Eligibility requirements;
+“(2) The coverage, scope, and related services underthe program;
+“(3) Rights and obligationsofapplicants and enrollees under the program; and
+“(4) The application form and instructions.
+“(b)(1) Anapplicant shall apply fortheprogram by submittingthe followingdocuments
+and information to DHCF:
+“(A) The application form and documentation;
+“(B) The Social Security number ofthe applicant; and
+“(©) Asigned consent form by the applicantortheir legally authorized
+representativeauthorizing DHCFto verify the applicant’s information with employers, banks,
+and public orprivate agencies.
+“(2) Upon request, an applicant shall:
+“(A) Participate in interviews to verify theireligibility: and
+“(B) Provide additional documentationnecessary to process their
+application.
+“(3) For an applicant whosedisability has been determined by the Social Security
+Administration, DHCF shall, no laterthan 30 days from the application date:
+(A) Determine the applicant’s eligibility, including their required
+premium, ifany; or
+“(B) Determine thatadditional information orverification is required and
+provide noticeto the applicantof the information needed anddeadlines for submission.
+“()(1) An individual temporarily residing outside ofthe District but who intendsto
+return to the District may apply by mail; provided, that they candemonstrate long-term residency
+in the District.
+“(2) An applicant may voluntarily withdraw an applicationat any time. An
+application that has been withdrawn may not be revived unless permitted by DHCF through
+procedures established by rulemaking.
+“(d) IfDHCF determines thatan applicant is:
+“(1) Eligible forenrollment in the program, DHCF shall issue written notice tothe
+applicantand identify the beginning and ending dates ofcoverage; or
+3
+
+ENROLLED ORIGINAL,
+“(2) Not eligible forenrollment inthe program, DHCF shall issue awritten notice
+ofits denial and include its findingsand reason for denial, the applicable statutory or regulatory
+basis for the denial, and the applicant’s right to appeal.
+“(e) An applicant shall be denied enrollment in the programifthey:
+“(1) Do not meet the eligibility criteria;
+“(2) Fail to submit acompleteapplication orproviderequested documentation
+within the requiredtimeframe;
+““(3) Fail to cooperate with DHCF’s eligibility determination process;
+“@) Fail to comply withprogram participating requirements set by DHCF
+through rulemaking; or
+“(5) Fail to comply with any deadline established by DHCF; provided, that DHCF
+shall extend any deadline to provide additional documentationifthe applicant is prevented from
+providingthe documentation due to circumstances beyond theircontrol orifthere is an
+administrative delay oremergency beyond DHCF’s control. The extension shall remain in effect
+foras long as the emergency circumstances persist.
+“()(1) Except as otherwise provided in paragraph (2)ofthis subsection, anapplicant’s
+certificationperiod shall be 12 months.
+“(2) Anentollee may be terminated from theprogram during thecertification
+period ifthey:
+“(A) No longer meet theeligibility criteria;
+“(B) Fail to cooperate with DHCF’s requests for information or
+documentation;
+“(C) Failto comply with program participation requirements setby DHCF
+through rulemaking; or
+“(D) Fail to pay the required premiumsafter receiving 30 daysofnoticeof
+latepayment.
+“(3) IfDHCF terminates an enrollee ftom the program, it shall:
+“(A) Inform the enrolleeof their rights and obligations under theprogram;
+and
+“(B) Provide written noticeof termination and include its findings and
+reasons fordenials, the applicable statutory or regulatory basis forthe denial, and the enrollee’s
+right to appeal.
+“(g) DHCF shall:
+“(1) Maintaina case record for each applicant with documentationofeligibility:
+and
+(2) Limitdisclosures ofinformation to purposes directlyconnected with
+verifyingprogram eligibility and administration.
+“Sec. 414. Premiums.
+
+ENROLLED ORIGINAL
+“(a)(1) To determine countablenet income, DHCF shall subtract from the enrollees total
+gross income:
+“(A)The general income exclusions and disregards and the specific
+income exclusionsand disregards foraged, blind, or disabled coverage groupsas specified under
+section 405; and
+“(B) Any documented cost-sharing forcurrentemployer-sponsored
+insurance coverage for the applicant.
+“(2) DHCF shall include inthe enrollee’s total gross income any annuity, pension,
+retirement, or disability benefits to which the enrollee is entitled, including:
+“(A) Veterans’ compensation and pensions;
+“(B) Social SecurityDisability Insurance and other Social Security
+benefits;
+“(C) Railroad retirement benefits; and
+“(D) Unemployment compensation.
+*(b) An enrollee’s assets or income may not beconsidered indetermining an enrollee’s
+eligibility forcoverage underthe program.
+“(©) An enrollee shallpay amonthly premium of:
+“(1) For incomes at or below 138%ofthe federal poverty level, $0 permonth;
+“(2) For incomes above 138% to 200%ofthe federal poverty level, $25 per
+month;
+“(3) For incomesabove 200% to 250%ofthefederal poverty level, $40 per
+month;
+“(4) For incomes above 250% to 300% ofthe federal poverty level, $55 per
+month;
+“(5) Forincomes above 300% to 450% ofthe federal poverty level, 4% ofnet
+countable monthly income;
+(6) For incomes above 450% to 600% ofthe federal poverty level, 5% of net
+countable monthly income; and
+“(7) For incomes above 600% ofthefederal poverty level, 7.5% ofnet countable
+monthly income.
+“(d) DHCF may, through rulemaking, adjust annually themonthly premium amounts to
+account forchanges to theConsumer Price Index.
+“(e)(1)(A) An enrollee shall timely submitthe applicablemonthly premium unless they
+submit a claim ofhardship.
+“(B)(i) DHCF may grant a claimofhardship ifpaymentofthe monthly
+premium would compromise the enrollee’s ability to obtain basic food, shelter, orclothing.
+“Gi) DHCF shall issue awritten decision on an enrollee’s hardship
+claim within 30 daysofreceipt.
+“ii IfDHCF deniesthe hardship claim, the enrollee shall pay the
+outstanding premium within 10 daysofreceiving notice.
+5
+
+ENROLLED ORIGINAL.
+(2) DHCE shall allowa grace periodofup to 6 months within a 12-month period
+forenrollees who lose employment involuntarily or formedical reasonsto remain in the
+program; provided, thatthe enrollee continues to pay the applicable premium.
+“@3) An enrollee who fails to pay the requiredpremium within 30 daysofnotice
+shall beterminated from the program and may not re-enrolluntil all outstanding premiums have
+been paid.
+“Sec. 415. Recertification
+“(a)(1) An enrollee shall submit arecertification application to DHCF annually to
+continueto receive coverage underthe program,
+“(2) DHCF shall issue arecertification form to each enroliee at least60 days prior
+to the endof the current certification period.
+“(3) An enrollee shall submit the recertification application and all documentation
+by the lastdayofthe certification period; provided, thatan enrollee has up to 90 days afterthe
+certification period to submit additional materials requestedby DHCF.Ifthe enrollee is deemed
+cligible during the 90-day period, theenrollee’s coverage shall beretroactiveto the first day of
+the newcertification period.
+“(b)(1) DHCF may reject an applicant’srecertificationapplication forany reason outlined
+in section 413(e) or(1).
+“(2) IfDHCF findsthatan applicant is no longer eligible, it shall issue a written
+noticeoftermination and provide its findings and reason fortermination, the applicable statutory
+or regulatory basis forthe termination, any refundofenrollment fees, and the right to appeal.
+“Sec. 416. Responsibilities ofthe enrollee and liability.
+“(a) An enrollee or the enrollee’s authorized legal representative shall:
+“(1)Notify DHCF within 30 daysofany changethat may affect the enrollee’s
+eligibility in the program;
+“(2) Limit useofthe program benefits to the individual whose nameappears on
+the health insurance card;
+“(3) Cooperate with DHCF inproviding formsand information necessary for
+eligibility, program integrity, and third-party reimbursement;
+“(4) Provide timely notice to DHCFofany accidentorincident giving rise to
+potential third-party liability, including the identities ofparties involved, attorneys, and insurers;
+“(5) Reportany knownthird-party health insurance coverage or other party that
+may be liable for the cost ofcare, and shall cooperate in DHCF’seffortsto recover such costs;
+and
+“(6) Discontinue use ofprogram benefits upon receipt ofwritten noticeof
+ty or termination.
+
+ENROLLED ORIGINAL
+“(b) An enrollee’s failure to comply with subsection (a) ofthis section may result in
+terminationofbenefitsunderthistitle, the recoveryofimproperly paid benefits, and any other
+remedies available under District orfederal law.
+“(c) An enrollee shall:
+“(1) Bedeemed to have authorized DHCF to access records and information,
+necessary to pursuethird-party reimbursement;
+“(2) Assign to DHCF the right to collect available benefits from any liable third
+party; and
+(3) Assist and cooperate with DHCF in recoveringavailablethird-party benefits
+and payments.
+“(@) DCF may recover the cost ofmedical assistance improperly paid on behaoflafn
+enrollee underthis program, including:
+“(1) Benefitspaid forany periodduring which theenrollee was not eligible for
+coverage;
+“(2) Benefits paid as aresult ofmistepresentation, failure to report, or failureto
+cooperate with program requirements; and
+“@) Benefitspaid pending the outcome ofa hearing where DHCF’s adverse
+action is upheld.
+“(@) DHCF may impose a lien and seek reimbursement against property or assetsofa
+current or former enrollee to the extent permitted by federal and District law.
+“() DHCFmay acceptvoluntary repayment from a currentor former enrollee, or from a
+person acting on behalfof theenrollee, forthe cost ofbenefits improperlypaid.
+“(g) Anapplicant or enrolleeofthe program may contest a determination made by
+DHCF by requestinga fairhearing under the procedures set forth in section 109 ofthe Districtof
+Columbia Administrative Procedure Act, effective October 21, 1968 (82 Stat. 1208; D.C. Official
+Code § 2-509).
+“Sec. 417. Scope ofcoverage.
+“(a) An enrollee shall be eligible for medically necessary servicesif the services are:
+“(1) Furnished by a provider who is approved by DHCF to participate in the
+District’s Medicaid program;
+*(2) Covered under the District’s Medicaid state plan;
+“(3) Not otherwise covered underemployer-sponsored insurance orany other
+health insuranceavailable tothe enrollee; and
+“(4) Not subject to third party liability.
+“(b) The District shall not covercopayments, deductibles, or coinsurance applicableto
+‘employee sponsored insurance coverage held by an enrollee.
+“(c) An enrollee shall notbe entitled to:
+“(1) Enroll in Medicaid managed careprograms administered by the District;
+“(2) Enroll in theProgramofAll-Inclusive Care for the Elderly; or
+7
+
+ENROLLED ORIGINAL
+“(3) Coverage oflong-term care facil t y services exceeding 30 consecutive days.
+“Sec. 418. Providerparticipation and reimbursement.
+“(a) The requirements forproviderparticipation and reimbursement for services
+furnished to enrolleesof the program shall be governed by DHCF through rulemaking,
+including:
+“(1) The general Medicaid providerparticipation criteria; and
+“(2) The service-specific participation and reimbursement requirements, including
+provisions applicable to physician services, hospital services, home health care, personal care,
+and other covered benefits, as determined by DHCF.
+“(b) A providerfurnishing services to a recipient under this program shall seek payment
+from any liablethird party, including an insurer, before billing DHCF.
+“Sec. 419. Rulemaking,
+“The Mayor, pursuant to Title I ofthe DistrictofColumbia Administrative Procedure
+Act, approved October21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 etseg.), shall issue
+rules to implement the provisions ofthistitle.”.
+“Sec. 420. District Workers with Disabilities Premium Fund.
+“(a) There is established as a special fund the District Workers with Disabilities Premium
+Fund (“Fund”), which shall beadministered by DHCF in accordance with subsections (c) and (d)
+ofthis section.
+“(b) All premium revenue funds collected pursuant to section 414 shall bedepositedin the
+Fund.
+“(c) Money in the Fund shall be used forthe following purposes:
+“(1) To offsetthe District’s share ofMedicaidexpenditures incurred forthe
+program; and
+“(2) To supportadministrative costs directly attributable to theprogram.
+“(@)(1) The money deposited into the Fund but not expended in a fiscal year shall not
+revert to the unassigned fund balanceof the General Fundofthe DistrictofColumbiaattheend
+ofa fiscal year, orat any other time.
+“(2) Subjectto authorization in an approved budgetand financial plan, any funds
+appropriated in the Fund shall be continually availablewithout regard to fiscal year limitation.
+“Sec. 421. Investments in Medicaid-buy in software development.
+“DHCE shall update the District ofColumbia Access System (“DCAS”), including
+building a platform to collect payment forpremiums, forthe purpose ofimplementing the
+program established by thistitle.”.
+Sec. 3. Applicability
+
+ENROLLED ORIGINAL
+(a) Section 2 shall apply upon the dateofinclusionofits fiscal effect in an approved
+budget and financial plan.
+(b) The Chief Financial Officer shall certify the date ofthe inclusion ofthe fiscal effect in
+an approved budget and financial plan, and provide notice to the Budget Directorofthe Council
+ofthe certification.
+(c)(1) The Budget Director shall cause the notice ofthe certification to be published in the
+District ofColumbia Register.
+(2) The date ofpublicationofthe notice ofthe certification shall not affect the
+applicabilityofthe provision identified in subsection (a) ofthis section.
+Sec. 4. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4a ofthe General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effectivedate.
+This act shall take effect following approval by the Mayor (orin the event ofveto by the
+Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+as provided in section 602(c)(1) ofthe DistrictofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+) ft
+‘hairman
+Councilofthe District ofColumbia
+UNSIGNED
+Mayor
+pubatCasta
+
+COUNCILOFTHE DISTRICTOFCOLUMBIA.
+WASHINGTON, DC, 20004
+[X]ITEMONCONSENT CALENDAR
+(xacrion First ReadingC,C
+DaVOTE pate tay5,2026
+[x1voicevoTe Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[TCRALLVOOTEL—ReLsut
+Councienber [ave [Nay] NW [AB [Rec[Counc Member [aye [Nay|NV [AB [Res] CounelMember [Aye [Ney] NV [AB [Ree
+CaimanMendeeon| x Frumin x Pinto
+‘en x Henderson |x White
+Bonds x Lewis Geowe |x Twhite
+rawtord x Nadeau x
+Felder x Parker x
+X-IndicateVote ‘AB Absent N=Present,NotVoting Ree-Recused
+= Be ¢ CERTIFICATION RECORD Ve
+A6 S
+Secretary toTheCoun Dale
+DoNco.kB26e-04t63
+[ ]TEMONCONSENTCALENDAR:
+UXTACTION FinalReading
+[X]VOTEDATE June2,2026
+[xavoice vore ‘Approved
+RECVOOTERONDREEQUEDST
+ABSENT
+{ TRCALLOVOTLE-RLesut
+Coupe anor [Aye [Nay [WV [AB [Roe [Counainanber” [Aye [Nay [NV [AB [Rec [Comelimember [Aye [Nay NV [AB [Ree
+ChalmanMendelson) x Frama x Pt x
+‘Aten x Henderson |x White x
+Bonds x Lewis Geowge_|x Two x
+Crauord x Nadeau x
+Felder x Parker x
+X-Indicate Vote [AB Absent Present,NotVoting Roc-Rocused
+CERTIFICATION RECORD /
+Pose Q Gs.16
+‘Secretary1theCounei Date

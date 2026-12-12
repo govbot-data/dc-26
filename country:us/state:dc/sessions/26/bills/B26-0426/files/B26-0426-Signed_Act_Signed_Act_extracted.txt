@@ -1,0 +1,343 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-301
+INTHE COUNCILOF THEDISTRICTOF COLUMBIA
+AP! 22, 2026
+To amendtheHolding Company SystemAct of 1993 to update the group capital calculationfor
+thepurposeofinsurance holding company system group solvency supervision and add a
+liquidity stress test formacroprudential surveillance.
+BE ITENACTED BY THE COUNCIL OF THE DISTRICTOF COLUMBIA,Thatthis
+actmay be cited as the“Holding Company System AmendmentAct of2026”.
+Sec, 2. The Holding Company SystemAct of1993, effectiveOctober21, 1993 (D.C.
+Law 10-44; D.C. Official Code § 31-701 etseq.), is amended as follows:
+(a) Section 2 (D.C. Official Code § 31-701) is amended as follows:
+(1)Anew paragraph (3A-i) is addedto read as follows:
+“@Aci) “Group capital calculation instructions”means thegroup capital
+calculationinstructions as adopted by theNAIC and as amended by theNAIC from timeto
+time,”.
+(2) New paragraphs(SA-i) and (SA-ii) are addedto read as follows:
+“(5A-i) “Lead state” means theone statethat takes the lead with respect to
+conducting group-wide supervisionofthe insuranceholding company system withinthe U.S.
+solvency system,
+“(S5Acii) “Lead state commissioner”means the commissionerofthelead state for
+an insurance group.”.
+(3A) new paragraph(5C-i) is added to read as follows:
+*(5C-i) “NAIC liquidity stresstestframework” means aseparateNAIC
+publication thatincludes ahistoryoftheNAIC’s developmentofregulatory liquidity stress
+testing, the Liquidity StressTestinstructions and reporting templates for a specific datayear, and
+thescopecriteria applicablefor aspecific datayear as adopted bytheNAIC and as amended by
+theNAIC from timeto time.”.
+(4)Anew paragraph (6A) is added to read as follows:
+(GA) “Scope criteria”means the designated exposurebases along with minimum
+magnitudesthereofforthespecified datayear as detailed in theNAIC liquidity stresstest
+1
+
+ENROLLED ORIGINAL
+framework, used to establish apreliminary listofinsurersconsidered scoped into theNAIC
+liquidity stresstest frameworkfor that datayear.”.
+(5)Anew paragraph (8A) is added to readas follows:
+“(8A) “Task Force” means theNAIC Financial Stability TaskForce or its
+successor.”
+(b) Section6 (D.C. Official Code § 31-705) is amendedas follows:
+(1) Subsection (d) is amended as follows:
+(A) The existing test isredesignated as paragraph (1).
+(B)Anewparagraph (2) is addedtoread as follows:
+“(2) Notwithstanding paragraph (1)ofthis subsection, for purposesofthe group
+capital calculation, as described in subsection (k-2)ofthis section, ortheNAIC liquidity stress
+test framework, as described in subsection (k-3)ofthis section, sales, purchases, exchanges,
+Joans or extensions ofcredit, investments, or guarantees involving one-halfof 1% or lessofan
+insurer’s admitted assets asofthe 31st day ofDecember shall be material.”.
+(2) Newsubsections (k-2) and(k-3) are added to read as follows:
+“(k-2)(1) Except as provided in this paragraph, the ultimate controlling personofevery
+insurersubjectto registration shall concurrently file withtheregistration an annual group capital
+calculationas directed by the lead state commissioner. Thereportshall be completed in
+accordance with the group capital calculationinstructions, whichmay permitthe lead state
+commissionerto allow a controlling person that isnot the ultimate controlling person to file the
+group capital calculation. The report shall be filed with the lead state commissioner as
+determined by the Commissionerin accordance with the procedures within theFinancial
+Analysis Handbook adopted by theNAIC. The following insuranceholding company systems
+areexempt ftom filingthe group capital calculation:
+“(A) An insurance holding company system that:
+“(i Has only one insurer withinits holding company structure that
+only writes business;
+“ii) Is only licensed in its domestic state; and
+“(iii)Assumes no business from any other insurer;
+“(B) An insurance holding company system required to perform a group
+capital calculation by theUnited States FederalReserve Board; provided, thatifthe Federal
+Reserve Boardrefuses or isunable to sharethe calculation withthe leadstate commissioner after
+a request from the leadstate commissioner, the insurance holding company system is notexempt
+fromthegroup capital calculation filing;
+“(C)An insurance holding company whose non-U.S. group-wide
+supervisoris located within areciprocaljurisdiction, as defined in section 2(f-1)(11)(B)of the
+Lawon Credit for ReinsuranceActof1993, effective October 15, 1993 (D.C. Law 10-36; D.C,
+Official Code § 31-501(£-1)(11)(B)), thatrecognizes the U.S. state regulatory approach to group
+supervision andgroup capital; and
+“(D) An insurance holdingcompany system:
+2
+
+ENROLLED ORIGINAL,
+“(i) Thatprovides informationto the lead state that meets the
+requirements for accreditation underthe NAIC financial standards and accreditation program,
+cither directly orindirectly through the group-wide supervisor, who has determined such
+information is satisfactory to allowthe lead state to comply with theNAIC group supervision
+approach, as detailedintheNAIC Financial Analysis Handbook; and.
+“(ii) Whosenon-U.S. group-wide supervisor that is not in a
+reciprocaljurisdiction recognizes and accepts, as specified by theCommissioner inregulation,
+the group capital calculation as theworld-wide group capital assessmentforU.S. insurance
+groups who operate in thatjurisdiction.
+(2) Notwithstanding the provisions ofparagraph (1)(C) and (D)ofthis
+subsection, the lead state commissioner shall require the group capital calculation forU.S.
+operationsofany non-U.S. based insuranceholdingcompany system where, afterany necessary
+consultation with other supervisors or officials, itisdeemed appropriate by the lead state
+commissioner for prudential oversight and solvency monitoring purposes or for ensuringthe
+competitivenessofthe insurance marketplace.
+“(3)Notwithstandingthe exemptions from filing the group capital calculation
+statedin paragraph (1)ofthis subsection,if the lead statecommissioner exemptsthe ultimate
+controllingperson from filing the annual group capital calculation oraccepts a limited group
+capital filingorreport inaccordancewith criteria as specified by the lead state commissioner in
+regulation,the ultimate controlling personshallbeexempt from filing the annual group capital
+calculation.
+“(4)Ifthe lead state commissioner determines thatan insuranceholdingcompany
+system no longer meets one ormoreofthe requirementsforan exemption from filingthe group
+capital calculation under this section, the insuranceholdingcompany system shallfilethe group
+capital calculation atthenext annual filing date unless givenan extensionby the lead state
+commissionerbased onreasonable grounds shown.
+“(K-3)(1) Theultimate controllingpersonofevery insurersubject to registration under
+this act and also scoped into theNAIC liquidity stresstest framework shall filethe results ofa
+specific year’s liquidity stress testwith the lead state commissioner, as determined by the
+procedureswithinthe Financial Analysis Handbook adoptedby theNAIC.
+“(2)(A) Any change to theNAIC liquidity stresstest framework or tothe data
+yearfor whichthe scope criteriaareto be measured shall beeffective onJanuary |ofthe year
+following the calendaryear when such changes areadopted.
+“(B) Forthepurposesofparagraph (1)ofthis subsection, insurers meeting
+atleast one threshold ofthe scope criteriashal! beconsidered scoped into theNAIC liquidity
+stress test framework for the specified data year unless the lead state commissioner, in
+consultationwith theTask Force, determinesthe insurer should not be scoped into the framework
+forthat data year, Insurers thatdo not trigger at least onethresholdofthe scopecriteria shallbe
+considered scoped out oftheNAIC liquidity stresstest framework for the specified datayear,
+unless the lead state insurance commissioner, in consultationwiththeTask Force, determines the
+3
+
+ENROLLED ORIGINAL
+insurer should be scoped into theNAIC liquidity stress test framework forthat datayear.
+(3) Whenthe District is serving asthe lead state commissioner, in consultation
+withtheTask Force, it shall evaluate concernsofhaving insurers scoped inandoutof theNAIC
+liquidity stress test framework on a frequent basis as partofthe determination for an insurer.
+“(4) Theperformance of, and filing oftheresultsfrom, a specific year’s liquidity
+stresstestshall comply with theNAIC liquidity stress test framework’s instructions and
+reportingtemplatesfor thatyear and any lead state commissionerdeterminations, inconjunction
+with the Task Force, providedwithinthe NAIC liquidity stress testframework.”
+(c) Section 7 (D.C. Official Code § 31-706) is amended by adding newsubsections (e)
+and (£) to read as follows:
+“(e)(1)(A)Ifaninsurer subject to this act is deemed by the Commissionerto be ina
+hazardous financial conditionas provided in section 2 ofthe Standards to Identify Insurance
+Companies Deemedto Be inHazardous Financial Condition Act of1993, effective October 21,
+1993 (D.C. Law 10-43; D.C. Official Code § 31-2101), or aconditionthatwouldbegrounds for
+supervision, conservation, or a delinquency proceeding, the Commissioner may require the
+insurer to secure and maintain either adeposit, held by the Commissioner, or abond, as
+determinedby the insurer at the insurer’s discretion, for the durationof the contractual
+obligations or agreements held by the insurerorthe durationoftheexistence ofthe condition for
+whichthe Commissionerrequired the deposit orthe bond.
+“(B) In determiningwhether to exercise the Commissioner's authority
+undersubparagraph (A) ofthis paragraphto requirea insurerto secureand maintain a deposit or
+bond, the Commissionermay considerwhether concerns exist with respect to the affiliated
+person’s ability to fulfill the contractual obligations oragreements ofthe insureriftheinsurer
+were tobe put into liquidation.
+“(C)Ifthe insurer is deemed to be ina hazardous financial conditionora
+condition thatwould be grounds for supervision, conservation, or a delinquency proceeding, and
+adeposit orbond is necessary,the Commissioner has discretion to determine the amountofthe
+deposit orbond, not to exceed thevalueofthe contractual obligations oragreementsofthe
+insurerinany one year, and whether such deposit or bond shouldbe requiredfor a single
+contract, multiple contracts, oracontract only with aspecificperson or persons.
+“(2)(A) All records and dataofthe insurer heldby an affiliate are and remainthe
+property ofthe insurer, are subject to control ofthe insurer, shall be identifiable, and shallbe
+segregated orreadily capable ofsegregationatno additional costto the insurerfrom all other
+persons’ records and data. This includes all records and data thatareotherwise the property of
+the insurer, in whatever form maintained, including claims and claimfiles, policyholder lists,
+application files, litigation files, premiumrecords, rate books, underwritingmanuals, personnel
+records, financial records orsimilar records within the possession, custody orcontrolof the
+affiliate.
+“(B)Atthe requestofthe insurer,the affiliate shall provide thatthe
+receiver can obtain a complete setofall records ofany type thatpertain to the insurer’s business,
+4
+
+ENROLLED ORIGINAL
+obtain access to the operating systems on which the data is maintained, obtain the software that
+runs those systems eitherthrough assumptionoflicensing agreements or otherwise, and restrict
+theuse ofthe data by the affiliateifit is not operating the insurer’s business.
+“(C) The affiliate shallprovideawaiver of any landlord lienorother
+encumbranceto givethe insurer access to all recordsand data inthe event ofthe affiliate’s
+defaultunder a lease or otheragreement.
+(3) Premiums or otherfunds belonging to the insurer that are collectedby or held
+by an affiliate are the exclusive property oftheinsurer and shall be subjectto the control ofthe
+insurer; any right ofoffset inthe event an insurer is placed into receivership shall be subjectto
+theInsurers RehabilitationAct of1993, effective October 15, 1993 (D.C. Law 10-35; D.C.
+Official Code § 31-1301erseq.).
+“(f(1) Any affiliatethat is party to anagreementorcontract with adomestic insurerthat
+is subject to subsection (a)(2)(D) ofthis sectionshall be subjectto thejurisdictionofany
+supervision, seizure, conservatorship, or receivership proceedings against the insurerand to the
+authorityofany supervisor, conservator, rehabilitator or liquidator forthe insurerappointed
+pursuant to Districtlaw, forthe purposeofinterpreting, enforcing, andoverseeing theaffiliate’s
+obligations under the agreement or contractto perform services for the insurer that are:
+“(A) Anintegral part oftheinsurer’s operations, including management,
+administrative, accounting, data processing, marketing, underwriting, claimshandling,
+investment, or any othersimilar functions; or
+“(B)Essentialtotheinsurer’s abilityto fulfill itsobligations under
+insurance policies.
+“(2) The Commissionermay require that an agreement or contract for the
+provisionofservicesdescribed inparagraph (1)(A) or(B) ofthissubsectionspecify thatthe
+affiliateconsentsto thejurisdiction as set forth in paragraph(1)ofthis subsection.”,
+(d) Section 9 (D.C. Official Code § 31-708) is amended as follows:
+(1) Subsection (a) is amended by striking the phrase“shall be confidential” and
+insertingthe phrase“are recognized by the Districtasbeingproprietary andto containtrade
+secrets, and shallbe confidential” in its place.
+(2) Anew subsection (a-1) is added to read as follows:
+“(a-1) Subject to theproviso in subsection (a) ofthis section, for purposes ofthe
+informationreported and provided to the Department ofInsurance, Securities, andBanking
+pursuant to section6(k-2) and (K-3), the Commissionershall maintain the confidentiality of:
+“(1) The group capital calculation and group capital ratioproduced within the
+calculation and any group capital information received from an insurance holding company
+supervised by the Federal Reserve Board or anyU.S. group-wide supervisor; and
+(2) The liquidity stress test results and supporting disclosures and any liquidity
+stress test information received from an insurance holdingcompany supervised by the Federal
+Reserve Board and non-U.S. group wide supervisors.”.
+(3) Subsection (c) is amendedas follows:
+5
+
+ENROLLED ORIGINAL
+(A) Paragraph (1) is amended to read as follows:
+“(1) May sharedocuments, materials or other information, includingthe
+confidentialandprivileged documents, materials, or information described at subsection (a) of
+this section, and which shall include proprietary andtrade secretdocumentsandmaterials, with
+otherstate, federal, and international regulatory agencies,theNAIC, any third-party consultants
+designated by the Commissioner, and state, federal, and international lawenforcement
+authorities, includingmembers ofany supervisory college described in section 8a; provided, that
+the recipient agrees inwriting tomaintain theconfidentiality andprivileged statusofthe
+document, material, or other information, andverifies inwriting the legal authority to maintain
+confidentiality.”,
+(B) Paragraph (1A) is amended by strikingthephrase“section 6” and
+inserting thephrase “section 6(k-1)” in its place.
+(C) Paragraph (2) is amendedby striking thephrase “information, from
+the NationalAssociation ofInsurance Commissioners” andinserting thephrase“information,
+including proprietary andtrade secret information, fromNAIC” in its place.
+(D) Paragraph (3) is amendedto read as follows:
+(3) Shall enter into writtenagreements with theNAIC and anythird-party
+consultantdesignatedby the Commissionergoverning the sharing and use ofinformation
+provided pursuant to this act and consistentwith this subsection, which shall:
+“(A) Specify procedures and protocolsregarding theconfidentiality and
+security of information shared with the NAIC or a third-party consultantdesignated by the
+Commissioner pursuant to this act, includingprocedures and protocols for sharingbytheNAIC
+withother state, federal orinternational regulators. The agreement shallprovide thatthe recipient
+agrees inwritingto maintain the confidentiality andprivileged status ofthedocuments, materials
+or other information and has verified in writing the legal authority to maintain such
+confidentiality;
+“(B) Specify that ownership ofinformation shared withtheNAIC or a
+third-party consultantpursuant to this actremains withthe CommissionerandtheNAIC’s ora
+third-party consultant’s useof the information is subject to the direction ofthe Commissioner;
+“(© Excluding documents, material, or informationreported pursuantto
+section 6(k-3), prohibit theNAIC orthird-party consultant designated by the Commissionerftom
+storing information shared pursuant to this act ina permanentdatabase after theunderlying
+analysis is completed;
+“(D) Require prompt notice to be given to an insurer that the insurer's
+confidential information inthepossessionofthe NAIC ora third-party consultantdesignated by
+the Commissioner pursuant to this act is subject to a request orsubpoena to theNAIC or athird-
+party consultantfor disclosure or production;
+“(B) Require theNAIC ora third-party consultant designated by the
+Commissioner to consent to intervention by an insurer in any judicial or administrative action in
+whichthe NAIC or a third-party consultantmay be required to disclose confidential information
+6
+
+ENROLLED ORIGINAL,
+about the insurersharedwiththeNAIC orathird-party consultant andits affiliates and
+subsidiariespursuant to this act; and
+“(F) Forreporting ofdocuments, material, orinformationpursuantto
+section6(k-3), inthe caseofan agreement involving a third-party consultant designated by the
+Commissioner, provide fornotification ofthe identityoftheconsultanttotheapplicable
+insurers.”,
+(4) Subsection (4-1) is amendedby striking theabbreviation “NAIC” and
+inserting thephrase “NAIC, orathird-party consultant designated bythe Commissioner” inits
+place.
+(5)Anew subsection (d-2) is addedto read as follows:
+“(d-2) Except as otherwiserequired under this act, no insurer, broker, or otherperson
+engaged in any manner in the insurance business may make, publish, disseminate, circulateor
+placebefore thepublic, orcausedirectly orindirectly to be made,published, disseminated,
+circulated orplacedbefore thepublic in anewspaper, magazine or otherpublication, orinthe
+formofanotice, circular, pamphlet, letterorposter, or overany radio ortelevision station or any
+electronicmeansofcommunicationavailable to thepublic, orinany otherway asan
+advertisement, announcement, or statementcontaining a representation orstatement, with regard.
+to the group capital calculation, group capital ratio, the liquidity stress testresults, or supporting
+disclosures for the liquidity stress testofany insurer or any insurer group, or of any component
+derived inthe calculation; provided,that ifany materially false statement withrespectto the
+group capital calculation, resulting group capital ratio, a falseormisleading comparisonofany
+amountto an insurer’s or insurance group’s group capital calculation or resulting group capital
+ratio, liquidity stresstest result, supporting disclosures forthe liquidity stresstest, or afalse or
+misleading comparison ofany amount to an insurer’s or insurance group's liquidity stress test
+result or supportingdisclosures is published in any writtenpublication andthe insurer is able to
+demonstrate to the Commissionerwithsubstantial proofthefalsity ofsuch statement or its false
+or misleadingnature as the case may be, then the insurer may publish announcements in a
+written publication ifthe sole purposeofthe announcementis to rebut the materially falseor
+misleadingstatement.”.
+Sec. 3. Fiscal impact statement.
+‘The Council adopts the fiscal impactstatement in the committee report as the fiscal
+impact statement required by section 4aofthe General LegislativeProceduresAct of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C, Official Code § 1-301.47a).
+Sec. 4. Effective date.
+This act shall take effect following approval by the Mayor (or in the eventofveto by the
+Mayor, actionby the Couneil to override the veto) and a30-day periodofcongressional review
+
+ENROLLED ORIGINAL
+as provided in section 602(c)(1) of the District ofColumbia Home RuleAct, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+1 Ye—
+airman
+Councilofthe District ofColumbia.
+District ofColumbia
+APPROVED
+APRIL 22, 2026
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo, 826-0426
+[X]ITEMONCONSENT CALENDAR
+[gaction FirstReading,CC
+DTVOTEDATE March3,2026
+[avoicevoTE ‘Approved
+RECORDEDVOTE ONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE—Result
+[C ounc Member [Aye [Nay NV [AB [Rec|Counct Member {aye |Nay|NV_[AB_|Reo| Councli Member |Aye |Nay NV [AB|Ree
+Ch airman Mendetson| X Frain x Pinto
+‘ Allen x Henderson x R. White
+Bonds x Lewis George _| x T. White
+Crawfors x Nadeau x
+Felder x Parker x
+X-indicateVote ‘AB~Absent NV-Preset,Not Voting “Rec-Recused
+CERTIFICATIONRECORD
+Seoretary to thdCounc Date
+DocketNo, B26-0426
+[X] ITEMON CONSENTCALENDAR
+[XJACTION Final Reading,CC
+(X]VOTE DATE March31,2026
+[x]VOICEVoTE ‘Approved
+RECORDEDVOTE ONREQUEST
+ABSENT
+[ROLLCALL VO-TResEutt
+‘ CouncilMember |Aye [Nay [NV [AB [Ree[CouncilMember [Aye [Nay |NV [a8 [Rec! Council Member. [Aye |Nay| NV. [AB [Rec
+ChairmanMendelson] X Framin x Pinto
+Allen x Henderson x White
+Bonds x LewisGeorge | x White
+C rawford x Nadeau x
+Folder x Parker x
+X -IndicateVote - ABAbsent NV. Pregent,NotVoting - “Rec Recused
+CERTIFICATION RECORD
+4-77-26
+oSie ee Date
