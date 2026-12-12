@@ -1,0 +1,145 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-52
+INTHE COUNCILOF THE DISTRICT OF COLUMBIA
+APRIL 22, 2025
+Topreserve,on an emergency basis, foreclosureprotections forhomeowners whoapplied for
+funding from theDC HomeownerAssistanceFund program before September 30, 2022,
+and whose applications remain underreview, pending approval, pending payment, or
+underappeal,and to require that notices continueto besent tohomeowners informing
+themoftheDC Homeowner Assistance Fund program beforea foreclosure action.
+BEIT ENACTED BYTHE COUNCIL OF THE DISTRICTOF COLUMBIA, Thatthis
+act may be cited asthe“Foreclosure Moratoriumand Homeowner Assistance Fund Coordination
+Emergency Actof2025”.
+Sec. 2. Foreclosuremoratorium.
+(a)(1) From July 1, 2022, through September 30, 2022, no residential foreclosure may be
+initiated or conducted under section 539 or section 95of An ActTo establishacodeoflaw for
+the District ofColumbia, approved March 3, 1901 (31 Stat. 1274/1204; D.C. Official Code §§
+42-815 and42-816) (“section 539 orsection 95”), no sale maybe initiated or conducted under
+section 313(c)ofthe Condominium Actof 1976,effective March 29, 1977 (D.C. Law 1-89; D.C.
+Official Code § 42-1903.13(c)),and nojudgment foreclosingthe rightofredemption shall be
+entered under D.C. Official Code § 47-1378 if:
+(A) A homeowner ortheirrepresentative applies for financial assistance to
+cureadebtor default withfunds fromthe DepartmentofHousingand Community
+Development’s DC HomeownerAssistance Fund (“DC HAF”), or a similar government fund
+established toassist homeowners impacted by theCOVID-19public emergency orpublic health
+emergency declared pursuant to the District ofColumbia Public Emergency Act of1980,
+effective March 5, 1981 (D.C. Law 3-149; D.C, Official Code § 7-230] etseg.) (“financial
+assistanceapplication”);
+(B) The financial assistanceapplication is under review, pendingapproval,
+pending payment, orunderappeal; and
+(©) Proofothfe financial assistanceapplication status described in
+subparagraph (B)ofthis paragraph is presented,as a papercopy or through an electronic
+1
+
+ENROLLED ORIGINAL
+medium, including through communications facilitated by the online DC HAF application portal,
+to themortgage lender, condominium association, homeownersassociation, ortaxsale
+purchaser, or to an agent acting as a representative for any housing or financingentity to which
+thehomeowner is indebted.
+(2)(A) Beginning on July 25, 2022, a mortgage lender, condominium association,
+homeowners association, or tax salepurchaser, or an agentacting as a representative for any
+housing orfinancing entity to which ahomeowner is indebted, may beginto send notices to warm.
+ofintentionto initiate or continue foreclosure actions, but no foreclosureaction described in
+paragraph(1)ofthis subsection may proceed priorto 30 days afterahomeowneris first senta
+‘warning notice.
+(B) Before September 30, 2022, all foreclosure notices and foreclosure
+‘warningnotices sent pursuant to subparagraph(A) ofthis paragraph shall:
+(i) Be sent by postal andelectronicmail to ahomeowner's last
+known home and email address;
+(ii) Inform the homeowner ofDC HAF andthe program’s potential
+ability to cureeligiblehousing debts, includingthe specific typeofdebtordebts owed to the
+entity sending the notice; and
+(iii) Explain the September 30, 2022, deadlinetoapply to DC HAF
+to delay or preventfurther foreclosure action.
+(C) AfterOctober 1, 2022, all foreclosure notices and foreclosure warning
+notices sent pursuant to subparagraph (A) ofthis paragraphshall:
+(i) Be sent by postal and electronic mail to a homeowner’s last
+known home and email address; and
+(ii) Inform the homeowner ofDC HAF and the program’s potential
+ability to cure eligible housing debts, including the specific type ofdebtordebts owed to the
+entity sending the notice.
+(D) If, prior to the effective date ofthe Foreclosure Moratorium and
+Homeowner Assistance Fund CoordinationEmergency AmendmentActof2022, effective
+November 22, 2022(D.C. Act24-674; D.C. Official Code § 42-851.01), a mortgage lender,
+condominium association, homeowners association, or taxsale purchaser, oran agent acting as a
+representative forany housing or financingentity to which ahomeowneris indebted sent a
+noticeofan intention to initiate, notice to initiate, or notice tocontinue foreclosureactions
+without information about DC HAF, a new notice must be sentprior to the continuation ofany
+foreclosure actioninforming the homeownerofthe availability ofDC HAFand the program’s
+potential ability tocure eligible housing debts, including the specific type ofdebt or debis owed
+tothe entity sending the notice;
+(3)The Mayor, orthe Mayor’s designee, shall ensure:
+(A)A homeowner applying for DC HAF relief, or forsimilargovernment
+funds established toassisthomeowners impacted by the COVID-19 public emergency or public
+
+ENROLLED ORIGINAL
+healthemergency declared pursuant to the District of ColumbiaPublic Emergency Act of 1980,
+effective March 5, 1981 (D.C. Law 3-149; D.C. Official Code § 7-2301 er seq.), is provided with
+documentationin a timely and ongoing manner that will enable the applicantto present proofof
+financial assistance application statusas described inparagraph (1)(C) ofthis subsection; and
+(B) Editable sample foreclosure warningnotices that include information
+about debtreliefavailable throughDC HAF are published on the DC HAF website for use by
+housing orfinancingentities to which a homeowner may be indebted.
+(b)(1) Ifahomeownersubmitted a DC HAF financial assistanceapplication priorto
+‘September 30, 2022 and provided proofoftheapplication status pursuant to subsection (a)(1)(C)
+ofthis section, and the application remains under review, pending approval, pending payment, or
+under appeal as of September 30, 2022, until such time as DC HAF payments canbe madeor the
+homeowner’s application is denied following appeal, ifany, the homeowner shall not be subject
+toa:
+(A) Residential foreclosure initiated orconducted undersection 539 or
+section 95;
+(B) Sale initiated orconducted undersection 313(c) ofthe Condominium
+Actof 1976, effective March 29, 1977 (D.C. Law 1-89; D.C. Official Code § 42- 1903.13(c)); or
+(©) Judgment foreclosingthe rightofredemptionunder D.C. Official
+Code § 47-1378.
+(2)The Mayor shall make every effort to make DC HAF payments as quickly as
+practicable to qualified homeowners, theirrepresentatives, or housing orfinancing entities to
+which ahomeowner is indebted to cure anydebtsordefaults eligible for assistance.
+Sec. 3. Applicability.
+This act shall apply as ofOctober 16, 2024.
+Sec. 4. Fiscal impactstatement,
+‘The Council adopts the fiscal impact statement ofthe Budget Director as the fiscal impact
+statement required by section 4a ofthe General Legislative Procedures Act of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a)..
+Sec. 5. Effective date.
+This act shall take effect following approval by the Mayor (or in the eventofa veto by
+the Mayor, action by the Council to override theveto), and shall remain in effect forno longer
+than 90 days, as provided foremergency acts ofthe Councilofthe District ofColumbia in
+
+ENROLLED ORIGINAL
+section 412(a)ofthe District ofColumbia Home Rule Act, approved December24, 1973 (87
+Stat. 788; D.C. Official Code§ 1-204.12(a)).
+\irman
+Councilofthe District ofColumbia
+APPROVED
+APRIL 22, 2025
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+[ ]ITEMONCONSENTCALENDAR
+[XTACTION FinalReading
+April 1,2025
+[X]VOTEDATE
+[x1VvoicevoTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+{ ]ROLLCALLVOTE—Resutt
+[Counc Member Aye[Nay[NV[AB [Rec[Counc Member[Aye[Nay[NV [AB[Rec|Counc!Member [Aye [Nay|NV [AB[Rec
+Chairman Mendetson| X Henderson |X Pinto
+‘ Allen x LewisGeorge _|x R. White
+B onds x M eDuffe x
+Felder x Nadeau x
+Frumin x Parker x
+X -IndicateVote AB~Absent NV--Present,NotVoting Rec -Recused
+CERTIFICATIONRECORD
+oe 7a

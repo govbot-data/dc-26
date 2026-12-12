@@ -1,0 +1,864 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+.C. ACT 26-344
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA.
+JUNE 25, 2026
+To amend Title I ofthe Attorney General for the District ofColumbiaClarification and Elected
+Term Amendment Actof2010 to authorize theuseofinterrogatories in investigations; to
+amend the Abuse, Neglect, and Financial Exploitation ofVulnerableAdults and the
+ElderlyAct of2000 to clarify that injunctive reliefmay includeaffirmative action; and to
+amend Chapter 39ofTitle28of the District ofColumbia Official Code to clarify its
+application and provide enhanced remedies to secure compliance, to authorize fines,
+costs, and fees forfailureto fully comply with an investigative subpoena, to clarify that
+FederalTradeCommission precedents shouldbe interpreted in a manner mostfavorable
+to consumers, to grant additional consumerprotection enforcement authority to the
+Department ofLicensing and ConsumerProtection, to clarifythat theOffice of
+Administrative Hearings hasjurisdiction over appeals ofaction takenby the Department
+ofLicensing and Consumer Protection, to clarify that unlawful and abusivetrade
+practices are prohibited, to provide that overcharging consumers forgoods and services,
+failure to post theprice ofgoods, services andmerchandise, and the failure to comply
+with construction industry standards are unfairand deceptive tradepractices, toprohibit
+retaliation for consumercomplaints and aiding and abetting prohibitedtradepractices, to
+clarify complaint procedures, to expressly authorize asset freezes as injunctive relief, to
+setmandatoryminimum penalties forviolations and recoveryofcosts and fees for
+enforcement and investigative measures in Attormey General actions, to require
+confidentiality agreements and protective orders entered into by the Attorney General to
+permit sharing confidential documents with law enforcement agencies abidingby the
+agreementorprotective order, to authorizethe useofinterrogatories in investigations, to
+specify that service may be madebyanymethod reasonably calculatedto give actual
+notice, to allow useofsworn investigative statements forperjuryprosecutions, and to
+allowthe Mayor to issuerules concerning the Departmentof Licensingand Consumer
+Protection and the AttorneyGeneral to issue any other rules necessaryto carry outthe
+chapter.
+
+ENROLLED ORIGINAL
+BE ITENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, Thatthis
+act may be cited as the“Enhancing ConsumerProtection Procedures AmendmentActof2026”.
+Sec. 2. Title I ofthe Attorney General forthe District ofColumbia Certification and
+Elected TermAmendmentActof2010,effective May 27, 2010 (D.C. Law 18-160; D.C. Official
+Code § 1-301.81 et seq.), is amended as follows:
+(a) Section 108d (D.C. Official Code § 1-301.88d) is amendedto read as follows:
+“Sec. 108d.Authority to issue subpoenas in investigation ofconsumerprotection matters.
+“(a) In an investigation into unfair,deceptive, unconscionable, or fraudulent trade
+practices by or between amerchant orconsumer, as defined in D.C. Official Code § 28-3901, the
+Attomey General,or theAttorney General’s designee, may:
+“(1) Subpoenaindividuals or corporate representatives;
+“(2)Administeroaths;
+“(3) Examine individuals or corporate representatives under oath;
+“(4) Require sworn answers inwriting to written interrogatories; or
+(5) Compel productionofrecords, books, papers, contracts, andother
+documents, verified by a sworn certificate ofcompletion.
+*(b) Subpoenas or interrogatories issued pursuant to subsection (a)ofthis section or D.C.
+Official Code § 28-3910 shall contain the following:
+“(1) Thename ofthe person from whom testimony is sought orthedocumentsor
+materials requested;
+“(2)Theperson at the Office oftheAttorney General to whom thedocuments
+shall be provided;
+(3) A detailed listofthe specific documents, books, papers, of objectsbeing
+requested, ifany;
+“(4) The date, time, and placethattherecipient is to appearto give testimony or
+produce the materials specified under paragraph (3)ofthis subsection, or both;
+“(5)Ashort, plain statementofthe recipient’s rights and the procedure for
+enforcing andcontestingthe subpoena: and
+*(6)ThesignatureoftheAttorney General, orthe Attorney General’s designee,
+approvingthe subpoena request.
+“(c) Unlessotherwise permitted by the OfficeoftheAttorney General, only attorneys for
+the Officeof theAttomey General and theirstaff, otherpeople involved in the investigation, the
+witnessunder examination, his orherattorney, interpreters when needed, and, for the purpose of
+taking the evidence, astenographeroroperatorofa recording device may be present during the
+taking oftestimony.
+“(d) In the case ofrefusal to comply fully with a subpoena orinterrogatories issued under
+this section, theAttorney General may petition the Superior Courtofthe District ofColumbia for
+2
+
+ENROLLED ORIGINAL
+an order requiring complete compliance and, where appropriate, imposing a fine payable to the
+District. Inassessing any fine for incompleteor inadequate compliance with the subpoena, the
+court shall considerthe income and assets ofthe person orentity being fined to ensure that the
+monetary fine meaningfully deters inadequatecompliance.Any failureto obey the order ofthe
+court may be treated bythe court as contempt.
+*(e)Any person to whom a subpoena has been issued underthis section or pursuantto
+D.C. Official Code § 28-3910 may exercisethe privileges enjoyed by all witnesses, and may
+move to quash or modify the subpoena in the SuperiorCourt ofthe District ofColumbia on
+grounds including:
+“(1) TheAttomey General failed to follow or satisfy theprocedures set forth in
+thissection; or
+(2)Any grounds thatexistunderstatute orcommon lawforquashing or
+modifying a subpoena or request for interrogatories.
+“ Inany action in the Superior Courtofthe District ofColumbiapertaining to a
+subpoena issued underthis section, orpursuant to D.C. Official Code § 28-3910, theAttorney
+General shall beentitled to recover the costsofthe action and reasonable attorneys’ fees.”.
+(b) Section 108e (D.C. Official Code § 1-301.88e) is amendedto read as follows:
+“Sec. 108. Authority to issue subpoenas inmatters involving the financial exploitation of
+vulnerable adults and the elderly.
+“(a) Notwithstanding section 110(a), and subject to therequirementsofthis section, for
+the purposes ofseekingreliefunder sections207 and 208ofthe Criminal Abuse and Neglect of
+VulnerableAdults Act of2000, effectiveNovember23, 2016 (D.C. Law21-166; D.C. Official
+Code §§ 22-937and 22-938), the Attorney General, or the Attorney General’s designee, shall
+have the authority to:
+“(1) Subpoena individualsorcorporate representatives;
+“(2)Administer oaths;
+“(3) Examine individuals or corporaterepresentatives under oath;
+“(4) Require sworn answers in writing to written interrogatories; or
+“(5) Compel production ofrecords, books, papers, contracts, and other
+documents, verified by a sworn certificate ofcompletion.
+“(b)(1) The authority granted by this section may only be used in furtherance ofseeking
+reliefundersections 207 and 208ofthe Criminal Abuse and Neglect ofVulnerableAdults Actof
+2000, effective November 23, 2016 (D.C. Law 21-166; D.C. Official Code §§ 22-937 and22-
+938).
+“(2)Testimony obtained pursuantto this authority shall notbe usedin furtherance
+ofa criminal investigation related to aviolationofsection 203aofthe CriminalAbuse and
+Neglect ofVulnerableAdults Actof2000, effective November23, 2016 (D.C. Law 21-166; D.C.
+
+ENROLLED ORIGINAL,
+Official Code § 22-933.01), andshail not be admissible in acriminal proceeding against the
+person who provided the information.
+“(c)The Attorney General shall not havethe authority granted bythis sectionifan
+indictment, information, orpetition hasbeen filed with thecourt formally chargingthetargetof
+the investigation with a violation ofsection 203a ofthe CriminalAbuse and Neglect of
+VulnerableAdultsAct of2000, effectiveNovember23, 2016 (D.C. Law 21-166; D.C. Official
+Code § 22-933.01).
+“(d) Powers granted pursuantto this section shall not be delegated other than to the Chief
+Deputy Attorney General, a DeputyAttorney General, or anAssistantDeputyAttorney General.
+“(e) Subpoenas or requests for interrogatories issuedpursuant tothis section shall contain
+the information required in section 108d(b).
+“(f) Unless otherwisepermitted by the Office ofthe Attorney General, only attorneys for
+the OfficeoftheAttorney General and their staff, other people involved in the investigation, the
+witness under examination, his ot her attorney, interpreters when needed, and, for the purposeof
+taking the evidence, a stenographeroroperatorofarecording device may be present during the
+takingoftestimony.
+“(g) In the case ofrefusal to obey a subpoena orrequest forinterrogatories issued under
+this section, theAttorney General may petitionthe SuperiorCourtoftheDistrictofColumbiafor
+an order requiringcompliance and where appropriate, imposing afine payableto the District.
+Any failure to obey the orderofthe court may be treated bythe court as contempt. In any action
+inthe Superior Courtofthe District ofColumbiapertainingto a subpoena issued under this,
+section, theAttorney General shall be entitled to recoverthecostsofthe action and reasonable
+attorneys’ fees.
+“(h)Any personto whom asubpoena orrequest forinterrogatories has been issued under
+this sectionmay exercise theprivileges enjoyedby all witnessesand may moveto quashor
+modify the subpoenain the SuperiorCourtofthe DistrictofColumbia for the following reasons,
+including:
+“(1) TheAttomey General failed to follow or satisfy the procedures set forth in
+this section;
+“(2) TheAttorney General lacked the authority to issue the subpoena orrequest
+for interrogatories under this section; or
+“(3)Any othergrounds that exist under statute orcommon law forquashing or
+modificationof asubpoenaor request for interrogatories.”.
+Sec. 3.The Abuse, Neglect, and Financial ExploitationofVulnerable Adults and the
+Elderly Act of2000, effectiveJune 8, 2001 (D.C. Law 13-301; D.C. Official Code § 22-931 et
+seq.), is amended as follows:
+(a) Section 207(a)(1)(D.C. Official Code § 22-937(a)(1)) is amended to readas follows:
+4
+
+ENROLLED ORIGINAL
+“(1)Atemporary orpermanent injunction, includingrequiringthe violator to take
+affirmative action;”.
+(b) Section 208(a) (D.C. Official Code § 22-938(a)) is amended as follows:
+(1) Paragraph (1) is amended to read as follows:
+“(1) A temporary restraining order, including requiringthe violator totake
+affirmative action:”.
+(2) Paragraph (2) is amended to read as follows:
+“(2) A preliminary injunetion, including requiring the violator to take affirmative
+action;”.
+Sec. 4. Chapter 39 ofTitle28 oftheDistrict of Columbia Official Code is amended as
+follows:
+(a) The tableofcontents is amended by striking the phrase “28-3904. Unfair ordeceptive
+trade practices.” and inserting the phrase “28-3904. Unfair, deceptive, orabusive trade
+practices.” in its place.
+(b) Section 28-3901 is amended as follows:
+(1) Subsection (a) is amended as follows:
+(A) Paragraph (2) isamended toreadas follows:
+“(2)“Consumer” means:
+“(A) When used as a noun, a person who, other than forpurposes of
+resale, doesor wouldpurchase, lease (as lessee), orreceive consumer goods orservices,
+including as a co-obligororsurety, ordoes or would otherwise providethe economic demand for
+atrade practice, or who donates money orgoods to acharitable purpose or other non-profit
+organization; or
+“(B) When used as anadjective,describes anything, without exception,
+that:
+“(@ Aperson doesor would purchase, lease (as lessee),or receive
+and normally use forpersonal, household, or family purposes, or is money orgoods aperson
+donates or would donate to a charitable purpose or othernon-profit organization; or
+“Gi)A person described in § 28-3905(k)(1)(B) or (C) purchases or
+receives in otder to test or evaluate qualitiespertaining to use for personal, household, family, or
+charitable purposes.”.
+(B) Paragraph (3) isamended to readas follows:
+“(3) “Merchant” meansaperson, whether organized or operating forprofitor for
+a nonprofitpurpose, who in the ordinary course ofbusinessdoes or would sell, lease, supply, or
+transfer, either directly or indirectly and with orwithout cost to theconsumer, consumergoods or
+services, or aperson who in theordinary course ofbusiness doesorwould supply the goods or
+
+ENROLLED ORIGINAL.
+services thatare or would be the subjectmatterof a trade practice. For the purposes ofthis
+chapter:
+“(A) Aperson need nothave a contractual relationship with the consumer
+to qualify as amerchant;
+“(B) Except as provided insubsection (e)ofthis section, the term
+“merchant” does not include the District ofColumbia, its agencies orinstrumentalities, orany
+employee thereof acting within the scopeofthe employee’s official duties; and
+“(C) Theterm “merchant”:
+“(i) Mayinclude aperson, who, in the ordinary courseof business,
+provides goods or services to or on behaolffamerchantin thecourse of,related to, or incidental
+to aconsumertransaction;
+“(i) Shall include the successorsorassignsofa merchant, and
+such successors orassigns shall be subject to the same claims and defenses the consumerhad
+against any predecessor merchant; and
+“( i i i) Shall include persons involved in the conduct or execution ofa
+charitable solicitation.”.
+(C) Paragraph (6) is amended by striking the phrase “a sale, leaseor
+transfer, ofconsumer goodsorservices;” and inserting thephrase “a sale, lease,ortransferofa
+consumer good orservice, orcharitable solicitation;” in its place.
+(D) Paragraph (7) is amended by striking the phrase “real estate
+transactions, and consumer servicesofall types;” andinserting the phrase “charitabledonations,
+real estate transactions, and consumerservicesofall types;” in itsplace.
+(E) Paragraph(10) is amendedto read as follows:
+“(10)“Choifethfe Office ofEnforcement” means the senioradministrative
+officerofthe Department's Office of Enforcement who is delegated the responsibilityofcarrying
+out certain duties specified under § 28-3905;".
+(F) Paragraph (11) is repealed.
+(G) Paragraph (12) is amended by striking thephrase “; and” and inserting
+asemicolonin itsplace.
+(H) Paragraph (13) is repealed.
+(I) Paragraph (14)(B) is amended by striking the period and inserting a
+semicolon in its place.
+(J) Paragraph (15) is amended by strikingthe period and inserting the
+phrase “; and” in its place.
+(K)Anew paragraph (16) is added to read as follows:
+“(16) “Infant formula product” meansa food which purportsto be,or is
+represented forspecial dietary use solely as, a food for infants by reason ofits simulation of
+human milk orits suitability as acomplete orpartial substitute for human milk.”.
+6
+
+ENROLLED ORIGINAL
+(2) Subsection (b) is amended as follows:
+(A) Paragraph (1) isamended to read as follows:
+“(1) assure that ajust mechanism exists to remedy all impropertradepractices, by
+any merchant and atany stage or relatedornecessary point in the economic process whether
+before, during thecourse of, or afterthe original transaction;”.
+(B) Paragraph(2) isamended by strikingthe phrase “; and” and insertinga
+semicolon in its place.
+(©) Paragraph (3) isamended by striking the period and inserting the
+phrase “; and” in its place.
+(D)Anewparagraph (4) is added to read as follows:
+“(4) deter the continuing use ofimpropertrade practices.”.
+(3) Subsection (d) is amended to read as follows:
+“(d) In construingthe terms ofthis chapter, due consideration and weight shall be given
+to:
+“(1) The interpretation by theFederal Trade Commission (“FTC”) and the federal
+courtsofthe term “unfair or deceptive act or practice, as employed insection 5(a) of An Act To
+create a Federal ‘Trade Commission, to define its powersand duties, and forother purposes,
+approved September 26, 1914 (38 Stat. 719; 15 U.S.C. § 45(a))s
+““(2) Interpretative guidance, includingthe Guides forthe Use of Environmental
+Marketing Claims (“Green Guides”), 16 C.E.R. Part 260, published by the TC; and
+(3) The interpretation by theConsumerFinancial Protection Bureau and the
+federal courts ofthe term "abusive act orpractice”, asemployed in section 1031(d) ofthe
+Consumer Financial ProtectionAct of2010,approved July 21, 2010 (124 Stat. 2005; 12 U.S.C. §
+5531(@).”.
+(4)A newsubsection (f) is added to read as follows:
+““(P) In any action brought underthischapter, the burden ofproof shall be by the
+preponderanceofthe evidence, unless otherwise specified in this chapter.”.
+(©) Section28-3902 is amended as follows:
+(1) Subsection (c) isamended to read as follows:
+“(c)The Directorof the Departmentof Licensing and ConsumerProtection shall exercise
+the powers set forth in § 28-3905 through the Office ofEnforcement, and shall appointa Chiefof
+the Office of Enforcement, who may carry out investigative, conciliatory, and other duties
+assigned by the Director.”.
+(2) Subsections (e) and (i) are repealed.
+(d) Section 28-3903 is amended as follows:
+(1) Subsection (a) is amended as follows:
+(A)New paragraphs (3A), (3B), and (3C) are added to read as follows:
+
+ENROLLED ORIGINAL
+“GA) summarily suspend a license for failure to comply with the Department's
+ceaseand desist order as determined by the Department in accordance with § 28-3903a;
+“(B) summarily suspenda licenseifthe Departmentdetermines that trade
+practices are in violationofDistrict law and present an imminent dangerto thehealth, safety, or
+welfare ofpersons in the District in accordance with § 28-3903a;
+“(3C) summarily close a businessif the Departmentdetermines thatthe trade
+practices are in violation ofDistrict law and present an imminent dangerto thehealth, safety,or
+welfare ofpersons in the District in accordance with § 28-3903a:”.
+(B) Paragraph (6)isamended by striking the phrase “the interestof the
+DistrictofColumbia consumer public;” and inserting thephrase “the interest of consumers in the
+DistrictofColumbia;” in its place.
+(C) Paragraph (7) is amended by strikingthe phrase “to the consumer
+public ofthe District ofColumbia;” and insertingthephrase “to consumers in the Districtof
+Columbia,” in its place.
+(D) Paragraph (9) is amended by strikingthe phrase“promote the welfare
+ofDistrict ofColumbia consumers:” and insertingthe phrase “promotethe welfare ofconsumers
+in the DistrictofColumbia;” in its place.
+(E) Paragraph (12) is amended by striking thephrase “and sign consent
+decrees;”and inserting the phrase “and signconsent decrees and settlement agreements;” in its
+place.
+(E) Paragraph(17) is amended by striking thephrase “Class 2 infraction”
+and inserting the phrase “Class| infraction” in its place.
+(c) A new section28-3903a is added to readas follows:
+“§ 28-3903a. Cease and desist orders; summary suspension; summary closure.
+“(a) If theDepartment, after investigation, determines that aperson is violating any
+provisionofthischapter and the violation has caused, or may cause, an imminent danger tothe
+health, safety, orwelfareofresidents ofthe District, the Departmentmay issuean order requiring
+the alleged violatorto ceaseand desistimmediately from theviolation, The order shall be served
+by certified mail ordelivery in person.
+“(b) Ifa person fails to comply with a lawful order to cease and desist from the
+Department under this section, the Departmentmay summarily suspend a license as set forth in
+this section without a hearing.
+“(c) Ifthe Department determines, afteran investigation, a merchanthasviolated a
+provision in this chapter and its violation presents an immediate danger to the health, safety, and
+welfareofpersons in the Districtthe Department may summarily close the business without a
+hearing.
+
+ENROLLED ORIGINAL
+“(@)Ifthe Department orders the summary suspensionof a license or summary closure
+pursuantto subsection (b) or(c) ofthis section, the Department shall post 2 notices in
+conspicuousplaces at or near the main street entranceofthe outside ofthe establishment.
+“(e) The postednotice shall state thatthe license has been suspended orthe establishment
+has been summarily closed, the period of suspensionorclosure, and thatthe suspension or
+closure is ordered because ofa violation ofthis chapterorofthe regulationspromulgated under
+this chapter.
+“(®) Anyperson willfullyremoving, obliterating, ordefacingthe notice shall be guilty of
+a violation ofthis chapter.
+“(h) Every decision and order adverse to a person shall be in writing and shall be
+accompanied by findingsoffactand conclusions oflaw. The findings shall be supported by, and
+in accordance with, reliable, probative, and substantial evidence. The Office ofAdministrative
+Hearingsshall provide a copyofthe decision and order and accompanying findings offact and
+conclusions oflaw to each party to a case or to his or her attorneyofrecord,
+“(i) Aperson aggrieved by a final summary action may file an appeal in accordance with
+the procedures setforth in § 2-1831.16.”.
+(f) Section 28-3904 isamended to read as follows:
+“§ 28-3904. Unfair, deceptive, and abusive trade practices.
+“(a) It shall be aviolation ofthis chapter forany merchant to engage in an unfair,
+deceptive, orabusive trade practice, whether ornot any consumer is in factmisled, deceived, or
+damagedthereby. Without limitingthe general applicationofthe foregoing, itis an unfair,
+deceptive, or abusivetrade practice prohibited by this chapter to:
+“(1) Representthatgoods or services have a source, sponsorship, approval,
+certification, licensure, accessories, characteristics, ingredients, uses, benefits, orquantities that
+they do nothave;
+“(2)Representthatthe person has a sponsorship, approval, status, affiliation,
+certification, licensure, or connectionthatthe person does nothave;
+“(3) Representthatgoodsare original or newif in factthey are deteriorated,
+altered, reconditioned, reclaimed, or second hand, orhave been used;
+“(4) Represent thatgoods orservices areofparticularstandard, quality, grade,
+style, or model,if in factthey are ofanother;
+“(5) Misrepresent asto a material fact whichhas atendency to mislead:
+“(6) Representthatatransaction confers or involvesrights, remedies, or
+obligations which it does not have orinvolve, or which are prohibited by law;
+“(7) Fail to state a material fact ifsuch failure tendsto mislead;
+“(8) Use innuendo orambiguity as to amaterial fact, which has atendency to
+mislead;
+
+ENROLLED ORIGINAL
+“(9) Disparage the goods, services, or business ofanotherby false ormisleading
+representationsof material facts;
+“(10) Advertise oroffergoods orservices withouttheintent to sell them or
+without the intentto sell them as advertised or offered;
+“(11)Advertise oroffer goods or services without supplying reasonably expected
+public demand, unless theadvertisement orofferdiscloses a limitationofquantity orother
+qualifyingcondition which has no tendencyto mislead;
+“(12)Advertising, displaying, or offeringa price for a good or service that does
+not include all mandatory fees or charges otherthan:
+“(A)Taxes or fees imposed by a governmenton the transaction; and
+“(B) Postage or carriage charges that will be reasonably and actually
+incurredto shipthephysical good to the consumer;
+“(13) Make false or misleading representations offact concerning the reasons for,
+existence of, oramountsofprice reductions, or theprice in comparison to priceofcompetitors or
+one’s own price at a past or futuretime;
+“(14)Falsely state that services, replacements,orrepairsareneeded;
+“(15)Falsely state the reasons for offeringor supplyinggoods or services at sale
+ordiscount prices;
+(16) Harass orthreaten aconsumer with any act other than legal process, either
+bytelephone, cards, letters, or any form ofelectronic or social media;
+“(17) Ceasework on, or return after ceasing work on, an electrical ormechanical
+apparatus, appliance, chattel orothergoods, ormerchandise, in other than the condition
+contracted for, orto impose aseparate charge to reassembleor restore such an objectto such a
+conditionwithout notification ofsuch charge priorto beginning work on or receiving such
+object;
+“(18)Replace partsor components in an electrical or mechanical apparatus,
+appliance, chattel orothergoods, ormerchandise when such parts orcomponents are not
+defective, unless requested by the consumer; |
+“(19) Falsely state or represent that repairs, alterations, modifications, or servicing
+havebeen made and receiving remuneration therefor whenthey have not been made;
+(20) Fail to supplytoa consumera copy ofa salesorservice contract, lease,
+promissory note, trust agreement, orotherevidenceofindebtedness whichthe consumermay |
+execute;
+“(21) Make or enforce unconscionable terms or provisionsofsales, leases, or any
+other form of consumer contract, agreement, or transaction; inapplying thisparagraph,
+considerationshall be giventothe following, and other factors:
+(A) Knowledge by the merchant at thetime credit sales are consummated
+that there was no reasonable probability ofpayment in fullofthe obligation by the consumer;
+10 |
+
+ENROLLED ORIGINAL.
+“(B) Knowledge by the merchantatthe timeofthe saleor leaseofthe
+inabilityof the consumerto receive substantial benefits from theproperty orservices sold or
+leased;
+“(C) Gross disparitybetween thepriceoftheproperty orservices sold or
+leasedandthe value ofthe property or services measured by the priceat which similarproperty
+orservices are readily obtainable intransactions by like buyers orlessees;
+“(D) That the merchant contracted fororreceived separatecharges for
+insurance with respect to credit sales withtheeffect ofmaking the sales, considered as a whole,
+unconscionable; and
+“(E) That the merchanthas knowingly taken advantageofthe inability of
+the consumer reasonably to protect their interests in selecting or using theproduct or service by
+virtue ofcircumstances such as age, physical or mental abilities, lackofrelevant knowledge,
+reading ability, or difficulty understanding the language of the agreement, or similar factors;
+(22) Pass offgoods orservices as those ofanother;
+“(23) Use deceptive representations ordesignationsofgeographic origin in
+connection with goods or services;
+“(24) Represent thatthe subjectof a transactionhas been supplied inaccordance
+with aprevious representationwhen it has not;
+“(25) Misrepresent the authorityof a salesman, representativeor agentto
+negotiate the final termsofa transaction;
+“(26) Offer forsale ordistribute any consumerproductwhich is not inconformity
+with an applicable consumer product safety standard or has been ruled a bannedhazardous
+productunder theConsumer Product Safety Act (“Act”), approved October 27, 1972 (86 Stat.
+1207; 15 US.C. § 2051 ef seg.), without holding acertificate issued in accordance with section
+14(a)oftheAct (15 U.S.C. § 2063), to the effect thatsuch consumerproduct conforms to all
+applicable consumer product safety rules (unless the certificate holder knows thatsuch consumer
+productdoes notconform), orwithout relying in good faith on the representationofthe
+manufactureror adistributorof such product that theproduct is not subjectto aconsumer
+product safety rule issued under the Act;
+“(27) Sell consumer goods in a conditionormanner notconsistent withthat
+warranted by operationof §§ 28:2-312 through 28:2-318,orby operationorrequirementof
+federal law;
+(28) Retaliate againstany person for:
+“(A) Filing a consumer complaint with anyagency tasked with the
+enforcementofthese provisions;
+“(B) Filing a lawsuit in court pursuantto thischapter;
+“(C) Making any manner ofcomplaint, grievance, orcommunication to a
+company accused ofviolatingprovisionsofthischapter;or
+i
+
+ENROLLED ORIGINAL
+“(D) Assisting or participating inany manner inan investigation,
+proceeding, or hearingunder this chapter;
+“(29) Materially interfere with the ability ofaconsumerto revieworunderstand a
+term orcondition ofaconsumercontract, agreement, ortransaction; or
+“(30) Take unreasonable advantageof:
+“(A) A lackofunderstanding on the part ofthe consumerofthe material
+tisks, costs, or conditionsoftheproduct or service;
+“(B) Theinability ofthe consumerto protecttheir interests inselecting or
+using aconsumer financial product or service; or
+“(C) Thereasonable reliance by the consumerona merchantpurportingto
+actin the interestoftheconsumer.
+“(b) Itshall be a violation ofthischapter forany merchant to engage in atrade practice in
+violation ofany law or regulation inthe context ofaconsumertransaction, whetherornotany
+consumer is infact misled, deceived, ordamaged thereby. Without limitingthe general
+applicationofthe foregoing, itisan unlawful trade practice prohibited by this chapter to:
+“(1)Violate any provisionof§ 28-3818;
+“(2) Violate any provisionof§ 28-3819 or,ifa rental housing locator, to refuse or
+fail to honor any obligation undera rental housing locator contract;
+“(3) Violate any provision ofChapter46 ofthistitle;
+“(4) Violate any provision of §§ 32-404, 32-405, 32-406, or 32-407;
+“(5) Refuse to providethe repairs, refunds, or replacement motor vehicles or fails
+to provide the disclosuresofdefects ordamages required by § 50-501 ef seq.;
+*(6)Violate any provisionof§§ 42-2302 or42-2303;
+“(7) Violate anyprovisionofTitle 16 ofthe District ofColumbia Municipal
+Regulations;
+“(8)Violate any provisionofChapter 16AofTitle 31;
+“(9)Violate any provisionofChapter33 ofthistitle;
+“(10) Violate anyprovision of§ 42-2431 et seq.;
+“(11) Fail to make a disclosure asrequired by § 26-1113(a-1);
+“(12)Violate any provision ofChapter 53ofthistitle;
+“(13) Violate any agreement entered into pursuantto § 28-3909(c)(6);
+“(14) Violate any provisionofSubchapter II ofChapter 38ofthistitle;
+*(15)Violate any provision ofChapter 54ofthistitle;
+“(16) Sell or offer for sale any infant formula product ata price greater than 20%
+above the average price at which that person sold oroffered forsale asubstantially similar infant
+formula product in the District during the 90-day period preceding February 17, 2022, or, ifthe
+person did not sell orofferforsale infant formuladuring the 90-day period preceding February
+17, 2022, to sell oroffer for saleany infant formula productat a price greater than20% above the
+R
+
+ENROLLED ORIGINAL
+averageprice at which substantially similar retailers sold oroffered for sale substantially similar
+infant formula products in the Districtduring the 90-day period preceding February 17, 2022;
+“(17) Violate any provision of§ 28-3814:
+“(18) Violate any provisionofTitle 12ofthe District ofColumbia Municipal
+Regulations; or
+“(19) Violate any provisionof § 29-102.01.
+“(b) It shall be a violationofthis chapter for aperson, whether ornot amerchant, to aid
+and knowingly or recklessly abet the commission ofan unfair, deceptive, abusive, or unlawful
+trade practice by amerchant, andregardless ofwhether the manner in which theperson aidsand
+abets the unlawfulaction is itselaf tradepractice.”.
+(g) Section 28-3905 is amended to read as follows:
+“38-3905. Complaintprocedures.
+“(a)Aninvestigation shall begin by filing with the Department a complaint plainly
+describing a trade practice and stating the complainant’s, and ifdifferent, the consumer’s name,
+mailing address, and electronicmail address, andthe respondent’s name, mailing address, and
+electronic mail address, ifknown, and such other informationthe Directormay require. The
+complaint shall be in, orreduced by the Directorto, writing. The filingofacomplaintwith the
+Department shail toll the periods for limitation oftime forbringing an action as setforth in § 12-
+301 until the complaint has beenresolved throughafinal order issued by the Office of
+Administrative Hearings, consent order, or settlement agreement.
+*(b)(1) Except as provided in paragraph (2) ofthis subsection, the Director shall
+investigate eachsuch complaint and determine:
+“(A) What trade practice actually occurred; and
+“(B) Whether the trade practice which occurred violates any statute,
+regulation, ruleofcommon law, orother lawofthe District ofColumbia.
+“(2) The Directormay, intheirdiscretion, decline to investigate, in awhole or in
+part, a complaint. Ifthe Director declines to investigate, ina whole or in part, a complaint, the
+Directorshall notify the complainant, in writing, ofthe determination.
+“(c) In carrying out an investigation and determination pursuant to subsection (b) ofthis
+section, the Directorshall consult the respondent and such other available sources of
+information, and makesuch otherefforts, as appropriate and necessary, tocarry out such duties.
+“(@Ifat any time theDirector finds that thetrade practice complained ofmay, inwhole
+or in part, bea violation oflaw otherthan a law ofthe District ofColumbia ora lawwithin the
+jurisdictionofthe Department, theDirector may in writing so informthe complainant,
+respondent, and officialsof the District, the United States, or otherjurisdiction, who would
+properly enforce such law,
+“(e) The Director shall determine that thereare, or are not, reasonable grounds to believe
+that atrade practice, inviolationof a lawofthe District ofColumbia withinthejurisdictionof
+13
+
+ENROLLED ORIGINAL
+the Department, has occurred in any partor all ofthecase. The Director may find that thereare
+not such reasonable grounds forany ofthe following reasons:
+“(1)Any violationof lawwhichmay have occurred is of a law notofthe District
+of Columbia or not within thejurisdictionofthe Department, or occurred more than 3 years prior
+to filingofthecomplaint;
+(2) In caseofparagraph (1) ofthis subsection does notapply, no tradepractice
+‘occurred in violationofany law ofthe District;
+“(3) The respondent cannot be identified or located, or would not be subject to the
+personaljurisdictionofthe District ofColumbia court;
+“(4) The complainant, to the Director’s knowledge,nolonger seeks redress inthe
+case;
+(5) The complainant and respondent, to the Director’s knowledge, have
+themselves reached an agreement which settles the case; or
+“(6) The complainant can no longer be located.
+“(f) The Director may rejectand dismiss any partof a complaintto which one or moreof
+thereasons stated in subsection (e) ofthis section apply. The Director shall inform all parties in
+writingof thedetermination, and, ifany part or all ofthe complaint is rejected and dismissed,
+shall specify which reason in subsection (e)ofthis section apply to whichpartofthe complaint,
+and suchotherdetail as is necessary to explain the rejection and dismissal.
+“(g)(1) The Director, atany time, may attempt to settle acomplaint forwhich reasonable
+grounds are found in accordance with subsection (e) ofthissection.
+“(2) The Department shall administer thesettlement proceedings ina manner
+determined by the Directoror their designee. All settlementproceedings shall be informal and
+include all interested parties and such representativeas theparties may choose to representthem.
+Such proceedings shall be private and confidential, and nothing said ordone, except a consent
+decree orsettlement agreement, shall be made public or introduced intothe recordof acourtof
+‘competentjurisdiction by the Department or any party unless the partiesjointly agree thereto in
+writing, Therepresentative ofthe Departmentmaycall settlement conferences.
+“(3) Forpersistent and unreasonable failure by the complainant to attend such
+settlementconferences or to take part inothersettlementproceedings, at the discretionof the
+Director, they or theirdesignee may dismiss the complaint.
+“(4) A consentdecree or settlement agreement described in paragraph (1) ofthis
+subsection may only be modified by ajoint agreement between the Department, thecomplainant,
+and respondent.
+“(h)(1) Ifcomplainantandthe respondent are unable to reach asettlement in accordance
+with subsection(g) ofthis section, and the Director has determined thatthereare reasonable
+grounds thatthere is a trade practice thatoccurred inviolation ofDistrict law,the Department
+shall impose a civil fine, penalty, or fee in accordance with subsection (i)ofthis section.
+14
+
+ENROLLED ORIGINAL
+“(2)Appealsof a civilfine, penalty, or fee imposed bythe Director pursuantto
+paragraph (1) ofthis subsection shall be in accordancewith Chapter 18AofTitle2.
+“(i)(1) Civil fines, penalties, and fees may be imposed foraviolationofthis chapter
+pursuant to Chapter 18ofTitle 2.
+“(2A)violation ofthis chapter shall constituteaClass | infraction pursuant to §
+3200.1(a)ofTitle 16of the DistrictofColumbia Municipal Regulations (16 DCMR § 3200.1(a)).
+“(3) Beginning on January 1, 2027, a fine amount foraviolation ofthis chapter,
+as set forth in § 3201.1ofTitle 16ofthe District ofColumbiaMunicipal Regulations (16 DCMR.
+§ 3201.1), shall be adjusted according to the mostrecent ConsumerPriceIndex forAll Urban
+Consumers in the Washington MetropolitanStatistical area, aspublished by theUnited States
+Bureau ofLabor Statistics, and shall bepostedin the District ofColumbia Registeron or after
+January1ofevery year thereafter.
+“@)(1) Afier the Director's determination as to whether thecomplaint iswithin the
+Department's jurisdiction, in accordance with subsection (e-1)ofthis section, theDirector shall:
+“(A) Effect a consent decree pursuant to subsection (g)ofthis section;
+“(B) Reject anddismiss the complaint in accordance with subsection (f) of
+this section; or
+“(C) Adhere tonotification procedures outlined in Chapter 18 ofTitle 2.“(2)
+When the case istransmitted tothe Office ofAdministrative Hearings, the Office ofEnforcement
+shall sign and serve the respondent with a copy ofthe Notice of Infraction. The case shall
+proceed under § 2-509. The Directorshall bea party on behoaflthfecomplainant. Applications
+to intervene shall be decided as may be proper or required by lawor rule. Reasonable discovery
+shall be freely allowed. Any findingor decision may be modified or set aside, in whole or part,
+before a notice ofappeal is filed inthe case, orthe timeto so file hasrun out.
+“(&)(1)The Department, the complainant, orthe respondentmay file acomplaint inthe
+SuperiorCourt ofthe District ofColumbia(“Court”) for aremedy, enforcement, or assessment
+orcollection ofa civil penalty, when any violation orfailureto adhere to aprovision ofaconsent
+decree described in subsection (g)ofthis section, ora final order from the Office of
+Administrative Hearings has occurred. The Department shall fileacomplaint inthe Court for
+assessmentof a civil penalty whenan order has been issued and become final. A failure by the
+Department orany person to file acomplaint orprosecute under this subparagraph in regard to
+any provision or violationof a provision ofany consentdecree or order, shall not constitute a
+waiverofsuch provision or any rightunder such provision. The Court shall levy the appropriate
+civil penalties, andmay order, ifsupported by evidence, atemporary, preliminary, orpermanent
+injunction, damages, treble damages, reasonableattomney’s fees, consumer redress, orother
+remedy. The Courtmay set asidethe final order ifthe Courtdetermines that the Department
+lackedjurisdiction over the respondent or thatthe complaintwas frivolous. If, after considering
+an application to set aside an orderofthe Department, the Court determines that the application
+15
+
+ENROLLED ORIGINAL
+was frivolous or that the Department lackedjurisdiction, the Court shall award reasonable
+attorney’s fees.
+“(2) Application to the Court to enforce an order shall be made at no cost to the
+District ofColumbiaor the complainant,
+“(3) TheAttomey General for the District ofColumbiashall representthe
+Departmentin ali proceedingsdescribed in this subsection
+“()) If, at any time before noticeofappealof a final orderissued by the Office of
+Administrative Hearings in accordancewith Chapter 18 ofTitle2 is filed or the time to so file
+has run out, the Director believes that legalaction isnecessary to preserve the subject matter of
+the case, to prevent further injury to any party, or to enable the Department ultimately to order a
+fulland fairremedy inthe case, the Departmentshall present the matter to the Office of
+Administrative Hearings, which may issue a cease and desist orderto take effect immediately, or
+grant such other reliefas will assure a justadjudicationof thecase, in accordance with such
+beliefsofthe Director which are substantiated by evidence. Any person aggrieved by an order
+from the Office ofAdministrative Hearings may appeal in accordance with Chapter 18AofTitle
+2.
+“(m)(1)(A) A consumermay bringan action seeking relieffrom the useof a trade
+practice in violationof a law ofthe District.
+“(B) An individual may, on behoaftlhaft individual, or on behoafblotfh
+the individual and the general public, bring an action seekingrelieffrom the useof a trade
+practice in violation ofDistrict lawor regulations whenthattrade practice involves consumer
+goods or services that the individual purchased or received inorder totest or evaluate qualities
+pertaining to use for personal, household, family, ot charitable purposes.
+“(C)A nonprofit organization may, onbehalf of itselfor anyofits
+members, or on any suchbehalf and on behoaflthfe general public, bringan action seeking
+relieffrom the useof a trade practice in violation ofDistrict law orregulations, including a
+violation involving consumer goods or services thatthe organization purchased or received in
+order to testor evaluate qualities pertainingto use for personal, household, family, or charitable
+purposes.
+“(D)(i) Subject to sub-subparagraph (ii) ofthis subparagraph, a public
+interest organization may, on behalfofthe interests ofa consumeror a class ofconsumers, bring
+an action seeking relieffrom the use by any personof a trade practice in violation ofa lawofthe
+District ifthe consumer or class could bring an action under subparagraph (A) ofthisparagraph
+forrelieffrom such use by such person ofsuch trade practice.
+“(ii) An action brought under sub-subparagraph (i) ofthis
+subparagraph shall be dismissedif the Court determines that the public interestorganization does
+not have a sufficient nexus to the interests involvedofthe consumeror class to adequately
+represent those interests.
+16
+
+ENROLLED ORIGINAL
+“(2) Any claim under this chapter shall be brought in the SuperiorCourt of the
+DistrictofColumbia and may recoverorobtain the followingremedies:
+“(A)(i) Trebledamages, or $3,000perviolation, whichever isgreater,
+which shall be adjusted for inflation usingthe greaterofeither 3% annually orthe percentage
+increase in the most recent ConsumerPrice Index forAll Urban Consumers in the Washington
+‘Metropolitan Statistical area, as published by the United States BureauofLabor Statistics; and
+“Gii) Notwithstanding sub-subparagraph (i)ofthis subparagraph,
+fora violationof § 28-3904(b)(14), aconsumer may recoverorobtain actual damages, which
+shall notinclude dignitary damages, includingpain and suffering. This exclusion shall notlimit
+the availability ofdignitary damages forviolations ofany other provisionofthis section;
+“(B) Reasonable attomey’s fees;
+“(C) Punitive damages;
+“(D) An injunction against the useof the unlawful tradepractice;
+“(E) In representative actions, additionalrelief as may be necessary to
+refund to the consumer money, or restore to the consumer money or property, real orpersonal,
+which may have been acquired by means ofthe unlawful trade practice: or
+“(F) Any other reliefwhich the courtdetermines proper.
+“(3)Any prevailingconsumer underthischapter shall also recover reasonable
+attorney's fees and cosis to bepaid by the defendant in accordance with the method cited in § 32-
+1308(b), except that attorney’s fees shall not be considered costs.
+“(4) An action brought by apersonunderthis subsectionagainst a nonprofit
+organization shall bebased on a dispute arising froma tradepractice and not based solely on
+membership in such organization, membership services, training or credentialing activities, sale
+ofpublicationsofthe nonprofitorganization, medical or legal malpractice, orother similar
+activity.
+“(5) The rightofaction established by this subsection shall apply to trade
+practices arising from landlord-tenantrelations.
+“(6)(A) Commencementof an action by theAttorney General under § 28-3909,
+includingthe maintenance ofan actionpreviously commenced and pending as theeffective date
+ofthe Enhancing ConsumerProtection ProceduresAmendmentAct, passed on 2nd reading on
+June2, 2026 (Enrolled version ofBill 26-174), shall serve to stay until the resolutionofthe
+Attorney General’s action in any civil actionthat includesany claimthatis:
+“@) Madepursuant tothis subsection by a public interest
+organization oronbehalf of the general public; and
+“Gi) Based in whole or in part on any mattercomplained ofin the
+action commenced by theAttorney General.
+17
+
+ENROLLED ORIGINAL
+“(B)Aplaintiffthat is apublic interest organization or isactingon behalf
+ofthe general public shall providenotice to the Officeofthe Attorney General within 10
+business days afterthe filing ofan action that includes a claim underthis subsection.
+“(7) Nothing inthis chaptershall be construed to prevent a merchant from
+asserting, and the Courtfrom finding, thatan action by aconsumer was groundless and brought
+inbad faithorbrought forthepurpose ofharassment and, in such cases, the Court shall award to
+the defendant reasonable and necessary attorney’s fees in defendingthe action plus court costs.
+“(n) The Directormay use anypower granted to the Department in § 28-3903, as each
+reasonably deems will aid in carrying outthe functions assigned to each in this section. Each,
+while holding theprimary responsibility ofthe Department for decisionin a certain case, may
+join such case with others then before the Department. No case may be disposed ofin a manner
+not expressly authorized inthis section. Every complaint filed with the Departmentand withinits
+jurisdiction shall bedecided inaccordancewith theprocedures and sanctionsofthis section,
+notwithstanding thata given trade practice, at issuein thecase, may be governed in whole or in
+partby another law which has differentenforcement procedures and sanctions.
+(0) Wheneverrequested, the Department will makeavailable to the complainant and
+respondent an explanation, and any other information helpful in understanding, the provisionsof
+anyconsent decreeto whichthe Departmentagrees.
+“(p) Thereshall be established aConsumer Protection Education Fund (“Fund”).All
+fines, fees, and penalties shall bepaid into the Fund inorderto further the purposeofthis chapter
+as enumerated in § 28-3901.
+“(q) Every complaint case that is before the Departmentin accordance with this section
+shallproceed with confidence, except for hearings and meetings before the Office of
+Administrative Hearings, until the Departmentissues a consent decree or settlementagreement
+or the Office ofAdministrative Hearingsissuesa final order.
+“(t) The Directormay file acomplaint inaccordance with subsection (a)ofthis section,
+on behalfofone ormore consumers, or as complainant, based on evidence and information
+gathered by the Department incarryingout this chapter. Personsnot parties to butdirectly or
+indirectly intended as beneficiariesofan orderdescribed in this section, a consent decree, or a
+settlement agreement, arisingout ofacomplaint filed by the Director, may enforce such orderor
+decree inthe manner provided in subsection (j)(1) ofthis section.”.
+(h) Section 28-3906 is amended as follows:
+(1)The lead-in language ofsubsection (a) is amended to read as follows:
+“(a) The ConsumerProtection Unit is established within the Office ofEnforcement. The
+Consumer Protection Unitshall:”.
+(2) Subsection (b) is repealed.
+(3) Subsection (c) is repealed.
+(i) Section28-3907 is repealed.
+18
+
+ENROLLED ORIGINAL
+(j) Section 28-3909 is amended as follows:
+(1) Subsection (a) is amended toread as follows:
+“(a) Notwithstanding any provision oflaw to the contrary, if theAttorney General forthe
+District ofColumbia has reason to believe thatany person has used, is using, or intends to use
+any method, act,orpractice in violationofsection 28-3803, 28-3805, 28-3807, 28-3810, 28-
+3811, 28-3812, 28-3814, 28-3817, 28-3818, 28-3819, 28-3851, 28-3852, 28-3852.01, 28-
+3852.02, or28-3904, and ifit is in the public interest, theAttorney General, in the name of the
+District ofColumbia, may bring anaction in the SuperiorCourtofthe Districtof Columbia to
+obtain a temporary or permanent injunction:
+“(1) Prohibiting the use ofthe method, act, orpractice:
+(2) Requiring theviolator to take affirmative action, includingthe restitutionof
+money or property;
+“(3) Freezing, where appropriate, the alleged violator’s assets to ensure adequate
+funds are available to pay restitution, damages, and penalties;
+“(4) Placing an entity inreceivership; or
+“(5) Dissolving anentity.
+(2)Anew subsection (a-1) isadded to read as follows:
+“(a-1) Inany action under this section, theAttomey General shall not be requiredto
+prove damages and the injunction shall be issued without bond.”
+(3) Subsection (b) is amended as follows:
+(A) The lead-in language is amended by striking theword“may” and.
+insertingthe word “shall” in its place.
+(B) Paragraph(1) is amended by striking the phrase “civil penalty of and
+inserting thephrase “civil penalty of not less than $500 and” in its place.
+(C) Paragraph(2) is amended by striking the phrase “civil penalty of” and
+inserting thephrase “civil penaltyof not less than $1,000 and” in its place.
+(4)Anew subsection (b-1) is added to readas follows:
+“(b-1)(1)Any request by theAttorney General forcosts and fees shall be presumptively
+reasonable wherethe defendants in the actiondid not expend substantially less incosts and fees
+thanthe amount intheAttomey General’s request. Where the defendants in the action expended
+substantially less in costs and fees than the amount in theAttorney General’s request, the
+Attorney General may still prove thereasonablenessofthe request under thesame standards
+applicable to a private plaintiff.
+“(2) The Attorney General may also seek reasonable costs and fees expended in a
+pre-suit investigation where the subject matterofthe investigation was pertinentto the
+subsequent suit brought under this section.”
+19
+
+ENROLLED ORIGINAL
+(5) Subsection (c)(4) is amended by striking the phrase “and inthe extensionof
+consumer credit;”and insertingthe phrase “, inthe extension ofconsumer credit, and in the
+solicitation ofcharitable donations;” in its place.
+(6)Anewsubsection (¢) is added to read as follows:
+“(e) In any actionbrought underthis sectionorin an investigationby theAttorney
+General under § 28-3910, any confidentiality agreement or protective order agreedto by the
+Attorney General or otherwise entered intoorenforced by a court shall permit theAttorney
+General to share documents designated as confidential with any law enforcementagency:
+provided, thatthe law enforcementagency agreesto abide by the confidentiality restrictions in
+the confidentiality agreement or protectiveorder.”.
+(K) Section28-3910 is amended to read as follows:
+“§ 28-3910. Investigatory powersofAttorney General forthe DistrictofColumbia.
+“(a)(1) In the course ofan investigation todeterminewhetherto seek reliefunder § 28-
+3909, theAttomey General forthe District ofColumbia may:
+“(A) Subpoena witnesses;
+*(B)Administeroaths;
+“(© Examine an individual under oath;
+“(D) Require swornanswers in writing to written interrogatories; and
+*(E) Compel productionofrecords, books, papers. contracts, and other
+documents, verified by aswomcertificateofcompletion,
+“(Q) Service ofany demand document issued under this sectionmay be made by
+first-classmail, electronic mail, orany other method reasonably calculated to giveactual notice;
+provided, that the SuperiorCourtofthe District ofColumbia may exercisejurisdiction over the
+recipient to compel a responseconsistent with the due process clause ofthe Constitution of the
+United States.
+“@3) Information obtained under this sectionshall notbe admissible in alater
+criminal proceedingagainst the person who provides the information orevidence, except with
+respect to sworn statements that are themselves the basis fora subsequentperjury prosecution.
+“(b)A subpoenaor request for interrogatories issuedpursuant to subsection (a) ofthis
+section shall be issued in accordance with § 1-301.88d.”.
+Sec. 5. Section401(a) of the Fraudulent Vehicle Tag and Parking Enforcement
+Modernization AmendmentActof2024, effective May 2, 2025 (D.C. Law 25-325, 72 DCR
+1284), is amended by striking the phrase "Sections 113, 114(b) and 201(c)(2) shall apply" and
+inserting the phrase "Section 201(c)(2) shall apply" in its place.
+Sec. 6. Applicability.
+20
+
+ENROLLED ORIGINAL
+(a) Section 4(c), (4), (¢), (g), and (h) shall apply upon the dateofinclusionoftheirfiscal
+effect in an approved budget and financial plan.
+(b) The ChiefFinancial Officer shall certify the dateofthe inclusionofthe fiscal effect in
+an approved budget and financial plan and provide notice to the Budget Directorofthe Council
+ofthe certification.
+(c)(1) The Budget Directorshall cause the noticeofthecertification tobe published in
+the District of Columbia Register.
+(2)The date ofpublication ofthe noticeofthecertification shall not affect the
+applicability ofthe provisions identified in subsection (a) ofthis section.
+Sec. 7. Fiscal impact statement.
+‘The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4aofthe General Legislative ProceduresAct of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 8. Effective date.
+This act shall take effect following approval by the Mayor (or in the event ofveto by the
+Mayor, action by the Council to override the veto) and a60-day periodofcongressional review
+as provided insection 602(c)(2)ofthe District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(2)).
+Lo uh—
+Chairman
+Councilof the District ofColumbia
+District of Columbia
+APPROVED
+JUNE 25, 2026
+21
+
+COUNCIL OFTHE DISTRICTOFCOLUMBIA.
+WASHINGTON, DC, 20004
+[0X]ITEMONCONSENTCALENDAR
+[xTACTION First Reading,CC
+[UX]VOTEDATE May5,2026
+[X]VOICEVOTE Approved
+RECORDEDVOTE ONREQUEST
+ABSENT
+[]ROLLCALLVOTE -Resut
+‘CouncilMember Aye|Nay |NV_}AB|Rec{CouncilMember |Aye|Nay |NV|AS|Rec|CouncilMember |Aye [Nay |NV |AB|Rec
+ChatmanMendelson] x Frumin x Pinto
+‘Allen x Henderson |x R.Wnite
+Bonds x LewisGeorge |x T.white
+Craword x Nedeau x
+Felder x Patkar x
+X=IndicateVote [AB Absent NV-Present,Not Voting Ree-Recused
+CERTIFICATION RECORD
+by Aho
+retary tothe Counc Date
+Docket No. 826-0174
+[LX]ITEMONCONSENTCALENDAR:
+[XgACTION FinalReadingC,C
+[X]VOTEDATE June2,2026
+[xyVolcevoTe ‘Approved
+RECORDEDVOTE ON REQUEST
+ABSENT
+[JROLL CALLVOTE -Resut
+C ouncilMember. |Aye|Nay |NV_|AB {Rec|CounciiMember |Aye|Nay |NV_|AB|Rec|CouncilMember |Aye|Nay |NV_|AB|Rec
+ChairmanMendelson) Frurin x Pinto
+‘Alen x Henderson |x white
+Bonds x LewisGeorge |x white
+Crawiord x Nadeau x
+Felder x Parker x
+X-Indlate Vote ‘AB=Absont INV-Prosont,Not Voting Reo-Recused
+CERTIFICATION RECORD L
+Ave
+‘SecretarytotheCouncil Bate

@@ -1,0 +1,128 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-115,
+TNTHE COUNCILOFTHE DISTRICTOF COLUMBIA
+SULY 21, 2025
+‘To amendthe Residential TranquilityAct of2010 toprohibitpersonstargetingaresidence for
+purposesofdemonstration from using sound amplifying devices inaresidential zone
+between 7:00 p.m. and 9:00 a.m.,to prohibittheuseofunattended sound amplifying
+devices emitting sound whiletargetinga residence,and to prohibita person from
+Jaunching or throwingan objectonto the residential propertyofanother with the intentto
+‘cause fear, intimidate, or harass any person livingorworking atthatresidence; and to
+amend theNational Capital Revitalization and Self-Government ImprovementAct of
+1997 to provide thattheterm expirationdate fora Council appointmentot the
+Corrections Information Council shall be December 7thoftheyearin whichthe term
+expires.
+BEIT ENACTED BY THE COUNCIL OF THE DISTRICTOF COLUMBIA, Thatthis
+act may becited asthe “Residential TranquilityAmendment Act of2025”.
+Sec. 2. The Residential TranquilityAct of2010, effective May 26, 2011 (D.C. Law 18-
+374; D.C. Official Code § 22-2751 etseq.) , isamended as follows:
+(a) Section 2 (D.C. Official Code § 22-2751) is amended as follows:
+(1)Paragraph (1) is amended by striking thephrase “, forthepurpose of,
+persuadingone or more individuals, or thepublic, or toprotest someaction, attitude, or belief.”
+and inserting a period in its place.
+(2)Paragraph (3) is amended by strikingthe phrase “human beings” and inserting
+theword “individuals” in its place.
+(3) A new paragraph (4) is added to read as follows:
+“(4) “Sound amplifying device”meansany machine, device, or loudspeaker that
+amplifiessoundofthe human voice, music, orany othersound. Theterm “sound amplifying
+device” shall not includeautomobileaudio systems when used and heard only by the occupants
+ofthe vehicle in which the automobile audio system is installed.”.
+(b) Section 3 (D.C. Official Code §22-2752) is amended by addingnew subsections (a-
+1), (@-2), (@-3), and (a-4)to read as follows:
+
+ENROLLED ORIGINAL
+“(a-1) It is unlawful fora person to target aresidence forpurposesof a demonstration by
+usinga sound amplifying device between 7:00 p.m. and 9:00 a.m. where thetargeted residence
+is, in fact, located in aResidential Zone, Residential Flat Zone, or Residential Apartment Zone,
+as thoseterms and Zones are defined at the timeoftheofthe conduct giving rise to theviolation
+in the Districtof Columbia Zoning Regulations.
+“(a-2) It is unlawful to leave an unattended sound amplifyingdevice emitting soundto
+target aresidence forpurposesof ademonstration where the targeted residence is, in fact, located
+in a Residential Zone, Residential FlatZone, orResidential Apartment Zone, as those terms and
+Zones aredefined atthe time oftheoftheconduct givingrise to the violation in the Districtof
+Columbia Zoning Regulations.
+“(a-3) It isunlawful to continue orresumetargetinga residence in violation ofsubsection
+(a-1) or(a-2) ofthis section afterbeing instructed by a law enforcement officer to cease targeting
+aresidence in violation ofthis law.
+“(a-4) The Mayor and Metropolitan Police Department may seize and impound any
+unattended sound amplifying devices targeting a residence for purposes of a demonstration in
+violationofsubsection (a-2)ofthis section.”.
+(c) A new section 3ais added to read as follows:
+“Sec. 3a. Throwing objects atresidential property.
+“(a) It is unlawful for any person to knowingly launchorthrow anobject onto the
+residential property ofanotherwiththe intent to cause fear, intimidate, orharass any person
+living orworking at that residence.
+“(b) Apersonwho violatesthis section, uponconviction, shall be fined no morethan the
+amount set forth in section 101 ofthe Criminal Fine Proportionality Amendment Act of2012,
+effectiveJune 11, 2013 (D.C. Law 19-317; D.C. Official Code § 22-3571.01), or incarcerated for
+no morethan 90 days, or both.”.
+See. 3. Section 11201a(b)(2) oftheNational Capital Revitalization and Self-Government
+Improvement Act of1997, effective October2, 2010 (D.C. Law 18-233: D.C. Official Code §
+24-101.01(b)(2)), is amended by adding a newsubparagraph (B-1) to read as follows:
+“(B-1) Notwithstanding any other provisionoflaw, the term expiration
+date foraCouncil appointment to the Corrections Information Council shall beDecember 7th of
+theyear inwhich the term expire
+Sec. 4. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statementrequired by section 4aofthe General Legislative Procedures Act of1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+
+ENROLLED ORIGINAL
+This act shall take effect afterapproval by the Mayor(or in the event ofveto by the
+Mayor, action by the Council to override the veto) and a 60-day period of congressional review
+as provided in section 602(c)(2) ofthe DistrictofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(2)).
+‘Chairman
+Council ofthe District ofColumbia
+Distijct ofColumbia
+APPROVED
+JULY 21, 2025
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+[ 1ITEMONCONSENTCALENDAR
+[XTACTION
+FirstReading
+[UX]VOTEDATE June17,2025
+[X1VoIcEvoTE Approved
+RECORDEDVOTEONREQUEST Parker
+ABSENT
+[TROLLCALLVOTE-Result
+C ouncilMember_|Aye[Nay[NV_|AB|Rec|CouncitMember|Aye|Nay|NV[AB|Rec|CouncilMember Aye|Nay[A|B|NRVec.
+Chairman Mendetson| Henderson x Pinto
+‘Alen x LewisGeorge_|x R White
+Bonds x MeDutfie x
+Felder x Nadeau x
+Frumin x Parker x
+X-IndicateVote AB~Absent NV--Present, NotVoting Rec-Recused
+‘CERTIFICATION RECORD
+=f 4s
+“Secretary totheCouncil Date
+DocketNo, 826.0169
+[ ]ITEMON CONSENTCALENDAR
+[X]ACTION FinalReading
+[{X]VOTEDATE July1,2025
+[X]VOICEVOTE Approved
+RECORDEDVOTEONREQUEST Nadeau,and Parker
+ABSENT
+[ JROLLCALLVOTE Result
+CounciiMember |Aye[N[NaV[yAB Rec|CouncitMember Aye[Nay[Nv [AB[Rec|CounciMember[Aye[N[NaV [yAB [Rec
+ChairmanMendelson) x Henderson x Pinto x
+‘Allen x LewisGeorge_| x White x
+Bonds x McDuffie x
+F elder x Nadeau
+Frumin x Parker
+X-Indicate Vote ‘AB~ Absent NV-Present, NotVoting Rec-Recused
+CERTIFICATIONRECORD
+A v0 =e
