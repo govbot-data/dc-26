@@ -1,0 +1,133 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-468
+IN THE COUNCIL OF THE DISTRICTOF COLUMBIA,
+NOVEMBER 9, 2026
+‘To amend Chapter6ofTitle 12-G ofthe District ofColumbia Municipal Regulations to revise
+dates requiringthe provisionofheat andofair conditioningby owners and operators of
+rental housing whoprovide air conditioning as aservice and to setminimum and
+maximum year-round internaltemperature requirements forrental housing when heating
+and air conditioning are underthe controlofthe tenant.
+BE ITENACTED BYTHE COUNCILOFTHE DISTRICTOF COLUMBIA, Thatthis
+act may be citedas the“Climatizing Our OverheatedLiving Spaces RegulationAmendmentAct
+of2026”,
+Sec. 2. Chapter6ofTitle 12-G ofthe District ofColumbia Municipal Regulations (12-G
+DCMR§602 efseq.) is amended as follows:
+(a) Subsection 602.3 (12-G DCMR§602.3) is amended to read as follows:
+“602.3 Heat Supply. Every owner and operatorofany buildingwho rents, leases, or lets
+one ormore dwelling units, orrooming units, dormitory or guestrooms on terms, either
+expressedor implied,to furnish heat tothe occupants thereofshall supply sufficient heatduring a
+period starting no later thanOctober 15 and ending no earlierthanApril 15 to maintain a
+temperatureofnot lessthan68°F (20°C) in all habitablerooms, bathrooms, andtoilet rooms;
+except, that when the outdoor temperature is belowthe winteroutdoordesigntemperature for the
+District, maintenance ofthe minimum roomtemperature shall notbe required;provided, that the
+heatingsystem is operatingat its full capacity. The winteroutdoordesign temperature forthe
+District ofColumbia as setby thecurrent District ofColumbia Residential Code, Chapter 3
+Design Criteria.”.
+(b) Section608 (12-G DCMR§608) is amended to read as follows:
+“608 Residential AirConditioningand Heating Supply
+“608.1 AirConditioning. Every owner oroperatorofa housing businessordormitory,
+who provides airconditioning as a serviceeither through individual air conditioning units or a
+central airconditioningsystem, shall maintaineach such airconditioning unitorsystem in asafe
+and good working condition sothat it is capable ofproviding,duringa period startingno later
+than May | and ending no earlierthan October 1, an inside temperature, in therooms it is
+1
+
+ENROLLED ORIGINAL
+intendedto serve, equal to the greaterof: (a) 78°F (26°C); or (b) at least 15°F (9°C) less than the
+outside temperature.
+“608.2 Heat Supply. Every owneror operatorof a buildingwho rents, leases, or lets one
+ormore dwelling units, rooming units, dormitory rooms, orguestrooms, shall provide heating
+services pursuant to section 602ofthis chapter. Any owneroroperatorwho does notprovide air
+conditioning as a service shall furnish heating services throughaperiod starting no later than
+October 15 and ending no earlierthanApril 15.
+“608.3 Tenant control ofinternal temperature. An owner or operatorofa buildingwho
+provides air conditioning asa service and heatingto a tenant, when airconditioningandheating,
+is underthe controlofthe tenant, shall maintain the central heating systems and central air
+conditioning system or individual airconditioning units in safe and good working condition and
+capable ofmaintaining, throughout the year, aroomtemperatureofno less than 68°F (20°C) and,
+when airconditioning is operating, no more than the greaterof(a) 78°F (26°C); or(b) at least
+15°F (9°C) less than the outside temperature.
+“608.4. Two-pipe system turnover. In a building with a two-pipe system, air conditioning
+and heatprovision may be transitionedatthe discretionof a building owner or manager;
+provided, that airconditioning isavailable totenants no laterthan May 1, and heatis available to
+tenants no later than October 15.
+“608.5. Inspection ofairconditioning equipmentby qualified persons. The ownerofa
+structure containing 2 or more units served by central or shared airconditioning equipment, or
+wall-mounted air conditioning units (not including window airconditioning units), shall cause
+theair conditioning equipmentto be inspected by aqualified personannually.A copy ofcurrent
+inspection and service reports shall be available forpublic inspection on site in theofficeofthe
+buildingoperator.
+“Exception: Ifthe building operatordoes not have an on-site office, the reportsshall be
+madeavailable for inspection:
+“1. By posting thereports in anon-site locationaccessibleto all building residents;
+“2. By mailing ordelivering a copyofthereportsto each unit; or
+“3, By mailing ordelivering a noticetoeach unit identifying alocation within the District
+ofColumbiawherethereports are available for publicinspectionduring normal business
+hours.”.
+Sec. 3.Applicability.
+This act shall apply as ofApril 1, 2027.
+Sec. 4. Fiscal impact statement.
+‘The Council adopts the fiscal impact statement inthe committee report as the fiscal
+impact statement required by section 4aofthe General Legislative ProceduresActof 1975,
+approved October 16,2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+2
+
+ENROLLED ORIGINAL
+Sec. 5. Effective date.
+This actshall take effect following approval by the Mayor(or in theevent ofveto by the
+Mayor, action by theCouncil to override the veto) and a 30-day period ofcongressional review
+as provided in section 602(c)(1) ofthe District ofColumbia Home RuleAct, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+CZ
+CBairman
+Councilof the DistrictofColumbia
+District ofColuybia
+APPROVED
+NOVEMBER 9, 2026
+
+COUNCILOFTHE DISTRICTOF COLUMBIA,
+WASHINGTON, DC,20004
+DocketNo, 826-024
+[DC]ITEMONCONSENTCALENDAR
+[x1ACTION First Reading,CC
+[x1voTE DATE September22, 2026,
+[x]voicevoTE ‘Approved
+RECORDEDVOTE ONREQUEST
+ABSENT T.white
+[ROLLCALLVOTE-Resutt
+‘CounciiMember [aye [Nay |NV [AB [Rec[Counci Member [Aye [Nay [NV [AB [Rec|CouncilMember [Aye [Nay [NV [AS [Ree
+Chairman Mendelson} X Henderson __|x R. White
+Allen x LewisGeorge _| x Siverman
+B onds x Nadeau x T.Write x
+Felder x Parker x
+Frumin x Pinto x
+X-IndicateVote AB-Absent NV.Prosent,NotVoting
+(CERTIFICATION RECORD
+‘SecretarytotheCouncil
+DocketNo. 826-0285
+[JITEMONCONSENTCALENDAR.
+DAacTION FinalReading
+[X]VOTEDATE October6,2026
+[XIVOICEVOTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ JROLLCALLVOTE~Result
+CounciiMember [Aye [Nay [NV [AB [Rec|Councimember [Aye [Nay [NV [AB [Rec|Councimember [Aye [Nay [NV [AB [Ree
+ChairmanMendelson] X Henderson __|x White
+Allen x LowisGeorge_|x Sinverman
+Bonds x Nadeau x T. white
+Fetaer x Parker x
+Fru x Pinto x
+X-IndicateVote AB~Absent NV- Present,NotVoting Rec-Recused
+CERTIFICATIONRECORD
+“Secretarytothe Counell
