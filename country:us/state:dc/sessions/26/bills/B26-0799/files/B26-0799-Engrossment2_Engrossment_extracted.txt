@@ -1,0 +1,147 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-799
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7 ________________
+8
+9
+10 To amend the Assisted Living Residence Regulatory Act of 2000 to allow for the issuance of
+11 provisional licenses to newly-established facilities and to update references to regulations
+12 governing food service; to amend the Health-Care and Community Residence Facility
+13 Hospice and Home Care Licensure Act of 1983 to clarify the Mayor’s authority to inspect
+14 facilities holding a provisional license, incorporate applicable federal requirements for
+15 participation and standards for health-insurance and medical-assistance programs as
+16 minimum standards for the operation of health care facilities and agencies in the District,
+17 and to enhance the District’s ability to levy fines in a manner that is commensurate with
+18 the severity of an established violation by a facility or agency that presents an immediate
+19 danger to the life and safety of patients, residents, or clients; and to amend section 47-
+20 2862 of the District of Columbia Official Code to allow the Department of Health to
+21 issue restricted licenses to health care facilities and agencies that fail to meet Clean
+22 Hands requirements at renewal.
+23
+24 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+25 act may be cited as the “Healthcare Facilities Oversight Amendment Act of 2026”.
+26 Sec 2. The Assisted Living Residence Regulatory Act of 2000, effective June 24, 2000
+27 (D.C. Law 13-127; D.C. Official Code § 44-101.01 et seq.), is amended as follows:
+28 (a) Section 302(f) (D.C. Official Code § 44-103.02(f)) is amended by striking the phrase
+29 “unconditionally for 12 months or deny the application.” and inserting the phrase “and issue a
+30 provisional license in accordance with section 7 of the Health-Care and Community Residence
+1
+
+ENGROSSED ORIGINAL
+31 Facility Hospice and Home Care Licensure Act of 1983, effective February 24, 1984 (D.C. Law
+32 5-48; D.C. Official Code § 44-506), or deny the application.” in its place.
+33 (b) Section 1009(4) (D.C. Official Code § 44-110.09(4)) is amended by striking the
+34 phrase “section 1116 of Title 14 of the District of Columbia Municipal Regulations, as those
+35 regulations are applicable to boarding houses.” and inserting the phrase “the applicable rules
+36 promulgated pursuant to An Act Relating to adulteration of foods and drugs in the District of
+37 Columbia, approved February 17, 1898 (30 Stat. 246; D.C. Official Code § 48-101 et seq.).” in
+38 its place.
+39 (c) Section 1011(h) (D.C. Official Code § 44-110.11(h)) is amended by striking the
+40 phrase “in accordance with Chapters 20 through 24 of Title 23 of the District of Columbia
+41 Municipal Regulations” and inserting the phrase “in accordance with the applicable rules
+42 promulgated pursuant to An Act Relating to adulteration of foods and drugs in the District of
+43 Columbia, approved February 17, 1898 (30 Stat. 246; D.C. Official Code § 48-101 et seq.).” in
+44 its place.
+45 Sec. 3. The Health-Care and Community Residence Facility, Hospice and Home Care Licensure
+46 Act of 1983, effective February 24, 1984 (D.C. Law 5-48; D.C. Official Code § 44-501 et seq.), is
+47 amended as follows:
+48 (a) Section 5 (D.C. Official Code § 44-504) is amended as follows:
+49 (1) Subsection (a)(1) is amended by striking the semicolon and inserting the phrase “;
+50 provided, that the Mayor may periodically adjust license fees to reflect changes in the Consumer Price
+2
+
+ENGROSSED ORIGINAL
+51 Index issued by the Bureau of Labor Statistics, United States Department of Labor by publishing revised
+52 fee amounts in the District of Columbia Register;” in its place.
+53 (2) Subsection (d) is amended to read as follows:
+54 “(d) Standards adopted under subsection (a)(3) of this section:
+55 “(1) Shall incorporate, in whole or in part, applicable federal requirements that are
+56 necessary to meet the federal conditions of participation and standards for health-insurance and
+57 medical-assistance programs; provided, that, if the federal requirements change and the standards
+58 adopted under subsection (a)(3) of this section no longer meet the minimum federal standards,
+59 the federal standards established by the Centers for Medicare and Medicaid Services shall apply
+60 until the rules are amended to incorporate, meet, or exceed minimum federal standards; and
+61 “(2) May incorporate, in whole or in part, the standards of private accrediting
+62 bodies and standard-setting organizations. Whenever the standards of a private accrediting body
+63 or standard-setting organization are revised and a copy is submitted to the Mayor, the Mayor
+64 shall evaluate the revised standards and determine whether any or all of them should be
+65 incorporated into new rules.”.
+66 (b) Section 6(a) (D.C. Official Code § 44-505(a)) is amended by striking the phrase
+67 “inspections.” and inserting the phrase “inspections. A facility or agency operating with a
+68 provisional license shall be subject to a full on-site inspection upon the Mayor’s receipt of a
+69 complaint alleging non-compliance with this act, a rule adopted pursuant to this act, or any other
+70 applicable law or rule.”.
+3
+
+ENGROSSED ORIGINAL
+71 (c) Section 7 (D.C. Official Code § 44-506) is amended by adding a new subsection (a-
+72 1) to read as follows:
+73 “(a-1) As an alternative to nonrenewal of a license when a facility or agency has not
+74 met the requirements D.C. Official Code § 47-2862, the Mayor may issue a restricted license, as
+75 that term is described in subsection (a)(2) of this section.”.
+76 (d) Section 10(f) (D.C. Official Code § 44-509(f)) is amended as follows:
+77 (1) Paragraph (1) is amended by striking the phrase “or any rules or regulations
+78 promulgated pursuant to this act,” and inserting the phrase “or any rules promulgated pursuant to
+79 this act, including any federal standard that has been incorporated pursuant to section 5(d),” in its
+80 place.
+81 (2) A new paragraph (1A) is added to read as follows:
+82 “(1A) Any person who violates a provision of this act, or any rule promulgated
+83 pursuant to this act, including any federal standard that has been incorporated pursuant to section
+84 5(d)(2), that creates a condition likely to cause serious injury, serious harm, serious impairment,
+85 or death to a patient, resident, or client of a facility or agency shall be subject to a fine for each
+86 violation not to exceed $10,000. For each violation, each day of violation shall constitute a
+87 separate offense, and the penalties prescribed shall apply to each separate offense. The total fine
+88 for a series of related offenses shall not exceed $100,000. Procedures for adjudication of
+89 violations under this subsection shall be those established pursuant to the Department of
+4
+
+ENGROSSED ORIGINAL
+90 Consumer and Regulatory Affairs Civil Infractions Act of 1985, effective October 5, 1985 (D.C.
+91 Law 6-42; D.C. Official Code § 2-1801.01 et seq.).”.
+92 Sec. 4. Section 47-2862 of the District of Columbia Official Code is amended by adding
+93 a new subsection (e) to read as follows:
+94 “(e) This section shall not prelude the issuance of a restricted license under 44-506.”.
+95 Sec. 4a. Cedar Hill Regional Medical Center maternal and fetal service lines staffing
+96 requirements.
+97 For calendar years after 2026, the Mayor shall not make subsidy or deficit payments
+98 to UHS East End Sub, LLC for maternal and fetal service lines at Cedar Hill Regional
+99 Medical Center unless:
+100 (1) UHS East End Sub, LLC includes the percentage of physicians who are
+101 practicing as locum tenens in maternal and fetal services in the Cedar Hill Regional
+102 Medical Center Maternal and Fetal Care Service Line Report required by subsection (d)(1)
+103 of the amended Hospital Operations Agreement, as approved by section 2 of the Cedar Hill
+104 Regional Medical Center Hospital Operations Agreement Second and Third Amendments
+105 Emergency Approval Act of 2026, passed on an emergency basis on November 17, 2026
+106 (Enrolled version of Bill 26-878) (“Act”); and
+107 (2) The Noncompliance Reduction Ratio defined in subsection (e)(3) of the
+108 amended Hospital Operations Agreement, as approved by section 2 of the Act, includes a
+109 metric that would decrease the subsidy payment to UHS East End Sub, LLC if Cedar Hill
+5
+
+ENGROSSED ORIGINAL
+110 Regional Medical Center is not meeting established goals to decrease the percentage of
+111 physicians who are practicing as locum tenens in maternal and fetal services.
+112 Sec. 5. Fiscal impact statement.
+113 The Council adopts the fiscal impact statement in the committee report as the fiscal
+114 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+115 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+116 Sec. 6. Effective date.
+117 This act shall take effect following approval by the Mayor (or in the event of veto by the
+118 Mayor, action by the Council to override the veto) and a 30-day period of Congressional review
+119 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+120 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+6

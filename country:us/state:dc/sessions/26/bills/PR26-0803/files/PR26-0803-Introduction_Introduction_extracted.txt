@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -45,51 +47,48 @@ cc: Nyasha Smith, Secretary to the Council of the District of Columbia
 John A. Wilson Building * 1350 Pennsylvania Avenue, NW * Suite 203 * Washington, DC 20004
 Phone: (202) 727-2476 * Fax: (202) 727-1643 * www.cfo.dc.gov
 
-; ; 1 i } ~
-1
-• Chairman Phil Mendellson
-3 at the Request oflhe Chief Fmancial Officer
+I
+2 clfahman Phil Mendelson
+3 at the Request of the Chief Financial Officer
 4
-.5
+5
 6
 7
-g A PROPOSED RESOLUTION
+8 A PROPOSED RESOLUTION
 9
-10 IN THE COUNCIL OF THE DISTRICT OF' COLill'IB1A
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 11
-12 To approve. the borrowing of funds by the District through fue issuance and sale of income tax
-13 secured revenue bonds, notes. or other obligations, and general obligation bonds, notes or
-14 other obligations inam aggregate principal amount not to exceed $2J}32,320~19,. and to
-15 appn>ve the ex.ecmion and delivery of doctu:mmts. oomiected to the isswm:ce, sale and
-16 delivery of tile bond~ or notes.
+12 To approve, the borrowing of funds by the District through the issuance and sale of income tax
+13 secured revenue bonds, notes or other obligations and general obligation bonds, notes or
+14 other obligations in an aggregate principal amount not to exceed $2,032,320,519, and to
+15 approve the execution and delivery of documents connected to the issuance, sale and
+16 delivery of the bonds or notes.
 17
-l& RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA~t ha.t this
-19 reso1mion maybe citedas fue "'Fiscal Year 2027 hicome Tax. Secured Revenue Bond,, Gmenl
-10 Obligation Bond.a nd General Obligation and Im:ome Tax Seemed Bond Anticipation Nore
-21 lmlance Authmizmon Emergency Approval Res.ohm.on of 2026".
+18 RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, that this
+19 resolution may be cited as the "Fiscal Year 2027 Income Tax Secured Revenue Bond, General
+20 Obligation Bond and General Obligation and Income Tax Secured Bond Anticipation Note
+21 Issuance Authorization Emergency Approval Resolution of2026".
 22
-23 Sec. 2.(a,) Puniwrt to and.in ac-iemdanoewith D..C. Official Code § 47-.335.01, 1he
-24 General Obligation Bonds and.B ond Anticipatimi Notes for Fis.cal Y ear-S 1999 -2004
-25 Authorization Ad of1999., effective .July 29~ 1999 (D.C. u w 13-22; D.C. Official Code§ 1-
-26 204.6t note)~t he General Obligation Bond1 and Bond Anticipation Notes fur Fiscal Years 2002
-27 -2007 Authorization Act of 2001. dfecti.ve Marcl125, 2003 (D.C. Lai.\, 14-214; D.C. Officral
-2& Code § 1-204.61, note); the General Obligation Bonds and Bond Anticipation.N otes for Fis.ea!
-29 YeaI.s 2007-1012 Authorization Act of2006,. effective I\wch 6, 2007 (D.C. Law· 16-212; D.C..
-30 Official Code § 1-204.61, note), 1lre Gene1,d Obl:igatioo.B onds and. Bond Anticipation Notes for
-31 Fiscal Years 2013-1018 Amhorizaticm Act of' 2012, effectiv,eMarch 19~1 013 (D.C. Law 19-
-32 231)~t he, General Obligation Bonds and Bond Amic:ipation Notes for Frnc:al Years2018-2023
-33 Authorization Ad of2017~e ffective :M:arch.29, 2018 (D.C. Law 22-&0), and any :mccessor acts.
-34 thereto, , the Gener.al Obligation Bomh and Bond.A nticipation Notes for Fiscal Ye au 2023-202&
-n
-35 Authorization A.d of202.3,, effective .fune 2023 (U.C. Law 25-9)~( the .,.Bond Acts"), and
-36 Subchapter Il-D o.fthe DistrictofColnmbiia. Official Code(§ 41-.340.26 et seq.) ("Income Tax
-37 Bond Act'1, 1he Council approves 1lre issuance and sale of:
+23 Sec. 2.(a) Pursuant to and in accordance with D.C. Official Code§ 47-335.01, the
+24 General Obligation Bonds and Bond Anticipation Notes for Fiscal Years 1999 -2004
+25 Authorization Act of 1999, effective July 29, 1999 (D.C. Law 13-22; D.C. Official Code§ 1-
+26 204.61, note); the General Obligation Bonds and Bond Anticipation Notes for Fiscal Years 2002
+27 -2007 Authorization Act of 2002, effective March 25, 2003 (D.C. Law 14-214; D.C. Official
+28 Code§ 1-204.61, note); the General Obligation Bonds and Bond Anticipation Notes for Fiscal
+29 Years 2007-2012 Authorization Act of 2006, effective March 6, 2007 (D.C. Law 16-212; D.C.
+30 Official Code§ 1-204.61, note), the General Obligation Bonds and Bond Anticipation Notes for
+31 Fiscal Years 2013-2018 Authorization Act of 2012, effective March 19, 2013 (D. C. Law 19-
+32 231), the General Obligation Bonds and Bond Anticipation Notes for Fiscal Years 2018-2023
+33 Authorization Act of 2017, effective March 29, 2018 (D.C. Law 22-80), and any successor acts
+34 thereto, , the General Obligation Bonds and Bond Anticipation Notes for Fiscal Years 2023-2028
+35 Authorization Act of 2023, effective June 13, 2023 (D.C. Law 25-9), (the "Bond Acts"), and
+36 Subchapter II-D of the District of Columbia Official Code(§ 47-340.26 et seq.) ("Income Tax
+37 Bond Act"), the Council approves the issuance and sale of:
 38
-39 (i) Income tax secured revenue bonds and general obligation bonds in m aggreg.ate
-40 principal ammmt not to a.reed, when aggregated wiih the principal amount of' any bond
-41 anticipltion notes ptim.umt to subsection.2 (a)(i.I), 2,032~320,519, to fund the follol\ring capital
-m
-42 projects:. as that tenn is ~ fhe Income 'fax Bond Act or the Bond Acts, phis all costs and
+39 (i) Income tax secured revenue bonds and general obligation bonds in an aggregate
+40 principal amount not to exceed, when aggregated with the principal amount of any bond
+41 anticipation notes pursuant to subsection 2(a)(ii), $2,032,320,519, to fund the following capital
+42 projects, as that term is defined in the Income Tax Bond Act or the Bond Acts, plus all costs and
 
 1 expenses authorized by the Income Tax Bond Act or the Bond Acts, including, but not limited to,
 2 reimbursing amounts temporarily advanced from the General Fund of the District of Columbia,

@@ -1,0 +1,201 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT.
+.C. ACT 26-161
+INTHE COUNCILOF THE DISTRICTOF COLUMBIA
+OCTOBER 23, 2025
+‘To amend, onatemporary basis,Title6-Aof the District ofColumbiaMunicipal Regulations to
+make conforming changes;to amend theMetropolitan Police Deparment Application,
+Appointment,and Training RequirementsAct of2000 toallow applicants forsworn
+officers of the Metropolitan Police Department to countcertain credit hours for
+completionofthe initial trainingprogram towardsthe requirementthat certain applicants
+complete 60-hoursofpost-secondary educationat an accredited collegeor university; to
+amend section 23-581ofthe District ofColumbiaOfficial Code to clarify the authority of
+Metropolitan Police Departmentwarrantless arrestrequirements; toamendthe Act to
+Regulate Public Conducton PublicPassengerVehiclesto provide that the adjudication of
+fare evasion citations shall be pursuantto the Departmentof Consumerand Regulatory
+‘Affairs Civil InfractionsAct of1985; to amend Chapter 8ofTitle 16 of the District of
+Columbia Official Codetoclarify that offenses eligible inthe future forautomatic sealing
+are currentlyeligible forsealing by motion; toamend theSecure DC Omnibus
+‘Amendment Actof2024toamend thesunsetdate ofcertain provisions regardingpretrial
+detention; to amend the Criminal Justice Coordination Council forthe District of
+ColumbiaEstablishmentAct of2011 to change thedeadline forcertain reports;and to
+amend the Clemency Board WaiverAuthorityTemporary Amendment Act of2025 to
+clarifythe effectivedate.
+BE IT ENACTED BYTHE COUNCIL OF THE DISTRICT OFCOLUMBIA, That this
+actmay be cited as the “Peace DCOmnibusTemporary Amendment Act of2025”.
+Sec. 2. Section 1101 ofTitle 6Aofthe District ofColumbia Municipal Regulations (64
+DCMR §1101), isamended as follows:
+(a) The section headingisamended by striking the phrase “SECTION 4-114" and
+inserting the phrase“SECTION 5-129.02” in its place.
+(b) Subsection 1101.1 is repealed.
+
+ENROLLED ORIGINAL
+(©) Strike the phrase “Code §4-114 (1981)” wherever itappearsand insert the phrase
+“Code § 5-129,02" in its place.
+See. 3. Section202(e)(1) ofthe Metropolitan Police Department Application,
+Appointment. and Training Requirements Act of2000, effective October4, 2000 (D.C. Law 13-
+160; D.C. Official Code § 5-107.01(e)(1)), isamended to read as follows:
+“(1) Successfully completed 60 hours ofpost-secondary education atan
+accredited college or university; except, that, ifthe Metropolitan Police Departmententers into
+an agreement with an accredited collegeor university to award credit hours to recruits
+successfully completing theDepartment's initial trainingprogram for recruits, an applicantmay
+satisfy up to 20credits ofthe 60-credit hour requirements by earning credits throughthe initial
+training program for recruits:”,
+Sec. 4. Section23-581(a) of the DistrictofColumbiaOfficial Code is amended as
+follows:
+(a) Paragraph (2) is amended as follows:
+(1) Subparagraph (C) is amended as follow:
+(A) Strikethe phrase “Theft ofproperty valued less than $250”and insert
+the phrase “Theftofproperty that has some value” in its place.
+(B)Strike the phrase “section 111 [D.C. Official Code, § 22-3211)” and
+insertthe phrase “section 112 [D.C. Official Code § 22-3212(b)]” in its place.
+(2) Subparagraph (D) is amended as follows:
+(A) Strike the phrase “Theft ofproperty valued in excess of $250” and
+insert the phrase“Theft ofproperty valued at $1,000 ormore; Theft twice or more ina 6-month
+period with anaggregate valueof $1,000 ormore” in its place.
+(B) Strike the phrase “section 111 [D.C. Official Code, § 22-3211]”and
+insert thephrase “section 112(a) (D.C. Official Code § 22-3212(a)]" inits place.
+(3) Subparagraph (E) is amended by strikingthe phrase“Unauthorized Disposal
+ofSolid Waste” and inserting the phrase “Unauthorizeddisposal ofsolid waste, hazardous waste,
+or medical waste” in its place.
+(b) Paragraph (3) is amended as follows:
+(1) Strike the phrase “section 9(b-1) (D.C. Official Code § 50-2201.04(b-1))” and
+insert the phrase “section 9(¢) (D.C. Official Code § 50-2201.04(c))” in its place.
+(2) Strike the phrase “section 10(b) (D.C. Official Code § 50-2201.05(b))
+[Repealed]" and insert the phrase “section 3b (D.C. Official Code § 50-2206.11)" in its place.
+(3) Strike the phrase “Operating or physically controlling avehicle when under
+the influenceofintoxicating liquor or drugs, when operating ability is impaired by intoxicating
+liquor, orwhen the operator's blood, breath, orurine containstheamountofalcohol which is
+
+ENROLLED ORIGINAL
+prohibited by section 10(b)” and insert thephrase “Driving under the influence (DUI) ofalcohol
+ora drug” in its place.
+(4) Strike the phrase “section 13(e) (D.C. Official Code § 50-1403.01(e))” and
+insert the phrase “section 13(f) (D.C. Official Code § 50-1403.01(1)” in its place,
+Sec. 5. Section 5(a) ofthe Act to Regulate Public Conduct on Public PassengerVehicles,
+effective September23, 1975 (D.C. Law 1-18; D.C. Official Code § 35-254(a)), isamended as
+follows;
+(a) Paragraph (1) is amended by striking the phrase “ofthis section”and inserting the
+phrase“and (1A) ofthis section” in its place.
+(b) Paragraph (2)(A) is amended to read as follows:
+“(2)(A) Violations penalized under this subsection shall beadjudicated by the
+OfficeofAdministrative Hearings in accordance with the Department ofConsumerand
+Regulatory Affairs Civil Infractions Act of 1985, effective October 5, 1985 (D.C. Law 6-42;
+D.C. Official Code § 2-1801.01 et seg.).”.
+Sec. 6. Chapter 8 ofTitle 16ofthe District ofColumbia Official Code is amended as
+follows:
+(a) Section 16-805(c)(1) is amended as follows:
+(1) Subparagraph (A) is amended by striking the phrase “prior to theeffective
+date of the Second Chance Amendment Actof 2022, passed on 2nd reading on December 20,
+2022 (Enrolled version ofBill 24-63)” and inserting the phrase “on or before September 30,
+2027” inits place.
+(2) Subparagraph (B) is amended by striking the phrase “the effective date ofthe
+Second Chance Amendment Act of2022, on 2nd readingon December20, 2022 (Enrolled
+versionofBill 24-63), shall be sealed” and insertingthe phrase “October 1, 2027, shall be sealed
+by October 1, 2027, or” in its place.
+(b) Section 16-806 is amended as follows:
+(1) Subsection (a)(1)(B) isamended to read as follows:
+“(B)(i) The offense is not an offense listed in § 16-805(b) and the person
+cited, arrested, orcharged files a written motion priorto October 1, 20275 or
+(ii) The offense is an offense listed in § 16-805(b); and”.
+(2) Subsection(i) isamended by adding anew paragraph (7) to read as follows:
+“(7) Notwithstanding paragraph (6)ofthis subsection, the dismissal ofamotion
+underthis section between March 1, 2025, and the effective dateofthe Peace DC Omnibus
+Emergency Amendment Actof2025, effective July 14, 2025 (D.C. Act 26-109; 72 DCR 8013),
+
+ENROLLED ORIGINAL
+shall not precludea movant from filingand the Court from entertaining subsequent motions
+soonerthanone year after the date on whichthe initial motion was resolved.”.
+Sec. 7. The Secure DC Omnibus Amendment Act of2024, effectiveJune 8, 2024 (D.C.
+Law25-175; 71 DCR 2732), is amendedas follows:
+(a) Section 18(c)(2) is amended to read as follows:
+“(2) Paragraph(1)ofthis subsection shall expire December 31, 2026.”.
+(b) Section 30 is amended as follows:
+(1) Subsection (f)(1)(H) is amended to read as follows:
+“(H) A newparagraph (9) is added to read as follows:
+(9) Committed a crimeofviolence, as thatterm is defined in § 23-1331(4);
+except, that robbery where thevictim doesnot sustain aphysical injury and burglary inthe
+second degree shall not be subjectto the rebuttable presumptionofdeiention underthis
+subsection.”.”,
+(2) Subsection (k) is amended to read as follows:
+“(K) Subsections (1), (g), and (h) ofthis sectionshalll expire December 31, 2026.”.
+Sec. 8. Section 1505 ofthe Criminal Justice Coordinating Council fortheDistrictof
+Columbia Establishment Act of2001, effective October 3, 2001 (D.C. Law 14-28; D.C. Official
+Code § 22-4234), is amended as follows:
+(a) Subsection (b-9) is amended by striking the phrase“May 7, 2025” and insertingthe
+phrase “September 30, 2026” inits place.
+(b) Subsection (b-10) is amended by striking the phrase “May 7, 2025” and inserting the
+phrase“September30, 2026”in its place.
+See. 9. Section 4{a) ofthe Clemency Board Waiver Authority Temporary Amendment
+Act of2025, effectiveJuly 24,2025 (D.C. Law26-21; 72 DCR4888), is amended to read as
+follows:
+“(a) Thisact shall takeeffect followingapproval by the Mayor (or inthe event ofveto by
+the Mayor, action by the Council to overridethe veto) and a 60-day periodof congressional
+reviewas provided in section 602(c)(2)ofthe District ofColumbia Home Rule Act, approved
+December24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(2)).”.
+Sec. 10. Applicability.
+Section 6 shall apply as ofMarch 1, 2025.
+Sec. 11, Fiscal impact statement.
+
+ENROLLED ORIGINAL
+‘The Council adopts the fiscal impact statement ofthe Budget Directoras the fiscal impact
+statement required by section4a ofthe General Legislative Procedures Act of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 12. Effective date.
+(a) This act shall take effect following approval by the Mayor(or in the eventofveto by
+the Mayor, action by the Council to override the veto) and a60-day periodof congressional
+reviewas provided in section 602(c)(2)ofthe District ofColumbia Home RuleAct, approved
+December24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(2)).
+(b) This act shall expire after225 daysofits having taken effect.
+GVY ree
+‘hairman
+Councilofthe District ofColumbia
+OCTOBER 23, 2025
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON,DC, 20004
+ITEMONCONSENTCALENDAR
+[x1AcTIon FirstReading
+Ux)voTe pare uly4,2025
+[x1VoICEvoTE Approved
+RECORDEDVOTEON REQUEST
+ABSENT
+[JCRALLVOOTEL—ReLsult
+CouncitMember [Aye[Nay[Nv[AB [Rec|CouncitMember [Aye[Nay[NV[AB[Rec|CouncilMember[Aye[Nay[A|B[NReVc
+ChaiemanMendelson]X Henderson __| x Pinto
+‘Allen x Lewis George _| x White x
+Bonds x MeDute x
+Felder x Nadeau x
+Frumin x Parker x
+X-IndicateVote ‘AB Absont NY -Present,NotVting Rec -Recused
+CERTIFICATIONRECORD
+10-9 oT
+‘Secretary ttheCounel Date
+DocketNo, 826-0305
+(DX)ITEMONCONSENTCALENDAR
+[LX]ACTION, FinalReadingC,C
+(X]VOTEDATE Octo7b, 2e02r6
+{x]VOICEvoTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[1ROLL CALLVOTE —Resut
+[councitMember [Aye[Nay[wv[AB [Rec|Counci Member [Aye[Nay[Nv [AB[Rec|CounciMember [Aye[Nay[A|B N[ReVc
+Charman Mendelson] x Henderson __| x Pinto
+Allen x LewisGeorge_| x White
+Bonds x McDutie x T.wnite
+Felder x Nadeau x
+Frumin x Parker x
+X --IndicateVoto AB Absent NV--Present,NotVoting Rec -Recused
+CERTIFICATION RECORD
+12 4 7S
+‘SecretatrytheCounal
+Date

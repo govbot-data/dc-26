@@ -1,0 +1,177 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-298
+INTHE COUNCIL OFTHEDISTRICTOF COLUMBIA.
+APRIL 22, 2026
+To amend Chapter41ofTitle 28oftheDistrictofColumbia Official Code to amenddefinitions
+ofexisting terms, to allow foralternative calculation ofnormal retail prices forrental
+vehicles and hotel roomsbased on aseasonalpricing model, to prohibit stockpilingof
+certain goods following anatural disaster or declarationof a publicemergency, to make
+thedeclarationof a public emergency atriggeringeventfortheprohibition againstprice
+gouging, and to provide forremediesif the SuperiorCourt oftheDistrict ofColumbia
+findsapersonhas engaged in price gougingor stockpilingin acivil action brought by the
+Officeofthe Attorney General for theDistrictofColumbia,
+BE IT ENACTED BYTHE COUNCIL OFTHE DISTRICT OF COLUMBIA, That this
+act maybe cited as the“Seasonal Pricing andPrice GougingAmendment Act of2026”.
+Sec. 2. Chapter41ofTitle 28ofthe DistrictofColumbia Official Codeis amended as
+follows:
+(a)The tableofcontents is amended by adding anew sectiondesignation toread as
+follows:
+“28-4102.01. Stockpiling,”.
+(b) Section 28-4101 is amended to read as follows:
+“§ 28-4101. Definitions.
+“Forthepurposes ofthis chapter, theterm:
+(1) “Goods and services” shall include:
+“(A) Consumergoods and services used, bought, orrenderedprimarilyfor
+personal, family, orhousehold purposes;
+“(B) Essential medical supplies and services used forthe care, cure,
+mitigation, treatment, orprevention ofany illnesses or diseases; and
+“(C) Any other essential goods and services used to promotethehealth or
+welfareofthepublic.
+“(2) “Natural disaster” means the actual orimminent consequence ofany disaster,
+catastrophe,or emergency, includingfire (otherthan a fire caused byhuman erroror arson),
+1
+
+ENROLLED ORIGINAL
+flood, earthquake, storm, orotherserious act ofnature, whichthreatensthe health, safety, or
+welfareofpersons orcauses widespreaddamage to property in the DistrictofColumbia.
+“()(A) “Normal retail price”means notmore than 10%morethanthe priceat
+whichthe same orsimilar goods and services were soldinthe DistrictofColumbia during the
+90-day periodthat immediately precededa natural disaster, ifan emergency isdeclaredpursuant
+to § 28-4102(b), orthe circumstances giving riseto apublic emergency, ifapublic emergency is
+declaredpursuantto § 7-2304.
+“(B) Notwithstanding subparagraph(A)ofthisparagraph, forcalendar
+year 2027 and thereafter, “normal retail price”means:
+“@) For arental vehicle, not morethan 10% morethanthe priceat
+whicha personchargedforthesameor asimilarrental vehicle during the sameweekofthe same
+monthsoftheprioryear. Forpurposesofthis sub-subparagraph,theterm “rental vehicle” shall
+have the same meaningas setforth in § 50-1505.01(8); and
+“(ii) For ahotelroom in a hotel that is atleast95% occupied,not
+morethan 10%more than theprice at whichapersoncharged forthe same or a similarroom
+during the sameweek ofthesamemonthofthe mostrecentyearforwhich there was anaverage
+hotel room occupancy of95%. For purposes ofthis sub-subparagraph,theterm“hotel room”
+means any room orsuite ofrooms ata facility affording sleepingaccommodationsto transient
+guests.
+“(C) Notwithstanding subparagraphs (A) and (B)ofthisparagraph, ifa
+person did notsell goods and services in the DistrietofColumbiaduring the 90-day periodthat
+precededanatural disaster,ifanemergency is declaredpursuant to § 28-4102(b), or the
+circumstances givingriseto apublic emergency, ifapublicemergency isdeclaredpursuantto §
+7-2304, that personmay notcharge aprice that is more than 50 percent greaterthanthe actual
+pricethepersonpaid to the manufacturerordistributor forthegoodorservice.
+“(4) “Person”means a corporation, firm, agency, company, association,
+organization, partnership, society,jointstockcompany,or an individual.
+“(5) “Publicemergency” shall havethesamemeaningasset forth in § 7-
+23013).”.
+(©) Section28-4102 isamended to read as follows:
+“§ 28-4102. Overcharging.
+“(a) Except asprovided in subsection (a-1)ofthis section, it shall be unlawful for any
+person to chargemorethan that person’snormal retail price forany goods or services sold during
+an emergency resulting from a naturaldisaster declaredpursuant to subsection(b)ofthis section,
+or during a public emergency declaredpursuantto § 7-2304.
+“(a-1) A personmay charge morethan thenormal retail pricefor any goodsor services
+sold during anemergency resultingfrom anaturaldisaster declaredpursuant to subsection(b)of
+this section, orduring a public emergency declared pursuantto § 7-2304, if:
+“(1) The price increaseis directly attributableto additional costsimposed on the
+personby thesupplierofgoods; or
+2
+
+ENROLLED ORIGINAL
+“(2) The price increase isdirectly attributableto additional costs for labor or
+materialsused to provide the service orproducethe goods.
+“(b)(1) Within 48 hoursof a natural disaster,theMayormay declare, fornot morethan
+30 calendar days, a stateof emergency forthe purposesofthischapter. The Mayorshall prepare
+an emergency declaration that shall includea description oftheexistence, nature, extent, and
+durationofthe emergency.
+“(2) Uponthe issuanceofadeclaration ofan emergency or as soonaspracticable
+giventhenatureoftheemergency, theMayorshallpublish acopyofthe emergency declaration
+in theDistrictofColumbiaRegisterand in 2 daily newspapers ofgeneral circulation.”
+(d)A new section 28-4102.01 isadded to read asfollows:
+“§ 28-4102.01. Stockpiling.
+“Ttshall be unlawful for any person topurchase goods in quantities greaterthanthose
+specifiedby the Mayor orthefederal government during a publicemergency declaredpursuant
+to § 7-2304, or during anemergency resultingfrom anaturaldisasterdeclaredpursuant to § 28-
+4102(b), ifthe Mayororthe federal governmenthave declared said goodsto be:
+“(1) Necessary forfirstrespondersorothers during anaturaldisaster orpublic
+emergency;
+“(2) Necessary to maintain supply chains ofcommerce during a natural disasteror
+apublic emergency; or
+“(3) Subjectto government-ordered rationing,”.
+(@) Section28-4103 is amended to read as follows:
+“§ 28-4103, Penalties.
+“(a)(1) A violationof§ 28-4102(a)or § 28-4102.01 shall be acivil infraction for
+purposes ofChapter 18 ofTitle 2.
+(2) For eachviolationof§ 28-4102(a) or § 28-4102.01, civil fines,penalties, and
+fees in an amount not more than $1,000 may be imposed by theMayor, pursuantto Chapter 18
+ofTitle 2.
+(3) Adjudication ofany infraction under this subsectionshall be pursuantto
+Chapter 18 ofTitle 2.
+“(b) In additiontoany monetary penalty imposed under subsection (a)this section:
+“(1)The Mayormay revoke, suspend, orlimit the license, permit, orcertificate of
+occupancyof a personwho violates § 28-4102(a) or § 28-4102.01; and
+“(2)(A) The Attorney General fortheDistrictofColumbia may bring an actionin
+theSuperior Courtofthe DistrictofColumbiato enjoinviolationsof § 28-4102(a) or § 28-
+4102.01 and to require the violator to take affirmative action, including therestitution ofmoney
+orproperty. In any action underthis section, the Attorney General shall notbe requiredto prove
+damages and theinjunction shall be issued without bond.
+“(B) Inaction broughtpursuantto subparagraph(A)ofthisparagraph, the
+Attorney General forthe DistrictofColumbia may recover:
+“@ Acivil penalty of$1,000 to $10,000 foreach violation;
+3
+
+ENROLLED ORIGINAL
+“(ii) Economic damages; and
+(iii) The costs ofthe action and reasonable attorneys” fees.”.
+Sec. 3. Fiscal impact statement.
+‘The Council adopts the fiscal impact statement inthe committee reportas the fiscal
+impact statement required by section 4aofthe General Legislative Procedures Act of1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a)..
+Sec. 4. Effective date,
+This act shall take effect following approval by the Mayor(or in the eventof veto by the
+Mayor, action by the Council to overridethe veto) and a 30-day period ofcongressional review
+asprovided in section 602(c)(1) ofthe District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code §1-206.02(e)(1)).
+. ase
+Council ofthe District ofColumbia
+Mayor
+District ofColumbia
+APPROVED
+APRIL 22, 2026
+
+COUNCIL OF THE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+[XX]ITEMONCONSENTCALENDAR,
+[XTACTION FirstReading,CC
+[VOTEDATE February3,2026
+[X]VOICEVOTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT Pinto
+{ ]RCALOLVOTLE ~RLesult
+aoe a paar
+S atie |tee
+Docket No. 26-0049
+[X]ITEMONCONSENTCALENDAR,
+[X]ACTION FinalReading,CC
+[X]VOTE DATE March 31,2026
+[x1 VoIcevoTE ‘Approved
+RECORDEDVOTEON REQUEST
+ABSENT
+{ ]ROLLCALLVOTE~Result
+‘ CouncilMember [Aye [Nay [NV [AB. |Ree| CounciiMember. Aye| Nay |NV [AB|Rec|Councii Member |Aye| Nay|NV.|AB_| Rec
+ChairmanMendlson| X Feumin x Pinto
+Allon x Henderson x R.White
+B onds x LewisGeorge _| x T. White
+Grawford x Nadeau x
+F elder x Parker x
+X- IndicateVote “AB-Absont NV:Prosent,NotVoting og
+CERTIFICATION RECORD
+4-72-26
+‘SeefrotehatCoiunycl
