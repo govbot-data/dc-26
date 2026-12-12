@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Enrollment
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -13,7 +15,7 @@ IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 June 3, 2025
 To recognize honoree Dr. David Johns during the 2025 celebration of DC Black Pride.
 WHEREAS, Dr. David Johns is a nationally recognized education policy expert, equity
-advocate, and CEO of the National Black Justice Coalition (NBJC);
+advocate, and CEO of the National Black Justice Collective (NBJC);
 WHEREAS, from serving as the first Executive Director of the White House Initiative on
 Educational Excellence for African Americans under President Obama to shaping policy on
 Capitol Hill, Dr. David Johns has dedicated his career to uplifting Black LGBTQ+/SGL

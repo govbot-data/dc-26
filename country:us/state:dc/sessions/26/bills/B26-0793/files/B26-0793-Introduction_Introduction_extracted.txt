@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -33,42 +35,40 @@ I urge the Council to take prompt and favorable action on the enclosed legislati
 Sincerely,
 Muriel Bowser
 
-v . ~
 1
+~~
 2
 3
-4 at the 1,equ.est o,:f the·M ayor
+4 at the request of the Mayor
 5
-6 ABILL
+6 A BILL
 7
-;g
+8
 9
 10
-nrn.
-11 IN COUNCU. OF TIIE DISTRICT OF COLUMBIA
+11 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 12
 13
 14
 15
 16
 17
-18, lo appro,t-re, on an ,ane1g,ency basis, M'odi.ficaticm Nos. Ml0008. M0.009 md M0010, to Contract
-r
-19 C\Vl 103,23 will ag--B Paiking. llC, md to amhome payment fur the goods md
-20 :services :received md to, be 1,eceived undeJ: ftte modincatioms.
+18 To approve, on an emergency basis, Modification Nos. M0008, M0009 and M00l0, to Contract
+19 CWl 10323 with Tag-B Parking, LLC, and to authorize payment for the goods and
+20 services received and to be received under the modifications.
 21
-22 BE IT ENACTED BY THE COUNCIL OF THE 1DIS'IRICT OF COLlJlmIA. That tlus
-23 act may be cited as ftte .. Modmcati.on Nos. MOOOR. Ml0009 and MDO 10 to Conb.act No,_
-24 CW110323, l\rill Tag--B Puking. LLC Approv:al and Payment Authorizatian.Emerg:ency Act of
-2026' ..
-26 Sec. 2. Pursuant m secticm 451 oft he District o:f Colmnbi1.H ome Ru]e Act, approved
-27 December 24, 1973 (&7 Stat. 803; D.C. Offi.c:w Code§ 1-204.51), and notwithnmdmg ihe
-reqll!irements of section 202 o,:fthe Procm,anemPI.actice.s Reform.Ad o:f2010~e ffecti\~April :8-.
-29 2011 (D.C. Law 18-371~D .C. Official Code·§ 2-352.02), the Cmmcil app:roves.ModificaiiLm.
-30 Nos. MOODS-. M0009 and MOOlO to Conmct No. C\Vl10323, wifli Tag-B Palling, llC, md
-31 autihomes paymem in the not-to~ex.ceed anmum of $18. 710,208 for ·fihe goods and ,s.e:rvice.s.
-32 received and to be received under the modmcatio:m.
-33 Sec. J,_F is.cal impact smtanem.
+22 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+23 act may be cited as the "Modification Nos. M0008, M0009 and M00l0 to Contract No.
+24 CWl 10323 with Tag-B Parking, LLC Approval and Payment Authorization Emergency Act of
+25 2026".
+26 Sec. 2. Pursuant to section 451 of the District of Columbia Home Rule Act, approved
+27 December 24, 1973 (87 Stat. 803; D.C. Official Code§ 1-204.51), and notwithstanding the
+28 requirements of section 202 of the Procurement Practices Reform Act of 2010, effective April 8,
+29 2011 (D.C. Law 18-371; D.C. Official Code§ 2-352.02), the Council approves Modification
+30 Nos. M0008, M0009 and M00l0 to Contract No. CWl 10323 with Tag-B Parking, LLC, and
+31 authorizes payment in the not-to-exceed amount of $18,710,208 for the goods and services
+32 received and to be received under the modifications.
+33 Sec. 3. Fiscal impact statement.
 1
 
 34 The Council adopts the fiscal impact statement of the Chief Financial Officer as the fiscal

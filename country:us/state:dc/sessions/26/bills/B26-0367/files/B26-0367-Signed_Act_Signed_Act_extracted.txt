@@ -1,0 +1,188 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-250
+IN THECOUNCIL OF THE DISTRICT OF COLUMBIA
+JANUARY 22, 2026
+To amend theDistrict ofColumbia Public Assistance Act of1982 to require the Departmentof
+Human Servicesto issueelectronic benefit transfer cards with theftprevention
+technologyand to restore stolen publicbenefits; and to amend section 31cofthe
+Homeless Services Reform Act of2005 to extend theoperationoftheFlexibleRent
+Subsidy Pilot Programbyone yearthrough Fiscal Year2027.
+BE IT ENACTED BYTHECOUNCIL OFTHE DISTRICT OF COLUMBIA, That this
+act may be cited asthe “Public Benefits Security Amendment Act of2026”.
+Sec. 2. The District ofColumbia Public Assistance Act of1982, effective April 6, 1982
+(D.C. Law 4-101; D.C. Official Code § 4-201.01 erseq.), is amended as follows:
+(a) Section 101 (D.C, Official Code § 4~201.01) is amended as follows:
+(1) A new paragraph(IE) is added to read as follows:
+“(1E) “Cloning” meansusingdata acquiredbyunlawful means to create a
+duplicate copyof arecipient’s EBT card.”.
+(2) Paragraph(3A) is redesignated as paragraph (3C).
+(3) New paragraphs (3) and (3B) are added to read as follows:
+“@A) “EBT card”means amethod to access public assistanceissued to a
+recipient orarecipient’s authorizedrepresentativethrough an electronic payments system.
+“(3B) “EMV technology”means the integrationin amethodofpayment ofa
+microchip thatgenerates adynamic, one-time-use code foreachpayment transaction.”.
+(4) Paragraph (5D) isredesignated as paragraph (SE).
+(5) A new paragraph (5D) is addedto read as follows:
+“(SD) “Phishing” means atechnique forattempting to acquire sensitive data, such
+as EBT card information, through a solicitation in which thesolicitorpurportsto be other than
+who the solicitor is.”.
+(© A newparagraph (8A) is added to read as follows:
+1
+
+ENROLLED ORIGINAL
+“(8A) “Skimming” means using technology unlawfully installed onanautomated
+tellermachine, point-of-sale terminal, or similardevice to capture data associated witha
+recipient's EBT card.”.
+(7) A newparagraph (10A) is addedto readas follows:
+“(10A) “Theft” shall havethe samemeaning as in section 111 ofthe District of
+Columbia Theftand White CollarCrimes Actof 1982, effective December 1, 1982 (D.C. Law4-
+164; D.C. Official Code § 22-3211).”.
+(b) Section 205 (D.C. Official Code § 4-202.05) is amended by addinga new subsection
+(8) to readas follows:
+“(£)TheMayor, pursuant to Title I ofthe District ofColumbiaAdministrative
+Procedure Act, approved October 21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 efseq.),
+may issue rules to implementtheprovisionsofthePublic Benefits Security Amendment Act of
+2026, passed on 2nd readingonJanuary 6, 2026 (Enrolled versionofBill 26-367).”.
+(c)Newsections 583 and 584 are addedto read as follows:
+“Sec, 583. Preventionoftheftofelectronically transferred benefits.
+“(a) By October 1, 2027, the Departmentshall issue, to all recipients receivingpublic
+assistanceon electronic benefit transfer cards, updated EBT cards that incorporate EMV
+technology.
+“(b) The Department shall seekreimbursementfor the costsoftransitioning to the use of
+EMV technology from the Food and Nutrition Service ofthe DepartmentofAgriculture to the
+fullest extent permissible under federal law.
+“Sec. 584. Reimbursement for theft ofelectronically transferred benefits.
+“(a)(1) Ifa recipient reports the theft ofpublicassistance by fraudulent meanstothe
+Departmentwithin 6 months ofthe theft, andifan investigation by the Department showsthat a
+recipient's correctly issued public assistance was lostdue to theft by fraudulentmeans, the
+Department shall restore up to 2 months ofcorrectly issued public assistance lost due to theft by
+fraudulentmeans.
+“(2) Forthepurposesofthis section:
+“(A) Public assistance is “correctly issued”ifthe amount of, and the
+recipient’s eligibility for, public assistance was accurately calculated under applicable law;
+“(B)Theft is“by fraudulentmeans” ifit is done by phishing, skimming,
+cloning, or otherwisewith the intent to obtain the property ofanotherby meansof a false or
+fraudulent pretense, representation, or promise;
+“(C) If incidentsoftheftthatoccurred inmultiple months are reported
+simultaneously, the value of“2 months ofcorrectly issued public assistance” subject to
+restorationshall be calculated on thebasis ofthe 2 monthsduring which public assistance was
+lost due to theft in which the correctly issued benefit amountswere the highest;
+
+ENROLLED ORIGINAL
+“(D) In calculating the value of“2 monthsofcorrectly issued public
+assistance,” the Departmentshall excludeany special oradditional payments receivedby the
+recipient duringthe months that serve asthe basis forthe Department’s calculation, including
+any amountreceived in compensation for past underpayment;
+“(B) A recipient need notperfect areportoftheft by providing any
+supporting documentation requested by the Department withinthe timelines established by this
+subsection for areport oftheft to be considered timely made; and
+“(F) The term “public assistance” does not includepublic benefits
+programs administered by agencies otherthanthe Department or the minimum annual benefit
+established by section 5083(c) ofthe Food Stamp Expansion Actof2009, effective March 3,
+2010 (D.C. Law 18-111; D.C. Official Code § 4-261.03(¢)).”.
+“(b)Not laterthan 20 days afterarecipient informs the Departmentofthe loss ofpublic
+assistance due to theft, theDepartment shall:
+(1) Ifthe Department determines thattherecipient lostpublic assistance dueto
+theft by fraudulentmeans, restore thelowerof:
+“(A) Thestolenpublic assistance in the amount that was lost; or
+“(B) Two months ofcorrectly issued public assistance;
+“(2) Ifthe Department determinesthatthe recipientlostpublic assistance due to
+theft, provide the recipient with a newEBTcard; and
+“(3) Notify the recipient in writing of:
+“(A) The Department’s decision whetherto restore public assistance;
+“(B) The amountofpublicassistanceto be restored,ifany; and
+“(C) Ifthe Department finds thatpublic assistance was notlostdue to theft
+by fraudulent means or ifthe Department restores less in public assistancethan the recipient
+alleged was lost due to theftby fraudulent means:
+“(i) The reason for the Department’s decision;
+“(i)Therecipient's right to a fair hearing on the Department’s
+decision;
+“(iii) The method for requesting a fair hearing:
+“(iv) The right to representation in a fairhearing; and
+“(v) The availability of, and meansofcontacting, free legal
+counsel.
+“(© Ifa recipient disputes the amountofpublic assistance restored under subsection (a)
+ofthis section or the Department's determination that no restoration is due, therecipientmay
+request a fairhearing within 90 daysofthe dateofthe Department’s determination.
+“(@)(1) This section shall apply as ofOctober 1, 2027.
+“(2) Nothing in this section shall be construed to limit the Department's ability to
+restorepublic assistance lost due to theft before October 1, 2027.”.
+3
+
+ENROLLED ORIGINAL.
+Sec, 3. Section 31¢(e) ofthe Homeless Services Reform Actof2005, effective October 8,
+2016 (D.C. Law 21-160; D.C. Official Code § 4-756.05(e)), is amendedby striking thephrase
+“September 30, 2026” and inserting the phrase “September30, 2027” in its place.
+Sec. 4. Applicability.
+(a) Section 2 shall apply uponthe dateofinclusion ofits fiscal effect in an approved
+budget andfinancialplan.
+(b) TheChiefFinancial Officer shallcertify the date ofthe inclusion ofthe fiscal effect in
+an approved budget and financial plan and provide noticeto the Budget Director ofthe Council
+ofthecertification.
+(c)(1) The Budget Director shall causethe noticeofthe certificatitoon be published in
+the DistrictofColumbia Register.
+(2) The date ofpublicationof the noticeofthe certification shall not affectthe
+applicabilityofthe provision identified in subsection (a)ofthis section.
+Sec. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report asthe fiscal
+impact statement required by section 4aoftheGeneral Legislative Procedures Act of1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 6. Effective date,
+This act shall take effect afterapprovalby the Mayor (orin the eventofveto by the
+Mayor, action by the Council to override the veto) and a 30-day period ofcongressional review
+
+ENROLLED ORIGINAL
+as provided in section 602(c)(1)of the District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. $13; D.C. Official Code § 1-206.02(¢)(1)).
+a
+‘hairman
+Councilofthe District ofColumbia
+APPROVED
+January 22,2026
+
+COUNCIL OFTHE DISTRICTOFCOLUMBIA.
+WASHINGTON, DC, 20004
+DocketNo.826-0367
+[X1ITEMONCONSENT CALENDAR
+DXJACTION FirstReading,CC
+[UX]VOTEDATE December16, 2025
+Dx1VoicevoTe ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE—Resuit
+ana Ne
+Chairman Mendelson x
+‘Alen x
+ee
+CERTIFICATIONRECORD
+EG eek yay wh
+crciary totheCoun Date
+DocketNo,826-0367
+[ [ITEMONCONSENTCALENDAR
+[DACTION FinalReading
+[VOTEDATE January6,2028
+[Xx]VOICEVOTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[TROLL CALLVOTE -Resutt
+aT ea RT ma
+ChakanMende x Hendenon |X x
+‘Aten x Lewis Googe
+Bond x Nadeau
+Feller x Patter
+Pum x ia
+XCiieateVate co
+cerenFrcanont azooRD
+S pe
+eevo
+SataoyeOona tate

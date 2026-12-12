@@ -1,0 +1,100 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-165
+IN THE COUNCIL DISTRICT OF COLUMBIA
+OCTOBER 23, 2025
+‘To amend, on an emergency basis, theAdvisory Neighborhood Commissions Act of1975 to
+modify thenoticerequirement forcertainbusiness licenses; and to amend Chapter28 of
+Title47ofthe District ofColumbia Official Code to authorize4-yearbasic business
+licenses, to allow licensees to renew their expired licenses after 9 months, and to
+authorize the Mayor toissuerefunds for erroneouslypaid business license fees.
+BE IT ENACTED BYTHE COUNCIL OF THE DISTRICTOF COLUMBIA, That this
+act may be cited as the “Revised Business Licensing Reform Emergency Amendment Act of
+2025”.
+Sec. 2. Section 13(q)of the AdvisoryNeighborhood Commissions Act of1975, effective
+March26, 1976 (D.C. Law 1-58; D.C. Official Code § 1-309.10(q)), is amended to read as
+follows:
+“(q)(1) Before granting orrenewing a licensefor a theater, cinema, skating rink, dance
+hall, exhibition, lecture, orotherentertainment, theDepartment ofLicensingand Consumer
+Protection shall give 30-days notice by first-class mail or electronic mail to theaffected
+Commission. The noticeshall contain thename ofthe applicantand a description, bystreet
+number, orotherplain designation, oftheparticularlocation for which the license is requested.
+“(2) Pursuant to subsection(d) ofthis section, the DepartmentofLicensing and
+Consumer Protection shall givegreat weight to theCommission’s recommendations when
+determining whether to grant orrenew thelicenses.”,
+Sec. 3. Subchapter I-A ofChapter 28ofTitle47 ofthe District ofColumbia Official
+Code is amended as follows:
+(a)The table ofcontents is amended by adding anew section designation to read as
+follows:
+“47-2851.25. Refund oferroneously paid fees.”.
+1
+
+ENROLLED ORIGINAL
+(b) Section47-2851.04 is amended as follows:
+(1) Subsection(a) isamended as follows:
+(A) Paragraph (2) is amendedby striking theperiod and inserting the
+phrase *; and” in its place.
+(B) A newparagraph(3) is added to read as follows:
+“(3) $198 for a 4-year license.”.
+(2) Subsection (b) is amended as follows:
+(A) Paragraph (1) is amended by striking thephrase “; and” and inserting
+a semicolon in its place.
+(B) Paragraph (2) is amended by striking theperiodand inserting the
+phrase “; and” in its place.
+(C) A new paragraph (3) is added to read as follows:
+“(3) A 4-year license, aperson shall pay a license fee of$198.”.
+(© Section47-2851.07(c) isamended to read as follows:
+“(©) Licenses issued under this subchaptershall be valid foraperiodof6months, 2 years,
+or4 years.”.
+(4) Section 47-2851.10(b)(3)(B) isamended by strikingthe phrase “months, but less than
+9 months, may”and inserting the phrase “month may”in its place.
+(e) A new section 47-2851.25 is added to read as follows:
+“§ 47-2851.25, Refund oferroneously paid fees.
+“The Mayor may refund any license fee ortax, or portion thereof, erroneously paid or
+collected under this chapter.”.
+Sec. 4. Applicability
+This act shall apply as ofOctober 1, 2025.
+Sec. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statementofthe ChiefFinancial Officer as the fiscal
+impact statement required by section 4aofthe General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 6. Effective date,
+This act shall take effect followingapproval by the Mayor (or in theeventofveto by the
+Mayor, action by the Council to override the veto), and shall remain in effect forno longerthan
+
+ENROLLED ORIGINAL
+90 days, as provided foremergency actsofthe Councilofthe District ofColumbia in section
+412(a)ofthe District ofColumbia Home Rule Act, approved December 24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+‘rman
+Council ofthe District ofColumbia
+OCTOBER 23, 2025
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+[ITEMONCONSENTCALENDAR
+[x]ACTION FinalReading
+U<]VOTEDATE October7,2025
+[x]voIcevore Approved
+RECORDED VOTE ON REQUEST
+ABSENT
+[ ]ROLLCALLVOTE~Result
+C ouncilMember__|Aye[Nay|NV_|AB[Rec|CouncilMember|Aye nv [AB|Rec|CounMcemibler|Aye|Nay|A|BN|RVec.
+‘Chairman Mendelson] X Henderson | x Pinto
+Alen x LewisGeowe | x White
+Bonds x MeDute x T.wite
+Felder x Nadeau x
+Frumin x Parker x
+X--IndicatoVote [AB Absent NV Present,NotVoting Rec -Recused
+‘CERTIFICATION RECORD
+10-9 XS
+SecretarytotheCouncil
