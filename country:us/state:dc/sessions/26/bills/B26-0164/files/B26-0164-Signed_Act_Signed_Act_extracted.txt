@@ -1,0 +1,1189 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+RE-ENROLLED ORIGINAL
+AN ACT
+D.C. ACT26-199
+IN THECOUNCILOF THE DISTRICTOF COLUMBIA
+NOVEMBER 13, 2025
+To amendthe Rental Housing Actof1985 toprovide forexpedited review ofeviction
+proceedingsstemming from a dangerous crimeor crimeofviolence, to grantcourts
+discretionto determine whenequitiesrequire the dismissal of a claim by a housing
+provider,to reduce the pre-filing notice period in casesseeking eviction fornonpayment,
+and to update procedures forpre-filing noticetotenants in evictioncases; toamend
+Chapter 15 ofTitle 16 ofthe District ofColumbia Official Codeto reduce apre-eviction-
+hearing summonsperiod, toprovide courts thathearevictioncases withdiscretion notto
+dismiss casesforcertain deficiencies, and to update processes forthedeposit ofrental
+payments into the courtregistry duringevictioncases fornonpayment; to amend the
+‘Tenant Opportunityto PurchaseAct of 1980toreorganize variousexistingprovisions, to
+clarifytheapplicabilityofthe act in circumstances such as thedisposition ofintestate
+decedents” property, to allow fortheentry andexitof non-controlling investors in
+property ownership entities withouttriggeringthe act, to exempt new construction forthe
+15 years after construction and certain covenanted affordable housing projects fromthe
+act,to establisha system ofcertified tenant support providers,to streamlinetenant notice
+provisions and consolidatecertain tenant grievance procedures, toestablishprotections
+from interference in theact’sprocesses and enforcementmechanisms, to require the
+Department ofHousingand Community Developmenttodevelopcertain form documents
+and receive filingsofcertain processes, to establish permissible consideration fortenant
+assignmentoftheirrights underthe act, and todirect the Department ofHousingand
+Community Developmenttomaintaina public database; toamendChapter 48 ofTitle 47
+ofthe District ofColumbia Official Codeto clarifytheapplicabilityofrecentchanges to
+the District low-incomehousing taxcredit program; toamend the InclusionaryZoning
+ImplementationAmendment Actto facilitate the resaleofunits; to amend the District of
+Columbia HousingAuthority Act of1999 to revise the structure of the boardofthe
+Authority, to modifythe schedule forannual financial accountability reports,to provide
+ty for board and executive directortraining, to updatethe public housingresident
+bill of rights, and toadd protections forresidentswhose public housing properties
+undergo federal subsidy repositioning; to amend the DistrictofColumbia Government
+‘Comprehensive MeritPersonnel Act of1978to adjustHousing Authority board stipends;
+and toamend the ConfirmationAct of 1978 toconform terminology regardingthe
+1
+
+RE-ENROLLED ORIGINAL
+Housing Authority board.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, Thatthis
+act may be cited as the“Rebalancing Expectations forNeighbors, Tenants, and Landlords
+(RENTAL) AmendmentAct of202:
+TITLE L. PUBLIC SAFETY EVICTIONS.
+Sec. 101. Section 501ofthe Rental HousingAct of 1985 effective July 17, 1985 (D.C.
+Law 6-10; D.C. Official Code § 42-3505.01), is amended as follows:
+(a) Subsection (a)(4) is amendedby striking thephrase “shall dismiss” and insertingthe
+phrase “may, in its discretion when weighingthe prejudice to all parties, dismiss” in itsplace.
+(b) Subsection (a-1) isamended as follows:
+(1) Paragraph (1) is amended by striking the phrase “at least 30days” and
+insertingthe phrase “at least 10 days” in its place.
+(2) A newparagraph (3) is addedto read as follows:
+“(3)The notice required by this subsectionshall be provided as follows:
+“(A) By certified mail or delivery service providing delivery tracking
+confirmation, return receipt requested; and
+“(B) By hand deliveryto the rental unit or by posting onthefront door of
+the rental unit.”,
+(c) Subsection (c) is amendedto read as follows:
+“(©)(1) A housing providermay recover possessionof a rental unit where a courtof
+‘competentjurisdiction has determined that the tenant, or a personoccupying the premises with or
+inaddition to the tenant, has performed an illegal actwithin the rental unit orthe housing
+accommodation. Except asotherwise provided inparagraph(2)(B) ofthis subsection, the
+housing provider shall serve on thetenant a 30-day notice to vacate. Ifthe person who was found
+to have performedan illegal act issomeone occupying thepremiseotherthan the tenant, the
+tenantmay be evicted only ifthe tenant knew orshould have known that an illegal act was taking
+place. Nothing in thissubsection shall be construed to excuse a housing provider's unlawful
+retaliatory action or failure tocomply with the Violence Against Women Actof 1994, approved
+September 13, 1994 (108 Stat. 1902; 34 U.S.C§. 12291 er seq.), orsuccessor legislation, the
+Americans with Disabilities Actof 1990, approved July 26, 1990 (104 Stat. 327; 42 U.S.C. §
+12101 etseq.), Titles VII and IXofthe Civil Rights Actof 1968, approvedApril 11, 1968 (82
+Stat. 81; 42 U.S.C. §§ 3601-3619, 3631), the Human Rights Act of1977, effective December 13,
+1977 (D.C. Law2-38; D.C. Code § 2-1401.01 efseq.), sections 507 and 508ofthe Rental
+Housing Act of 1985, effective March 14, 2007 (D.C. Law 16-273; D.C. Official Code §§ 42-
+3505.07, 42-3505.08), orotherapplicable federal or District law.
+“(2)(A) In each casepursuant to paragraph (1) ofthis subsection filed after the
+effective date ofthe Rebalancing Expectations forNeighbors, Tenants, and Landlords
+2
+
+RE-ENROLLED ORIGINAL
+(RENTAL) AmendmentAct of2025, passed on 2nd reading (reconsideration) on October 21,
+2025 (Enrolled versionofBill 26-164). in which the alleged illegal act within the rental unitor
+thehousing
+accommodation would constitutea dangerous crime as defined in D.C. Official Code § 23-
+1331(3) or a crimeof violence as defined in D.C. Official Code § 23-1331 (4)and was not
+committed in self-defense or defense ofanother:
+“G) The housing provider, after considering in good faith all
+reasonable available means to preservethehousing ofnon-offending occupants, such as barring
+the offending individual from theproperty or assessing whether the lease canbe transferred to an
+eligible occupant, shall serve on the tenant a 10-day notice to vacate; and
+“(ii)The Court shall hold a hearing on an expedited basis within 20
+days followingthe filing ofthe complaint.
+“(B) In addition to the defense listed in subsection (c-1)ofthis section, it
+shall be a defense to an action forpossession under this subsection based on allegations of
+a dangerous crime orcrime ofviolence if:
+“(i) The tenant did not knowordid not havereason to knowthat
+criminal activity was oceurring or would likely occuronthepremises; or
+“(ii)The tenant took reasonable steps to preventthe commissionof
+violent criminal activity, suchas requestingthe housing providerremove theoffending
+household member's name from the lease, reportingpriorcriminal activity to the police, seeking
+assistance from social services orcounselingagencies, or denying permission,iffeasible, for the
+offending householdmemberto reside in the dwellingunit; or
+“(iii) The tenant was a victim or intended victim ofthe
+criminal activity.
+“(C) Ifthe Court determines by apreponderanceofevidence thatthe
+tenant
+or occupant engaged in adangerous crime as defined in D.C. Official Code § 23-1331(3) ora
+crime ofviolence as defined in D.C. Official Code § 23-1331(4), the Court shall entera final
+judgment for possession and issue a writofrestitution that mandates the eviction ofthetenantor
+occupant.”,
+TITLE II. COURT EVICTION PROCEDURES.
+Sec. 201. Chapter 15ofTitle 16 ofthe District ofColumbia Official Code isamended as
+follows:
+(a) Thetable of contents is amended by adding anew sectiondesignation to read as
+follows:
+“16-1502a. Protective orders and courtregistry payments.”.
+(b) Section 16-1501(d) is amended by strikingthe phrase “shall dismiss thecomplaint.”
+and inserting the phrase“may, in its discretion when weighing theprejudice to all parties,
+dismissthe complaint orprovide leave for thecomplainantto correct any deficiencies.” in its
+3
+
+RE-ENROLLED ORIGINAL
+place.
+(c) Section 16-1502(a) is amended by striking the phrase “30 days, excluding Sundays
+and legal holidays,” and inserting thephrase “at least 14 days” in its place.
+(d) Anew section 16-1502a is added to read asfollows:
+“§ 16-1502a. Protective orders and court registry payments.
+“(a) Any party to a case for restitution ofpossessionbased on nonpayment ofrent may
+move for the entry ofaprotective order thatprospectively requires the defendant to depositthe
+rent payment, inthemonthly amount required by therent ledger, lease,rental agreement, or
+rental agreement addenda, into the court’sregistry, in regularmonthly intervals, through the
+conclusion ofthe case.
+“(b) Parties may enterinto, vacate, or modify protective ordersby consent with the
+approval of thecourtatany time,
+“(c) Ifa motion fora protective order is made, thecourt shall address the motion as
+follows:
+“(1) The court shall inform the defendant ofcommon protective orderdefenses
+that mayjustify areduction in protective ordermonthly amounts, includingcurrentviolationsof
+the housingcodeand disputes overthe calculationof the monthly rent amountasserted in the
+complaint. The courtshall inform thedefendant ofthepossible consequences ofknowingly
+asserting baselessdefenses.
+“(2) The court shall issue apreliminary protective order forthe monthly rent
+amount required by the rent ledger, lease, rental agreement, or rental agreement addendaafter the
+initial motion and shall schedule a hearing thereafteron any alleged current violationsofthe
+housing code orother defenses that may meritan adjustmentto the preliminary protective order.
+In determiningtheamount ofthe preliminary protective order, the court is not required to
+conductan evidentiary proceeding, but may in its discretion considerevidence thatthe parties
+are prepared topresent, including whether there is any dispute regardingthe plaintiff's assertion
+ofthe monthly rentamount.”.
+TITLE I. TENANT OPPORTUNITY TO PURCHASE ACT.
+Sec. 301. The Tenant Opportunity to Purchase Act of 1980, effective September 10, 1980
+(D.C. Law3-86; D.C, Official Code § 42-3404.01 ef seq,), is amended as follows:
+(a) A new section 401a is added to read as follows:
+“Sec. 401a. Definitions.
+“For purposes ofthis title, theterm:
+“(1) “Department” means the Department of Housing and Community
+Development, or any successor agency.
+(2) “Owner” means:
+“(A) Any person, any one ofanumberofpersons, orany entity in whom.
+4
+
+RE-ENROLLED ORIGINAL
+is vested all orany partofthe beneficial ownership, dominion, ortitle ofahousing
+accommodation; or
+“(B) The committee, conservator, or legal guardianof a person described
+in subparagraph (A) ofthis paragraph who is non compos mentis, aminorchild, orotherwise
+undera disability.
+(3) “Qualified Purchaser” means any person certified by the Mayor pursuant to
+section 402d, oranagency or instrumentalityofthe District.”.
+*(4)(A) “Tenant” means any personor persons who, undertheterms ofacurrent
+orexpired written lease orotherrental agreement, are entitled to occupy the housing
+accommodationand are liabletothe ownerforthe paymentofrent.
+“(B) Nothing in this paragraph shall beconstrued to limitthe definitionof
+“tenant” forpurposesofany other law.”.
+(5) “Tenantsupport provider” means:
+“(A) Any personororganization certified by the Mayor pursuant to
+section 402c; or
+“(B)The Officeofthe Tenant Advocate, as established by section 2065 of
+the Office ofthe ChiefTenantAdvocate EstablishmentActof 2005,effective October 20, 2005
+(D.C. Law 16-33; D.C. Official Code § 42-3531.05).
+(b) Section 402 (D.C. Official Code § 42-3404.02) is amended as follows:
+(1) The section headingisamendedtoread as follows:
+“Sec. 402. Tenantopportunity to purchase.”.
+(2) Subsections (a-2)(1), (b), (c), and (d) are repealed.
+(3) New subsections (e) and (f) areadded to read as follows:
+“(e)(1) Within 5 days after a request by any person, the Mayor shalll provide:
+¥(A) Written certifications, including thedateofreceipt, ofany notices
+received pursuantto titles IV and Vofthis act, or, ifthe Mayor has notreceived notices
+regardinga property specified by the requestor, certification ofsuch non-receipt; and
+“(B) Copiesofthe notices.
+“(2) The certifications may be recorded among the recordsofthe Recorder of
+Deeds and shall be exempt from filingfees,
+“(f) Atenants rights underthis title vest at the timeofreceiptofan offerofsale pursuant
+to section 403 and shall notapply to atenant thatbegins occupying ahousing accommodation
+afler the issuanceofan offerofsale.”.
+(c) New sections 402b, 402c, and 402d areadded to read as follows:
+“Sec. 402b. “Sale” defined: excluded properties.
+“(a) For the purposesoftitles IV and Vofthis act, the terms “sell” or “sale” shall
+include:
+
+RE-ENROLLED ORIGINAL
+“(1) The execution ofany agreement pursuant to whichthe ownerofthe housing
+accommodation agrees to some, but not all, ofthe following:
+“(A) Relinquishes possession ofthe property;
+“(B) Extends an option to purchase theproperty for a sum certain at the
+end oftheassignment, lease, orencumbrance and providesthat aportion ofthe payments
+receivedpursuant to the agreementis to be appliedto the purchase price;
+“(©) Assigns all rightsand interests in all contracts thatrelate to the
+property;
+“(D) Requires that thecostsofall taxes andother government charges
+assessedand levied againstthe property duringthe term ofthe agreement are to be paid by the
+lessee either directly orthrough asurcharge paid to the owner;
+“(E) Extends an option to purchase an ownership interestin the property,
+which may be exercised at any time after executionofthe agreement but shall be exercised
+before the expirationof theagreement; and
+“(F) Requires the assignee or lessee to maintain personal injury and
+property damage liability insurance on theproperty that namestheowneras theadditional
+insured;
+“(2) A master lease whichmeets some, butnot all, ofthe factors described in
+paragraph (1)ofthis subsection orwhich is similar in effect; and
+“(3) The transferofan ownership interest in a corporation, partnership, limited
+liability company, association, trustentity formedunder theUniform Statutory Trust Entity Act
+of2010, D.C. Official Code § 29-1201.01 e¢seq., orasimilar statutory provisionofanother
+jurisdiction, or otherentity which owns an accommodation as its sole or principal asset, which,
+in effect, results in the transferof the majority ofthe ownership interests in the accommodation
+pursuantto paragraph (1)ofthis section. For the purposes ofthisparagraph, the term:
+“(A) “Principal asset” means thevalueofthe accommodation relative to
+the entity’s other holdings; and
+“(B) “Majority ofthe ownership interests”meansthe ownership interests
+associated with themajorityofthe valueofthecapital, profits, andlosses ofthe entity in which
+the interests are being transferred.
+*(b) Forthe purposes oftitles IV and V ofthis act, and notwithstanding anything to the
+contrary herein, theterm “sell” or“sale” shall not include
+“(1)(A) Atransfer, even though forconsideration, by a decedent's estateto
+membersofthedecedent's family, heir, or a legatee.
+“(B) For purposes ofthis paragraph, the term “members ofthe decedent’s
+family” means:
+(i)Thedecedent’s surviving spouse or domestic partneras
+defined in section 2(3)of the Health Care Benefits Expansion Act of 1992, effective June 11,
+1992 (D.C. Law9-114; D.C. Official Code § 32-701(3)), lineal descendants ofthe decedent, or
+6
+
+RE-ENROLLED ORIGINAL
+spouses oflineal descendantsofthedecedent;
+“(ii) A trust for the primary benefit ofthepersons referredto in
+sub-subparagraph (i)ofthis subparagraph;
+“Giii)Apartnership, corporation, orotherentity controlled bythe
+individuals referred to in sub-subparagraphs (i) and (ii)ofthis subparagraph; and
+“(iv) Heir as defined in D.C. Official Code § 20-101(c);
+“(2) An inter-vivos transfer, even though for consideration, betweenspouses,
+parentand child, siblings, grandparentand grandchild, ordomestic partners as defined in section
+2(3)ofthe Health Care Benefits Expansion Actof 1992, effectiveJune 11, 1992 (D.C. Law 9-
+114; D.C, Official Code § 32-701(3));
+“(3) A transferoflegal title or an interest in an entity holding legal title to.a
+housing accommodation pursuantto a bona fide deedoftrust or mortgage, andthereafterany
+transfer by foreclosure saleordeed in lieu offoreclosure pursuantto abona fide deed oftrust or
+mortgage;
+“(4) A transferofownership interests or seriesof transfers ofownership interests
+betweenor amongexistingowners ofahousing accommodation, or within an entity that directly
+or indirectly ownsthe housing accommodation, that reallocates ownership interestsbutdoes not
+result inthe admissionof a new, unrelated third-party owner; provided, that aNoticeofTransfer
+is sent to tenants for this exemption pursuant to section 403a;
+(5)A tax sale ortransfer pursuant to a tax foreclosure;
+“(6) A bankruptcy sale;
+“(7) Any transaction involving accommodations otherwise subject hereto
+expressly contemplated bya registration statement filed with the Securities and Exchange
+Commissionprior to February 22, 1994;
+“(8) Any transferofa property directly caused by a change inthe formofthe
+entity owning the property; provided, that the transfer is withoutconsideration, including a
+transferofinterests inan entity to anentity under D.C. Official Code § 29-204.06; provided, that
+aNotice ofTransfer is sent totenants for thisexemption pursuant to section 403a;
+“(9) The transferofownership interests in a corporation, partnership, limited
+liability company, association, statutory trust entity formed underthe Uniform Statutory Trust
+Entity Act of2010, D.C. Official Code § 29-1201.01 efseq., ora similar provisionofanother
+jurisdiction, orotherentity that owns ahousing accommodation; provided, thatthe sole purpose
+ofthe transfer isto admit one ormore limited partners or investormembers who individually or
+combined,ifmorethan one, will have a minority interest intheentity and who, at the time of
+settlement, each make a capital contribution that hasa value equivalentto the percentage interest
+ofthe fair market value oftheentity or the housing accommodation that the investor is acquiring,
+orallow for the exitofone or more partners and members, and the new investor shall be
+prohibited fromacquiring any additional interest intheentity within 12 months afterthenew
+investor's initial admission; provided further, that aNotice ofTransfer is sentto tenants for this
+7
+
+RE-ENROLLED ORIGINAL
+exemption pursuant to section403a, and:
+“(A)Any new limited partners or investors will receive, and any exiting
+limited partner orinvestormembers received, tax benefits pursuant to 26 U.S.C. § 42. ora
+comparable District program; or
+“(B) Beforeand afterthe transfer, theentity is controlled, directly or
+indirectly, by the same person orentity;
+*(10) Atransferoftitle to the housing accommodation to an entity under D.C.
+Official Code § 29-204,06;
+“(11) Atransferofbare legal title into a revocable trust, without actual
+consideration forthe transfer, where the transferor is the current beneficiaryofthe trustpursuant
+to section302(17)ofthe DistrictofColumbia Deed Recordation Tax Act, approvedMarch 2,
+1962 (76 Stat. 11; D.C. Official Code 42-1102(17));
+“(12) Atransferofthe housing accommodation to anamed beneficiary ofa
+revocabletrust by reason ofthe deathof the grantor oftherevocable trust, pursuant to section
+302 ofthe DistrictofColumbia Deed Recordation Tax Act, approved March 2, 1962 (76 Stat.
+11; D.C. Official Code § 42-1102);
+(13)A transferofthe housing accommodation by the trustee ofa revocable trust
+ifthe transferwould otherwisebe excluded under this actifmade by the grantor ofthe revocable
+trust, pursuant to section 302(19) ofthe District ofColumbia Deed Recordation Tax Act,
+approved March 2, 1962 (76 Stat. 11; D.C. Official Code 42-1102(19));
+“(14)A transferpursuant to @court orderor court-approved settlement;
+“(15) A transferby eminentdomain orunder threat ofeminentdomain;
+(16)A transferofinterest in an entitythatowns a housing accommodationora
+transferoftitleto ahousing accommodation, if:
+“(A) The creditperiod, as defined in 26 U.S.C. § 42, forthe housing
+accommodation has ended;
+“(B) Immediately priorto the transfer, the housing accommodationis
+subjectto:
+(i) An extended low-income housing commitment, as that term is
+defined in26 U.S.C. § 42(h)(6)(B); or
+“Gii) A comparable restrictive covenant as aresult ofa federal or
+District program with occupancy, rent, and income requirements at leastas restrictive as under
+26 U.S.C. § 42;
+“(C) Beforeand afterthe transfer, theowner ofthe housing
+accommodationiscontrolled, directly or indirectly, by the same person orentity;
+“(D) Immediately followingthe transfer, the housing accommodation is
+fora termofnot less than 10 years subject toan existing ornewextended low-income housing
+commitment or a comparable restrictive covenant asa resultof a federal or District program with
+8
+
+RE-ENROLLED ORIGINAL
+occupancy, rent and income requirements at least as restrictive as under 26 U.S.C. § 42; and
+“(B) A Notice ofTransfer is sent to tenants forthis exemption pursuantto
+section 403a;
+(17)Atransferofinterest in an entity thatowns a housing accommodationora
+transferoftitleto a housing accommodation, the sole purpose ofwhich is to qualify for and enter
+into a new credit period, as defined in 26 U.S.C. § 42, for purposesofthe rehabilitationofthe
+housing accommodation; provided,that, before and afterthetransfer, the ownerofthe housing
+accommodation is controlled, directly or indirectly, by the same person or entity; provided
+further, that a Notice ofTransfer is sent to tenants forthis exemption pursuant to section403a;
+“(18) Asaleor othertransferofinterest in a property owned bythe Districtof
+Columbia Housing Authority;
+“(19) Asale or othertransferofinterest ina propertyowned by and licensed as a
+hospital, convent, monastery, skilled nursing home, memory care home, assisted living home,
+senior personal care independent living home, extended care facility, or convalescentor
+rehabilitation home, or inadormitory owned or leased by aneducational institution; or
+“(20)A sale or othertransferofinterest inanewbuilding thathas completed
+construction, as evidenced by apermanent certificateofoccupancy foranew multifamily
+building, withinthe 15 years before the date ofsale; provided, thataNotice ofTransfer is sentto
+tenants forthisexemption pursuant to section403a.
+“(c) The burdenofprootfo establish thata property or transfer is exempt from the
+requirements oftitles IV and V ofthis act shall be ontheowner.
+“(d)(1) Beforean individual enters into a lease for arental unit located in a housing
+accommodation thatisnot subject to the tenant opportunity to purchase based on subsection
+(b)(20) ofthis section,the ownerofthe housing accommodation shall provide written notice to
+the individual regarding such exemption.
+“(2) The ownerofeach housing accommodationthatbecomes subject to
+subsection (b)(20)ofthis section ontheeffective dateofthe Rebalancing Expectations for
+Neighbors, Tenants, and Landlords (RENTAL) Amendment Act of2025, passed on 2ndreading
+(reconsideration) on October 21, 2025 (Enrolled version ofBill 26-164), shall provide written
+notice within 90 days after such date to all tenantsofthe housing accommodation regarding the
+change in applicability oflaw.
+“(3) Failure ofthe ownerofahousing accommodation toprovide propernotice
+under this subsection shall notaffect the validityofthe exemption from the tenant opportunity to
+purchase applicableto the housing accommodation.
+“Sec. 402c. Tenant support providers.
+“(a) The Mayor shall establish a certification process for tenant supportproviders, which
+shall be selected basedontheirexpertise and ability to counsel tenants who seek to exercise their
+rights underthis titleregarding:
+“(1) The formation and governanceoftenant organization and other legal and
+9
+
+RE-ENROLLED ORIGINAL
+collective ownership structures;
+“(2) Technical support services for first-time homeowners;
+“(3) Obtaining financing forthe purchase of housing accommodations; or
+“(4) Assisting intheprocess ofclosing on property transactions.
+“(b) The Department shall maintaina listofcertified tenant supportprovidersand their
+contact information on a publicly accessible website.
+“(c) Certification as a tenant support providershall bevalid for4 years.
+“(@) A tenant supportprovidershall not:
+“(1) Act in a mannerthat is adverseto the interestsofa tenant occupying a
+property subjectto this title; or
+“(2) Serve a tenantoccupying aproperty in which thetenant supportprovider, or
+any employee thereof, may have apresent or future financial interest.
+“(e) The Mayor shall promptly investigate any complaint alleging that a tenant support
+providerhas a conflict ofinterestorhas failed to comply with the requirements ofthis title. Ifthe
+Mayordetermines thata tenantsupportproviderhasaconflictofinterest orhas failed to comply
+with the requirementsofthis title, the Mayor may limit, suspend, orrevoke that tenant support
+provider's certification.
+“Sec. 402d. Qualified purchaser.
+“(a) For the first4-yearperiod after the effective dateofthis section, apre-approved
+developer, as defined in 14 DCMR § 2499.1, shall be granted certification as aqualified
+purchaser. The Mayor shall establishcriteria forthe certificationofqualified purchasers, which
+shall beselected based on:
+“(1) The capacity to acquire, own, manage, and improve or redevelop, either
+independently orthrough an agent, housing accommodations and related facilities acquired under
+this title or title IV-A for the remaining useful life ofthe housing accommodation;
+““(2) For entities thatown rental accommodations in the District or are subject to a
+controlling interest by an entity thatalso has a controllinginterest in rental accommodations in
+the District, a historyofresponsible stewardship ofrental accommodations without unabated
+seriousviolationsof the housing code; and
+“(3) Understanding of, and ability to comply with, the requirementsofthis title.
+“(b) Certification as a qualifiedpurchasershall be valid for4 years.
+“(©)(1) The Mayor shall solicit and accept newapplications forqualified purchasers on a
+rolling basis.
+“(2) The Mayorshall recruit and solicit applications from reputable parties that
+have not previously conducted real estate transactions in the District.
+“(@) The Department shall maintain a listofqualified purchasers on a publicly accessible
+website.
+10
+
+RE-ENROLLED ORIGINAL
+“(@)(1)Aqualified purchaser shall be in compliance with theentity filingrequirements as
+prescribed in D.C. Official Code § 29-102.01
+(2) A qualified purchasershall notact in amanner that is adverseto the interests
+oftenants occupying aproperty subject to this title. The Mayor shall promptly investigate any
+complaint alleging thata qualified purchaser has aconflictofinterestor has failed to comply
+with the requirements ofthis title. Ifthe Mayordetermines that a qualified purchaser has a
+conflictofinterest or has failedtocomply with therequirementsofthistitle, the Mayormay
+limit, suspend, or revoke that qualified purchaser's certification.”.
+(d) Section 403 (D.C. Official Code § 42-3404.03) isamended as follows:
+(1)The existingtext is designated as subsection (a).
+(2) Subsection(a) is amended as follows:
+(A) The lead-in language is amendedto read as follows:
+“(a) An offerofsale shall include, at minimum:”.
+(B) Paragraph (2) is amended to readas follows:
+“(2) A statementthatthe tenanthas the right topurchase the accommodation.
+underthis titleand anoticethat the tenants are entitled tono-cost technical assistanceand
+training on theirrights provided by atenant support providerapproved by the Mayor;”.
+(C) Paragraph (4) is amendedby strikingthe phrase“floor plan.” and
+inserting the phrase “floor plan; and” in its place.
+(D) A newparagraph(5) isadded toread as follows:
+“(5) The nameand contact informationofall tenantsupportproviders certified by
+the Mayorpursuant to section 402c as ofthe dateofissuanceofthe offerofsale; provided, that if
+no such organizations have been certified, the owner will be deemed in compliance with this
+paragraph.”
+(3) A newsubsection (b) is added to read asfollows:
+“(b)(1)The ownershalll provide each tenant with a writtencopy ofthe offer ofsale by
+certified mail, a delivery serviceproviding delivery tracking confirmation, or hand delivery.
+Notice to tenants shall be sent to their addressatthe housing accommodation unlessatenant has
+supplied in writing to the owner a different address fornotice.
+“(2) On the same date as copies ofthe offer ofsale are sent to tenants, theowner
+shallprovidethe Mayorwith a written copyofthe offerofsaleandasigned statement
+confirming thatcopiesoftheofferofsale wereprovided to each tenant. The offerofsale shall be
+sent to the Mayorby registered orcertified mail, return receipt requested, by commercial
+overnight delivery service that maintains proofofdelivery, by hand delivery, orby any other
+method designated by the Department.If the owner deliversthe notification to the Mayorby
+hand delivery, the Owner shall obtain a date stamped copy demonstratingthe Mayor's receipt.
+(3) Ifthe housing accommodation includes occupied unitsthat are not the subject
+ofa current orexpired written lease or rental agreement, thenonthe same date ascopiesofthe
+i
+
+RE-ENROLLED ORIGINAL
+offer of sale are sent to tenants, the owner shall postateach buildingentrance, or unit entrance if
+the units do not have a common buildingentrance, a notice, in a form to be developed by the
+Mayor, that an offer is being mailed to tenants, as defined in section 401a(4), and thatresidents
+who have a right to occupy theaccommodation pursuant to an oral lease must notify theowner
+or a designated representativeand providea rent receiptorotherproof of tenancy no more than.
+15 days afierreceipt oftheoffer ofsale.”.
+(c) Newsections 403a and 403b are addedto read as follows:
+“Sec. 403a. Noticeoftransfer.
+“(a) [fan opportunity to purchase is not provided pursuantto section402, the ownershall
+provide the Mayor written noticeof a transferofan interest (“Notice of Transfer”) in a housing
+accommodationorofany ownership interest in acorporation, partnership, limited liability
+company, association, entity formed under the Uniform Statutory Trust Entity Act of 2010, D.C.
+Code § 29-1201.01 et. seg., or similarstatutoryprovisionofanotherjurisdiction, orother entity
+which ownsa housing accommodation.
+“(b) Tenants shall have 45 days afierthe date ofreceiptof the Notice ofTransferto file a
+petitionforreliefpursuantto sections 503 or 503a.
+“(c) Fora transferthat is not a sale pursuant to section 402b(b),but forwhich aNoticeof
+‘Transfer is required, the ownershall also provide copiesofthe Notice ofTransfer to each tenant
+by certified mail or adelivery service providing delivery tracking confirmation, Notice to tenants
+shall be sent to theiraddress atthe housing accommodationunless a tenant hasprovided the
+owner with adifferentaddress in writing.
+“(d) The Notice ofTransfershall be substantially in the form prescribed by the Mayor
+and shall provide at aminimum:
+“(1) A statement ofthe rights ofthetenantorthetenant organization under this
+act;
+2) An accurate descriptionofthe transfer, includingwhether the transferwill
+result in any changes in management, current rents, or any applicable affordability requirements
+for the housing accommodation;
+(3) The date ofthe proposed transfer; and
+“(4) The reason, ifany, why the ownerasserts the transfer may not constitute a
+sale as defined in section402b.
+“(¢) In addition to any otherrequirements forthe formoftheNotice ofTransfer
+prescribed by this section, a NoticeofTransfer for a housing accommodation to be transferred
+forthe purposes ofreceiving tax benefits pursuant to 26 U.S.C. § 42, or acomparable District
+program, shall include adescriptionofthe applicable federal or District subsidy. and a
+description ofthe steps in thetransactionemployed by the developer to availitselfof the
+subsidy.
+“(£) The owner's failure to provide the Notice ofTransfer, orthe provisionofa notice
+2
+
+RE-ENROLLED ORIGINAL
+that is fraudulentor containsmaterial misrepresentations, shall create a rebuttable presumption
+thatthe transferconstitutes a sale for purposesoftitles [V andV ofthis act.
+“(g) Atenant ortenant organization shall be precluded from asserting any rights under
+titles IV and V ofthis act for a transferexempt under subsection 402b(b).
+“(h) Any change in the transferagreement that would invalidatea claim ofexemption
+shall be reported in writing to the Mayor, substantially in aform prescribed by the Mayor, and
+propernotice shall be provided tothe tenant or tenantorganization.”.
+“Sec, 403b. Cooling-offperiod: interference prohibited.
+“(a) Within the first5 business days following receiptofthe offerofsale bythe Mayor
+pursuant to section403, the Mayorshall provide all tenant support providers established under
+section 402c and qualified purchasers with a copyofthe offerofsale.
+“(b) A tenant organization ofahousing accommodation with 5 ormore units may not
+assign its purchase rights to a third party pursuant to section 406 priorto receivinga valid offer
+ofsale orduringthe first45 days following receiptof a valid offerofsale unless the tenant
+organization has submitted the followingmaterials to the Department before receiving the offer
+ofsale:
+“(1)The tenant organization’s registration applicationmaterials, including:
+“(A) The name, address, and phone numberoftenant officers and legal
+counsel(ifany);
+“(B) A copyofthe articlesofincorporation;
+“(C) A copyofthe bylaws; and
+“(D) Documentation that the organization represents at least amajority of
+the occupied rental units at thetimeofregistration; and
+“(2)Proofof certification thatthetenantorganization has received training on its
+rights underthistitlefrom an organization or agency approved by the Department or by the
+OfficeoftheTenantAdvocate, which shall be transmitted to the Departmentby the training
+organization or agency directly and include:
+“(A) The date and timeofthe training;
+“(B) The numberofunits represented at thetrainingsession; and
+“(C) A statement affirming thataquorum was met underthe tenant
+organization’s bylaws.
+“(c) For housing accommodations with 2 through4 units, otherthan 2-unit single family
+accommodations, covered by section410(a), atenant, eitherjointly or individually, may not
+assign their purchase rights to a third party pursuant to section 406priorto receiving avalid offer
+forsale orduringthe first 22 days following the receiptof a valid offer ofsale, unlessthe tenant
+has received training from an organization or agency approved by the Departmentorby the
+Office ofthe Tenant Advocateontheirrights underthistitle.
+“(d) Any person thatcontactsa tenantorganization orindividual tenant related to anoffer
+13
+
+RE-ENROLLED ORIGINAL
+or negotiation subject to this title shall disclose:
+“(1) The names, residence, and business addressesofeach person withdirect,
+indirect, legal, orbeneficial ownership ofagovernance or total distributional interest ofthe
+entity as provided forin D.C. Official Code § 29-102.01(a)(6) and(7); and
+“(2) Any financial connection to the property.
+“(¢) Neither theownernorthethird-party purchaseror any otheragent or party with a
+financial orotherinterest inthe accommodation shall interfere witha tenant’sexerciseof their
+rights under this title. Interference includes:
+“(1) Attempting to organizethe tenants inan effort to persuade the tenants to
+waive or exercise rights in any particularmanner without fully disclosing the interested party’s
+financial orother interest inthe outcome; and
+“(2) Failing todisclose that tenants have arightto no-cost training ontheirrights
+under this title, as well as the rightto a consultation with a tenant support provider.”.
+(® Section404 (D.C. Official Code § 42-3404.04) is amended to read as follows:
+“Sec. 404. Third party rights.
+(a) The right oaf third party to purchase an accommodation is conditional upon exercise
+oftenant rights underthis title. The time periods for negotiationof acontract ofsale and for
+settlement underthis title are minimumperiods, and the ownermay afford the tenants a
+reasonable extensionofsuch period, without liability under athird-party contract.
+“(b) Third parties and theiragents shall not interfere with the tenants’ right to organize or
+otherwise exercise theirrights under this title. Third parties may negotiate with tenants for the
+assignment or waiverofrights pursuant to section 406; provided, that the third party first
+discloses:
+(1) Their identity andthatthey are interested in purchasing the accommodation;
+“(2) That they arenot tenantorganizers, asdefined in section 506(a)(2)ofthe
+Rental Housing Act of1985, effective September 19, 2006 (D.C. Law 16-160; D.C. Official
+Code § 42-3505.06(a)(2)), and donot represent the interestsofthetenants; and
+“(3) That the tenants have the rightto havea training with a certified tenant
+support provider before engaging in negotiations.
+“(c) Third party purchasers are presumedto act with full knowledge of tenant rightsand
+public policy under this title.”.
+(g) Section405 (D.C. Official Code § 42-3404.05) is amended as follows:
+(1) Subsection (2) is amendedby striking the phrase “sections410(4) and 411(4),
+respectively” both times it appears and insertingthe phrase “sections 410(a)(4) and 411(4),
+respectively” in its place.
+(2) Subsection(a-1) is amended by striking thephrase“409(c), 410, and 411” and
+inserting the phrase “409(c), 410(a), and411” in itsplace.
+(h) A newsection 405a is added toread as follows:
+14
+
+NROLLED ORIGINAL.
+“Sec. 405a. Template agreements and contracts; filing with department.
+“(a) No agreement orcontractentered into underthis title, including development
+agreements, shall bedeemedvalid orenforceable unless the information specified inthis section
+is filed with the Department within 30 days aftersignature by all parties. Information submitted
+to theDepartment shall include:
+“(1) Address and ward;
+(2) Unit count;
+(3) Sales price;
+“(4) Information related to rent-stabilization;
+“(5) Information related to income-restricted units and subsidies; and
+(6) Other information as determined bythe Department.
+“(b) No laterthan 180 days afterthe applicability date ofthis section, the Department,
+pursuantto Title I ofthe District ofColumbia Administrative Procedure Act, approved October
+21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 ef seq.), shall issue rules to establish:
+“(1) A standard template forpurchase contracts; and
+“(2) Rules governing the minimum information requiredto be included in a
+purchase contract.
+“(c) The use oftemplates established pursuant to subsection (b) shall notbe mandatory
+for the execution ofan agreement governed by this act.”.
+(i) Section 406 (D.C. Official Code § 42-3404.06) isamended to read as follows:
+“Sec. 406, Exercise or assignmentofrights; secondary assignment.
+“(a) The tenant may exercise rights under this title in conjunction with a third party or by
+assigning or sellingthose rights to any party, whether private or governmental. The exercise,
+assignment, or saleoftenant rightsmay be for any consideration whichthe tenant, inthe tenant’s
+sole discretion, finds acceptable. Suchan exercise, assignment, orsale may occurat anytime in
+the process set forth in this title; provided, thatthecooling-offperiod in section 403b has
+elapsed, and may be structured in any way the tenant, in thetenant’s sole discretion, finds
+acceptable.
+“(b)(A) Ifa tenant assigns or sellsthetenant's rights underthis title, the recipient may
+only further reassign the rights to a private or nonprofit corporation or a partnershipofwhich the
+assigneeorbuyer is an owner, managing member, orofficer who can legally bind the entity.
+“(B) No consideration shall be allowed in exchange fora secondary assignment.
+“(C)Atenant who has assigned orsold rights under thistitle for consideration is
+entitled to saidconsideration regardlessofwhetherthe tenanthas vacated the housing
+accommodation priorto receipt.”.
+(j) Section 408 (D.C. Official Code § 42-3404.08) is amended by striking the phrase
+“sections 409(c)(4), 410(2), and411(2)” both times it appears and inserting the phrase
+“409(c)(4), 410(a)(2), or 411(2)" in its place.
+15
+
+RE-ENROLLED ORIGINAL
+(k) Section410 (D.C. Official Code § 42-3404.10) is amended as follows:
+(1) Designatethe existing text as subsection (a).
+(2) The lead-in languageofsubsection (a) is amended to read as follows:
+“(a) The followingprovisions shall apply to accommodations owned in majority by a
+business corporation, asthat term is defined in D.C. Official Code § 29-101.02(2)(A), with 2
+through 4 units, other than 2-unit single-family accommodations:
+(3) A newsubsection (b) is added to read as follows:
+“(b) Accommodations with 2 through 4 units, not owned in majority by a business
+corporation as defined in D.C. Official Code § 29-101.02(2)(A), shall beexempt fromthistitle
+except that tenants ofsuch accommodations shall beentitled to the notice and rights provided in
+section 409(b).”.
+(I) Section412 (D.C. Official Code § 42-3404.12) is amended by strikingthe phrase
+*409(€)(5),410(3) and (4) and 411(3) and (4)” and inserting the phrase “409(c)(5), 410(a)(3) and
+(4), and 411(3) and (4)” in its place.”.
+(m) Anew section 415 is addedto read as follows:
+“Sec. 415. TOPAtransparency portal.
+“(a)(1) Within one yearofthe applicability date ofthis section, the Mayor shall establish
+and maintain apublicly accessibleand searchable database ofinformation pertinent to this title,
+which shall include the following information:
+“(A) As applicable, from the OfferofSale:
+“(i) Address and ward
+“Gi) Unit count;
+i) Reason for notice;
+“(iv) Information related to rent-stabilization; and
+“(v) Information related to income-restricted units and subsidies;
+“(B) Whether atenant organization has been registered pursuant to section
+402a;
+“(©) Which purchaserwas selected by the tenant organization;
+“(D) The total durationofthetransaction from offerofsale to final
+closing;
+“(E) Outcomes negotiated by the tenantorganization, including
+affordability or building improvements;
+“(F) The tenantor gani zation’s written statement of interest;
+*(G) Final sales submitted to the Department pursuantto section405a; and
+“(H) Noticesoftransferreceivedpursuant to section403a.
+(2) The Mayor shall not collect or publish this information priorto theclosing of
+the transaction.
+16
+
+RE-ENROLLED ORIGINAL
+“(3) To the maximum extentpracticable, the databaseestablished pursuanttothis
+section shall be integrated with the Public Accessible RentControl Housing Database as
+established in section 203aofthe Rental Housing Actof1985, effectiveOctober 22, 2015 (D.C.
+Law 21-36; D.C. Official Code § 42-3502.03c).
+*(b) The database established pursuant to subsection (a)ofthis section shallpublish
+information received by the Departmenton or afterthedateofits establishment. The publishing
+ofhistorical information and datashall be subject to additional funding.
+“(c) The publishingofany information pursuant tothis section does not guarantee the
+completeness oraccuracyofsuchinformation and shall notcreate liability onthe partofthe
+District or by any officer or employee thereoffor any damages thatresult from reliance on the
+published information.
+«(@(1) Notwithstanding any other provisionofDistrict law, unless otherwise prescribed
+by this section, information submitted to the Department pursuant to thistitleshall be deemed.
+confidential and shall be exempt from disclosure under the FreedomofInformation Actof 1976,
+effective March 29, 1977 (D.C. Law 1-96; D.C. Official Code § 2-531 ef seq.) (“FOIA”).
+“(2) The Mayor, pursuant to Title I of theDistrict ofColumbiaAdministrative
+Procedure Act, approved October 21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 ef seq.),
+may issue rules to govern the sharing or publishingofconclusionsand analysis derivedfrom
+information that is received pursuant to this title.
+“(e) Nothing in this section shall beconstrued to require the public release ofany
+information thatwould otherwise be exempt from disclosure underDistrict law, including
+proprietary business information, trade secrets, personal financial data, orother protected
+material underFOIA.”.
+(n) A new section 416 isadded to read as follows:
+“Sec, 416. Unlawful acts.
+“It shall be unlawful forany person to:
+~(1) Coerce atenantor tenant organization to waive theirrights underthis title;
+“(2) Retaliate againstorharass atenant seeking to exercise theirrights underthis
+title; or
+“(3) Make fraudulent or misleading statements orengage in conduct intended to
+prevent atenant from exercising theirrights under this title.”.
+(0) Section 503 is amended to read as follows:
+“Sec. 503. Civil cause ofaction.
+“(a) An aggrieved owner, tenant, or tenant organization may seek enforcementof any
+right orprovision under this act through ecivil action in law orequity, and, upon prevailing, may
+seekan awardofcostsand reasonable attomey fees. In an equitable action, the public policy of
+this act favors the waiverofbond requirements to the extent permissible underlaw or court rule.
+“(b) Any person suffering a loss due to violationsofsection 416 shall be entitled to
+17
+
+RE-ENROLLED ORIGINAL
+recover, inadditionto the amountofactual damages, double theamountofany interest collected
+in violationofthis act, plusany reasonable attorneys’ fees incurred in thecollection ofthat
+amount.”.
+(p) Section 436 (D.C. Official Code § 42-3404.36) is amended to read as follows:
+“Sec. 436. AssignmentofDistrict rights.
+“The Mayormay assign the opportunity topurchase provided underthis title to a
+qualified purchasercertified pursuant to section 402d thatagrees to obligate itself and any
+successors in interest to maintain the affordability required by section433.”.
+Sec. 302. Section 302 ofthe DistrictofColumbia Deed Recordation Tax Act, approved
+March2, 1962 (76 Stat. 11; D.C. Official Code 42-1102), is amended by addinganew paragraph
+(14A) to read as follows:
+“(14A) Deeds to property transferred to a qualified purchaser, asthatterm is,
+defined in section 401a(2A)ofthe Tenant Opportunity to Purchase Act of1980,passed on 2nd
+reading (reconsideration) on October 21, 2025 (Enrolled VersionofBill 26-164), to whom tenant
+or Districtpurchase rights have been assigned pursuantto sections 406 and 503ofthat act.”.
+TITLE IV. DC LOW-INCOME HOUSING TAX CREDIT.
+Sec. 401. Chapter 48 ofTitle 47 ofthe DistrictofColumbia Official Codeisamended as
+follows:
+(a) Section47-4801(8) is revived and amended to read as follows:
+“(8) “Qualified project” means a rental housing development in the District that
+receivesan allocation offederal low-income housing tax credits under 26 U.S.C. § 42(h)(1) or
+(4) afterOctober 1, 2021, and with respect to which anextended low-income housing
+commitment pursuantto 26 U.S.C. § 42(h)(6)(B), between the ownerofthe rental housing
+development and the Department is executed on orafter October 1, 2021, and with respectto
+which the Department issues an eligibility statementon or before September 30,2024.”.
+(b) Section47-4802(d) is amended by striking the phrase “eligibleprojecis” and inserting
+the phrase “qualifiedprojects or eligible projects” in its place.
+(©) Section47-4803 is amended as follows:
+(1) Subsection (a)(1) is amended to read as follows:
+“(a)(1) Anownerof a qualified project or eligibleprojectmay be awarded a District of
+Columbia low-incomehousing tax credit with respect to that qualifiedproject or eligibleproject.
+‘The amount ofthe credit awarded annually shall not exceed 9%ofthe project’s qualified basis,
+as determined in accordance with paragraph (3) ofthis subsection.”.
+(2) Subsection (b)is amended as follows:
+(A) Paragraph (1) is amended to read as follows:
+18
+
+RE-ENROLLED ORIGINAL
+“(b)(1) [fan ownerof a project that was awarded orotherwisegranted a Districtof
+Columbia low-income housing tax credittransfers, sells, orassigns the creditto another
+taxpayer, pursuant to § 47-4806, the District ofColumbia low-income housingtax credit shall
+not be taken,pursuantto subsection(c) ofthis section, against taxes imposed under this title
+unless the ownerhas filedwith the Department, in aform determined by the Department, an
+affidavitcertifying thatthe value received by the ownerofthequalified project or eligible
+projectwas used to ensure financial feasibilityofthequalified project or eligible project.”.
+(B) Paragraph (2) is amended by striking the phrase “an eligible project”
+and inserting the phrase “a qualified project oreligible project” in its place.
+(3) Subsection (f)(1) is amended by striking the phrase“to any eligible project”
+and insertingthe phrase “to any qualified projectoreligible project” in its place.
+(@) Section47-4804 is amended as follows:
+(1) Subsection (b)(2) is amended by strikingthedate “October 1, 2025” and
+insertingthe date“October 1, 2024” in its place.
+(2) Subsection (c)(2) is amended by strikingthedate “October 1, 2025” and
+inserting the date “October 1, 2024” in its place.
+TITLE V. FACILITATION OF RESALE OF INCLUSIONARY ZONING UNITS.
+See. 501. Section 107(2)of the Inclusionary Zoning Implementation Amendment Act of
+2006, effective March 14, 2007 (D.C. Law 16-275; D.C. Official Code § 6-1041.07(2)), is
+amended by strikingthe phrase “may purchase an inclusionary unit forthe purposeofreselling it
+to eligible households” and inserting the phrase “may purchase an inclusionary unit, or facilitate
+the purchase or saleofan inclusionary unit, forthe purposeofreselling the inclusionary unit to
+aneligible household” in its place.
+TITLE VI. DISTRICT OF COLUMBIA HOUSING AUTHORITY BOARD OF
+DIRECTORS.
+Sec. 601. The District ofColumbiaHousing Authority Act of 1999, effective May 9.
+2000 (D.C. Law 13-105: D.C. Official Code § 6-201 efseq.), is amended as follows:
+(a) Section2 (D.C. Official Code § 6-201) is amended as follows:
+(1) Paragraph (6) is amended to read as follows:
+“(6) “Board” means the Board ofCommissionersestablished by section 4a
+provided, that forthe purposes ofsections 10(h), 12(t), and 21(b), the term “Board” shall i nclude
+any prior form in which the Board existed since the establishmentof the Authoritypursuantto
+this act.”.
+(2) Paragraphs (8), (22), and (33) are repealed.
+(3) Paragraph (10) is amended by striking the phrase “Resident Council Advisory
+Board”and inserting the phrase “Resident Advisory Board” inits place.
+19
+
+NROLLED ORIGINAL,
+(4) Paragraph (15) is amended by strikingthe phrase “DistrictofColumbia
+Housing Authority” and insertingthe word “Authority” in its place.
+(8) A new paragraph (17A) isadded to read as follows:
+“(17A) “Dwelling unit” meansany room orgroup of rooms located within a
+residential or mixed-use buildingand forminga single unit that is used or intended to be used for
+living, sleeping, and the preparation and eating of meals.”.
+(b) Section 3(b-1)(1)(A) (D.C. Official Code § 6-202(b-1)(1)(A)) is amended as follows:
+(1) The lead-in language isamended by striking the phrase “Beginning on
+December 1, 2022, and monthly thereafter, theAuthority shall submita report” and inserting the
+phrase “The Authority shall submit aquarterly report” in its place.
+(2) Sub-subparagraph (iii) is amended by strikingthephrase “units have been
+vacant in theprioryear,” and insertingthe phrase “units havebeen vacant,” in its place.
+(c) A newsection 4a is added to read as follows:
+“Sec. 4a. Board ofCommissioners.
+“(a) The Authority shall be governed by a Board ofCommissioners(“Board”), which
+shall consist of9members and govern in accordance with this sectionand section 12.
+“(b) Residents ofHousing Properties shall elect 2 Commissioners in accordance with
+section 12(k). The Authority shall conduct electionsforone such Commissioner to take office no
+later than December 31, 2025, and every 3 years thereafter, and for the other elected
+Commissionertotake office no later than December31, 2026, and every 3 years thereafter.
+“(c) The Mayorshall appoint 7 Commissioners with the advice and consentofthe
+Council, in accordancewithsection 2(e)of the Confirmation Act of1978, effective March 3,
+1979 (D.C. Law2-142; D.C. Official Code § 1-523.01(e)), as follows:
+“(1) No laterthan October 1, 2025, and every 3 years thereafier, the Mayor shall
+nominate:
+‘“(A) Onemember whohasprofessional experience in federal housing
+laws and regulations; and
+“(B) One memberwho hasprofessional experience in homeless services
+system planning and coordinating;
+(2) No laterthan October 1, 2026, and every 3 years thereafter, the Mayor shall
+nominate:
+‘“(A) One member who has professional experience in affordable housing
+development, operations, or finance; and
+“(B) One member who hasprofessional experience providing legal
+assistance in housing matters to low-income Districtresidents; and
+“() No later than October 1, 2027, and every 3 years thereafter, the Mayor shall
+nominate:
+(A) One member whohas experience as the holder of ahousing voucher;
+20
+
+RE-ENROLLED ORIGINAL
+“(B) One memberwho has professional experience in capital project
+financing; and
+“(C) One member who has professional experience in accounting and
+enterprise financial management.
+“(d) No person shall be elected, appointed, or reappointed to the Board ifthe person has
+served 9 years orlonger, either in consecutiveornon-consecutive terms, as a member ofthe
+Board in any form in which the Board existed sincethe establishment ofthe Authority pursuant
+to this act.”.
+(d) Section 8a(a)(1) (D.C. Official Code § 6-207.01(a)(1)) is amended by striking the
+word “February” and inserting the word “June” in its place.
+(e) New sections ]1aand 11bare addedto readas follows:
+“Sec. 1 1a. Transition fromtemporary Stabilization and Reform Board.
+“(a) Each individual who served as a voting or non-voting memberofthe temporary
+Stabilizationand Reform Boardofthe Authority asoftheeffective dateofthe Housing
+Authority Resident Empowerment Emergency Amendment Act of2025, effective September4,
+2025 (D.C. Act 26-145; 72 DCR 9614), shall serve asa voting interim Commissioner ofthe
+Board established by section 4a without need for confirmation or appointment until he or she is
+replaced or reappointed in accordance with this section. Section 12(d) shall notapply to
+individuals named in thissection for purposes ofthe special initial terms prescribed in this
+section.
+“(b) No later than October 1, 2025,the Mayor shall nominate an interim Commissioner
+with the qualifications identified in section4a(c)(3)(C) for a 2-year term; provided, that
+notwithstandingsection 12(c)(2), the Mayormay nominate the ChiefFinancial Officer ortheir
+designee, who shall be an employeeofthe ChiefFinancial Officer, for such initial 2-year term as
+anon-voting Commissioner; provided, furtherthat Leroy Clay III shall serve asan interim non-
+voting Commissioner until reconfirmed orreplaced in this manner. The 2-year termofthe
+Commissionerappointed pursuant tothis subsection shall expire when the first Commissioner
+identified in section 4a(c)(3)(C) is appointed.
+“(c) Rosa Burbridge shall serve as an interim Commissioner until the first Commissioner
+described under section 4a(b) iselected and takes office.
+“(d) No later than October 1, 2025,the Mayorshall nominate 2 interim Commissioners
+with the qualifications listed in section 4a(c)(2)(A) forone-yearterms; provided, thatRaymond
+A. Skinnerand James M. Dickerson shall serve as Commissioners until they are reappointed or
+replaced in this manner; provided, further that Raymond A. Skinner shall be the Chairperson of
+theBoard until theBoard selectsaChairperson pursuant to section 12(m). The 2 Commissioners
+appointed pursuant to this subsection shall serveas Commissioners until the second
+Commissioner identified undersection 4a(b) is elected and takesoffice and thefirst
+‘Commissioner appointed pursuant to section 4a(c)(2)(A) takes office.
+“(e) Christopher Murphy shall serve as an interim Commissioneruntilhe is reappointed
+21
+
+RE-ENROLLED ORIGINAL
+as or replaced by the first Commissioner appointedpursuantto section 4a(e)(1)(A).
+“(0) No laterthan October 1, 2025, the Mayorshall nominate one interim Commissioner
+with the qualifications listedin section 4a(c)(3)(B) fora 2-year term.
+“(g)No later thanOctober 1, 2025,the Mayorshall nominateone interim Commissioner
+with the qualifications listedin section 4a(c)(3)(A) for 2-year term; provided, that Denise
+Blacksonshall serve as a Commissioneruntil she is reappointed to such 2-year term or replaced
+by the appointee to such 2-yearterm.
+“(h) No later thanOctober 1, 2025, the Mayor shall nominateone interim Commissioner
+who has attained homeownership withtheassistanceofthe Authority fora one-yearterm:
+provided,thatRonnie Harris shall serve as an interim Commissioner until she is reappointed as
+or replaced by such homeownership experience Commissioner pursuant to this subsection.
+“(i) Notwithstandingsection 12(c)(2), the Mayormaynominatethe Executive Director of
+the Interagency Council on Homelessness forthe initial 3-yearterm specified in section
+4a(c)(1)(B). Theresa Silla shall serve as an interim Commissioner until reappointed orreplaced
+in this manner.
+““@) Jennifer Reed shall serve as aCommissioner until a quorum ofCommissioners
+confirmed, reconfirmed, or elected pursuant tothis sectionand section 4a take office.
+“(&) Notwithstanding section 1108(c-2)(1)ofthe DistrictofColumbia Government
+Comprehensive Merit Personnel Act of 1978, effective March 3, 1979 (D.C. Law 2-139; D.C.
+Official Code § 1-611.08(¢-2)(1)):
+“(1) Commissioners who are District government employees shall notbe entitled
+to stipends fortheir serviceon the Board
+(2) Prior toJanuary 1, 2026, stipends for Board service shall be limited to $4,000
+peryear and an additional stipend of$2,000 peryear fortheChairperson.
+“()) This section shall sunset upon all Commissioners ofthe Board established pursuant
+to section 4ataking office.
+“Sec. 1b. City-Wide Resident Advisory Board training and consultation.
+“(a) The Authority shall establishand implement acomprehensive trainingprogram for
+members ofthe City-Wide Resident Advisory Board with the goal of enabling tenantmembersto
+participate fully inthe oversightof the Authority's operation and capital planning. The Authority
+shall develop the training program in consultation with public housingresidents and public
+housing industry professional organizations.
+“(b) The Authority shall provide to the City-Wide Resident Advisory Board training on
+relevant federal and District laws, leadership development, communication, and negotiations.
+“(c) The Authority shall provide acopyofresolutions on the agenda for consideration by
+the Board to the City-Wide Resident Advisory Board at least 24 hours before thescheduled date
+and timeof the Board meeting atwhich the resolution will be considered.
+“(@) The Authority shall seek and consider the inputofthe City-Wide Resident Advisory
+Board when a policy orprogram change affects residents.
+22
+
+RE-ENROLLED ORIGINAL
+“(e) At least once a quarter, the Board shall invite the City-Wide Resident Advisory
+Boardto report tothe Board on any topicsofinterest or concerns and respond to the concerms of
+the City-Wide Resident Advisory Board in writing, no laterthan 45 days followingthe quarterly
+meeting.”.
+( Section 12 (D.C. Official Code § 6-211) is amended as follows:
+(1) The section heading is amended to read as follows:
+“Sec. 12. Additional Boardprovisions.”.
+(2) Subsections (a), (b). (e), (0, (@), (). (0), and (p) are repealed.
+(3) Subsection (c) is amended to read as follows:
+“(0)(1) Anindividual seekingto serve as aCommissioneridentified under section
+4a(c)(1). (2), and (3)(B) and (C) shall have 5 ormore yearsof professional experience in a
+relevant leadership role out ofthe last 10 years.
+“(2) Noofficeror employee ofthe federal or District government may serve as a
+Commissioner.”.
+(4) Subsection (h) is amended as follows:
+(A) Paragraph (1) is amended to read as follows:
+“(h)(1) Within 90 days after each Commissioner’s appointment or election, the
+Commissioner shall complete trainingcovering the following topics:
+“(A) The roleof a public housing agency board;
+“(B) Ethics forpublic housing agencies and board members or
+commissioners;
+“(C) Background on majorhousing authority programs, including public
+housing, the Housing Choice Voucher Program, and the rental assistance demonstration;
+“(D) Fair housing and reasonableaccommodations;
+“(E) Public housing authority budgets, financial oversight, and financial
+reporting; and
+“(F) Federal procurementrequirements.”,
+(B) Paragraph(2) isrepealed.
+(C) Paragraph(3) is amended to read as follows:
+“(3) In addition to the training required inparagraph(1) ofthis subsection, each
+Commissioner shall spend at least 4 hours perquarter intraining or educational seminars on
+corporate governance, public housing and the Housing Choice Voucher Program law and
+regulations, theMoving to Work program, resident opportunity such as HUD’s Section 3
+requirements foreconomic and employmentopportunities, HUD reporting requirements, public
+housing performance monitoring and tisk management, federal or local language access
+guidelines, laborand personnel, real estate and construction, orother subjects related to housing
+authority operation, and management. The maximum reimbursable cost,ifany.ofthis training
+shall be established by the Board and paid by the Authority.”.
+23
+
+RE-ENROLLED ORIGINAL
+(D) Paragraph (6) is repealed.
+(5) Subsection (i) is amended to read as follows:
+“(i) The elected Commissioners shall be public housing residentsat thetimeofelection;
+provided, thatan elected Commissioner who ceases to residein public housing may complete
+theirterm unless removed pursuant to subsection(1) ofthis section.”.
+(6) Subsection(&) is amended as follows:
+(A) Paragraph (1) is amended to read as follows:
+“(K)(1) ElectionsofCommissioners by Housing Property residents shall be conducted in
+accordance with rulesand procedures established by the Board, and shall be held no sooner than
+5 months and no laterthan 2 months prior tothe expirationofthe thencurrent 3-year term. All
+elections shail be held underthesupervisionofan independent expert in election monitoring, to
+be selected by the Board.”
+(B) Paragraph(2) is amended as follows:
+(i) The lead-inlanguage is amended to read as follows:
+(2) The results ofeach election shall be retained until the electedCommissioner
+begins theirterm pursuant to thenext scheduledelection.If the elected Commissioner becomes
+unable to serve oris removed from the Board as hereinafter provided, that Commissioner's seat
+fortheremainingterm shall be filled as follows:”.
+ii) Subparagraph (A) is amended by strikingthe phrase “City-
+Wide Resident Council Advisory Board;” and inserting thephrase “City-Wide Resident
+Advisory Board:” in its place.
+(7) Subsection (m) is amended by striking the phrase “The Mayorshall designate
+oneofhis or her 4 nominees nominated pursuant to subsection (a)(1) ofthis section as
+Chairperson. The ex officio Commissioner shall not be appointed as Chairperson.” and inserting
+the phrase “The Board shall electa Chairperson fromamong its members.” in its place.
+(8) Subsection(q) is amended by striking the phrase“Otherthan the ex officio
+Commissioner and the labor representative who is a Commissioner, no person” and insertingthe
+phrase “No person”in its place.
+(9) Subsection (u) is amended to read as follows:
+“(u) The Board may, by majority vote, require thatany Commissioner or Executive
+Director resolve actual orpotential conilicts ofinterest by reporting the actual or potential
+conflictofinterest to the general counsel and ethics officer ofthe Authority forconsideration and
+determinationofrequired steps, which may include public disclosureofthe conflictofinterest
+and recusal from the decision-makingprocess involving the conflict, divestiture, or any other
+mannerwhich complies with federal and District law.”.
+(10) Subsection (w) is amended to read as follows:
+“(w) The Board shall meet regularly at least 10 times each calendar year. Each meeting
+shall provide foraperiod for publiccomments, which shall not be limited in time, except thatthe
+24
+
+RE-ENROLLED ORIGINAL
+time allowed each individual speakermay be reasonably limited. To allowthe Board tomeet and
+entertain any proposed action, there must be a quorum present, which shall consist of5
+Commissioners. Meetings ofthe Board shall besubject to the Open Meetings Act, effective
+March 31, 2011 (D.C. Law 18-350; D.C. Official Code § 2-571 etseq.).”.
+(g) Section 14 (D.C. Official Code § 6-213) is amended as follows:
+(1) Subsection (c) is amended by strikingthe phrase “directionand supervision”
+and inserting the word “oversight” in its place.
+(2) The lead-in languageof subsection (d)(1) is amended to read as follows:
+“(d)(1) Within90 daysofthe Executive Director'sappointment, to the extent
+directed by the Board, the Executive Directorshal! complete training covering the following
+topics:”.
+(3) Anew subsection (e) is added to readas follows:
+“(e) Aspart ofthe process ofselecting an Executive Director, the Board shall seek and
+considerthe inputofpublic housing residents, voucher holders, andthe City-Wide Resident
+Advisory Board.”.
+(h) Section262(b)(2) (D.C. Official Code § 6-232(b)(2)) isamended as follows:
+(1) Subparagraph(£) is amended to read as follows:
+“(E)To file acomplaint that requests an administrative determinationof
+theresident's rights when the resident believes that the resident has been aggrieved or adversely
+affected by an act or a failure to act by an Authority official, as provided in Authority policy and
+regulations;”.
+(2) Subparagraphs (G), (H), and (1) are amendedto read as follows:
+“(G) To have alease terminated only for serious orrepeated violations of
+thematerial terms ofthe lease, as provided in the relevant provisionsof the Authority’spublic
+housing regulations, which shall be identified inthe Bill ofRights;
+“(H) To 30 days” notice ofanyaction to correct, cure, orvacate for
+violation ofa lease, except where the Authority has determined that the head ofhousehold
+responsible forthe dwelling unitunderthe lease is deceased and there are no remaining
+houschold members, as provided in therelevant provisionsofthe Authority’s public housing
+regulations, which shall be identified in the Bill ofRights;
+“(I To be relocated away from living conditions that represent an
+‘emergency or a threat to life, health, or safety as determined by the Authority, another
+governmental entity, or as a result of ajudicial proceeding; to alleviate threat ofattack by
+criminal elements as verified and documented by the Authority Police Departmentor any other
+police department or law enforcementagency authorized to operate in the District; and incertain
+othercircumstances, as provided in the relevant provisionsofthe Authority’s public housing
+regulations, whichshall be identified intheBill ofRights;”.
+(i)A new section 27 is added to read as follows:
+25
+
+RE-ENROLLED ORIGINAL
+“Sec. 27. Public housing subsidy repositioning requirements.
+“(a) In any repositioning ofaHousing Property’s federal subsidy, the Authority shall
+adhere to the following principles to the extent applicable andpracticable:
+“(1) The Authority shall honor the right ofhouseholds relocated fromthe Housing
+Property in connection with the repositioning, including any household transferred to a housing
+voucher program atanypointafterthe inclusionof the Housing Property in arepositioningplan
+submitted to HUD, to return to living on the site ofthe Housing Property.
+“(2) The Authority shall engage the residents and resident council ofthe Housing
+Property to jointly develop relocation and continued occupancy plansbefore any relocation,
+detailingresident relocationplans,if required, and continued occupancy both before, during, and
+afterthe subsidy conversion; provided, that the Executive Director may orderrelocation without
+ajointly developed plan to the extentnecessary to ensure human safety.
+“(3) TheAuthority shall establish an advisory team that shall participate in, at
+minimum, the planning, entitlement, relocation, and return phases ofthe project. Residents ofthe
+Housing Property shall constitute at least 25%ofthe advisory team.
+“(4) The Authority shall provideresidentsofthe Housing Property with clearly
+written plansand schedules foreach phaseoftheproject. These planswill be project specific and
+will be amended as necessary in response to resident input.
+“(5) Inthedesignofthe improvements orredevelopment, the Authority shall
+ensure the inclusionofamenities thatmake apositive contributiontothe life oftheresidents of
+the Housing Property and shall not include products and services thatcontribute to the
+devastating health indicators that impactresidents oflow-income communities, such as
+childhoodasthma.
+(6) The Authority shall negotiate with any development partners to include inthe
+project and operatingbudgetsa community fund forthe benefit ofthe community offormer
+Housing Property residents. The sources and usesofany fund shall be worked out with the
+Housing Propertyresidents through their elected resident council, subject to approval by the
+Board orcompliance with regulations adopted by the Board.
+“(7) Thenumberofhousing units reserved forextremely low-income houscholds
+following repositioning shall exceed the numberofpreexistingaffordable housing units at the
+Housing Property.
+“(8) TheAuthority shall not submit applications to federal authorities, orseek
+Board approval submissionof, aRental Assistance Demonstrationor federal Section 18
+repositioning, unless the Authority has:
+“(A) Conducted at least 2 residentmeetingswith residentsofthe Housing
+Property; and
+“(B) Provided details ofthe proposal to theCity-Wide Resident Advisory
+Board, the Mayor’s administration, the chairofthe committee ofthe Council withjurisdiction
+overthe Authority, the Councilmemberofthe Ward inwhichthe Housing Property is located,
+26
+
+RE-ENROLLED ORIGINAL
+and theAttorney General, and allowed 15 days for such authorities to provide comments.
+“(b) As partofany request to the Board to approve acontract, HUD application, orother
+formal action in support ofafederal subsidyrepositioning, the Executive Directorshall provide a
+writtenstatus updatefor each implicated Housing Property explaining how the Authority is
+complying with eachofthe principles listed in subsection (a)ofthis section or, to the extentany
+such principlecannot be satisfied, an explanationofany relevant efforts the Authority is
+pursuing in lieuofadherence to that principle.
+“(c) In addition to any summary required undersection 202(c)ofthe Procurement
+Practices Reform Actof 2010, effective April 8, 2011 (D.C. Law 18-371; D.C. Official Code
+§ 2-352.02(c)), any contractthat the Authority submits to the Council in support of a federal
+subsidy repositioning ofaHousing Property shall contain a status update in the form prescribed
+in subsection (b)ofthis section.
+“(d) Nothing in this section shall be construed to establish anewprivate cause of
+action.”,
+Sec, 602. Section 1108(c-2)(1)ofthe District ofColumbia Government Comprehensive
+Merit Personnel Actof 1978, effective March 3, 1979 (D.C. Law 2-139; D.C. Official Cod§e 1-
+611.08(c-2)(1)), is amended to read as follows:
+“(1) Each Commissionerofthe Boardofthe District ofColumbia Housing
+Authority (“Board”) shall be entitled to a stipendof$8,000 peryear fortheirservice, and the
+chairperson shall be entitled to an additional stipendof$4,000 peryear; provided, that subsection
+(c-3)ofthis section shall not apply tothe chairperson ofsuch Board. Each such Commissioner
+also shall be entitled to reimbursementofactual travel andotherexpenses reasonably related to
+attendance at Board meetings and fulfillmentofofficial duties. Stipends and reimbursements
+shall be madeat least quarterly and prorated, ifnecessary, to reflect thedatesofactual
+membership on theBoard ordatesofservice as chairperson ofthe Board”.
+Sec. 603. Section 2(e)(27) ofthe Confirmation Act of1978, effective March 3, 1979
+(D.C. Law2-142; D.C. Official Code § 1-523.01(e)(27)), isamended to read as follows:
+“(27) The Boardofthe District ofColumbia Housing Authority, as established by
+section 4aofthe District ofColumbia Housing Authority Act of1999, passed on 2ndreading
+(reconsideration) on October 21, 2025 (Enrolled versionofBill 26-164);”.
+TITLE VIL APPLICABILITY; FISCAL IMPA‘ EFFECTIVE DATE.
+See. 701. Applicability.
+(a) Amendatory section 401a(5) within section 301(a), amendatory sections 402c and
+402d within section 301(c), section 301(m), and section 302 shall apply upon the date of
+inclusionoftheir fiscal effect in anapproved budget and financial plan.
+(b) The Chief Financial Officer shall certify the dateofthe inclusionofthe fiscal effect in
+27
+
+RE-ENROLLED ORIGINAL.
+an approved budget and financial plan, and provide notice to the Budget Directorof the Council
+ofthe certification.
+(c)(1) The Budget Directorshall causethe notice ofthe certificationto be published in
+the District ofColumbia Register.
+(2) The dateofpublicationofthe noticeofthe certification shall notaffect the
+applicabilityofthe provisions identified in subsection (a)ofthissection
+Sec. 702. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4aofthe General Legislative Procedures Actof 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Cod§e 1-301.47a).
+Sec. 703. Effective date.
+This act shall take effect following approval by the Mayor (or, in theevent ofveto by the
+Mayor, action by the Council to override the veto) and a30-day period ofcongressional review
+as provided in section 602(c)(1) ofthe DistrictofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813, D.C. Official Cod§e 1-206.02(c)(1)).
+VeWnee—
+‘Chairman
+Council ofthe District ofColumbia
+NOVEMBER ¥%, 2025
+28
+
+COUNCILOF THE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+{ ]ITEMONCONSENTCALENDAR
+[X]ACTION FirstReading
+[XC]VOTEDATE July28, 2025
+[xavoicevoTe ‘Approved
+RECORDEDVOTEONREQUEST LewisGeorge,andNadeau
+ABSENT
+[ ]ROLLCALLVOTE~Result
+CouncMember [Aye[Nay|Nv[AB[Rec|Counc Member[Aye[Nay|NV [AB|Rec|CounciMember[Aye[Nay|Nv[AB[Rec
+Chairman Mendelson) X Henderson x Pinto
+Allen x LewisGeorge x White
+Bonds x McDuffie x
+Felder x Nadeau x
+Frumin x Parker x
+X-IndicateVote ‘AB Absent INV-Present,NotVoting Rec -Recused
+CERTIFICATION RECORD
+je ->>- 9
+SecretarytotheCouncl Date
+DocketNo, B26-0164
+JITEMONCONSENTCALENDAR
+UXJACTION FinalReading
+[XJVOTE DATE September17,2025
+[X]VOICE VOTE Passed
+RECORDEDVOTE ONREQUEST LewisGeorge,Nadeau,and T.White
+ABSENT
+[JROLL CALL VOTE ~Result
+[Counc Member [Aye[Nay|NV[AB[Rec|CounciMember[Aye[Nay|NV [AB|Rec|Counc Member [Aye[Nay[A|BN[RVec
+Chairman Mendelson) x Henderson | x Pinto
+‘ Allen x LewisGeorge x White
+B onds x McDuffie x T.white x
+Felder x Nadeau x
+Frumin x Patker x
+X -IndicateVote AB~Absont NV--Present, NotVoting Rec -Recused
+CERTIFICATION RECORD
+=e 2 )2 = >>e~X
+‘Secretaryfothe Council Date
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 826-0164
+JITEMONCONSENTCALENDAR,
+Final Reading
+[DaAcTION
+October21, 2028
+DCVOTEDATE
+[Xx]VOICEvoTE ‘Approved
+RECORDEDVOTEONREQUEST LewisGeorge, Nadeau,and White
+ABSENT
+[ ]ROLLCALLVOTE —Result
+C ouncilMember [Aye|Na|NyV Rec[Counc Member [Aye[Nay|NV|AB[Rec|CounciMember [Aye|Nay[A|BN|RVec
+ChairmanMendelson| x Henderson x Pinto x
+A llen x LewisGeorge x R. White
+Bonds x McDutie x White
+Felder nt Nadeau x
+F rumin x Parker x
+X -IndicateVote NV--Present,NotVoting Roc -Recused
+CERTIFICATIONRECORD
+1O- 30-97
+SecretarytotheCouncil Date

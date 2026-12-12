@@ -1,0 +1,491 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT.
+D.C. ACT 26-346
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+JUNE 24, 2026
+To amend Chapter23ofTitle 16 ofthe DistrictofColumbia Official Code toestablish an
+additional permanencypathway that includes a circle of caringadults who provide
+support and legal relationships foryoung people aged 16 and older as they transition from
+foster careto adulthood; and to amend the Prevention ofChild Abuse and Neglect Act of
+1977 to authorize the Child and Family Services Agency to conduct background checks
+ofadults in the new permanency pathways.
+BE ITENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, Thatthis
+act may be cited asthe “Support, Opportunity, Unity, Legal Relationships (SOUL) Amendment
+Act of2026”.
+Sec. 2. Chapter23ofTitle 16ofthe DistrictofColumbia Code is amended asfollows:
+(a) The table ofcontents is amended byadding anew subchapter designation to read as
+follows:
+“SubchapterVIL. Support, Opportunity, Unity, Legal Relationships.
+“16-2399.21. Definitions.
+“16-2399.22, Selecting SOUL as a permanencyplan.
+“16-2399.23. Motion to establish a SOUL Family.
+“16-2399.24, Allocationofrights and responsibilities.
+‘16-2399.25, SOUL Family agreement.
+“16-2399.26. Parties to aSOUL Familyproceeding.
+“16-2399.27. Notice.
+16-2399.28. Conductofhearings.
+16-2399.29, Adjudicatoryhearings.
+16-2399.30, Effect ofaSOUL Familyorder.
+16-2399.31. Jurisdiction.
+‘[6-2399.32, SOUL Family orde—r finality, appeals, transcripts.
+“16-2399.33. Confidentiality ofrecords.
+“16-2399.34. Unlawful disclosure.
+
+ENROLLED ORIGINAL,
+“16-2399.35. Modification ofaSOUL Family order.
+“16-2399,36. Subsidy.
+“16-2399.37. Rules.”.
+(b) Section 16-2323(c) is amended as follows:
+(1) Paragraph (3) is amended by striking thephrase “; or” and inserting a
+semicolon in its place.
+(2) Paragraph (4) is amended by striking the period and inserting the phrase“; or”
+in its place.
+(3) A new paragraph (5) isadded to read as follows:
+“(5) Placed with a SOUL Family, as that term is defined in § 16-2399.21.”.
+(©) Anew subchapterVII isadded to read as follows:
+“Subchapter VII. Support, Opportunity, Unity, Legal Relationships.
+“§ 16-2399.21. Definitions.
+“Forpurposesofthis subchapter, the term:
+“(1) “Agency”means the Child and Family Services Agency, established by § 4-
+1303.0la, including the Child and Family Services Agency's contractedplacement and service
+providers.
+“(2) “Parent and child relationship” shall have the same meaning as defined in §
+16-2352(a)(1).
+“(3) “SOUL” means a permanency plan for a youthin the care and custodyofthe
+Agency that allowsthe youth to establish a legal relationship with a SOUL Family, without
+terminating existing familial legal relationships, including the parent and child relationship and
+sibling relationships.
+“(4) “SOUL Caregiver” means anadultwho is not the youth’sbirth parent and
+who is committed to providinghousingfor theyouth, meetingthe basic needsofthe youth, and
+holding rightsand taking on responsibilities to care fortheyouth as specified in the SOUL
+Family agreement.
+“(5) “SOUL Family” meansa legal relationship between a youth, a SOUL
+Caregiver, and at leastone other SOUL Caregiveror SOUL Supporter.
+“(6) “SOUL Family Form”means aform for selecting a SOUL permanency plan,
+as specified by the Family Court.
+“(7) “SOUL Supporter” means an adult who iscommittedto holding rights and
+responsibilities to care for the youthas specified in the SOUL Family agreement.
+“(8) “Youth”means an individual who:
+“(A) Is 16 years ofage orolder, but less than 21 years ofage;
+“(B) Has beenadjudicated to be neglected pursuantto § 16-2317; and
+“(C) Is inthe care and custodyof theAgency.
+*§ 16-2399.22. Selecting SOUL as a permanency plan.
+
+ENROLLED ORIGINAL
+“(a) Unless the Family Courtdetermines that changing thepermanency plan is notin the
+best interests of theyouth, the Family Court, aftergiving all parties to the neglect casethe
+opportunity to be heard, shall change the permanency planto SOULifthe youth requests thatthe
+Family Court changetheirpermanency plan to SOUL by:
+“(1) Appearing in courtand making the requeston the record;
+(2) Submittinga SOUL Family Form signed by the youthand theirguardianad
+litemorstated interest attorney;
+“(3) Executing an affidavitsigned by both the youthand legal counsel stating the
+request; or
+“(4) Filing amotion to change the permanency plan.
+“(b) Ifthe Family Courtdetermines that changing the permanency plan to SOUL is not in
+the best interestsofthechild, the Family Court shall state its basis inwriting.
+“§ 16-2399.23. Motion to establish a SOUL Family.
+“(a) Only a youth may initiate aproceeding to establish a SOUL Family by the filingof
+motion to establish a SOUL Family, with the assistanceofaguardian ad litem orstated interest
+attorneyas needed.
+“(b) If the guardianad litem doesnot supportthe SOUL Familyagreement as being in the
+best interestoftheyouth, the Family Court shall appointastated interest attorney to assist the
+youth with the proceedingto establisha SOUL Family. The guardian ad litemshall continue to
+representthe best interestoftheyouth.
+“(c) A motion to establisha SOUL Family shall include:
+“(1)A descriptionofthe proposed SOUL Family, identifying each memberofthe
+SOUL Family by name and role;
+“(2) A statement explainingwhy the establishmentofthe proposed SOUL Family
+is in the youth’s best interest;
+“(3) Writtenparental consents, ifany, to the proposed SOUL Family; and
+“(4) Aproposed SOUL Family agreementthat meets therequirementsofthis
+subchapter.
+“(d) A youth may file a motionto establish a SOUL Family evenif a parent, the District
+government, ortheguardian ad litem objectsorfails to sign the SOUL Family agreement. The
+motion shall identify any such person or entity who objects or fails to sign the SOUL Family
+agreement,
+“(e) Any person orentity who objectsor fails to signthe SOUL Family agreement may
+file a praecipe or opposition alerting thecourtto the pointsofdisagreement, thereasoning, and
+theefforts to resolve the disagreement.
+“§ 16.2399.24. Allocationofrightsand responsibilities.
+“(a) Unless the Family Court specifies otherwise, one or more SOUL Caregivers shall
+maintain physical custody ofthe youth until they are 18 yearsofage.
+
+ENROLLED ORIGINAL
+“(b) The SOUL Family shall determine the allocation ofthe following legal custody
+rights between SOUL Caregivers and SOUL Supportersuntil the youth is 18 years ofage:
+“(1)Accessto information related to theyouth's education;
+“(2) The rightto makeeducational decisions when adecision by aparent is
+required by law, regulation, or policy;
+“(3) Accessto information related to theyouth’s physical ormental health;
+*(4) Consent to health care when consent ofa parent is required by law,
+regulation, orpolicy;
+“(5) Authorize release ofinformation whenconsentof a parent is required by law,
+regulation, orpolicy;
+“(6) Make financial decisionswhen a decisionby a parent is required by law,
+regulation, or policy;
+“(7) Consent to social and school activities ofthe child; and
+“(8) Consent to military enlistment.
+“(c) Rights not specified in subsection (b) ofthis section that arenot allocated to a
+member ofthe SOUL Family shall remainwith theyouth’s birth parentsorany othersuch
+personwho held the rights at the time theyouthentered into the SOUL Family agreement, until
+the youth is 18 years ofage.
+“(d) Notwithstanding subsection (b)ofthis section, the youth shall retainall existing
+legal rights or capacity to makeeducation, medical, or financial decisions for themselves under
+District law.
+“(e) The SOUL Family shall determinethe allocation ofthe followingresponsibilities
+concerning theyouth amongst the SOUL Famil
+“(1) Housing;
+“(2) Food, clothing, transportation, and meeting any otherofthe youth’s basic
+needs:
+“(3) Support fortheyouth’s education;
+“(4) Support fortheyouth’s physical and mental healthand well-being;
+“(5) Guidance andconsistent supportthrough challenges; and
+“(6) Support for theyouth’s developmentoffinancial management, problem-
+solving, and independent living skills.
+“() Ifa SOUL Family has more than one SOUL Caregiver, a lead SOUL Caregivershall
+be designated.If there is a disagreement concerning theyouth’s rights and responsibilities orany
+other aspect related to theyouth’s care, the lead SOUL Caregiver shall make the final decision if
+the youth is lessthan 18 years ofage.
+“§16-2399.25. SOUL Family agreement.
+“(a) The process for developing the SOUL Family agreement shall beyouth-driven, with
+support, guidance, and structure from the Agency.
+“(b) The SOUL Family agreement shall include:
+4
+
+ENROLLED ORIGINAL
+“(1) The allocation ofrights and responsibilities among the SOUL Family as
+described in §16-2399.24;
+“(2) Designation of alead SOUL Caregiver, ifthere is more than one SOUL
+Caregiver;
+“(3) A statementthatthe SOUL Caregiver, orlead SOUL Caregiverif there is
+more thanone SOUL Caregiver, shall make the final decision ifmembers of the SOUL Family
+are in disagreementconcerning the rights and responsibilities listed in § 16-2399.24, orany other
+aspect relatedto thecareof the youth under the age of 18;
+“(4) A summary ofthe financial responsibilities and expectationsof the youth and
+the SOUL Family members, including how the subsidy funds, may be distributed;
+“(5) Adescriptionofany resources orongoing supporisthe Agency agrees to
+provide to support the SOUL Family;
+“(6) Information regardingAgency, District, state, federal orother public benefit
+programs that the youth may:
+“(A) Be eligible forifthey remained committed to the legal custodyof the
+Agency; and
+“(B) Retaineligibility forafter closureofthe neglect case;
+“(7) Details regarding how establishing the SOUL Family, theclosure ofthe
+youth's neglect case, and the paymentofthe subsidy may impact the eligibilityof the youth and
+their SOUL Family members for other public benefits; and.
+“(8) Any otheragreements or terms identifiedby theyouth or SOULFamily
+members as being important to having shared expectations, including additional rights and
+responsibilities ofhowthe SOUL Family shall work.
+“(c) The SOUL Family agreement shall be signed by:
+“(1) The youth;
+“(2) All SOUL Family members acknowledging theiragreement to the SOUL
+Family agreement, includingtheallocationofrights and responsibilities with respectto the
+youth;
+“(3) The guardian ad litem acknowledging thatheorshe hasprovided legal
+advice and counseling to theyouth and thatthe proposed SOUL Family agreementserves the
+youth’s best interest, orthestated interest attorney acknowledging thathe orshe has provided
+legal advice and counseling to theyouth; and
+“(4) The Agency, acknowledging its agreement tothe subsidy provisionsand to
+any additional commitments named.
+“(d)Atany time between the filing ofthis motion and the issuanceoaffinal order
+establishingthe SOUL family, the Family Court orany party tothe SOUL Family agreement
+may request an amendment to the proposed SOUL Family agreement.
+“§ 16-2399.26. Parties to a SOUL Family proceeding.
+“(a)Theparties to aproceeding to establish aSOUL shall include:
+5
+
+ENROLLED ORIGINAL
+“(1) Theyouth;
+“(2) Theyouth’s parent; provided, thatthey retain legal rights;
+“(3) Alll proposed SOUL Caregivers; and
+“(4) Theagency having legal custodyofthe child andthe DistrictofColumbia.
+“(b)A proposed SOUL Supporter shall be provided notice of, and an opportunity to be
+heard, ina proceeding to establish a SOUL Family.
+“(c)The guardian adlitem shall continue to represent the best interests ofthe youth and
+have the rights ofa party duringthese proceedings.
+“(d) The Agency may, upon request, provide support fora SOUL Caregiver to access
+legal representation.
+“(e) TheFamily Court may, at its discretion,join other partieson its own motionor in
+response to a motion forjoinderorintervention.
+“§ 16-2399.27. Notice.
+“(a) When a motion to establish a SOUL Family is filed, the Family Courtshall promptly
+set atime for an adjudicatory hearing andshall cause notice thereofto be given toall parties.
+“(b) The Family Courtshall direct the issuance to, and personal service upon, the youth's
+parents of a summons and acopyofthe motionto establish a SOUL Family.
+“(c) When it isappropriateto theproperdispositionofthe case, the Family Courtmay
+directthe service ofasummons upon other persons,
+“(d) Ifpersonal service underthis section cannotbe effected, notice shall be made
+constructively pursuant to rules ofthe Superior Courtofthe District ofColumbia.
+“§ 16-2399.28. Conduct ofhearings.
+“(a) All hearings and proceedings conducted pursuant to this subchapter shall be held by
+ajudge, without ajury.
+“(b) All hearings and proceedings conductedpursuant to this subchaptershall be recorded
+by appropriate means,
+“(c) Except in hearings to declare a person in contempt ofFamily Court, the public shall
+be excluded from hearings and proceedings arising pursuantto this subchapter. Only persons
+necessary to such hearings and proceedings shall be admitted; except,that the Family Courtmay,
+pursuantto therulesof the Superior Court ofthe District ofColumbia, admit suchotherpersons
+as having a proper interest in thecase or the workof the Family Court on the condition that they
+refrain from divulging information identifying the child involvedin the proceedings or members
+oftheir family.
+*(@) To enable participation bytheyouth and all membersofthe proposed SOUL Family,
+the Family Court and the Agency shall work closely with the parties to schedule any hearingsor
+proceedings,
+“§ 16-2399,29, Adjudicatory hearings.
+“(a) Anadjudicatory hearing on the motion to establish a SOUL Family shall be
+scheduledto occur within 90 daysafterthe filingofthe motion.
+6
+
+ENROLLED ORIGINAL
+“(b)(1) The Family Court shall beginthe adjudicatory hearing by determining whether all
+parties are presentand whether proper noticeofthe hearinghas been given.
+“(2) Ifaparent has been given proper noticebut fails to appear, the Family Court
+may proceed inthe parent’s absence.
+“(3) The Family Court may not proceed without the youth or any ofthe members
+ofthe proposed SOUL Family.
+“(c) Each party shall havethe right topresent evidence, to be heard onhis or her own
+behalf, and to cross-examine witnesses called by another party. TheFamily Courtmay direct the
+Agency to submit a summary reportor provide testimony establishing thattheAgency
+completed backgroundand safety checks and addressed any safety-related concerns.
+“(@) The moving party, the youth, shall have the burden of proving by apreponderance of
+the evidencethattheproposed SOUL Family is in the youth’s best interest.
+“(e) In considering whether to grantthemotion to establish the proposed SOUL Family,
+the Family Courtshallconsiderall relevant, material, and competent evidencepresented atthe
+adjudicatory hearing. Neitherthespouse or domestic partnerprivilege northe physician-client or
+mental health professional-clientprivilege shall be grounds for excludingevidence.
+“(f) Initsdeterminationofwhether to grant the motion to establish theproposed SOUL
+Family, the Family Courtshallconsiderwhetherthe proposed SOUL Family is in the youth’s
+best interest, based on the following factors:
+“(1) Theyouth’s need fora stable andpermanent home, adequate care that meets
+theirspecific needs, and consistentand reliablecaregivers;
+“(2)The physical, mental, andemotional healthofall individuals involvedtothe
+degree that each affects the welfare of the youth, thedecisive consideration beingthe physical,
+mental, andemotional needsoftheyouth;
+“(3)The qualityofinteractionand interrelationshipoftheyouth with their
+parents, siblings, relatives, caregivers, and the proposed SOUL Family members;
+“(4) The termsofthe proposedSOUL Family agreement, including whether:
+“(A) The allocationofrights and responsibilities among the members of
+theproposed SOUL Family is feasible and reasonable, considering the circumstancesofthe
+youth and all members ofthe SOUL Family;
+“(B) The fulfillmentof the proposed SOUL Family agreement ensuresthe
+youth has a stable home and theirbasic needs are met; and
+“(C) The fulfillmentof the proposed SOUL Family agreement promotes
+the youth’s well-being and growth toward independentadulthood;
+“(5) The youth’sopinionoftheirown best interests inthe matter; and
+“(6) The impact on theyouthofremaining in the care and custodyofthe Agency.
+*(g) The Family Court may modify the proposed SOUL Family agreement to more fully
+supportthe best interests oftheyouth ifall parties to the SOUL Family agreement consent to the
+modifications.
+
+ENROLLED ORIGINAL.
+““(h) At any time between the filingofthis motion and the issuance of a final order
+establishing the SOUL Family, the Family Court or any party to the SOUL Family agreement
+may requestamendmentsto theproposed SOUL Family agreement.
+“(i After considering all ofthe evidence presented, and aftermaking a determination
+based upon a preponderance ofthe evidence thatthe proposed SOUL Family is inthe youth’s
+best interest,the Family Court shall issuean order establishing the SOUL Family and closingthe
+neglectcase, howeverthe Family Court may not issue the order establishing the SOUL Family
+until thefollowing circumstances are met:
+“(1) The youth has been living in theproposed SOUL Family arrangement forat
+least 6 months; and
+“(2) The youth requestsclosureofthe neglectcase.
+“(j) Ifthe Family Court determines, upon a party’s request or at itsown discretion, that
+additional time or evidence is necessary to determinewhether the proposed SOUL Family is in
+the youth’s best interest, the Family Court may continuethe adjudicatory hearing.
+“(k) A youth’s parent, o individual who previously held parental rights atthe time the
+youth entered the foster care system, may objectto thetransfer ofany rights they hold under law
+and have those objectionsduly considered by the Family Court and addressed in written
+findings.
+“§ 16-2399.30. Effect ofaSOUL Family order.
+“(a)A final order establishing a SOUL Family shall incorporatethe entirety ofthe SOUL
+Family agreement.
+“(b) The entry ofaSOUL Familyorder closes the neglect case.
+“(c) Theentry ofaSOUL Family order does not terminate theparentand child
+relationship, including:
+“(1) The rightofthe child to inheritance;
+“(2) The parents’ right to consent to thechild's adoption prior to the child
+attaining the ageof 18;
+“(3) The parents’ right to determine thechild's religious affiliation prior to the
+child attaining the age of 18;
+“(4) The parents’ rightto visitor contact the child (except as limited by the
+Family Court) prior to thechild attaining the age of 18; and
+“(5) The parents’ responsibility toprovide financial, medical, and othersupport
+for the child.
+“(d) The Districtgovernment or the youth through the youth’s guardianad litem or stated
+interest attorney may move to terminatethe parent and childrelationshippursuantto § 16-
+2354(a).
+*§16-2399.31. Jurisdiction,
+“(a) Subject to subsection (b) ofthis section, the Family Court shallhavejurisdiction to
+enter a SOUL Family order and shall retain jurisdiction to modify a SOUL Family orderuntil the
+8
+
+ENROLLED ORIGINAL
+youthreaches 21 yearsofage; provided, that, when theyouth reaches 18 yearsofage, theyouth
+consents and the Family Court finds itis in the best interest oftheyouth.
+“(b)A youth who exits fostercare to a SOUL Family may notreenter fostercare after
+age 18.
+“§ 16-2399.32. SOUL Family order~ finality, appeals, transcripts.
+“(a) Every SOUL Family ordershall be in writing and shall recite thefindings upon
+whichsuch orderis based, including findings pertaining to the FamilyCourt’sjurisdiction.
+“(b) Except asotherwise expressly provided by law, theentry ofaSOUL Family order
+shall be final.
+“(c) In all appeals from decisionsof the Family Courtwith respect to a SOUL Family
+orderunder this subchapter, the youth shall be identified only by initials in all transcripts, briefs,
+and otherpapers filed, and all necessary steps, as prescribed by rulesofthe District ofColumbia
+CourtofAppeals, shall be taken to protect the identityofthe youth.
+“(d) Upon the filingofamotionand supporting affidavit stating thatthey arefinancially
+unable to purchase a transcript, a party who has filed notice of appeal or ofinterlocutory appeal
+of an orderunder this subchaptershall be furnished, at no cost oratsuch partofcost as they are
+ableto pay, so muchofthetranscript as isnecessary toprepare adequately and support the
+appeal.
+“(e) An appeal does notoperate to stay theorder,judgment, ordecree appealed from, but
+wheneverthe case is properly before the District ofColumbia Court ofAppeals, that Court, on
+application and hearing, may order otherwise ifsuitable provision is made in the order for the
+care and custody oftheyouth.
+“§ 16-2399.33. Confidentialityofrecords.
+“The provisions of§§ 16-2332 and 16-2333 shall apply to all records and files that are
+created pursuant to proceedings underthissubchapter.
+“§ 16-2399.34. Unlawful disclosure.
+“Whoever willfully discloses, receives, makes use of, or knowingly permits the use of
+information concerning a youthorotherperson in violation of§ 16-2399.33 shall be guilty ofa
+misdemeanor and upon convictionthereofshall be finedno more thanthe amount setforth in §
+22-3571.01, or incarcerated forno more than 90 days, or both. A violationofthis section shall be
+prosecuted by the Office ofthe Attorney Generalofthe District ofColumbia.
+“§ 16-2399.35. ModificationofaSOUL Family order.
+“(a) The youth may movetheFamily Courtto modify a SOUL Family orderto:
+“(1) Add orremove membersofthe SOUL Family;
+“(2) Revise the allocationofrightsand responsibilities; or
+“(3) Amend theterms ofthe SOUL Family agreement,
+“(b) The youth’s parents may move theFamily Court to modify a SOUL Family order if
+the youth isunder the age of18 and there is asubstantial and material change inthe youth’s
+circumstances.
+
+ENROLLED ORIGINAL
+“(c) Notice ofamotion to modify a SOUL Family ordershall be personally servedon all
+parties, including anyproposed additional members ofthe SOUL Family. Ifpersonal service
+underthis section cannot be effected, noticeshall be made constructively pursuant to therulesof
+the SuperiorCourtofthe District ofColumbia.
+“(@ The Family Court may issuean order ofreference directing the Mayor to file a report
+and recommendation regarding theproposed modificationofthe SOUL Family orderwithin 45
+days afterthe filing dateofthemotion.
+“(e) A SOUL Family ordermay be modifiedifthe Family Court finds, by a
+preponderance ofthe evidence, that it is intheyouth’sbest interests to modify the SOULFamily
+order.
+“(®) The Family Court shallhold an adjudicatory hearing before modifying a SOUL
+Family orderand shall, attheconclusion ofthe hearing, enter awritten order recitingthe
+findingsupon which such order is based, including findings pertainingto theFamily Court's
+jurisdiction.
+“§ 16-2399.36. Subsidy.
+“(a) The Mayor may make subsidypayments to members ofthe SOUL Family,
+irrespectiveoftheirstateofresidence, pursuant to this section.
+“(b) Membersof the SOUL Family who may be eligible for subsidy payments underthis
+section are limited to:
+“(1) SOUL Caregivers who provide housing for the youth; and
+(2)The youth.
+“(c) The Agency, the youth, and the SOUL Caregivers shall enterintoa subsidy payment
+agreement that shallbe incorporated into the SOUL Family agreement.
+“(d)(1) Subsidy payments shall be allocated as follows:
+“(A)If the youth is 18 years and 6 monthsold or younger, the subsidy
+shall be paidto the SOUL Caregiver or SOUL Caregivers who are providing housing; and
+“(B) Ifthe youth is olderthan 18 years and 6 months,halfofthe subsidy
+shall bepaid to theyouth, and theremaininghalfshall bepaid to the SOUL Caregivers who are
+providing housing.
+“(2) The SOUL Caregiver may choose to decline all or part of the subsidy, and
+thatportion shall be paid directly to theyouth.
+“(e)Ifthe youth is 18 years ofageorolderand can establish that they arenot residing
+with a SOUL Caregiver, the youth may at any time request the Agency to pay the entire subsidy
+to theyouth and the Agency shall comply with this request.
+“(f) Eligibility forsubsidy payments underthis section shall continue until the youth
+reaches21 years ofage.
+“(g) The Agency shall disseminate information to prospectivemembers ofthe SOUL
+Family asto eligibility for subsidy underthis section.
+10
+
+ENROLLED ORIGINAL
+“(h) SOUL Family subsidies shall be subject to theavailabilityof appropriations.
+Nothing in thissection shall be construed to create an entitlement to 2 SOUL Family subsidy for
+any person.
+“§ 16-2399.37. Rules.
+“Within 120 days aftertheeffective date ofthis subchapter, the Mayor, pursuantto § 2-
+501 efseg. shall issue rules to implement theprovisionsofthissubchapter.”.
+Sec. 3. Section 502 ofthePrevention ofChild Abuse and Neglect Act of 1977, effective
+June 27, 2000 (D.C, Law 13-136; D.C. Official Code § 4-1305.02), is amended by adding a new
+paragraph (3) to read as follows:
+“@A) An individual who seeks to be approved as a SOUL Caregiver, and, if
+requiredby the Family Court, an individual who seeks to be approvedas a SOUL Supporter, as
+those terms are defined in D.C. Official Code § 16-2399.21.”.
+Sec. 4, Applicability.
+(a) This act shall apply uponthe date ofinclusion ofits fiscal effect in an approved
+budget and financial plan.
+(b) The Chief Financial Officer shall certify the dateofthe inclusionofthe fiscal effect in |
+an approved budgetand financial plan, and provide notice to the Budget Directorofthe Council
+ofthe certification.
+(c)(1) The Budget Directorshall cause thenoticeofthe certification to be published in
+the District ofColumbia Register.
+(2) The dateofpublication ofthe notice ofthe certification shall not affect the
+applicabilityofthis act.
+Sec. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statement inthe committee reportas the fiscal
+impact statement requiredby section4aof the General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038: D.C. Official Code § 1-301.47a).
+Sec. 6. Effective date.
+This act shall takeeffectafterapproval by the Mayor (or in the event ofveto by the
+Mayor, action by the Council to override theveto) and a 30-day periodof congressional review
+IL
+
+ENROLLED ORIGINAL
+as provided in section602(c)(1)ofthe District of Columbia Home Rule Act, approved December
+24, 1973 (87 Stat, 813; D.C. Official Code § 1-206.02(c)(1)).
+‘rman
+Council ofthe District ofColumbia
+District of Columbi
+APPROVED
+JUNE 24, 2026
+12
+
+COUNCIL OFTHEDISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 826-0399
+[<1ITEMONCONSENT CALENDAR
+(UacTION FirstReading,CC
+DaVOTEDATE May 5,2026
+[D<1VoIce voTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[TROLLCALLVOTEResult
+CouncilMember__| Aye |Nay [NV [AB [Rec |CounciiMember_|Aye|Nay|NV [AB |Rec|CounciMember [Aye [Nay|NV [AB [Rec
+ChairmanMendelson] X Frumin x Pinto
+A llen x Henderson x R.White
+B onds x LewisGeorge | X Twhite
+C rawford x Nadeau x
+Felder x Parker x
+X-IndicateVote ‘AB—Absent NV--Present,NotVoting Rec-Recused
+CERTIFICATIONRECORD
+retarytotie Council
+DocketNo, 826-0399,
+[DX]ITEMONCONSENT CALENDAR
+[XJACTION FinalReading,CC
+IX]VOTEDATE June2,2026
+[Xx]VOICEVOTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE—Resuit
+CouncilMember [Aye [Nay NV ]AB|Rec|CouncilMember [Aye [Nay |NV [AB [Rec|CouncilMember [aye [Nay|NV [AB [Rec
+ChairmanMende'son) x Frumin x Pinto
+A llen, x Henderson x R.White
+B onds x LewisGeorge | x T.White
+C rawford x Nadeau x
+F elder x Parker x
+X-IndicateVote ‘AB~Absent NY.-Present,NotVoting Rec-Recused
+CERTIFICATION RECORD
+ae‘ieCound

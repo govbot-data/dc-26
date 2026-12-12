@@ -1,0 +1,516 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-365
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+SULY 2, 2026
+Toamend the Health ServicesPlanning Program Re-establishment Actof 1996 to require the
+Department ofHealth to collectcertain data andto require certain healthcare facilities
+to offer financial assistance and paymentplans to eligiblepatients; to amend Chapter 38
+ofTitle 28ofthe DistrictofColumbia Official Codetoprohibit thereporting ofmedical
+debttoa creditreporting agency, wagegarnishments andproperty liens tocollect on a
+medical debt, and health careprovidersfrom assistingpatients withcompleting
+applications for, orpromoting, medical lendingproducts undercertain conditions or
+requiringcredit card authorization before the date thathealth services are providedor
+costsare incurred; toamendChapter 39ofTitle 28 ofthe District ofColumbia to make
+aviolationofthe restrictionsonmedical lending products anunfairordeceptive trade
+practice; and for otherpurposes.
+BEITENACTED BYTHE COUNCIL OFTHE DISTRICT OF COLUMBIA, That this
+act maybe cited asthe “Medical DebtMitigationAmendmentActof2026”.
+Sec. 2. The Health Services Planning Program Re-establishmentAct of1996, effective
+April 9, 1997 (D.C. Law 11-191; D.C. Official Code § 44-401 efseq.), is amended asfollows:
+(a)The existingtext is designated as Title I.
+(b) Title| isamended as follows:
+(1) Section 2 (D.C. Code § 44-401) is amended by adding anew paragraph (0A)
+to readas follows:
+“(10A) “Health care facility-FAP”means ahealth care facility, butexcludingan
+intermediate care facility, skilled nursing facility, orhome health agency, that is required to have
+a financial assistance policy undertitle II.”.
+(2) Section 6 (D.C. Official Code44-405) is amendedby addinga new subsection
+(a-2) to read as follows:
+“(a-2) Beginning one yearafter the applicability dateofthis subsection, and annually
+thereafter, each health care facility-FAP shallprovide a written report to theDepartment on its
+financial assistancepolicy, including:
+
+ENROLLED ORIGINAL
+“(1) The number ofpatients whoreceived financial assistance in the past 12
+months, disaggregated by patients who received freeand discounted cate, residency, race,
+ethnicity, age,and primary language spoken, ifsuchinformation is available;
+“(2) The total amountoffinancial assistance provided, disaggregated by amounts
+to provide free and discounted care;
+“(3) The total number and dollaramountofoutstanding medical bills owed by
+patients, includinga list ofthe medical bill amountper patient and the percentage of those
+patients who were screened for financial assistance eli gi bility;
+(4) In the past year:
+“(A) The numberofinstances the health carefacility-FAP has sold
+medical debtto a collection entity, asthatterm is defined in section201(1), includingthe
+business name ofthe collection entity;
+“(B) The total dollaramountthat has been sold to each collection entity;
+and
+“(C) The numberofinstances the health care facility-FAP or collection
+entity actingonbehalfofthe heath care facility-FAP has commenced litigation against apatient
+to collectonmedical debt, includingthe court inwhich the litigation was commenced;
+“(5) A descriptionof how the healthcare facility-FAP is publicizing its financial
+assistance policy and communicatingto patients about eligibility; and
+“(6) Any other information required by the Department through rulemaking.”.
+(3) Section 7 (D.C. Code 44-406) is amended by adding a new subsection (e) to
+read as follows:
+“(e) A health care facility-FAP shall establisha financial assistancepolicy in accordance
+with title [I to remain in good standing for itscertificate ofneed.”.
+(c) Anew title IT is added to read as follows:
+“TITLE I. FINANCIAL ASSISTANCE AND MEDICAL DEBT.
+“Sec. 201. Definitions.
+“For the purposesofthis title,theterm:
+“(1) “Collection entity”means a person that purchases medical debt orcollects
+medical debton behofaanolthefr.
+“(2) “Consumerreporting agency” shall have the same meaning as provided in
+section 603(f)ofthe Fair Credit Reporting Act, approved October 26, 1970 (84 Stat. 1128; 15
+US.C. § 1681a(f).
+“(3) “External review” meansa reviewofan adverse benefit determination, as
+that term is defined in section 101(1)ofthe Health Benefits Plan Members Bill ofRights Act of
+1998, effective April 27, 1999 (D.C. Law 12-274; D.C. Official Code § 44-301.01(1)).
+“(4) “Financial assistance policy” means the policy required by section202.
+“(5) “Medical debt” meansa debt, including abill that isnot past due, owed by a
+patient toa healthcare providerfor the provisionofmedical services, products, or devices, The
+2
+
+ENROLLED ORIGINAL
+term “medical debt” does not include charges to a credit card forthe provision ofmedical
+services, products, ordevices, unlessthe credit card is a medical lendingproduct.
+“(6) “Medical lending product” means any third-party financing, including a
+medical credit card or installment loan, issued under an open-end or closed-end credit plan
+offered specifically forthe payment ofmedical services, products, ordevicesprovided to a
+patient.
+“(7) “Medicallynecessary health service” means a health service, including
+pharmaceuticals, medical supplies, and plastic surgery designed to correctdisfigurement caused
+by injury, illness, or congenital defect or deformity, provided by a health care providerto a
+patient that is necessary to prevent, diagnose, ortreatan illness, injury, conditionordisease, ot
+the symptomsofan illness, injury, conditionordisease, and meets accepted standards of
+medicine, ‘Theterm “medically necessary health service” does not include elective cosmetic
+surgery.
+““(8) “Patient” means anindividual who receives medical services,products, or
+devices, includingan individual’s parent orlegal guardian ifthe individual is aminor, legal
+guardianifthe individual is an adult under guardianship, oran individual's legally appointed
+healthcare agent.
+“Sec. 202. Financial assistance policy requirements.
+“(a)(1) Each health care facility-FAP shall establish a financial assistance policy to
+provide financial assistance formedically necessary health services to eligiblepatients residing
+within the facility’s defined primary service area.
+“(2) The financial assistance policy shall include:
+“(A) Eligibility criteria;
+“(B) The health care facility-FAP’s basis forcalculating amounts charged
+to patients;
+“(C) The application process, including the information and
+documentation needed forthe application;
+“(D) The application review process, including the maximum numberof
+daysneeded to determine a patient’s eligibility:
+“(E) The process forapatient to dispute an adverse financial assistance
+decision;
+“(F) The billingand collections policy, including possibleactions inthe
+event ofnon-payment; and
+“(G) The process to ensure patientshave access to, and understand, the
+financialassistance policy
+“(3) The financial assistance policy may not discriminate on the basis ofa
+patient’s healthinsurance coverage status, citizenship or immigrationstatus, or assets.
+“(b) A healthcare facility-FAP shall make its financial assistance policy, including a
+user-friendly summary, publicly available, including by:
+3
+
+ENROLLED ORIGINAL
+“(1) Posting thepolicy in aprominent location on its website:
+“(2) Providing written noticeofthepolicy to patients in theirpreferred language
+during the intake and registration processand discharge, which shall be available in all languages
+for which the DepartmentofHealth would be required toprovidetranslation ofvital documents
+under section 4 ofthe Language Access Act of2004, effective June 19, 2004 (D.C. Law 15-167;
+D.C. Official Code § 2-193):
+“(3) Posting noticeofthe availabilityoffinancial assistance and instructions to
+apply:
+“(A) In high traffic areas, includingthe emergency department, billing
+office, waiting area, and other outpatient settings; and
+“(B) On bills and statements; and
+“(4) A disclaimer in the application materials that the patient is not required to
+pay the medical bill until a decisionon their application has been rendered, inaccordance with
+section 203(e).
+“Sec. 203. Eligibility for financial assistance.
+“(a) Except in emergency circumstances, a healthcare facility-FAP shall informpatients
+ofthe following information beforetheprovision ofamedically necessary health service:
+“(1) Ifthe patient is uninsured, a good faithestimate ofthe cost ofthehealth
+service; and
+“(2)Ifthepatient is insured, agood faithestimateofthe patient’s cost-sharing
+responsibility under the patient’shealth insurance plan.
+*(b)(1) A health care facility shall affirmatively offer to screenapatient for financial
+assistance ifthepatient:
+“(A) Is uninsured;
+“(B) Is participating in a federal orlocal public assistance program,
+includingthe Supplemental NutritionAssistance Program, Special Supplemental Nutrition
+Program for Women, Infants, and Children, Temporary Assistance for Needy Families, National
+School Lunch Program, Low-Income Home Energy Assistance Program, Medicaid, or DC
+HealthcareAlliance;
+“(C) Is experiencing homelessness oris at risk ofhomelessness, as those
+terms are defined in section 2ofthe Homeless Services Reform Actof 2025, effective October
+22, 2005 (D.C. Law 16-35; D.C. Official Code § 4-751.01);
+“(D) Was previously determined to be eligible for financial assistance by
+the health care facility-FAP in theprior6-month period; provided, that the patient’s income or
+insurance status has not changed during that time; or
+“(E) Satisfies any other criteria established by the Department through
+rulemaking.
+
+ENROLLED ORIGINAL
+“(2) A health care facility-FAP shall also affirmatively screen apatient for
+financial assistanceif a member ofthepatient's household satisfies paragraph (1)(B) or (E) of
+this subsection.
+“(3) A patient who is screened for financial assistance eligibility under paragraph
+(1)ofthis subsection shall be deemed eligible for financial assistanceifthey apply for financial
+assistance andprovide documentation thatthey satisfy at least one ofthecriteria under paragraph
+(1) ofthis subsection.
+“(c) Ifapatient does notmeetany ofthe criteria set forth in subsection (b)(1)ofthis
+section, the healthcare facility-FAP shall screen the patient for financial assistance eligibility
+upon request and determine apatient’s eligibility forfinancial assistance using:
+“(1) The following proofs ofincome:
+“(A) Thepatient’s most recentavailable tax return; except, that the health
+care facility-FAP shall exclude any medical expense deductible;
+“(B) Two recentpay stubs from all adults inthe patient’s household
+showing year-to-date income;
+“(C) Profeonroollmefnt ina public benefits program; or
+“(D) Otherdocumentationofhousehold income identified through:
+rulemaking; and
+“(2) Documentation ofproofofresidency, including a utility bill, pay stub, bank
+statement, government-issued identification, orattestation from a homeless shelter.
+“(d) A health care facility-FAP shall provide apatient, including the patient's
+representative ifthe patient isdeceased and died intestate, with the opportunity to apply for
+financial assistance for up to 240 days afterthe dateofthe first postedmedical bill; provided,
+thata patient who isthe subject ofa collection activity by the facility or acollection entity may
+submit an application for financial assistance at any time and the health care facility-FAP or
+collection entity shall cease collectionactivity until the health carefacility-FAP renders a
+decision on theapplication, includingadetermination on the amount ofmedical debtowed, new
+payment plan terms, or debt cancellation.
+“(e) A healthcare facility-FAP shall determine whether a patient isentitled to financial
+assistance within 30 days after the patientfiles a complete financial assistance application and:
+“(1) Ifapproved, notify the patient thattheir medical bill has been reduced or
+eliminated, ofany amount still outstanding, and on how to apply foradditional financial
+assistance forany remaining balance; or
+(2) Ifdenied, notify the patientofthedenialand include an explanationofthe
+basis for the denialoffinancial assistance and the process for appealing the decision.
+(0) A patient’s refusal to be screened for financial assistanceshall not be grounds for
+refusing to provide medically necessary health servicesordenying financial assistance ifthe
+patient laterdecides to apply.
+“(g) The financial assistance policy shall,at aminimum, provide:
+5
+
+ENROLLED ORIGINAL.
+“(1) Free care topatients with a household income of 200% or lessofthe federal
+poverty level; and
+“(2) Reduced-costcare to patients with ahousehold income ofmore than 200%
+but notmore than500%ofthe federal poverty level by reducingthe patient’s out-of-pocket
+expenses forthe health service, based on the amounts generally billed under26 U.S.C. §
+501(2)(5), by:
+“(A) 75%, for a patientwith ahousehold income of more than 200% but
+notmore than 300% ofthe federal poverty level;
+“(B) 60%, for apatientwith a household income ofmore than 300% but
+not morethan 400% ofthe federal poverty level; and
+“(C) 40%, for apatient with ahousehold incomeofmore than 400% but
+notmorethan 500% ofthe federal poverty level.
+“(h) Nothing inthis section shall be construed to prohibit or limit ahealth care facility
+from:
+“(1) Granting financial assistance notwithstanding a patient's failure to provide
+one ofthe required forms ofdocumentation described in subsection (c)ofthis section;
+“(2) Granting financial assistance topatients at income levels higherthan those
+specified in this sectionorto provide greateramounts offinancial assistanceto patients than
+those required by this section;
+“(3) Requiring apatient to undertakegood faith efforts to apply for and enroll in
+insurance programs forwhich the patient may beeligible as a condition ofawardingfinancial
+assistance; or
+“(4) Coordinating insurance benefits with other states,
+“Sec. 204. Medical expenses paymentplans.
+“(a)(1) Fora patient who is approved forreduced-cost care financial assistance under
+section 203 (“eligible patient”), a health care facility-FAP shall offer apaymentplan with a
+monthly installment payment not to exceed 3%ofthe patient’s monthly household income and
+with the first payment not due until at least 30 days afterthepatient is discharged or finished
+treatment at the facility; provided, that, upon written request by thepatient, orifthe patient
+currently has a payment plan within the same health care system as the healthcare facility-FAP
+with a highermonthly installment percentage, the healthcare facility-FAP may offer a payment
+plan with a higher monthly installment payment.
+“(2) Any medical debtsold by a health care facility-FAP to acollection entity
+shall retain the terms ofthepaymentplan.
+“(b)(1) Ahealthcare facility-FAP shall provide each eligible patientwith:
+“(A) Anitemized medical bill;
+“(B) A document explainingtheexistence ofapaymentplanoption, the
+eligible patient's eligibility, and how to request a payment plan; and
+6
+
+ENROLLED ORIGINAL,
+“(C) An opportunity to discuss withstaff thepaymentplan option priorto
+the eligible patient being discharged.
+“(2) An eligible patient shall have 45 days afterreceiving the first statement to
+decide whetherto enterapayment plan.
+*() A healthcare facility-FAP shall provide patients who enter into a payment plan with
+awritten copy, viamail oremail,ofthe payment plan within21 days afterthe agreement, which
+shall, ataminimum, include:
+“(1) The total amountofdebt owed, including principal, fees, and any other
+charges;
+“(2) The schedule ofinstallmentpayments, including the expected date by which
+the medical bill will be paid in full; and
+“(3) Informationon whether late or missed payments would incurpenalties.
+“(d) A healthcare facility-FAP or collection entity may accelerate a payment plan or
+declare itin default or no longer operative if:
+“(1) The patientfailsto make scheduled payments forat least3 consecutive
+months;
+“(2) The healthcare facility-FAP orcollectionentity has made at least 3
+reasonable attemptsto contact the patient by telephoneor another method ofcontact preferred by
+thepatient;
+“(3) The health care facility-FAP or collectionentity has provided the patient
+written noticethatthe payment planmay be declared in default and withan opportunity to
+renegotiatethepaymentplan; and
+“(4) The health care facility-FAP orcollectionentity has made agood faith effort
+to renegotiate the termsofthe payment plan, ifrequested by the patient.
+“(e) Ahealthcare facility-FAP or collection entity shall notcommencea civil action
+againstthe patient fornonpayment until at least 90 days after the payment plan is declared in
+default,
+“Sec. 205. Complianceand enforcement.
+“(a) Aviolationofthis title shall be considereda violationofsection 17.
+“(b) The Department shall make the information reported by a healthcare facility-FAP
+pursuant to section 6(a-2) and any corrective action plans or fines imposed fora violationofthis
+title publicly available.
+“(c)(1) The Department shall createaprocess forpatientsto submit a complaintrelating
+to ahealth care facility’s noncompliancewiththis title.
+“(2)TheDepartment shall reviewcomplaints submitted pursuant to paragraph (1)
+ofthis subsection within 30 days after receipt ofthe complaint.
+“(d) The Department shall share information obtained pursuant to thistitleand section
+6(a-2) with the Office ofthe Attorney General, upon request, within 30 days afterthe request is
+made.
+7
+
+ENROLLED ORIGINAL
+“Sec. 206. Rulemaking.
+“(a) No later than the applicability dateofthe Medical Debt Mitigation Amendment Act
+of 2026, passed on 2nd reading onJune 2, 2026 (Enrolled versionofBill 26-438), the Mayor,
+pursuant to Title Iofthe DistrictofColumbia Administrative Procedure Act, approved October
+21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 etseq.) shall issue rules to implement the
+provisionsofthis title, including:
+“(1) Minimumrequirements forpatient appealsregardingtheireligibility for
+financial assistance; and
+“(2) The process forpatientsto submita complaintto the Department pursuant to
+section 205(c).
+“(b) The Department shall engage with health care facilities and patient advocates in the
+rulemaking process in orderto minimizeadministrative costs for health care providersand
+ensure astreamlined application process forpatients.”
+Sec. 3. Title 28 oftheDistrict ofColumbia Official Code is amended as follows:
+(a) Chapter 38 isamended as follows:
+(1) Section 28-3814 is amendedby adding anew subsection (dd) to readas
+follows:
+“(dd)(1) Notwithstanding any other provision ofthis section, ahealth care provideror
+debtcollector shall not engage in medical debt collection until 180 days after the date the
+consumer receives the first posted medical bill and shall provide at least90 days” noticeto the
+patient before commencing medical debt collection; provided, that, ifthe services were provided
+at ahealthcare facility-FAP, thehealth care facility-FAP ordebt collector shall:
+“(A) Include with thenotice astatementthat explainsthe availability of
+free ordiscounted care for qualifying patients and the process to apply for financial assistance;
+and
+“(B) Notengage in medical debtcollectionagainst apatient who is
+eligible for financial assistance under section 203ofthe Health Services Planning Program Re-
+establishment Act of 1996, passed on 2nd reading on June 2, 2026 (Enrolled version ofBill 26-
+438), unless the patient has refusedfinancial assistance or is receiving discounted care underthe
+healthcare facility-FAP’s financial assistance policy and has defaulted on their paymentplan.
+*(2) Interest on medical debt shall notexceed 3% annually; except, that adebt
+collectorshall not charge any interest onmedical debt related to services received at a health care
+facility-FAP ifthepatient is receiving financial assistance and has notdefaulted.
+(3) Ifa court has enteredajudgmenton amedical debtauthorizing ahealth care
+facility-FAP or debt collector to collect on a medical debt and it is later determined that the
+patientwas notscreened for financial assistance eligibility and isdetermined to qualify for
+financial assistance, thehealth care facility-FAP ordebtcollector shall:
+8
+
+ENROLLED ORIGINAL
+“(A) Request the court to vacate thejudgment in any collection lawsuit
+over the medical debt and attemptto enterinto a payment plan with the patient;
+“(B) Request the courtto reduce the amountofthejudgment, including
+any fees and costs relatedto the collection lawsuit, to the total amount the patient owes pursuant
+tothe financial assistancepolicy thatthe patientqualifies for, attemptto enterinto a payment
+plan with the patient, and suspend all executionon the judgment while thepatient isin
+compliance with thetermsofthe paymentplan;
+*(C) File a partial satisfactionofjudgment such thatthe remaining unpaid
+balanceofthe judgment, including any fees and costs related tothe collection lawsuit, is equal to
+thetotalamount the patientowes underthe financial assistance policy that the patient qualifies
+for, attempt to enter into apaymentplan with the patient, and suspend all execution on the
+judgment while the patient is compliantwith thetermsofthe payment plan; or
+“(D) File asatisfaction ofjudgment and refundany excessamount to the
+patient ifthepatient has paid any part ofthe medical debt in excessofthe amountthat the patient
+owes afterbeing screened for financial assistance eligibility.
+“(4)(A) A health careproviderordebt collectorwho knowsorshould have known
+about an appeal of'a health insurance decisionthat is pending orwaspending within the previous
+90 days that forms the basisof the medical debt shall not:
+*()) Communicate with thepatient regardingthe unpaid chargesfor
+the purpose ofseeking to collect the medical debt;
+“Gi) Initiatea lawsuit or arbitration proceedingagainstthe patient
+relating tothe medical debt; or
+“Gii)Refer, sell, orsend the medical debtto a debt buyer.
+“(B) Forthepurposesofthis paragraph, an appealof a health insurance
+decision includes:
+(i) Anappeal or grievance filed with an insurer for a review ofa
+decision to deny, reduce, limit, terminate, or delay covered health services;
+“(ii) Anindependent medical review by the health careprovider
+providingmedical services;
+“(iii)An appeal regarding Medicare coverage consistentwith
+federal lawand regulations; or
+“(iv) An appeal or request foran external review.
+“(5) A health careproviderordebt collector collecting on medical debt shall not:
+“(A) File a property lienagainsta patient’s primary residence, or
+“(B) Garnish the wagesofa patient with an annual household income less
+than 500% ofthe federal poverty level.
+“*(6)(A) Ahealth careproviderordebtcollector shall not report to aconsumer
+reporting agency the amountorexistenceofany medical debt thata patient owes.
+“(B) Subparagraph (A) ofthis paragraph shall not be construed to
+otherwise limit a consumer reportingagency from reporting known debts.
+9
+
+ENROLLED ORIGINAL
+“(7) Forpurposesofthis subsection, the term:
+“(A) “Health care facility-FAP” shal! have the same meaning as provided
+in § 44-401(10A).
+“(B) “Healthcare provider”means aperson whose primary business isto
+providemedical services, products, or devices, including a healthcare facility, asthat term is
+defined in § 44-401(10).
+“(C) “Medical debt” shall have the same meaning as provided in section
+201(5)of the Health Services Planning ProgramRe-establishment Actof1996,passed on 2nd
+reading on June 2, 2026 (Enrolled versionofBill26-438).
+“(D) “Medical debt collection” means debtcollectionofmedical debt.
+The term“medical debt collection” doesnot include the actofposting the first medical bill,
+sending monthly statements, or an attempt to verify insurance coverage or cligibility.”.
+(2) A new section 28-3820 isadded to read as follows:
+“§ 28-3820. Prohibition on certainmedical lendingpromotion,
+“(a) Forthe purposesofthis section,the term “medical lending product” shall have the
+samemeaning as provided in section 201(6)ofthe Health Services Planning Program Re-
+establishment Actof 1996, passed on 2nd reading onJune 2, 2026 (Enrolled versionofBill 26-
+438).
+“(b) A healthcare provider, asthat term is defined in § 28-3814(dd)(7)(B), shall not:
+“(1) Complete, orassist a patient in completing, any portion ofan application for
+a medical lending product;
+*(2) Promote a medical lending productto a patient who:
+“(A) Is underthe influence ofgeneral anesthesia, conscious sedation, or
+moderation sedation, including any period in whichthe patient has been advised not to engage in
+activities due to such influence;
+“(B) Is being administered treatment; or
+#(C) Is ina treatmentarea, including an examroom, surgical room, or
+other areawhere medical treatment is administered, unless an area separated from the treatment
+area does not existon site;
+“(3) Charge amedical lending product for amedical procedure before the date of
+the procedure orbefore costshavebeen incurred;
+“(4) Charge a medical lending productor another form ofcredit when the
+patient's insurance, including Medicaid, will cover the services, unless the amount is foracopay,
+deductible, or co-insurance;
+“(5) Require creditcard pre-authorization orrequire the patient to have a credit
+cardon file priorto administeringemergency healthservices; or
+““(6)Ifthe services were provided ata health care facility-FAP, as defined in § 44-
+401(10A), offer a medical lending productoranotherformofcredituntil the health care facility-
+FAP hasoffered orconducteda financial assistanceeligibility screeningpursuant to section 203
+10
+
+ENROLLED ORIGINAL
+ofthe Health Services PlanningProgram Re-establishment Act of1996, passedon2nd reading
+on June 2, 2026 (Enrolledversion ofBill 26-438).”.
+(b) Chapier 39 is amended as follows:
+(1) Section28-3904 is amended as follows:
+(A) Subsection(nn) is redesignated as subsection (I).
+(B) Subsection(II) is amended toread as follows:
+“(l) violate any provision ofChapter 54ofthis title; or”.
+(C) A new subsection(mm) is added to read as follows:
+“(mm) violate any provisionof § 28-3820.”.
+(2) Section28-3909(a) is amended by strikingthe phrase “28-3819, 28-3851” and
+insertingthephrase “28-3819,28-3820, 28-3851” in its place.
+Sec. 4. Section 1 ofAn Act To establish a lien for moneys due hospitals for services
+rendered in cases causedby negligence orfault ofothers and providing forthe recording and
+enforcing ofsuchliens, approved June 30, 1939 (53 Stat. 990; D.C. Official Code § 40-201), is
+amendedas follows:
+(a) Designate the existing text as subsection(a).
+(b) Subsection (a) is amended by striking thephrase “havea lien upon that partgoing or
+belonging to suchpatient, ofany recovery or sum had or collected or to be collected by such
+patient” and inserting the phrase “have a lien upon thatpart going or belongingto such patient,
+ofany recovery or sumhad orcollected orto be collected by such patient; provided, thatthe lien
+shall not exceed 33%ofthe award”in its place.
+(c) A new subsection(b) is added to read as follows:
+“(b) Notwithstanding subsection (a)ofthis section, a lien recorded against a patient with
+health insurance injured by reasonofanaccident shallbe limited to the amount ofthe patient’s
+responsibility undertheirhealth insurancepolicyifthe insurance claimispaid or thenegotiated
+amount with the health insurerif the claim is notpaid.”.
+Sec. 5. Section 15-103ofthe District ofColumbia Official Code is amended as follows:
+(a) Designate theexisting textas subsection (a).
+(b) A new subsection (b) is added to read as follows:
+“(b) Notwithstanding subsection (a) ofthis section, an order ofrevival shall not be
+granted forajudgment or decree to enforce the collection of medical debt, as that term is defined
+in section 201(5)ofthe Health Services Planning Program Re-establishment Act of1996, passed
+on 2nd reading on June 2, 2026 (Enrolled versionofBill 26-438).”.
+Sec. 6. Applicability.
+(a) This act shall apply 6 months after the dateofinclusion ofits fiscal effect in an
+approved budget and financial plan.
+I
+
+ENROLLED ORIGINAL
+(b) The ChiefFinancial Officer shall certify thedate ofthe inclusion ofthe fiscal effect in
+an approved budget and financial plan, and providenotice to the Budget Directorofthe Council
+ofthe certification.
+(c)(1) The Budget Directorshall cause thenotice ofthe certification to be published in
+the District ofColumbia Register.
+(2) The dateof publicationofthe noticeofthe certification shall not affect the
+applicabilityofthis act.
+Sec. 7. Fiscal impact statement.
+‘The Council adopts the fiscal impact statement in the committee reportas the fiscal
+impact statement required by section 4aofthe General Legislative ProceduresAct of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 8. Effective date.
+This act shall takeeffect following approval by the Mayor(or in the event ofveto by the
+Mayor, action by theCouncil to override theveto) and a 30-day period ofcongressional review
+as provided in section 602(c)(1) ofthe District ofColumbia Home RuleAct, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+\irman
+Council ofthe District ofColumbia
+UNSIGNED
+Mayor
+heCabin
+12
+
+COUNCIL OF THE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DoNco.k826e.04t38
+[DC]ITEMONCONSENTCALENDAR
+[x1 AcTION Reading,CC
+[x]VOTEDATE May6,2026
+[x1voicevoTE ‘Approved
+RECORDEDVOTE ON REQUEST
+ABSENT
+[] ROLLCALLVOTE~Resutt
+(GounciMember [Aye [Nay [NV [AB [Rec[CouncilMember [Aye [Nay|NV [AB [Rec] CounclMember [Aye |Nay|NV [AB [Reo
+Chaiman Menton] x Frain x Pte
+Aen x Wendoron |x Wie
+Bans x Lows Geome [x Toume |x
+craw x Naveas |X
+Folie x Patter x
+X--IndicateVote AB-Absent NV- Present,NotVoting Rec-Recused
+CERTIFICATION RECORD
+£9.26
+So Kk
+Say tthe Cond as
+Doct No, Bas.838
+[XJITEMON CONSENT CALENDAR,
+pxyacion Final Reading6,
+(UX)VOTE DATE June2,2026
+[X]VOICEVOTE ‘Approved
+RECORDED VOTEONREQUEST
+aasent
+[)ROLLGALL VOTE—Resut
+CotunacilnMemMbeernd ‘Aye |Nay|NV_|AB [Rec | F C r o u u n n i c a ilMember |A x ye |Nay|NV|AB |Rec| C P o i u nt n o cilMember |Aye |Nay|NV |AB|Rec.
+Aten x Hendenon [x Wie
+Bonds x LewisGeoge [x 7. Wte
+crews x Nadeau [x
+Felder x Paster x
+naaVota Ab Absent 1 Present,NotVoting ag Rocueed
+CERTIFICATION RECORD
+ef 2
+—_ ca ‘Counc g

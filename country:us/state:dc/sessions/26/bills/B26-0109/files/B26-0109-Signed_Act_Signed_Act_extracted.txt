@@ -1,0 +1,298 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-95
+IN THECOUNCIL OF THE DISTRICTOF COLUMBIA
+JULY 7, 2025
+To amendthe Departmentof Health Functions Clarification Act of2001 to establish afarmers
+market support program within the DepartmentofHealth to providetechnical assistance
+to farmers markets, farm stands, and mobilemarkets, to recommend improvements tothe
+licensing and permitting processes and regulations, to oversee coordination between
+agencies regulating farmers markets, andtoestablish andadministera farmers market
+grant program; and to amend the Vending Regulation Act of 2009 to requirethe Mayorto
+establish acentralized application system forfarmers markets, standardize licensingand
+permitting requirements, andwaivethe fees foroperating ina low food accessarea.
+BE ITENACTED BY THE COUNCIL OF THE DISTRICTOF COLUMBIA,Thatthis
+act may be cited asthe“Farmers MarketSupportAmendment Actof2025”.
+Sec. 2. The DepartmentofHealth Functions ClarificationAct of2001, effective October
+3, 2001 (D.C. Law 14-28; D.C. Official Code § 7-731 er seq.),is amended by adding anew
+subtitle C-iito readas follows:
+“Subtitle C-ii. Farmers Markets.
+“Sec 4938. Definitions.
+“Forthe purposesofthis subtitle, theterm:
+“(1) “Farmer” means a personof entitythat raises or produces locally grown farm
+products on landthatthe person orentity farms and owns, rents, orleases for direct sale to
+consumers.
+“(2) “Farmers market” meansa marketatafixed location with 2 ormorevendors
+thatincludesat leastone farmer, is opentothe public, isoperated bya District orfederal
+governmentagency, afor-profitornon-profitorganization, oroneormore farmersorproducers,
+and operatesat least 6 timespercalendaryear, andwhereat least50 percentofthe vendors are
+providing direct-to-consumer sales oflocally grown farm produetsor locally processed food
+products,
+
+ENROLLED ORIGINAL
+“(3) “Farm products” means fruits, vegetables, mushrooms, herbs, nuts, shell
+‘eggs, honey or otherbee products, flowers, nursery stock, fish, and livestock food products,
+includingmeat, milk, cheese, and otherdairy products.
+“(4) “Farm stand” meansa fixed location with one farmer vendorthat is opento
+thepublic, operated by a Districtor federal government agency, a for-profit ornon-profit
+organization, or afarmer, andoperates at least 6 timespercalendaryear, and where at least50%
+ofsales consist ofdirect-to-consumer salesof locally grown farm products and value-added farm
+products.
+“(3) “Locally grown” shall have the same meaning as provided insection 101(3)
+oftheHealthy Schools Act of2010, effective July 27,2010 (D.C. Law 18-209; D.C. Official
+Code § 38-821.01(3)).
+“(6) “Locally processed food products” means food that has been processed,
+including canning, cooking, dehydrating, milling, orthe additionofother ingredients, in the
+jurisdictions listed in section 101(3)of the Healthy SchoolsActof2010, effective July 27, 2010
+(D.C. Law 18-209; D.C. Official Code § 38-821.01(3)). Theterm “locally processed food
+products” includescooked ready-to-eat foods, bread, baked goods, pickles,jams, and other
+value-added farm products.
+“(7) “Low food access area” means a censustract where:
+“(A) More than 20% ofhouseholds earn 185%or lessof the federal
+poverty line; and
+“(B) At least 500people or33%, whichever is greater, ofthe population
+livemore than 0.5 miles ora 10-minute walk from agrocery store.
+“(8) “Mobile market” means a farm stand thattravels to 2 ormore fixed locations
+andoperates at least 6times percalendaryear.
+“(9) “Producer” means a person orentity that produces locally processed food
+products.
+“(10) “Value-added farm product” means any productprocessed by aproducer
+from a locally grown farm product.
+“Sec. 4939. Farmers market supportprogram.
+“(a) There isestablished withinthe Department ofHealth (“Department”) a farmers
+marketsupportprogram (“program”).
+“(b) The program shall:
+“(1) Provide information and technical assistance relating topermitting, licensure,
+accepting federal and local benefits, and any other relevant support to farmers markets, farm
+stands, and mobile markets operating or seeking to operate inthe District;
+“(2) Provide recommendationsto the Mayorand Council to improve existing
+District licensing, permitting, and processes for establishingand operating afarmers market,
+farmstand, ormobilemarket, including recommendations for implementingthe centralized
+
+ENROLLED ORIGINAL
+application system established by section 7(b)ofthe Vending Regulation Actof2009, effective
+October22, 2009 (D.C. Law 18-71; D.C. Official Code § 37-131.06(b));
+“(3) Convene andcoordinate with Districtagencies involved in licensing,
+permitting, and supporting farmers markets, farm stands, andmobile markets, including the
+OfficeofPlanning, the District DepartmentofTransportation, the DepartmentofParks and
+Recreation, the DepartmentofSmall and Local Business Development, and theDepartment of
+Licensing and ConsumerProtection, forthepurpose ofsupporting farmers markets, farm stands,
+and mobile markets in the District, including establishing the centralized application system
+undersection 7(b) of the Vending Regulation Act of2009, effective October22, 2009 (D.C. Law
+18-71; D.C. Official Code § 37-131.06(b));
+“(4) Createand update annually a publicly available online map of farmers
+market, farm stand, and mobile market locations, includingtheirhours ofoperation;
+“(5) Conductmarketing andpromotional activities for farmersmarkets, farm
+stands, and mobile markets, with a focus on those located in lowfood access areas;
+“(6) Administer the farmers market support grant program established by
+subsection (d) ofthis section; and
+“(7) Procure equipmentand services to increase customer access to fresh
+produce and improve farmers market, farm stand, and mobile market infrastructure.
+“(c) The program may:
+“(1) Evaluate the health and economic impacts offarmers markets, farm stands,
+and mobile markets on customers and nearby businesses;
+“(2) Apply for federal, state, orprivate grantprograms orother funding
+opportunitiesthatwould support farmers markets, farm stands, or mobile markets in theDistrict
+or the activitiesofthe program;
+“(3) Assist farmers markets, farm stands, mobile markets, and theirparticipating
+vendors with accepting federal orlocal nutrition benefits;
+“(4) Assist farmers markets, farm stands, mobile markets, andtheirparticipating
+vendors in obtaining technological equipment, software, or othere-commercetools; and
+“(5) Offer direct support to customers, includingride-share benefits, home
+delivery services, and other programs, thatwould improve accessto farmers markets, farm
+stands, ormobile markets.
+“(d) There is established afarmers market support grant program (“farmers market
+grant”) that shall provide atleast$250,000 annually in grant funding to support farmers markets,
+farm stands, and mobile markets located in low food access areas. The grant fundingshall be
+used for:
+“(1) Purchasing materials to establish orexpand a farmers market, farm stand, or
+mobile market, including tables, tents, signage, storage, and marketing materials;
+“(2) Financial assistance to anentity located in a lowfood access area for the
+purposeofhosting a farmers market, farm stand, or mobile market on its property;
+
+ENROLLED ORIGINAL
+“(3) Operational and staffingcosts;
+“(4) Extending operations foran existing farmers market, farm stand, or mobile
+market during cold weather months outsideofits normal operating season;
+“(5) Publicsafety andpost-market cleanup related services;
+“(6) Wholesale purchasing,buy-backs, orsubscription-based purchasing from
+vendors at the farmersmarket, farm stand, or mobile marketto provide predictable revenue
+‘streams, or
+“(7) Customer incentives, includingmatching programs for federal and local,
+benefitsand coupons.
+“(e)(1) The farmers market grant authorized by subsection (d)ofthis section shall be
+available to existing farmers markets, farmstands, and mobile markets in low food access areas,
+and to entities that show sufficient proof, as established by the Department’s grant application
+process, thatthey intend to operate a farmers market, farm stand, ormobile market in a low food
+access area.
+“(2) Preference shall begiven to entities that are providing locally grown fruits
+and vegetables, orwhich include District-ownedbusinessesas vendors.”.
+Sec. 3. The VendingRegulationAct of2009, effective October22, 2009 (D.C. Law 18-
+71: D.C. Official Code § 37-131.01 etseq.), is amended as follows:
+(a) Section 2 (D.C. Official Code § 37-131.01) is amended as follows:
+(1) Paragraph (1) is redesignated as paragraph (1B).
+(2) New paragraphs (1)and (1A) are added to read as follows:
+“(1) “Farmersmarket” shall have the same meaning as in section4938(2)ofthe
+Department ofHealth Functions Clarification Act of2001, passed on 2nd reading on June 17,
+2025 (Enrolled versionofBill 26-109).
+“(1A) “Parm stand” shall have the same meaning as in section 4938(4) ofthe
+Department ofHealth FunctionsClarification Act of2001, passed on 2nd reading on June 17,
+2025 (Enrolled versionofBill 26-109).”.
+(3) Paragraph (2) is redesignated as paragraph (2A)
+(4) A newparagraph (2) is added to readas follows:
+“(2) “Mobile market” shall havethe samemeaning as in section 4938(8) ofthe
+Department ofHealth Functions Clarification Act of2001, passed on 2nd reading on June 17,
+2025 (Enrolled versionofBill 26-109).”.
+(5) Paragraph (2A) is amended by strikingthephrase “includinga farmers
+market, fleamarket, orantique market.” and inserting the phrase “including a fleamarket or
+antique market.” in its place.
+(b) Section 3(b)(3) (D.C. Official Code § 37-131.02(b)(3)) isamended by striking the
+phrase “ata public market” and inserting thephrase “at a farmers market or public market” in its
+place.
+
+ENROLLED ORIGINAL
+(©) Section4(b) (D.C. Official Code § 37-131.03(b)) is amended by strikingthephrase
+“eventorpublic market” and insertingthe phrase “event, farmers market, or public market” in its
+place.
+(d) Section 7 (D.C. Official Code § 37-131.06) isamended toread as follows:
+“Sec. 7. Public markets and farmersmarkets.
+“(a) The Mayormay require the permittingofpublic markets andfarmers markets on
+public space and may require thelicensingofmanagers ofpublic markets and farmers markets
+onpublic spaceand privatespace.
+“(b)(1) ByJanuary 1, 2028, the Mayorshall establish a centralized application system for
+thepurposeofstreamlining the licensing andpermitting offarmers markets that shall:
+“(A) Enableafarmersmarket to providethe required documentationto
+one government agency through an online portal;
+“(B) Make the documentation available to any otherrelevantagency for
+review, includingfor a permit to operate onpublic space;
+“(C) Clearly communicate to applicants throughthe online portal the
+statusoftheir application, including whether they aremissing any required documents andwhich
+approvals are still pending; and
+“(D) Notify the applicantwhen each necessary licenseorpermithas been.
+approved.
+“(2) The Mayorshall post on a public facingwebsitethestandard requirements
+foralicense,permit, or authorization to operate a farmers market, farm stand, ormobile market
+in the District.”.
+(€) Section 8(a-1) (D.C. Official Code § 37-131.07(a-1)) is amended as follows:
+(1)Strike theterm “farmer's market” wherever it appearsand insert the phrase
+“farmersmarket” in its place.
+(2) Anewparagraph (2A) is added to readasfollows:
+“(2A) Notwithstandingany otherprovision ofthis section, the Mayorshall waive
+all licensing, permitting, ortemporary parking restriction fees for a farmers market, farm stand,
+or mobile market located, or applying to locate, in a low food access area.”.
+(1) Paragraph (3) is amended to read asfollows:
+“(3) Forthe purposes ofthissubsection,the term “low food access area”shall
+havethe samedefinition as insection 4938(7)of the DepartmentofHealth Functions
+Clarification Actof2001, passed on2nd reading on June 17, 2025 (Enrolled version ofBill 26-
+109).”.
+Sec. 4. ConformingAmendments,
+
+ENROLLED ORIGINAL
+(a) Section 101(3) ofthe Food, Environmental, and Economic Development in the
+DistrictofColumbia Act of2010, effective April 8,2011 (D.C. Law 18-353; D.C. Oficial Code
+§ 2-1212.01(3)), is amended to read as follows:
+“(3) “Farmersmarket” shall havethe same meaning as in section 4938(2) ofthe
+Department ofHealth Functions Clarification Act of2001, passedon 2nd reading on June 17,
+2025 (Enrolled versionofBill26-109).”.
+(b) The Food Policy Council and DirectorEstablishmentAct of2014, effective March
+10, 2015 (D.C. Official Code § 48-311 efseq.), is amended as follows:
+(1) Section 2 (D.C. Official Code § 48-311) is amended as follows:
+(A) Paragraph (3) is repealed.
+(B)A newparagraph(6A) is added to readas follows:
+*(A) “Low food access area” shall have the same definition as in section4938(7)
+of theDepartmentofHealth Funetions ClarificationAct of2001,passed on 2nd reading on June
+17, 2025 (Enrolled version ofBill 26-109).
+(2) Section 3 (D.C. Official Code § 48-312) is amended by striking the term “food
+deserts” both times itappearsand insertthe phrase “low foodaccess areas” in its place.
+(©) Seetion4of the Health Services Planning Program Re-establishmentAct of 1996,
+effective April 9, 1997 (D.C. Law 11-191; D.C. Official Code § 44-403), is amended as follows:
+(1) Subsection (a)isamended by striking the number “15” and inserting the
+number“9” in its place.
+(2) Subsection (c)is amended as follows:
+(A) Paragraph (1) shall be amended by strikingthe word “Four”and
+inserting the word “Two” in its place.
+(B) Paragraph (2) shall be amended by strikingtheword “Three” and
+inserting the word “Two” in its place.
+(C) Paragraph (6) is repealed.
+(3) Subsection (d) is amended by striking the phrase “Government representatives
+shall serve forthe durationoftheirservice in the positions stated insubsection (c)(6) and (7) of
+this section.” and inserting the phrase“Thegovernmentrepresentative shall serve forthe
+durationoftheir service in thedescribed position.” in its place.
+(4) Subsection (e) is amended by striking the phrase “2 consecutive terms” and
+inserting the phrase “2 consecutive full terms” in its place.
+Sec. 5. Applicability.
+(a) Sections 2, 3, and 4(a)and (b) shall apply uponthe dateofinclusionoftheir fiscal
+effect inan approved budgetand financial plan.
+(b) The Chief Financial Officer shall certify thedateofthe inclusionofthe fiscal effect in
+anapproved budgetand financial plan, and providenotice to the Budget Directorofthe Council
+ofthe certification.
+
+ENROLLED ORIGINAL
+(c)(1) The Budget Directorshall cause the notice ofthe certification to be published in
+the DistrictofColumbia Register.
+(2) The date ofpublicationofthe noticeofthe certification shall not affect the
+applicability ofprovisions identified in subsection (a)ofthis section.
+Sec. 6. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impactstatement required by section4aofthe General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Cod§e 1-301.47a).
+Sec. 7. Effective date.
+This act shall takeeffect following approval by the Mayor (or in theevent ofveto by the
+Mayor, action by the Council to override the veto) and a 30-day periodofcongressional
+reviewas provided in section 602(c)(1)ofthe District ofColumbia Home Rule Act, approved
+December24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+‘Chairman
+Council ofthe District ofColumbia
+District ¢fColumbia
+APPROVED
+JULY 7, 2025
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo.826-0109
+[DXITEMONCONSENTCALENDAR,
+[UXTACTION FirstReading,CC
+DdVOTEDATE ‘June3,2025
+DaVoicevoTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT Pinto
+[ROLL CALLVOTE ~Result
+CounciMember [Aye[Nay[Nv[AB [Rec[CouncilMember [Aye[Nay|NV[AB [Rec|Counc Member [Aye[Nay[A|B[NReVc
+Chairman Mendelson) x Henderson | x Pinto x
+‘ Allen x LewisGeorge_| x R.White x
+B onds x McDuffie x
+Felder x Nadeau x
+Frumin x Parker x
+X.-IndicateVote AB~Absent NV-Present, NotVoting Rec-Recused
+CERTIFICATIONRECORD
+CeeiyasCounc
+DoNco.k826e.01t09
+[X]ITEMONCONSENTCALENDAR
+FinalReading,CC
+(UX)ACTION
+June17, 2025
+(X)VOTEDATE
+‘Approved
+(UX)VOICEVOTE
+RECORDEDVOTEONREQUEST
+ABSENT
+{JROLLCALLVOTE Result
+[CouncitMember [Aye|Nay|Nv [AB|Rec|CounciMember [Aye [Nay|NV [AB[Rec]CouncilMember[Aye[Nay[A|B[NRVeo
+ChairmanMendelson] X Henderson x Pinto
+‘Allen x LewisGeorge_| x R.White
+Bonds x McDuffie x
+Felder x Nadeau x
+Frumin x Parker x
+X-IndicateVote AB~Absent NV--Present, NotVoting Rec -Recused
+) CERTIFICATIONRECORD
+[ & ART
+‘SecretarytotheCouni

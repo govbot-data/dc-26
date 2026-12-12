@@ -1,0 +1,357 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-201
+INTHE COUNCIL OF THE DISTRICTOF COLUMBIA.
+NOVEMBER 24, 2025
+To amend Title 28 oftheDistrictofColumbiaOfficial Code to enacttheUniform Special
+Deposits Act to establish clear criteria forwhatconstitutes aspecial deposit,to permit
+parties to opt-in to theprotectionsoftheact by agreement, to establish the conditions
+underwhich abankisobligatedto pay a special deposit to abeneficiary, to provide that
+neither thedepositornorthebeneficiaryhave aproperty interest in a special deposit, to
+clarifythe applicability ofthecreditor process on a special deposit, to clarify thelegality
+ofa bank’s rightto exercise asetoffor righttorecoupment againsta special depositthat
+its unrelated to thespecial deposit, to establish a 5-year default term for special deposits,
+to providethat this act shall be applied and construed in a mannerthat promotes
+uniformity amongthejurisdictions that adopt it, andtoprovide forits applicationto
+existing and future special deposits,
+BEIT ENACTED BY THECOUNCIL OFTHE DISTRICT OFCOLUMBIA,That this
+act maybe cited as the “Uniform Special Deposits Actof2025”.
+Sec. 2. Title 28ofthe District ofColumbiaOfficial Code is amended as follows:
+(a) The table ofcontents is amended by adding anew chapterdesignationto read as
+follows:
+“29A. Uniform Special Deposits.”.
+(b) Anew Chapter 29Ais addedto read as follows:
+“CHAPTER 29A. UNIFORM SPECIAL DEPOSITS.
+“Sec.
+“28-2951, Definitions.
+“28-2952. Scope; choice oflaw; forum.
+“28-2953. Variationbyagreement oramendment.
+“28-2954, Requirements for special deposit.
+“28-2955. Permissible purpose.
+“28-2956, Payment tobeneficiarybybank.
+1
+
+ENROLLED ORIGINAL
+«28.2957. Property interestofdepositor orbeneficiary
+“28-2958, When creditor processenforceable against bank.
+“28-2959. Injunction or similar relief.
+“28-2960. Recoupmentor setoff.
+“28-2961. Duties and liability ofbank.
+“28-2962. Term and termination.
+“28-2963. Principles oflawand equity.
+“28-2964. Uniformity ofapplication andconstruction.
+“28-2965. Transitional provision.
+“§ 28-2951. Definitions.
+“For the purposesofthis chapter, the term:
+“(1) “Account agreement” means an agreement that:
+“(A) Is in a record betweena bank and one or more depositors;
+“(B) May have oneormore beneficiaries as additional parties; and
+“(C) States the intention oftheparties to establish a special deposit
+governedbythis chapter.
+“(2) “Bank” means a personengaged inthe business ofbanking and includes a
+savings bank, savings and loanassociation, credit union, and trust company. Eachbranch or
+separate office ofabank is aseparate bank forthe purposes ofthis chapter.
+“G) “Beneficiary” means aperson that:
+“(A) Is identifiedas abeneficiary in an account agreement; or
+“(B) Ifnot identified as abeneficiary in an accountagreement, may be
+entitled topaymentfrom aspecial deposit:
+“() Under the account agreement; or
+“(ii) Ontermination ofthe special deposit.
+“(4) “Contingency” means an eventor circumstance stated in an account
+agreement that is not certainto occur but mustoccur beforethebank is obligatedtopay a
+beneficiary.
+“(5) “Creditor process” means attachment, garnishment, levy, noticeoflien,
+sequestration, or similar process issued by or onbehalfof a creditororotherclaimant.
+(6) “Depositor” means a personthat establishes or fundsa special deposit.
+“(7) “Good faith” means honesty in fact and observanceofreasonable
+commercial standardsoffair dealing.
+“(8) “Knowledge”ofa factmeans:
+“(A) With respectto a beneficiary, actual knowledgeofthe fact; or
+“(B) With respect to abankholding aspecial deposit:
+“(j) Actual knowledge ofthe fact by an individual, ifthe bank:
+“(1) Has established areasonable routine for
+2
+
+ENROLLED ORIGINAL
+communicating material information to the individual to whom thebankhas assigned
+responsibility forthe special deposit; and
+“(I1) Maintainsreasonable compliance with the routine; or
+“(ii) Ifthe bank has notestablishedand maintained reasonable
+compliance witha routinedescribed insub-subparagraph (i)ofthis subparagraph or otherwise
+exercised due diligence, impliedknowledge ofthe factthat wouldhave cometothe attention of
+an individual towhomthebankhas assigned responsibility for the specialdeposit.
+“(9) “Obligated to pay abeneficiary” means a beneficiary isentitled underthe
+account agreement toreceive from the bankapayment when:
+*(A) A contingencyhas occurred; and
+“(B) Thebankhasknowledge the contingency has occurred.
+(10) “Permissible purpose”means a governmental, regulatory, commercial,
+charitable, ortestamentary objective ofthe parties stated in an accountagreement. Theterm
+includes an objectiveto:
+“(A) Hold funds:
+(i) Inescrow, including for apurchase and sale, lease, buyback, or
+othertransaction;
+“(ii) Asa security depositofa tenant;
+“Gii) That may be distributedto a person as remuneration,
+retirement orotherbenefit, or compensation under ajudgment, consent decree, courtorder, or
+otherdecisionofa tribunal; or
+“(iv) For distribution to a definedclass ofpersons after
+identificationofthe class members and theirinterest inthe funds;
+“(B)Provide assurancewith respect to anobligationcreatedby contract,
+such as earnest money to ensure atransactioncloses;
+“(C) Settle an obligationthatarises in theoperation ofapaymentsystem,
+securities settlement system, or other financial marketinfrastructure;
+“(D) Provide assurance withrespectto anobligationthatarises in the
+operation ofapayment system, securities settlement system, orother financial market
+infrastructure; or
+“(E) Hold margin, other cashcollateral, or funds thatsupport the orderly
+functioningoffinancial marketinfrastructure or the performanceofan obligation with respect to
+theinfrastructure.
+“(11) “Person” means an individual, estate, businessor nonprofitentity,
+governmentor governmental subdivision, agency, or instrumentality, or other legal entity. The
+term includes a protected series, howeverdenominated,ofan entityifthe protected series is
+established under lawthat limits, or limits ifconditions specified under law are satisfied,the
+ability ofa creditor ofthe entity orofany otherprotected seriesofthe entity to satisfy a claim
+fromassetsof the protected series.
+3
+
+ENROLLED ORIGINAL
+“(12) “Record” means information:
+“(A) Inscribed on atangible medium; or
+“(B) Stored in an electronicorothermedium and retrievable in
+perceivable form.
+“(13) “Special deposit” means a deposit thatsatisfies the requirements setforth in
+§ 28-2954.
+“§ 28-2952, Scope; choice oflaw; forum.
+“(a) This chapter applies to a special deposit underanaccount agreement that statesthe
+intentionoftheparties to establish a special deposit governedby this chapter, regardless of
+whether a party to the account agreement or a transaction related to the special deposit, or the
+special deposit itself, has areasonablerelationto theDistrict.
+“(b) The parties to an account agreement may choose aforumintheDistrict for settlinga
+disputearising outofthe special deposit,regardless ofwhether apartytothe account agreement
+oratransaction related to the special deposit, orthe special deposit itself, has areasonable
+relation to the District.
+“(6) This chapterdoes not affect:
+“(1)A right or obligation relatingto a deposit other than a special deposit under
+this chapter; or
+“(2) Thevoidability ofadeposit ortransferthat is fraudulent orvoidable under
+otherlaw.
+“§ 28-2953. Variationby agreementoramendment.
+“(a) The effect of §§ 28-2951 through 28-2955, §§ 28-2957 through 28-2960, and § 28-
+2963 may notbevariedby agreement, except as provided inthose sections. Subjectto subsection
+(b) ofthis section, the effect of§§ 28-2956, 28-2961, and28-2962 may be varied by agreement.
+*(b) A provision in an account agreementorother record that substantially excuses
+liability or substantially limits remedies for failure to perform an obligation underthis chapter is
+not sufficientto vary theeffect of a provision ofthis chapter.
+“(o) Ifabeneficiary isaparty to an account agreement, thebank and the depositormay
+amend theagreementwithouttheconsentofthe beneficiary only iftheagreement expressly
+permits the amendment,
+“(d) Ifa beneficiary is nota party to an account agreementand the bankand the depositor
+know the beneficiary has knowledge ofthe agreement’s terms, the bank and the depositor may
+amend the agreement without the consent ofthebeneficiary only ifthe amendment does not
+adversely and materially affect a payment right of the beneficiary.
+“(e) Ifabeneficiary is not aparty to an account agreement and the bank and the depositor
+do not know whether the beneficiary hasknowledge ofthe agreement’s terms, thebank andthe
+depositor may amendthe agreement without the consentofthe beneficiary onlyifthe
+amendment is made in good faith.
+“§ 28-2954, Requirements for special deposit.
+4
+
+ENROLLED ORIGINAL,
+“A deposit is a special deposit ifit is:
+“(1) A depositoffunds in abankunderan account agreement;
+“(2) Forthe benefit ofat least 2 beneficiaries, one ormore ofwhich may be a
+depositor;
+“(3) Denominated in a medium ofexchange thatis currently authorized or
+adopted by a domestic or foreign government;
+“(4) Forapermissiblepurpose stated in theaccount agreement; and
+(5) Subject to a contingency.
+“§ 28-2955. Permissiblepurpose.
+“(a) A special deposit mustserveat least onepermissible purpose stated in the account
+agreement from the time the special deposit is created inthe account agreementuntil termination
+ofthe special deposit.
+“(b) If, before termination ofthe special deposit,the bankor acourt determines the
+special deposit no longer satisfies subsection (a) ofthis section, §§ 28-2957 through28-2960
+shall ceaseto apply to any fundsdeposited inthe special deposit afterthe special deposit ceases
+to satisfy subsection (a)ofthis section.
+“(c) If, before terminationofa special deposit, the bankdetermines the special deposit no
+longersatisfies subsection (a)ofthis section, the bankmay take action it believesis necessary
+underthe circumstances, including terminatingthe special deposit.
+“§ 28-2956. Payment to beneficiary by bank.
+“(a) Unlessthe account agreement provides otherwise, thebank is obligated to pay a
+beneficiaryifthereare sufficientactually and finally collected funds inthe balanceofthe special
+deposit.
+“(b)Except asprovided in subsection (c) ofthis section, the obligationto pay the
+beneficiary is excusedifthe funds availableinthe special deposit are insufficient to coversuch
+payment.
+“(c) Unless theaccount agreementprovides otherwise,ifthe funds available in the
+special deposit are insufficientto cover an obligationto pay a beneficiary, a beneficiary may
+electto be paid the fundsthat are availableor,if there is more than one beneficiary, apro rata
+share ofthe funds available. Payment to thebeneficiary making theelection underthis
+subsectiondischarges thebank’s obligation to pay a beneficiary and does notconstitute an
+accordand satisfactionwith respectto anotherperson obligatedto the beneficiary
+“(d) Unless the accountagreement provides otherwise, the obligation ofthe bank
+obligatedto pay abeneficiary is immediately due and payable.
+“(e) The bank may discharge its obligation underthis section by:
+“(1) Creditinganothertransaction accountofthe beneficiary; or
+“(2) Taking other action that:
+“(A) Is permitted underthe account agreement forthe bank to obtain a
+discharge; or
+5
+
+ENROLLED ORIGINAL,
+“(B) Otherwise wouldconstitute adischarge under law.
+“(f) Ifthe bank obligated to pay a beneficiary has incurred an obligationto discharge the
+obligationofanother person, the obligation ofthe otherperson is discharged ifaction by the
+bank under subsection (¢) ofthis sectionwould constitute a discharge ofthe obligation ofthe
+otherperson underlawthatdetermines whether an obligation is satisfied.
+“§ 28-2957. Property interest ofdepositoror beneficiary.
+“(a)Neither a depositor nor a beneficiary has a property interestin aspecial deposit.
+“(b) Any property interest with respect to a special deposit is only inthe right to receive
+paymentifthe bank isobligated to pay a beneficiary and not in the special deposit itself. Any
+property interestunderthis subsection is determined underother law.
+“§ 28-2958, When creditorprocess enforceable against bank.
+“(a) Subjectto subsection(b)ofthis section, creditorprocess with respect to aspecial
+deposit is not enforceable againstthe bank holding the special deposit.
+“(b) Creditorprocess is enforceable against thebank holding aspecial deposit with
+respect to an amountthe bank isobligatedto pay abeneficiary oradepositoriftheprocess:
+“(1) Is served on the bank:
+“(2)Provides sufficient informationto permitthebankto identify the depositoror
+the beneficiary from the bank’s books and records; and
+“(3) Givesthe bank areasonable opportunity to actontheprocess,
+“(c) Creditor process served on a bank before it is enforceable against thebank under
+subsection(b) ofthis section does not create arightofthe creditor againstthebank ora duty of
+‘thebank to the creditor. Other lawdetermines whether creditorprocess creates alienenforceable
+againstthe beneficiary on a contingent interest of a beneficiary, including a depositoras a
+beneficiary, even ifnot enforceable against the bank.
+“§ 28-2959, Injunction or similar relief.
+“Acourtmay enjoin, or grant similarrelief that would have the effect ofenjoining, a
+bank frompaying adepositor or beneficiary only ifpayment wouldconstitute amaterial fraud or
+facilitate a material fraud with respectto a special deposit.
+“§ 28-2960. Recoupment or setoff,
+“(a) Except as provided in subsection (b) or (¢) ofthis section, a bank may not exercise a
+rightofrecoupment orsetoffagainst aspecial deposit.
+“(b) Anaccount agreement may authorize the bank to debit thespecial deposit:
+“(1) Whenthe bank becomes obligated to pay a beneficiary, in an amount that
+does not exceed the amount necessary to discharge the obligation;
+“(2) Fora fee assessed by thebank thatrelates to an overdraft inthe special
+depositaccount;
+“(3) Forcosts incurred by the bank thatrelatedirectly to the special deposit; or
+“(4) To reverse anearlier credit postedby the bankto thebalance ofthe special
+6
+
+ENROLLED ORIGINAL
+deposit account, ifthe reversal occursunder anevent orcircumstance warranted underotherlaw
+ofthe District governing mistake andrestitution.
+“(c)The bankholding a special deposit may exercise aright of recoupment or setoff
+against an obligation to pay abeneficiary, even ifthebank funds payment from the special
+deposit.
+“§ 28-2961. Duties andliabilityofbank.
+“(@) A bank does not havea fiduciary duty to any personwith respectto aspecial deposit.
+“(b) When thebank holding aspecial depositbecomes obligatedto paya beneficiary, a
+debtor-creditorrelationship arisesbetween the bank and beneficiary.
+“(c) The bankholdingaspecial deposit has a duty to abeneficiary to comply with the
+accountagreement and this chapter.
+“(@ Ifthe bankholding a special deposit does not comply with the account agreement or
+this chapter, the bank is liableto a depositor orbeneficiary only fordamagesproximately caused
+by the noncompliance. Except asprovided by otherlawofthe District, the bankis notliable for
+consequential, special, or punitivedamages.
+“(e) The bank holding a special deposit may rely on records presented in compliance with
+the accountagreement to determine whether the bank is obligated to pay abeneficiary.
+“(f) Ifthe accountagreementrequires paymenton presentationof a record, thebank shall
+determine withina reasonable time whether the record is sufficient to requirepayment. If the
+agreement requiresaction by the bankon presentation ofa record, the bankis not liable for
+relying in good faith on the genuinenessofthe recordifthe record appears on its face to be
+genuine.
+“(g) Unless the account agreement provides otherwise, thebank is notrequired to
+determine whether a permissible purpose stated in theagreementcontinuesto exist.
+“§ 28-2962. Term andtermination.
+“(a) Unless otherwise provided in the account agreement, aspecial deposit terminates 5
+years after the date the special deposit was first funded.
+“(b) Unless otherwise provided inthe account agreement,ifthebank cannot identify or
+locate a beneficiary entitled to payment when the special depositis terminated, and a balance
+remains inthe special deposit, thebank shall pay the balance to the depositor or depositors asa
+beneficiary or beneficiaries.
+“(c) Abank that pays the remainingbalance as providedunder subsection(b)of this
+section has no furtherobligation with respect to the special deposit.
+“§ 28-2963. Principles oflaw and equity.
+“Subtitle I ofthistitle, District consumerprotection law, District laws governing deposits
+generally, District law related to escheat and abandoned or unclaimed property, and the
+prineiples oflaw and equity, including law related to capacity to contract, principal and agent,
+estoppel, fraud, misrepresentation, duress, coercion, mistake, and bankruptcy, supplement this
+chapterexcept to the extentinconsistent with this chapter.
+7
+
+ENROLLED ORIGINAL
+“§ 28-2964, Uniformityofapplication and construction.
+“In applying and construing this chapter, considerationmust be given to the need to
+promoteuniformity ofthe law amongjurisdictions that enact it.
+“§ 28- 2965. Transitional provision.
+“This chapterapplies to:
+“(1) Aspecial deposit made under an account agreement executed on or after the
+effective dateof this chapter; and
+“(2) A deposit made under an agreement executedbefore the effectivedateofthis
+chapter, ift
+“(A) All parties entitled to amendthe agreement agreeto make thedeposit
+a special depositgoverned by this chapter; and
+“(B) The special deposit referenced in theamended agreement satisfies §
+28-2954.”,
+Sec, 3. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee reportas the fiscal
+impact statementrequired by section 4aoftheGeneral Legislative ProceduresActof 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 4. Effective date.
+This act shall take effect following approval by the Mayor (or inthe eventofveto by the
+Mayor, actionby the Council to overridethe veto) and a 30-day period of congressional review
+as provided in section 602(c)(1) ofthe District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+airman
+Councilof the District ofColumbia.
+APPROVED
+NOVEMBER 24, 2025
+
+COUNCILOF THE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+DocketNo.826-0032
+[ITEMONCONSENTCALENDAR,
+[XTACTION FirstReading,CC
+[XVOTEDATE Octo21b,e20r25
+[CVOICEvoTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE ~Result
+& ember) [Aye |Nav [Nh
+ChaimanMendelson!X
+‘Allen Lewis George
+McDuffie
+Nadeau
+Parker
+CERTIFICATIONRECORD
+_ etek eg
+or
+‘SecretarytotheCouncil
+Docket No.826-0032
+[XITEMONCONSENTCALENDAR,
+[XJACTION FinalReading,CC
+DOVOTEDATE Novembe4r,2025
+[XIVOICEVOTE Approved
+RECORDEDVOTEONREQUEST
+‘ABSENT
+[ JROLLCALLVOTE~Result
+OEE reat
+ChairmanMendelson) X Henderson
+Allen LewisGeorge
+Mebutie
+Nadeau
+F
+pron
+CERTIFICATIONRECORD
+EEBCom Date

@@ -1,0 +1,160 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-475
+IN THECOUNCIL OF THEDISTRICT OF COLUMBIA
+NOVEMBER 13, 2026
+To require the Department ofEnergy and Environment, inconsultation withthe Public Service
+Commission, theOfficeofthe People’s Counsel, utilities, and agency designees, to create
+a process through which itautomatically identifies eligible District residents,
+supplemented by dataprovided by relevant health agencies, for enrollment into utility
+affordability programs orother DOEE-administered income-qualified programs,andto
+require the relevant entities to enroll eligible residents.
+BEITENACTED BYTHE COUNCIL OF THE DISTRICT OF COLUMBIA, Thatthis
+act may be cited asthe “Automatic Enrollmentfor Utility Affordability Programs Actof2026”.
+Sec. 2. Household identification and automatic enrollmentprocess.
+(a)(1) Within one year afterthe applicability date ofthis act, the Department ofEnergy
+and Environment(“DOEE”), in consultation withthe Public Service Commission, theOfficeof
+People’s Counsel,utilities, and agency designees, shall implement aprocess forautomatic
+identificationofeligible households forparticipation in District utility affordability programsor
+otherDOEE-administered, income-qualified programs. DOEEshall use the information obtained
+in response to its requestpursuant to subsection (b) ofthis sectionto identify eligible households
+to be enrolled using thisprocess, subject to paragraphs (2) and (3) ofthis subsection.
+(2) DOEE may prioritize automatic identification ofeligible households based on
+houschold income levels orothercriteria demonstratinganeed forassistanceif a District utility
+affordability program orotherDOEE-administered, income-qualified program isnot ableto
+support automaticenrollmentofall eligiblehouseholdsdueto fundingconstraints orother
+limitations.
+(3) DOFE may choosethe District utility affordabil ityprograms or other DOEE-
+administered, income-qualifiedprograms forwhich the agency identifies eligible householdsto
+beenrolled. DOE shall notberequiredto includethe Low-IncomeHome Energy Assistance
+Program ortheWeatherizationAssistance Program intheautomaticidentificationprocess. Once
+DOEE orits designee identifies ahousehold for automatic enrollment, DOEEor itsdesignee
+may enroll eligible households orfacilitate enrollment in additional programs asrelevant.
+(4)The process developed pursuanttoparagraph (1) ofthis subscction shall
+includeadata-sharing protocol that ensuresthat DOEEorits designee will not share individuals’
+1
+
+ENROLLED ORIGINAL
+personal identifying information, including the individual's name, account number, service
+address, and phone number, forpurposes other than administering this sectionor forthepurposes
+ofverification, research, evaluation, and analysis.
+(b)(1) Consistentwith 7 CFR. § 272.1(0)(1), and notwithstanding any other District law,
+uponrequest by DOEE forthepurposes described in subsections(a) and (4)of thissection, the
+Mayorshall provide, orcause to beprovided, the enrollment datalisted below to DOEE:
+(A) For the Departmentof Human Services (“DHS”), enrollment data
+fromhouseholds participating in any program administered by DHS forwhich the eligibility is
+based on household income, including the District’sTemporary Assistance forNeedy Families
+Program and the Supplemental NutritionAssistance Program;
+(B) For the Departmentof Health (“DOH”), enrollmentdatafrom
+households participating in any program administered by DOH, for which the eligibility is based
+on householdincome, includingthe Special Supplemental Nutrition ProgramforWomen,
+Infants, and Children; and
+(C) For the Department ofHealth Care Finance (“DHCE”), enrollment
+data forhouseholds participating in any program administered by DHCF, for which the eligibility
+is based on household income, includingMedicai
+(2) Notwithstandingany other District law, the electric company, thenatural gas
+company, and theDistrictofColumbia Waterand SewerAuthorityshall, atDOEE’s request,
+provide theagency with customer-specific data requested by DOEE for the purposes of, and as
+provided for by, this section.
+(3)The electric company, natural gas company, and District ofColumbia Water
+and Sewer Authorityshall workwith DOEEto facilitate and implement the technological
+capabilities or upgrades needed to carry outthe automatic identification process provided for by
+this section, includingallowing for thesecure transmissionofdata requested by DOEE through
+an interfacewith DOEE’s information technology infrastructure.
+(©) Before providingthe information listed in subsection (b)(1) ofthis section inresponse
+to DOEE’srequest, theapplicable agency shall, in compliance with applicable confidentiality
+requirements, obtain affirmative consent from a household member forthe informationto be
+shared with DOEE forthepurposesdescribed in subsections (a) and (4)ofthis section.
+(d)(1) Within 60 daysafter receiving the list ofaccount numbers ofpotentially eligible
+households from DOEE as described in this section, the electric company, natural gas company,
+and District ofColumbia Water and SewerAuthority shall confirm eligibility and enroll eligible
+households into, respectively, the ResidentialAid Discount, Residential Essential Services, and
+CustomerAssistance Program.
+(2) No laterthan 60 days after enrollingan eligible household pursuant to this
+subsection, the relevant utility shall informthe household:
+(A) Thatthe householdhas been enrolled in aprogram, including the
+name ofthe specific program, based on the eligibility ofamemberofthe householddue to their
+enrollment ina qualifying public benefitprogram;
+2
+
+ENROLLED ORIGINAL
+(B) The anticipated date by which the household will beginreceiving
+benefits or credits through theprogram in which the household was enrolled; and
+(C) Ofthe procedure to withdraw from automatic enrollmentatany time
+by contacting the entity responsible for enrollment.
+Sec. 3,Applicability.
+(a) This actshall apply upon thedateofinclusion ofits fiscal effect in an approved
+budgetand financial plan.
+(b) The ChiefFinancial Officer shall certify the date ofinclusionofthe fiscal effect in an
+approved budgetand financial planand providenotice to the BudgetDirectorofthe Council of
+thecertifications.
+(o\(1) The Budget Directorshall causethenotices ofthecertification to be published in
+theDistrictofColumbiaRegister.
+(2)The dates ofpublicationofthenotices ofcertificationshall notaffect the
+applicabilityofthis act.
+Sec. 4. Fiscal impact statement.
+‘The Council adopts the fiscal impact statementin the committee report as the fiscal
+impact statement required by section 4aofthe General Legislative ProceduresAct of 1975,
+approvedOctober 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+This act shall take effect after approval by theMayor(orin theeventofveto by the
+Mayor, action by the Council tooverride the veto) and a 30-day periodof congressional review
+
+ENROLLED ORIGINAL
+as provided in section 602(c)(1)ofthe District ofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code§ 1-206.02(c)(1)).
+airman,
+Councilofthe DistrictofColumbia
+UNSIGNED
+Mayor
+District ofColumbia
+NOVEMBER 9, 2026
+
+COUNCIL OFTHE DISTRICT OFCOLUMBIA,
+WASHINGTON, DC, 20004
+DocketNo. 826-0243
+[XJITEMONCONSENTCALENDAR,
+[XTACTION FirstReading
+(DdVOTEDATE October6,2026
+[xqVoicevoTE Approved
+RECORDEDVOTEONREQUEST
+ASSENT
+[]ROLLCALLVOTE~Result
+Counsiimenber [Aye [Nay] WV [AB [Reo] CounclMember” [Aye [Nay] WV [AB [Rec] CounciMember! [aye |Nay|NV [AB [Ree
+ChairmanMendelson] x Henderson | x RWite
+‘Alen x LowsGeorge _| x Siverman
+Bonds x Nadeau x Tewnite
+Felder x Parker x
+Frmin x Pio x
+XeInleate Vote AB ~Absent NV.Present,NatVoting Rec -Recused
+CERTIFICATION RECORD
+10 a2- 2&
+Fair he Bound Dae
+DocketNo. B26-0243
+[ITEMONCONSENTCALENDAR
+[XdAcTION FinalReading,CC
+(XTVOTEDATE October20, 2028
+[xgVOICEVOTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ )ROLLCALLVOTE~Resuit
+Counc Member [Aye [Nay [NV [AB [Res[CouncilMember [Aye [Nay|NV [AB [Ree] Gounci Member [Aye |Nay[NV [AB [Ree
+Chairman Mendetson) x Henderson x R.White x
+Alen x LewisGeorge_| x Silverman x
+Bonds x Nadeau x T.white x
+Felder x Parker x
+Framin x Pinto x
+X-IndicateVote ‘AB Absent NV.Present,NotVoting Rec-Recused
+CERTIFICATION RECORD
+_S een
+0 -d0-¥6
+SecretarytotheCouncil Date

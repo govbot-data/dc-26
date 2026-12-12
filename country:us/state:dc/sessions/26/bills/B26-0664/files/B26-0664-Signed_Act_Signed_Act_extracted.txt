@@ -1,0 +1,199 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C.ACT26-334
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+MAY 29, 2026
+To amend, on an emergency basis, the Small and Certified Business Enterprise Development and
+Assistance Act of 2005 to require a business applying forcertification as alocal business
+enterprise to be independentlyowned and operated, to amend minimum certifiedbusiness
+enterprise performancerequirements in acertifiedjoint venture, and to establish uniform
+hearing procedures for enforcement actions.
+BE IT ENACTED BY THE COUNCIL OFTHE DISTRICT OF COLUMBIA,Thatthis act
+may becited as the“Certified Business Enterprise Program Complianceand Enforcement Support
+Emergency Amendment Act of2026”.
+Sec, 2. The Small and Certified Business Enterprise Development and Assistance Actof
+2005, effective October 20, 2005 (D.C. Law 16-33; D.C. Official Code § 2-218.01 etseq.), is
+amended as follows:
+(a) Section 2302 (D.C. Official Code § 2-218.02) isamended as follows:
+(1) Paragraph (7) is amended to read as follows:tur
+“(7) “Economically disadvantaged individual” means an individual who owns at
+least a 51% interest in abusiness enterprise and whose personal networth does not exceed the
+limits setby the United States DepartmentofTransportation, pursuant to 49 C.F.R. § 26.68.”.
+(2) Paragraph (8A) is amended to read as follows:
+“(8A) “Equity impact enterprise”meansa business enterprise thatis a resident-
+ownedbusiness, small business enterprise, and disadvantaged business enterprise.”
+(3) Paragraph (9) is redesignated as paragraph (8B).
+(4) A new paragraph (9) is added to read as follows:
+“(9) “Formal complaint”means acomplaint that is submitted to the Department in
+writing, sworn to bythe complainant, and notarized.”.
+(5) A new paragraph (10A) is added toread as follows:
+“(L0A)“Informal complaint”means a complaint otherthan a formal complaint and
+includes complaints submitted inperson, by email, by telephone, orthrough the Department’s
+complaint hotline.”
+(6) A new paragraph (10B) is added to read as follows:
+
+ENROLLED ORIGINAL
+(0B) “Independently owned and operated”meansthat the business enterprise
+‘manages and controls its day-to-day operations without being subject to control, restriction,
+modification, orlimitation by anotherbusiness enterpriseornot-for-profitbusinessthat has an
+ownership or other financial interestin the business enterprise.”.
+(7) A newparagraph (13A-i) is added to read as follows:
+“(13A-i) “Person” means any individual, firm, partnership,joint venture, general
+partnerof a partnership, limitedliability company, registered limited liabilitypartnership, foreign
+limited liability partnership, association, corporation, unincorporated business, company, syndicate,
+estate, trust, business trust,trustee,trustee in bankruptcy, receiver, executor, administrator,
+assignee, fiduciary, orentity ofany kind.”.
+(b) Section 2331 (D.C. Official Code § 2218.31) is amended by adding anewparagraph
+(1A) to read as follows:
+“(LA)(A) Is:
+“()) Independently owned and operated;
+“(ii) More than 50% owned, operated, and controlled by a District-
+based enterprise or not-for-profit business; or
+“(ii) Owned by a non-District-based business enterprise that is more
+than 50% ownedby Districtresidents;".
+(c) Section 2346(b)(2)(A) (D.C. Official Code § 2-218.46(b)(2)(A)) isamended by striking
+thephrase“thecertified business enterprise perform at least 35% ofthe contractingeffort with its
+own organization and resourcesand, ifit subcontracts, 35% ofthe subcontracted effort shall be
+with certified businessenterprises.” and inserting the phrase“each certified businessenterprise
+holdinga majority or minority interest in thecertifiedjoint venture shall, with its own organization
+and resources, perform apercentageoftheworkequal to orgreater than its percentage interest in
+thejoint venture, and,ifthecertified joint venture subcontracts, at least 35% ofthesubcontracted
+effortshall be with certified business enterprises.” inits place.
+(d) Section 2363 (D.C. Official Code § 2-218.63) isamended as follows:
+(1) Subsection (c) is amended by striking the phrase “, in accordance with
+procedures set forth in subsection (¢)ofthis section, that” and inserting the word “that” in its
+place.
+(2) Subsection(e) is amendedasfollows:
+(A) Paragraphs (1), (2), and (3) are amended to read asfollows:
+“(e)(1)(A) Any person may file withthe Department a formal or informal complaint
+alleging a violationofthis act.
+“(B) The Department shall maintainahotline forthe filingofinformal
+complaints.
+(2) Except as provided in paragraph (3)ofthis subsection, the Department shall
+investigate each formal orinformal complaint filed with it.
+“(3) The Department may dismissacomplaint without conducting an investigation
+2
+
+ENROLLED ORIGINAL
+ifthe Department determines the complaint is frivolous orotherwise without merit. Ifthe
+Department dismisses a formal complaint as frivolous orotherwise without merit, the Department
+shall prepare a report that includes:
+“(A) A statement detailing the formal complaint, including the name,
+address, and telephone numberofthe person filing the complaint;
+“(B) The nameofthe person or certifiedjoint venturealleged to be in
+violationofthis act;
+“(C) The facts and lawconsidered in rendering the determination; and
+“(D) Any other information considered inrendering the determination.”.
+(B) Paragraph (4) is repealed.
+(C) New paragraphs (5) and (6) are added to read as follows:
+“(5) Afterthe completion ofan investigation conducted pursuant to this subsection,
+the Departmentshall take such enforcementaction, ifany, it deems appropriate.
+“(6) The Department shall maintain a record listing all formal complaints, which
+shall contain:
+“(A) The nameofthe person alleged to be inviolation ofthis act;
+“(B) The date the formal complaintwas made to the Department; and
+“(C) A description ofthe formal complaint.”
+(3) Subsection (g) is amended to read as follows:
+“(g)(1) Except asprovided in paragraph (8)ofthis subsection, before issuing acivil penalty
+to, or denying, suspending, changing, or revoking a certification, a person or a certifiedjoint
+venture, theDepartment shall issue a noticeofdeterminationto the person orcertifiedjoint
+venture. The noticeofdetermination shalldescribe the:
+“(A) Basis for the Department’s determination;
+“(B) Proposed penalty,ifany; and
+“(C) Process and timelineby which the person orcertifiedjointventuremay
+request a hearing.
+“() Pursuantto paragraph (3)ofthis subsection, a person, oradesignated
+representativeon behaolfaf certifiedjoint venture, may request a hearing before the Office of
+Administrative Hearings within 10 daysafterreceiving the notice.If the person or certifiedjoint
+venture does not request ahearingwithin that time, the civil penalty, denial, suspension, change, or
+revocationshall become final, and theperson or certifiedjoint venture shall be deemed to have
+waived the opportunity forjudicial review.
+“@) Ifa hearing is requested, the OfficeofAdministrative Hearings shall consider
+such hearing pursuantto the Office of Administrative Hearings Establishment Act of2001,
+effective March 6, 2002 (D.C. Law 14-76; D.C. Official Code § 2-1831.01 efseg.) and therules
+issued pursuant to it. The Department shall bear the burdenofestablishing the violation by a
+preponderanceofthe evidence.
+“(4) The Office ofAdministrative Hearings shall conduct suchhearing based on the
+record developed by the Department. ‘The decision oftheOffice ofAdministrative Hearings shall
+3
+
+ENROLLED ORIGINAL,
+be the final administrative decision for the purposeofjudicial review.
+“(5) Noticeofa final suspension orrevocationofacertification shall be published
+on the Department's website.
+“(6) A businessenterpriseorjoint venture whose certification has beenrevoked shall
+not be eligible to apply for a new certification from the Department until 36 months after the date
+that the revocation became final.
+“(7)(A) The Departmentmay atany time, upon motionby a business enterpriseor
+jointventurewhose certification has been suspended or revoked, removethe suspension orreissue
+a certification ifthe Department determines that itis in the District government’s interestto remove
+the suspension orreissue the certification before theendofthe 36-month period andthe removal or
+reissuance will notendanger the health, safety, orwelfare ofthe general public.
+“(B) In determining whether to remove asuspension or reissue a certification,
+the Departmentshall considerwhether the businessenterpriseorjointventure submitted satisfactory
+proofthat conditions within, or actions by, the business enterprise orjoint venture that led to the
+suspensionorrevocationhave been corrected.
+“(C) A business enterpriseor joint venturewhose certification is reissued
+shall cease to be subjecttothe 36-monthwaiting period established inparagraph(6)ofthis
+subsection.
+“(8)(A) If, afieran investigation, the Department determines that a business
+enterprise orjoint venture certified underthisacthas violatedany provisionofthis act in such a
+manneras to present an imminent danger to the health, safety, or welfare ofanyperson or the
+general public, the Departmentmay summarily suspendthe certificationofthe business enterprise
+orjoint venture upon issuingthe noticeofdetermination described inparagraph (1) ofthis
+subsection.
+“(B)(i) The noticeofdetermination shall inform the businessenterprise or
+joint venture ofthe reason forthe summary suspensionand the right to request ahearing beforethe
+OfficeofAdministrative Hearings pursuantto thissubsection.
+“Gi) If abusinessenterprise orjoint venture timely requests ahearing
+onasummary suspension, the Office ofAdministrative Hearingsshall conduct thehearing within
+14 days after receivingtherequest, unless alongerperiodoftime is agreed to by the business
+enterpriseorjoint venture, andthe Office ofAdministrative Hearings shall issue adecision within
+14 daysafter the recordofthehearing closes.”.
+See. 3. Applicability.
+This act shall apply as ofMarch 29, 2026.
+Sec. 4. Fiscal impact statement.
+The Council adopts the fiscal impact statementof the Budget Directoras the fiscal impact
+statement required by section4aofthe General Legislative Procedures Act of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+4
+
+ENROLLED ORIGINAL.
+Sec. 5. Effective date.
+This act shall take effect following approval by the Mayor(or in the eventofveto by the
+Mayor, action by the Council to overridethe veto), and shall remain in effect for no longer than90
+days, as provided for emergency actsof the Councilofthe District ofColumbia in section 412(a) of
+the DistrictofColumbia Home Rule Act, approved December24, 1973 (87 Stat. 788; D.C. Official
+Code § 1-204.12(a)).
+Chai
+Councilofthe DistrictofColumbia
+MAY 29, 2026
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA.
+WASHINGTON, DC, 20004
+DocketNo, 826-0664
+[ JITEMONCONSENTCALENDAR
+Dacrion FinalReading
+[UX]VOTE DATE May5,2026
+[x1VoIcevoTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[JCRALLVOOTEL~ReLsult
+C ouncilMember [aye [Nay [Nv [AB [Rec|Counci!Member |Aye [Nay |NV [AB [Rec[CouncilMember [Aye [Nay|NV [AB [Ree
+ChairmanMendelson] X Frumin x Pinto
+A llen x Henderson x R White
+Bonds x LewisGeorge | x T.White
+Grawtord x Nadeau x
+F elder x Patker x
+X-IndicateVoto AB Absent NV-Present,NotVoting Roc -Recused
+CERTIFICATIONRECORD
+SecretaryTotheCouncil

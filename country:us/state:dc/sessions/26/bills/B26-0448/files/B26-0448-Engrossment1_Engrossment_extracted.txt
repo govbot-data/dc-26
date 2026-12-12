@@ -1,0 +1,149 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-448
+4
+5
+6 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+7 _________________
+8
+9
+10 To enact the model Uniform Mortgage Modification Act to create safe harbors for specific,
+11 common mortgage modifications, ensure that the mortgage continues to secure the obligation
+12 as modified, does not affect the priority of the mortgage, and retains its priority regardless of
+13 whether a modification agreement is recorded, and clarify that the mortgage modification is
+14 not a novation.
+15
+16 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+17 act may be cited as the “Uniform Mortgage Modification Act of 2026”.
+18 Sec. 2. Definitions.
+19 For purposes of this act, the term:
+20 (1) “Electronic” means technology having electrical, digital, magnetic, wireless,
+21 optical, electromagnetic, or similar capabilities.
+22 (2) “Federally-related loan program” means a loan modification made pursuant to
+23 the guidelines set forth for any federally related mortgage loan, as that term is defined in section
+24 3(1) of the Real Estate Settlement Procedures Act of 1974, approved December 22, 1974 (88
+25 Stat; 1724; 12 U.S.C. § 2602(1)).
+26 (3) “Financial covenant” means an undertaking to demonstrate an obligor’s
+27 creditworthiness or the adequacy of security provided by an obligor.
+1
+
+ENGROSSED ORIGINAL
+28 (4)(A) “Mortgage” means an agreement that creates a consensual interest in real
+29 property to secure payment or performance of an obligation, regardless of:
+30 (i) How the agreement is denominated; and
+31 (ii) Whether the agreement creates a security interest in personal
+32 property.
+33 (B) The term “mortgage” does not include an agreement that creates a
+34 consensual interest to secure a liability owed by a unit owner to a condominium association,
+35 owners’ association, or cooperative housing association for association dues, fees, or
+36 assessments.
+37 (5) “Mortgage modification” means a change, amendment, revision, correction,
+38 addition, supplementation, elimination, waiver, or restatement of:
+39 (A) A mortgage;
+40 (B) An agreement that creates an obligation, including a promissory note,
+41 loan agreement, or credit agreement; or
+42 (C) An agreement that creates other security or credit enhancement for an
+43 obligation, including an assignment of leases or rents or a guaranty.
+44 (6) “Obligation” means a debt, duty, or other liability, secured by a mortgage.
+45 (7) “Obligor” means a person that:
+46 (A) Owes payment or performance of an obligation;
+47 (B) Signs a mortgage; or
+2
+
+ENGROSSED ORIGINAL
+48 (C) Is otherwise accountable, or whose property serves as collateral, for
+49 payment or performance of an obligation.
+50 (8) “Recognized index” means an index to which changes in the interest rate may
+51 be linked that is:
+52 (A) Readily available to, and verifiable by, the obligor; and
+53 (B) Beyond the control of the person to whom the obligation is owed.
+54 (9) “Record” means information inscribed in a tangible medium or stored in an
+55 electronic and receivable form
+56 (10) “Sign” means the authentication or adoption of a record via hard copy or
+57 electronic form.
+58 Sec. 3. Mortgage modification.
+59 (a) Notwithstanding any other law, the execution of a mortgage modification described in
+60 subsection (b) of this section shall:
+61 (1) Allow the mortgage to continue to secure the obligation as modified;
+62 (2) Not affect the priority of the mortgage;
+63 (3) Allow the mortgage to retain its priority regardless of whether a record of the
+64 mortgage modification is recorded with the Recorder of Deeds; and
+65 (4) Not constitute as a novation.
+66 (b) The requirements of subsection (a) of this section shall apply to the following
+67 mortgage modifications:
+3
+
+ENGROSSED ORIGINAL
+68 (1) An extension of the maturity date of an obligation;
+69 (2) A decrease in the interest rate of an obligation;
+70 (3) An increase in the interest rate of an obligation made pursuant to a federally-
+71 related loan program;
+72 (4) Provided that the change that does not result in an increase in the interest rate
+73 of an obligation as calculated on the date the modification becomes effective:
+74 (A) A change to a different recognized index if the previous index to
+75 which changes in the interest rate were linked is no longer available;
+76 (B) A change in the differential between the index and the interest rate;
+77 (C) A change from a floating or adjustable rate to a fixed rate; or
+78 (D) A change from a fixed rate to a floating or adjustable rate based on a
+79 recognized index;
+80 (5) A capitalization of unpaid interest or other unpaid monetary obligation;
+81 (6) A forgiveness, forbearance, or other reduction of principal, accrued interest, or
+82 other monetary obligation;
+83 (7) A modification of a requirement for maintaining an escrow or reserve account
+84 for payment of an obligation, including taxes and insurance premiums;
+85 (8) A modification of a requirement for acquiring or maintaining insurance;
+86 (9) A modification of an existing condition to advance funds;
+87 (10) A modification of a financial covenant; and
+4
+
+ENGROSSED ORIGINAL
+88 (11) A modification of the payment amount or schedule resulting from another
+89 modification described in this subsection.
+90 (c) This act shall apply to a mortgage modification made on or after the effective date of
+91 this act regardless of when the mortgage or obligation was created.
+92 (d) This act shall not affect:
+93 (1) District law governing the required contents of a mortgage;
+94 (2) A statute of limitations or other law governing the expiration or termination of
+95 a right to enforce an obligation or a mortgage;
+96 (3) A recording statute;
+97 (4) A statute governing the priority of a tax lien or other governmental lien;
+98 (5) D.C. Official Code § 28-4901 et seq.; or
+99 (6) Except as provided in subsection (b)(8) of this section, any law governing the
+100 priority of a future advance.
+101 (e) This act shall not apply to:
+102 (1) A release of, or addition to, property encumbered by a mortgage;
+103 (2) A release of, addition of, or other change in an obligor; or
+104 (3) An assignment or other transfer of a mortgage or an obligation.
+105 Sec. 4. Uniformity of application and construction.
+106 In applying and construing this uniform act, a court shall consider the promotion of
+107 uniformity of the law among jurisdictions that enact it.
+5
+
+ENGROSSED ORIGINAL
+108 Sec. 5. Electronic records and signatures.
+109 This act modifies, limits, or supersedes the Electronic Signatures in Global and National
+110 Commerce Act, approved June 30, 2000 (114 Stat. 467; 15 U.S.C. § 7001 et seq.), but does not
+111 modify, limit, or supersede section 101(c) of that act (15 U.S.C. § 7001(c)), or authorize
+112 electronic delivery of any of the notices described in section 103(b) of that act (15 U.S.C. §
+113 7003(b)).
+114 Sec. 6. Fiscal impact statement.
+115 The Council adopts the fiscal impact statement in the committee report as the fiscal
+116 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+117 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+118 Sec. 7. Effective date
+119 This act shall take effect following approval by the Mayor (or in the event of veto by the
+120 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+121 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+122 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+6

@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -33,41 +35,39 @@ Muriel Bowser
 Mayor
 Enclosures
 
-g ~
-l
+~~
 2
 3
-4 at the :request a,f the·M ayor
+4 at the request of the Mayor
 5
 6
 7 A PROPOSED RESOLUTION
-s:
+8
 9
 10
-11 W THE. COUNCIL OJF THE. DISTRICT Of COLm.mIA
+11 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 12
-B
+13
 14
 15
-m
-16 To approve the transfer ofjurisdiction over Lot ~02 Sqllare 1 l77. Lots 800-:802, in Squm:e· 117,8 1,
-17 Lms 805, 8l2. and 813, :irn.S quare 1179. and.a porti.,on.o f 351:h Street, NW. from the N.ational
+16 To approve the transfer ofj urisdiction over Lot 802 in Square 1177, Lots 800-802 in Square 1178,
+17 Lots 805,812, and 813 in Square 1179, and a portion of35th Street, NW, from the National
 18 Park Service to the District.
 19
-20 RESOLVED~B Y THE COUNCIL OF THE DISTRICT OF COLUMBIA, That iliis
-21 res.o1unon ma.y be cited. .a s f!he 'Tnmsfer of Jurisdiction of Portions ofSqwrres. 1177, l 178, and
-22 1179 and.a.P,cmion of351:h Street, N\V, S.O. 26-01542, App:ova[ Resolutton of2,026. ..
-23 Sec. 2. Pursuant to section l of An Act To autho:rize the mimfer of jmisdiction over
-24 publlic ]and in the District o,f Columbia, app1oved May 20, 1912 (4 7 Stat HH; D. .C .. Official
-25 Code§ 1 1 0-111). the Council app1oves the bamfer a,fjuris.diiction of approximately 69,444 square
-26 feet of land oompming: portions ofS quares 1177, 117,~ 1179 and a.p ortion.o f 3,5th S1treet, NW.
-27 as slbo,,m om.t he Smveyor's plat filed under S.O. J6.J01542. ftom. the Umted States.D epartment
-28 of the Interior, Nationa[ Park :Service, to the District of Col1Jillllbia.
-29 Sec. 3,. Transmittal
-30 The· Council sba[] E!Jllmitt a oopy,o:ftlm.reso[utian, upon its adoption. to the Mayor, the·
-31 Surveyor of the District of Columbia, the District of Columbia Recorde-r of Deeds., the &ecu.ti~e
-32 Director a,ftheNatioma[ Capital Planniing Com.miission. the Speake:rmthe United States House
-33 of Rep:r,esen:.tmve.s. . the Piesident Pro J,empore offhe United States Senate, f!he Director o,f the·
+20 RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+21 resolution may be cited as the "Transfer of Jurisdiction of Portions of Squares 1177, 1178, and
+22 1179 and a Portion of 35th Street, NW, S.O. 26-01542, Approval Resolution of2026".
+23 Sec. 2. Pursuant to section I of An Act To authorize the transfer of jurisdiction over
+24 public land in the District of Columbia, approved May 20, 1932 (47 Stat. 161; D.C. Official
+25 Code § 10-111 ), the Council approves the transfer of jurisdiction of approximately 69,444 square
+26 feet of land comprising portions of Squares 1177, 1178, 1179 and a portion of 35th Street, NW,
+27 as shown on the Surveyor's plat filed under S.O. 26-01542, from the United States Department
+28 of the Interior, National Park Service, to the District of Columbia.
+29 Sec. 3. Transmittal.
+30 The Council shall transmit a copy of this resolution, upon its adoption, to the Mayor, the
+31 Surveyor of the District of Columbia, the District of Columbia Recorder of Deeds, the Executive
+32 Director of the National Capital Planning Commission, the Speaker of the United States House
+33 of Representatives, the President Pro Tempore of the United States Senate, the Director of the
 
 34 National Park Service, and the Regional Director of the National Capital Region of the National
 35 Park Service.
