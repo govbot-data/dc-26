@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -33,40 +35,38 @@ I urge the Council to take prompt and favorable action on the enclosed legislati
 Sincerely,
 Muriel Bowser
 
-1 ; # ~ ~
-~p~-~l M--.
-3 .;..,.JJ.:iW.WiiW. WI • C'lW.l-.C11II SOll
-4 a1t the 1equ.est of the Mayor
+1
+2
+3
+4 at the request of the Mayor
 5
 6
-7 A P'I.OPOSED RESOLUTION
-.s,
+7 A PROPOSED RESOLUTION
+8
 9
-10 IN mB COUNCIL OJF IBE DISTRICT OF COllJlirllBIA
+10 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 11
 12
 13
 14
-15 Jo declare the exist,en.ce mm emerg~-n.cy withrespecttto the need to approve Modmcatiion Nos..
-16 M0-4, M05 and M06 m,C ontract No. CW106&84 with See JFm:ever Foundation,, and to
-17 amhorize payment for the goods .md sen'ioes :recm"erl ad to be received mider tile
-18 modinc.aticms.
+15 To declare the existence of an emergency with respect to the need to approve Modification Nos.
+16 M04, MOS and M06 to Contract No. CW106884 with See Forever Foundation, and to
+17 authorize payment for the goods and services received and to be received under the
+18 modifications.
 19
-20 RESOLVED, BY THE COUNCIL OJF TIIE DISTRICT OF COLUMBIA. Tha:t this
-21 resolution ma.y be cited .as Ire "Mottiiticatii.on Nos.. M04., M05 and ~6 to Contract No.
-22 CWl 068&4 wiffi See F'arever Foundmon ~;\pprova] .md Paymem: Aulihoriza:tion Eme:r1;e:ncy
-23 Declaration Re.solution of 2026' ..
-24 Sec. 2. ,(a) The:r,e exists a immediat.e need to app1ove Modification Nos. M04, M05 and
-25 M06 to Contract No. C\Vl 068&4 ,vifh See F'oreva· Foundation. and to authoriz.e payment for the
-26 goods. and. services.r eceived.m d to be :r,eceived 1md.e1 Ire m.odiftcatioos.
-27 (b) Hy I\'fudificationNo. M04. issued on July 7., 2026., the Office ,afCcmnding and.
-18. Procuremem ,COCP"), oo. be.haJf of Ire Depamne:m: o.fY.mrih R.ehabi.lmition Semoes. ('~DYltS").,
-29 e:iLercised .a.p artia] option of option year tibree of C-Onkac.1t No. C\Vl 06884 with :See Fo:rever
-30 F'oundation to provide an education program to youth rm.o are m ·l lhe custody of the DYRS .a:t the
-1
-31 Youth Services Center m the·n ot-to-exceed amount of $1 million far flie period July 7, 2026
-1
-32 through. September 30, 2026·..
+20 RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+21 resolution may be cited as the "Modification Nos. M04, MOS and M06 to Contract No.
+22 CW106884 with See Forever Foundation Approval and Payment Authorization Emergency
+23 Declaration Resolution of 2026".
+24 Sec. 2. (a) There exists an immediate need to approve Modification Nos. M04, MOS and
+25 M06 to Contract No. CW106884 with See Forever Foundation, and to authorize payment for the
+26 goods and services received and to be received under the modifications.
+27 (b) By Modification No. M04, issued on July 7, 2026, the Office of Contracting and
+28 Procurement ("OCP"), on behalf of the Department of Youth Rehabilitation Services ("DYRS"),
+29 exercised a partial option of option year three of Contract No. CW I 06884 with See Forever
+30 Foundation to provide an education program to youth who are in the custody of the DYRS at the
+31 Youth Services Center in the not-to-exceed amount of $1 million for the period July 7, 2026
+32 through September 30, 2026.
 1
 
 33 (c) By Modification No. M05, issued on July 28, 2026, OCP exercised another partial

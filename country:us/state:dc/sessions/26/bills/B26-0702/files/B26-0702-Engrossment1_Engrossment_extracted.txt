@@ -1,0 +1,188 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+A BILL
+26-702
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+______________________
+1 To establish a public safety facility modernization plan for all Fire and EMS and Metropolitan
+2 Police Department facilities throughout the District of Columbia.
+3
+4 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+5 act be cited as the “First Responders Facilities Modernization Act of 2026”.
+6 Sec. 2. First responders facilities modernization.
+7 (a)(1) Beginning on December 15, 2029, and every 12 years thereafter, the Mayor shall
+8 prepare and submit to the Council for its review a proposed comprehensive 12-year Master
+9 Facilities Plan (“Plan”) for Metropolitan Police Department (“MPD”) facilities and Fire and
+10 Emergency Medical Services (“Fire & EMS”) facilities, which shall comply with the
+11 requirements of this section.
+12 (2) Notwithstanding paragraph (1) of this subsection, the Mayor shall prepare and
+13 submit to the Council by December 15, 2029, a proposed comprehensive 6-year Master Facilities
+14 Plan for the Metropolitan Police Department facilities and the Fire and Emergency Medical
+15 Services facilities.
+1
+
+ENGROSSED ORIGINAL
+16 (b)(1) The Department of General Services (“DGS”) shall be responsible for the
+17 development of the Plan, which shall function as a citywide plan for Fire & EMS and MPD
+18 facilities.
+19 (2) DGS shall include in the Master Facilities Plan detailed, current analyses and
+20 data on:
+21 (A) The facilities condition assessment for each facility under the control
+22 and jurisdiction of the MPD and Fire & EMS;
+23 (B) Current and projected number of employees expected to work out of
+24 each of the facilities;
+25 (3) On December 15, 2029, and every year thereafter, DGS shall
+26 submit a confidential report available of an annual supplement to the Plan to the Chairs with
+27 oversight of the Department of General Services, MPD, and Fire & EMS that includes:
+28 (A) Results of the Department of General Services survey as set forth in
+29 paragraph (4)(B) of this subsection;
+30 (B)A substantial change in a facility needs;
+31 (1) To ensure public safety and protect tactical readiness, the MPD
+32 & FEMS Chief reserve the right to restrict public access to and withhold specific information
+33 about areas designated as security-sensitive.
+34 (C) Each Fire & EMS and MPD facility’s designation as one or more of
+35 the following:
+2
+
+ENGROSSED ORIGINAL
+36 (i) In use and list its primary use;
+37 (ii) Vacant; or
+38 (iii) Significantly underused.
+39 (4) DGS shall:
+40 (A) Implement the Plan consistent with the policy priorities set forth in
+41 this act; and
+42 (B) In collaboration with Fire & EMS and MPD, conduct a survey every 6
+43 years from the last completed FCA, which shall be disaggregated by facility, and submitted
+44 confidentially to the Chairs and committee members with purview over MPD, DGS, Fire &
+45 EMS, to update information on the condition of each Fire & EMS and MPD facility, including
+46 whether each facility has a working carbon monoxide detector, the results of the most recent
+47 water tests at each facility for sources of lead, and potential asbestos hazards at each facility.
+48 (5) In developing the Plan, the Mayor shall consider the facility needs of all 8
+49 wards or 7 police districts and shall consult:
+50 (A) The Council;
+51 (B) The Washington, D.C. Fire Fighters Association;
+52 (C) The American Federation of Government Employees Local 3721;
+53 (D) The American Federation of Government Employees Local 2725;
+54 (E) the National Association of Government Employees, Local R3-05; and
+55 (D) The DC Fraternal Order of Police.
+3
+
+ENGROSSED ORIGINAL
+56 (c)(1) Beginning in Fiscal Year 2029 provided that Facility Condition Assessments
+57 (FCAs) have been completed within the last two years, a Fire & EMS capital improvement plan
+58 (“Fire & EMS Facility CIP”) and an MPD capital improvement plan (“MPD Facility CIP”) shall
+59 be updated each fiscal year as part of the Mayor’s capital improvement plan for all public
+60 facilities, as required by section 444 of the District of Columbia Home Rule Act, approved
+61 December 24, 1973 (87 Stat. 800; D.C. Official Code § 1-204.44).
+62 (2) The Fire & EMS Facility CIP and the MPD Facility CIP shall include:
+63 (A) A description of the process and timeline used to develop the Fire &
+64 EMS Facility CIP and the MPD Facility CIP, including community engagement;
+65 (B) Facility-specific project recommendations on the timing and funding
+66 for modernization of existing Fire & EMS and MPD facilities, new Fire & EMS and MPD
+67 facility construction, and other Fire & EMS and MPD facility capital improvements planned for
+68 the next fiscal year and the succeeding 5 fiscal years; and
+69 (C) For each project identified pursuant to subsection (c) of this
+70 paragraph:
+71 (i) A description of the scope of work to be done, schedule of
+72 achieved and projected major milestones, and an explanation for any delay in meeting projected
+73 milestones;
+4
+
+ENGROSSED ORIGINAL
+74 (ii) A justification for the modernization, new construction, or
+75 other capital improvements supported by the facility condition assessment, demand, and
+76 community needs;
+77 (iii) A full-funded cost estimate of improvements, except that for
+78 projects slated for modernization, new construction, or other capital improvements in years 4
+79 through 6 of the Fire & EMS Facility CIP and MPD Facility CIP, the Fire & EMS Facility CIP
+80 and MPD Facility CIP may include rough order of magnitude estimates of improvements based
+81 on the required general design and feasibility analysis completed pursuant to paragraph (4)(B) of
+82 this subsection;
+83 (iv) A cost estimate of improvements planned for the next fiscal
+84 year and the succeeding 5 fiscal years and a detailed explanation for any proposed increases over
+85 10% from the prior-year Fire & EMS or MPD Facility CIP estimate;
+86 (v) The name, address, and ward of each facility.
+87 (4) Before adding a facility to a Fire & EMS Facility CIP or an MPD Facility CIP,
+88 the project shall have the following completed:
+89 (A) A rough order of magnitude estimate, except that for projects slated
+90 for modernization, new construction, or other capital improvements in years one through 3 of the
+91 respective Facility CIP, the project shall have a full-funded cost estimate of improvements; and
+92 (B) A general design and feasibility analysis that is developed with Fire
+93 and EMS and MPD administration and is made publicly available, which includes the following:
+5
+
+ENGROSSED ORIGINAL
+94 (i) An evaluation of whether the existing building and site
+95 conditions can accommodate the public safety needs; and
+96 (ii) An evaluation of whether a swing space on-site or off-
+97 site will be needed.
+98 (d)(1) Within 6 months after the release of the annual supplement to the Plan as required
+99 by subsection (b)(3)(A) of this section, the District shall:
+100 (A) Determine which facilities will be designated as excess; and
+101 (B) Make a list of these properties, and those deemed excess pursuant to
+102 paragraph (2) of this subsection, publicly available on its website including those that are vacant
+103 or significantly underused for 2 consecutive years.
+104 (d) DGS shall in collaboration with MPD and FEMS, develop specifications for
+105 public safety facilities such as police district stations, substations, and fire stations.
+106 (1) The public safety specifications shall include standardized designs for public safety
+107 facilities.
+108 (2) DGS shall submit a document detailing the description of the standardized designs
+109 developed pursuant to subsection (d) of this section to the Council Secretary and the Council
+110 chairpersons with oversight jurisdiction over the MPD and Fire & EMS by October 1, 2028.
+111 (e) For the purposes of this section, the term:
+112 (1) “Public safety facility” means police district stations, substations, and fire
+113 stations administered by MPD and Fire & EMS.
+6
+
+ENGROSSED ORIGINAL
+114 (2) “Public safety specification” means a formal document or detailed description
+115 outlining the scope, objectives, design, and operations requirements of public safety facilities
+116 listed in (e)(1) and services and provided offered by MPD and FEMS which serves as the basis
+117 for budgeted and resource allocation.”.
+118 Sec. 3. MPD Facilities Specialist position
+119 (a) The Metropolitan Police Department shall employ a Facilities Specialist who shall be
+120 a civilian employee of the Department.
+121 (b) The Facilities Specialist shall possess demonstrated professional experience in
+122 facilities management, construction management, capital project planning, building operations,
+123 architecture, engineering, or a related field.
+124 (c) The Facilities Specialist shall serve as the primary liaison between the Metropolitan
+125 Police Department and the Department of General Services regarding:
+126 (1) Maintenance and repair of Metropolitan Police Department facilities;
+127 (2) Capital improvement projects;
+128 (3) Facility modernization and replacement projects;
+129 (4) Space planning and operational facility needs; and
+130 (5) Any other facilities-related matters affecting Department operations.
+131 (d) The Facilities Specialist shall advise the Chief of Police regarding facility conditions,
+132 facility planning priorities, and capital needs.
+133 Sec. 4 Applicability
+7
+
+ENGROSSED ORIGINAL
+134 (a)This act shall apply upon the date of inclusion of its fiscal effect in an approved budget
+135 and financial plan.
+136 (b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal effect in
+137 an approved budget and financial plan, and provide notice to the Budget Director of the Council
+138 of the certification.
+139 (c)(1) The Budget Director shall cause the notice of the certification to be published in
+140 the District of Columbia Register.
+141 (2) The date of publication of the notice of the certification shall not affect the
+142 applicability of this act.
+143 Sec. 5. Fiscal impact statement.
+144 The Council adopts the fiscal impact statement in the committee report as the fiscal
+145 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+146 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+147 Sec. 6. Effective date.
+148 This act shall take effect following approval by the Mayor (or in the event of a veto by
+149 the Mayor, action by the Council to override the veto) and a 30-day period of congressional
+150 review as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved
+151 December 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+8

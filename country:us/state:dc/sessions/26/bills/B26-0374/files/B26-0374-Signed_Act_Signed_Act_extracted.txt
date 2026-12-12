@@ -1,0 +1,143 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-207
+INTHE COUNCIL OF THE DISTRICT OF COLUMBIA
+NOVEMBER 24, 2025
+To amend, on an emergencybasis, theHousingProductionTrust Fund Actof1988 to insertnet
+zero energy requirements forresidential and mixed-use construction projectsreceiving
+assistance from the HousingProductionTrust Fund; to amendthe Clean Energy DC
+Building Code Amendment Act of2022 to requireperiodicreporting onthe development
+ofuniversal net zero energy buildingcode regulations thatwill applytoresidential and
+mixed-use construction; andto amendthe GreenBuildingActof2006 toremove those
+netzero energy complianceprovisions insertedbytheGreenerGovernmentBuildings
+‘Amendment Act of2022 that applyto residential and mixed-useprojects and add a
+requirement for adding renewableenergy systemswhenhalformore ofarooftopis being
+replaced forresidentialprojects.
+BE IT ENACTED BY THE COUNCIL OFTHE DISTRICTOF COLUMBIA, That this
+actmaybe citedas the “GreenHousingCoordinationEmergency Amendment Act of 2025”.
+Sec. 2. The Housing ProductionTrustFund Act of 1988, effectiveMarch 16, 1989 (D.C.
+Law 7-202; D.C. Official Code § 42-2801 efseq.), is amended by adding anew section6 to read
+as follows:
+“Sec. 6, Net zero energy requirements for subsidized projects.
+“(a) Anyrequest, excluding substantial rehabilitation as that termis defined in section
+103(34) oftheRental Housing Act of1985, effectiveJuly 17, 1985 (D.C. Law 6-10; D.C.
+Official Code § 42-3501.03(34)), forhousingproposals involving theFund shall includea
+requirement thatproposals for new construction receivingFund supportmustbe designed with
+the intent to obtain EnterpriseGreenCommunitiesCertification Plus, as defined in the EGCC, or
+an equivalent standard as determinedby the Department in consultation with the Departmentof
+Buildings.
+“(b) Anyrequest, excluding substantial rehabilitation asthat term isdefined in section
+103(34)oftheRental HousingAct of1985, effectiveJuly 17, 1985 (D.C. Law 6-10; D.C.
+Official Code § 42-3501.03(34)), forhousing proposals involvingtheFundshall include a
+requirement thatproposals fornew construction receiving Fund supportbe all-electric.
+1
+
+ENROLLED ORIGINAL
+“(c) Nothing inthis section shallbe construed to limit the applicability ofany other
+environmental standards, includingthe Green Building Actof2006, effective March 8,2007
+(D.C, Law 16-234; D.C. Official Code § 6-1451.01 etseq.).
+“(d) This section shall expire upon the effective dateoffinal regulations promulgated
+pursuantto section 2(b)(1)ofthe Clean Energy DC Building Code AmendmentAct of2022,
+effective September 21, 2022 (D.C. Law24-177; D.C. OfficialCode§ 6-1453.01(b)(1)).
+“(e) Forpurposes ofthis section, the term:
+“(1) “All-electric” means thatno combustion equipmentis included inthe
+buildingproject, exceptfor emergency backup power.
+(2) “EGCC”means the current Enterprise Green Communities Criteria issued by Enterprise
+Community Partners.”.
+Sec, 3. The Clean Energy DC Building Code AmendmentActof2022, effective
+September 21, 2022 (D.C. Law 24-177; 69 DCR 9924), is amended by adding anew section 2a
+toread as follows:
+“Sec, 2a. Report onbarriers to net zero energy ready affordablehousing development.
+“(a)(1) No laterthan March 1, 2026, and every 6 months thereafter, the Department of
+Buildings (“Department”) shall submit to the Council areportdetailingits progress toward
+developingthe regulations required by section2.
+(2) Eachreport shall include adiscussion ofmajorquestions that the Department
+needstoresolve before it can issue the regulations, plans to resolvethosequestions, and
+comments onany existing lawsthatpose significant challengesto successful development and
+implementation ofthe regulations. The Department may also includerecommended changes to
+existing lawsthat wouldallow substantial affordable housing development and preservation to
+continue while still securing meaningful, immediate reductions in energy waste, greenhouse gas
+emissions, and onsite fossil fuel combustion.
+“(b) Inpreparingeachreport required underthis section, theDepartment shall holdat
+least one publicmeeting withthe Department ofEnergy andEnvironment, local climate
+advocacy organizations, and housing development and preservationprofessionals with
+substantial experience delivering high-efficiency projects inthe District.
+“(c)Nothing inthis section shall be construedto establish anew cause ofactionto
+challengethe validity ofany regulations issuedpursuantto section2(b)(1).
+*(d)This section shall expire upon the effective dateoffinal regulations promulgated
+pursuantto section 2(b)(1).”.
+Sec. 4. Section 3(a) ofthe Green Building Actof 2006, effective March 8, 2007 (D.C.
+Law 16-234; D.C. Official Code § 6-1451.02(a)), is amended as follows:
+(a) Paragraph (3)(C) is amended to read as follows:
+“(C)Inthe case ofnew constructionor substantial rehabilitation, asthat term is
+defined in section 103(34)ofthe Rental Housing Actof 1985, effectiveJuly 17, 1985 (D.C. Law
+2
+
+ENROLLED ORIGINAL
+6-10; D.C. Official Code § 42-3501.03(34)), in which aroofreplacementorrepair of50% or
+moreofthe roof area is within the scope ofthe project in accordancewith the District of
+Columbia Building Code (Title 12Aofthe DistrictofColumbia Municipal Regulations), the
+developer shall incorporate rooftop renewable energy systems on-site wherever feasible except
+when:
+(i)There is notadequate solaraccessas determined by Chapter 13
+ofTitle 12-I[CE]of the District ofColumbia Municipal Regulations;
+(ii) Mechanical equipment, HVAC systems, orotheressential
+rooftop infrastructure are present;
+ii) Rooftop amenities such as pools, decks, orrecreational areas
+exist;
+(iv) Structural constraints, shading, or design limitations, as
+definedby DOB or DOEE,preventeffective solar generation; or
+(v) Other conditionsidentified in regulations issued by DOB or
+DOEE that render installation impracticable.”.
+(b) Paragraph(6) is amendedby striking thephrase“shall maintain netzero energy
+complianceand fulfill” and inserting thephrase “shall fulfill” in itsplace.
+See. 5. Fiscal impact statement.
+‘The Council adopts the fiscal impact statementofthe Budget Director as the fiscal impact
+statement required by section 4a ofthe General Legislative Procedures Act of 1975, approved
+October 16,2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 6, Effective date,
+This act shall take effect following approval by the Mayor (orin theeventof veto by the
+Mayor, action by the Council tooverride the veto), and shall remain ineffectforno longerthan
+
+ENROLLED ORIGINAL.
+90 days, asprovided for emergency acts ofthe Council ofthe District ofColumbia in section
+412(a)ofthe DistrictofColumbia Home Rule Act, approved December 24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+Ca
+Councilof the District ofColumbia
+Distribt ofColumbia
+APPROVED
+NOVEMBER 24, 2025
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo.826-0374
+[ITEMONCONSENTCALENDAR,
+(DCACTION FinalReading
+1X]VOTEDATE November4,2026
+[DX]VOICEVOTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE~Result
+ember
+Council MerHber ||Ave|Nay
+Henderson | X
+ChairmanMendelson) X
+LewisGeorge _| x
+Allen x
+MeDufe x
+x
+Nadeau x
+x
+Parker x
+Absent Ne
+‘CERTIFICATION RECORD
