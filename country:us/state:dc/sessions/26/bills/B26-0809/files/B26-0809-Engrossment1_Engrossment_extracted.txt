@@ -1,0 +1,203 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-809
+4
+5
+6 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+7
+8 _________________
+9
+10
+11 To amend the Health Benefit Exchange Authority Establishment Act of 2011 to clarify the
+12 Health Benefit Exchange Authority’s independent personnel authority and expertise
+13 requirements for executive board membership, harmonize ethics and conflicts-of- interest
+14 requirements with applicable District-wide law, and make other technical and clarifying
+15 edits; to amend section 5070 of the Medicaid Hospital Outpatient Supplemental Payment
+16 Act of 2017 to extend the act to September 30, 2039; to amend section 5089 of the
+17 Medicaid Hospital Inpatient Rate Supplement Act of 2017 to extend the act to September
+18 30, 2039; and for other purposes.
+19
+20 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+21 act may be cited as the “Health Benefit Exchange Authority Technical Amendment Act of
+22 2026”.
+23 Sec. 2. The Health Benefit Exchange Authority Establishment Act of 2011, effective
+24 March 2, 2012 (D.C. Law 19-94; D.C. Official Code § 31-3171.01 et seq.), is amended as
+25 follows:
+26 (a) Section 2(13) (D.C. Official Code § 31-3171.01(13)) is amended to read as follows:
+27 “(13) “Qualified individual” shall have the same definition as in section
+28 1312(f)(1) of the Federal Act (42 U.S.C. § 18032(f)(1)).”.
+29 (b) Section 3(b) (D.C. Official Code § 31-3171.02(b)) is amended as follows:
+1
+
+ENGROSSED ORIGINAL
+30 (1) Paragraph (6) is amended by striking the phrase “; and” and inserting a
+31 semicolon in its place.
+32 (2) Paragraph (7) is amended by striking the period and inserting the phrase “;
+33 and” in its place.
+34 (3) A new paragraph (8) is added to read as follows:
+35 “(8) Effectuate this act, the Federal Act in the District, and applicable District
+36 law.”.
+37 (c) Section 5(a) (D.C. Official Code § 31-3171.04(a)) is amended as follows:
+38 (1) A new paragraph (1B) is added to read as follow:
+39 “(1B) Establish and operate any additional programs necessary to effectuate the
+40 purposes of this act;”.
+41 (2) Paragraph (3) is amended by striking the phrase “, with effective dates on
+42 January 1, 2014;” and inserting a semicolon in its place.
+43 (3) Paragraph (4) is amended to read as follows:
+44 “(4) Have independent personnel authority to hire, retain, and terminate personnel
+45 as appropriate to perform the functions of the Authority;”.
+46 (4) New paragraphs (4A) and (4B) are added to read as follows:
+47 “(4A) Not be subject to the District of Columbia Comprehensive Merit Personnel
+48 Act of 1978, effective March 3, 1979 (D.C. Law 2-139; D.C. Official Code § 1-601.01 et seq.)
+49 (“CMPA”); except, that titles V and XVII of the CMPA shall apply;
+2
+
+ENGROSSED ORIGINAL
+50 “(4B) Develop and establish personnel policies, to be approved by the Executive
+51 Board, including policies on employee appeals, equal employment opportunity, and
+52 whistleblower protection.”.
+53 (5) Paragraph (6) is amended by striking the word “publically” and inserting the
+54 word “publicly” in its place.
+55 (6) Paragraph (7) is amended by striking the phrase “guidelines developed by the
+56 Secretary under section 1311(c)” and inserting the phrase “section 1311(c)” in its place.
+57 (7) Paragraph (10) is amended by striking the word “publically” and inserting the
+58 word “publicly” in its place.
+59 (8) Paragraph (16)(A) is amended to read as follows:
+60 “(A) The name and taxpayer identification number of each individual who
+61 is issued a certification under paragraph (15) of this subsection;”.
+62 (9) A new paragraph (19A) is added to read as follows:
+63 “(19A) Issue grants to effectuate the purposes of this act;”.
+64 (10) Paragraph (22)(D)(iv) is amended by striking the phrase “; and” and inserting
+65 a semicolon in its place.
+66 (11) Paragraph (23) is amended by striking the period and inserting the phrase “;
+67 and” in its place.
+68 (12) A new paragraph (24) is added to read as follows:
+69 “(24) Perform other functions to effectuate the purposes of this act.”.
+3
+
+ENGROSSED ORIGINAL
+70 (d) Section 6 (D.C. Official Code § 31-3171.05) is amended as follows:
+71 (1) Subsection (c) is amended as follows:
+72 (A) The lead-in language of paragraph (1) is amended as follows:
+73 (i) Strike the word “Each” and insert the phrase “Except as
+74 provided in paragraph (4) of this subsection, each” in its place.
+75 (ii) Strike the phrase “and acknowledged expertise” and insert the
+76 word “expertise” in its place.
+77 (B) A new paragraph (4) is added to read as follows:
+78 “(4) At least one voting member of the executive board shall have demonstrated
+79 expertise in information technology, including artificial intelligence, cybersecurity, and system
+80 architecture, and shall not be subject to the other qualification requirements identified in
+81 paragraph (1) of this subsection.”.
+82 (2) Subsection (e) is amended by striking the phrase “annual basis” and inserting
+83 the phrase “annual basis or in accordance with the executive board’s bylaws” in its place.
+84 (e) Section 7 (D.C. Official Code § 31-3171.06) is amended as follows:
+85 (1) Subsection (a) is amended by striking the phrase “the functions authorized by
+86 the Federal Act and” and inserting the phrase “the functions authorized by the Federal Act, this
+87 act, and applicable District law, and” in its place.
+88 (2) Subsection (b) is amended by striking the phrase “Act and” and inserting the
+89 phrase “Act, this act, and applicable District law, and” in its place.
+4
+
+ENGROSSED ORIGINAL
+90 (3) Subsection (d) is amended as follows:
+91 (A) Paragraph (1) is amended as follows:
+92 (i) The lead-in language is amended by striking the phrase
+93 “understanding with eligible entities, including:” and inserting the phrase “understanding or
+94 agreements with eligible entities, including:” in its place.
+95 (ii) Subparagraph (A) is amended by striking the word
+96 “Department” and inserting the phrase “The Department” in its place.
+97 (iii) Subparagraph (B) is amended by striking the word
+98 “Department” and inserting the phrase “The Department” in its place.
+99 (iv) Subparagraph (C) is amended by striking the word
+100 “Department” and inserting the phrase “The Department” in its place.
+101 (v) A new subparagraph (C-1) is added to read as follows:
+102 “(C-1) Any federal or state governmental bodies, including District
+103 government agencies;”.
+104 (vi) Subparagraph (E) is amended by striking the phrase “plans or
+105 in facilitating enrollment in those plans” and inserting the phrase “plans, in facilitating
+106 enrollment in those plans, or in other activities authorized under this act or applicable District
+107 law” in its place.
+108 (B) Paragraph (2) is amended to read as follows:
+5
+
+ENGROSSED ORIGINAL
+109 “(2) The executive board shall ensure that any entity under a contract with the
+110 Authority complies with the provisions of this act and the provisions imposed by the Federal Act
+111 when performing services on behalf of the Authority.”.
+112 (f) Section 9 (D.C. Official Code § 31-3171.08) is amended as follows:
+113 (1) Subsection (b) is amended to read as follows:
+114 “(b) The executive board shall determine the appropriate compensation for the executive
+115 director.”.
+116 (2) Subsection (d)(3) is repealed.
+117 (g) Section 10 (D.C. Official Code § 31-3171.09) is amended as follows:
+118 (1) Subsection (a) is amended as follows:
+119 (A) Paragraph (5)(H) is amended by striking the phrase “, as defined in
+120 section 4(ii) of Chapter 1 of the Affordable Exchanges Guidance, dated March 1, 2013, by” and
+121 inserting the phrase “as defined by” in its place.
+122 (B) The lead-in language of paragraph (6) is amended by striking the
+123 phrase “, and rules promulgated pursuant to this act or the Federal Act,” and inserting a comma
+124 in its place.
+125 (C) Paragraph (10) is amended by striking the phrase “defined in federal
+126 regulations promulgated pursuant to section 1302(a) of the Federal Act, as defined by the District
+127 without” and inserting the phrase “described in section 1302(a) of the Federal Act, and as
+128 defined by the District, without” in its place.
+6
+
+ENGROSSED ORIGINAL
+129 (2) Subsection (c) is amended by striking the word “publically” both times it
+130 appears and inserting the word “publicly” in its place.
+131 (3) Subsection (e)(3) is amended by striking the phrase “prescribed by the
+132 Secretary pursuant to section 1302(b)(1)(J) of the Federal Act, and such other dental benefits as
+133 the Authority or the Secretary may specify by regulation” and inserting the phrase “described in
+134 section 1302(b)(1)(J) of the Federal Act, and such other dental benefits as the Authority or
+135 Secretary may specify” in its place.
+136 (4) Subsection (h) is amended by striking the phrase “as defined in federal
+137 regulations promulgated pursuant to” and inserting the phrase “as defined in” in its place.
+138 (h) Section 11 (D.C. Official Code § 31-3171.10) is amended as follows:
+139 (1) Subsection (a) is amended as follows:
+140 (A) Paragraph (1) is amended by striking the phrase “affiliated with, or
+141 otherwise a representative of, a health carrier or other insurer” and inserting the phrase
+142 “financially affiliated with, or otherwise a representative of, a health carrier or other insurer,
+143 third-party administrator” in its place.
+144 (B) Paragraph (2) is amended by striking the phrase “be a member” and
+145 inserting the phrase “be a senior leadership member” in its place.
+146 (2) Subsections (b) and (c) are repealed.
+7
+
+ENGROSSED ORIGINAL
+147 Sec 3. (a) Section 5070 of the Medicaid Hospital Outpatient Supplemental Payment Act
+148 of 2017, effective December 13, 2017 (D.C. Law 22-33; D.C. Official Code § 44-664.09), is
+149 amended by striking the number “2029” and inserting the number “2039” in its place.
+150 (b) Section 5089 of the Medicaid Hospital Inpatient Rate Supplement Act of 2017,
+151 effective December 13, 2017 (D.C. Law 22-33; D.C. Official Code § 44-664.18), is amended by
+152 striking the number “2029” and inserting the number “2039” in its place.
+153 (c) Section 5030 of the Medicaid Inpatient Hospital Directed Payment Act of 2024,
+154 effective September 18, 2024 (D.C. Law 25-217; D.C. Official Code § 44-665.09), is amended
+155 by striking the number “2029” and inserting the number “2039” in its place.
+156 (d) Section 5040 of the Medicaid Outpatient Hospital Directed Payment Act of 2024,
+157 effective September 18, 2024 (D.C. Law 25-217; D.C. Official Code § 44-665.19), is amended
+158 by striking the number “2029” and inserting the number “2039” in its place.
+159 Sec. 4. Fiscal impact statement.
+160 The Council adopts the fiscal impact statement in the committee report as the fiscal
+161 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+162 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+163 Sec. 5. Effective date.
+164 This act shall take effect following approval by the Mayor (or in the event of veto by the
+165 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+8
+
+ENGROSSED ORIGINAL
+166 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+167 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+9

@@ -1,0 +1,162 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-275
+IN THECOUNCIL OF THE DISTRICTOFCOLUMBIA
+MARCH 6, 2026
+To amend, on an emergency basis, theGreen BuildingAct of2006 to exempt certain nonresidential
+projects frommaintainingnetzero energy compliance and to modifynetzero energy
+compliance requirements fornonresidential projects; andto amend section 2ofthe Clean
+EnergyDC BuildingCodeAmendmentActof2022 tomodify thedefinitionofnet-zero-
+energy standards and thetypesofprojects forwhich thenet-zero-energy standards apply.
+BE IT ENACTED BYTHE COUNCIL OFTHE DISTRICT OFCOLUMBIA, Thatthisact
+may be cited asthe “NetZero Modification and Preservation Emergency AmendmentActof2026”.
+Sec. 2. The Green Building Act of 2006, effective March 8, 2007 (D.C. Law 16-234; D.C.
+Official Code § 6-1451.01 etseq.), is amended as follows:
+(a) Section 2 (D.C. Official Code § 6-1451.01) is amended as follows:
+(1) Paragraph (1) is amendedto read as follows:
+(1) “Addition” shall have themeaningascribedto itin theBuilding Codes.”.
+(2) Existingparagraph(2A) isredesignated as paragraph(2B)
+(3) A newparagraph (2A) is added to read as follows:
+(A) “Aquatic center” means a structureintendedforswimming orrecreational
+bathing that containswater over 24 inches deep and includesthe pool, decks, surrounding structure,
+locker rooms, electrical and mechanical rooms, and IT controls that support the pool.”.
+(4) A new paragraph (3A) is added to read as follows:
+“(3A) “BuildingCodes” means the portions ofthe Construction Codes designatedas
+theBuilding Code and the Existing Building Code.”.
+(5) Paragraphs (6) and (7) are amended to read as follows:
+“(@) “Construction Codes” shall have thesamemeaning as in section 2(2)ofthe
+Construction CodesApproval and Amendments Act of 1986, effective March 21, 1987 (D.C. Law 6-
+216; D.C. Official Code § 6-1401(2)).
+“(7) “Construction documents” shall havethemeaning ascribed to itinthe Building
+Codes.”.
+(© Paragraph (8)isrepealed.
+
+ENROLLED ORIGINAL
+(7) Paragraph (14) is amended to read as follows:
+“(14) “Existing building”shall have the meaning ascribed to it in the Building Codes.”.
+(8) Paragraph (22) is amended to read as follows:
+(22) “Gross floorarea” shallhave the meaning ascribed to itin the Building Codes.”.
+(9) Anewparagraph (31B) is added to read as follows:
+“(31B) “Level 3 alteration” shallhave themeaning ascribedto itintheBuilding
+Codes.”.
+(10) A newparagraph (32C)is addedto read as follows:
+“(32C) “Natatorium” means abuildingorcomplex housing one ormore indoorpools
+featuringHVAC andhumidity controls to managethe environment.”.
+(11) Paragraph(40A) is amendedto read as follows:
+“(40A) “Temporary building”means a:
+“(A) Trailer; or
+“(B) Structure that is used orintended forsupporting orsheltering any use or
+occupancy on a non-permanent timeframe for an interim use during construction ofapermanent
+structure.”.
+() Section 3(a) (D.C. Official Code § 6-1451.02(a)) is amendedas follows:
+(1) The lead-inlanguage ofparagraph (1) is amended by striking the phrase
+“substantial improvement” and inserting thephrase “Level 3 alterations” in its place.
+(2) Paragraph(2) is amended as follows:
+(A) Subparagraph (C) is amended by strikingthe phrase“; and” and
+inserting asemicolon inits place.
+(B) Subparagraph(D) is amended to read as follows:
+“(D) Maintain net zero energy compliance unless theprojectis forthe
+construction of:
+“i A temporary building:
+“Gi) Anaddition less than 10,000 square feet;
+“Gii) A police, fire, emergency response, or Office ofUnified
+Communications facility; provided, thatthe facility need not comply with energy conservation and
+‘obtainment standards otherwise required by section 2(a)(3)(A) and (B)ofthe Clean Energy DC
+Building CodeAmendment Actof2022, effective September 21, 2022 (D.C. Law 24-177; D.C.
+Official Code § 6-1453.01(a)(3)(A) and (B)) (“CleanEnergy DC Building Act”), until the effective
+dateofthe final regulations issued by the Mayor pursuant to section 2(b)(1) ofthe CleanEnergy DC
+Building Act (D.C. Official Code § 6-1453.01(b)(1));
+“(iv) A natatorium; provided,that theaquatics centerin which the
+natatorium is located need not comply with energy conservation and obtainment standardsotherwise
+requiredby section 2(a)(3)(A) and(B)of the Clean Energy DC BuildingAct (D.C. Official Code § 6-
+1453.01(a)(3)(A) and (B)), until theeffective date ofthe final regulations issued by theMayor
+2
+
+ENROLLED ORIGINAL
+pursuantto section2(b)(1) ofthe Clean Energy DC Building Act (D.C. Official Code § 6-
+1453.01(b)(1)); of
+“(v) Aproject forwhich all permits necessary to beginconstruction
+were submitted before October 1, 2024, and that was not submittedto GBAC before the effective date
+oftheNet Zero Modification and Preservation Emergency AmendmentAct of2026, passed on
+emergency basisonFebruary 3, 2026 (Enrolled version ofBill 26-585); and”.
+(C) Anew subparagraph (E) is addedto read as follows:
+“(E) Maintain compliancewith section 2(a)(3)(D) oftheClean Energy DC
+Building Act (D.C. Official Code § 6-1453.01(a)(3)(D)).”.
+(3) Paragraph (3)(B) is amended by strikingthe acronym “DCRA” and inserting the
+acronym “DOB” in its place.
+Sec. 3. Section 2 ofthe Clean Energy DC Building Code AmendmentAct of2022, effective
+September 21, 2022 (D.C. Law 24-177; D.C. Official Code § 6-1453.01), is amended as follows:
+(a) Subsection (a) is amended as follows:
+(1)Anewparagraph (2A) is addedto readas follows:
+“(2A) “Level 3 alteration” shall have themeaning ascribed to it inthe Building
+Codes.”.
+(2) Paragraph (3) is amended as follows:
+(A) Subparagraph (A) is amended by striking thephrase ; and” and inserting a
+semicolon in its place.
+(B) Subparagraph (B) is amended to read as follows:
+“(B) A building obtains energy fromrenewable energy sources inthe amount
+thatwould be required by the mostrecent versionofAppendix Z:”.
+(3) New subparagraphs (C) and (D) are addedto readas follows:
+“(C) Renewable energy shall be generated at the building site wherever
+feasible; and
+“(D) On-site fuel combustion shall notbe permitted forthe provisionofthermal
+energyto thebuilding except for backup power generation.”
+(b) Subsection (b) isamended as follows:
+(1) Paragraph (1) is amended by striking the phrase “substantial improvements” and
+insertingthe phrase “Level 3 alterations” in its place.
+(2) Paragraph (2) is amended by striking thephrase “; except, that nothing in this,
+paragraph shall be construed to prohibit the on-site combustionoffossil fuels for backup power
+generation inbuildings that are essential to protecting publichealth and safety”and inserting aperiod
+in its place.
+(c) Subsection (c)(1) is amended by striking the phrase“newly constructedorsubstantially
+3
+
+ENROLLED ORIGINAL
+improved coveredbuildings”andinserting the phrase“coveredbuildings thatwere newly constructed
+orunderwent Level3alterations” in itsplace.
+Sec. 4. Fiscal impact statement.
+The Council adopts the fiscal impact statementof the Budget Director asthe fiscal impact
+statementrequired by section 4aofthe General Legislative ProceduresAct of1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Cod§e 1-301.47a).
+Sec. 5. Effective date.
+This act shall take effectfollowing approval by theMayor (or in theevent ofvetoby the
+Mayor, action by the Council to overridethe veto), and shall remain in effect forno longer than90
+days, as provided foremergency acts ofthe Councilofthe District ofColumbia in section412(a) of
+the District ofColumbia Home Rule Act, approved December24, 1973 (87 Stat. 788; D.C. Official
+Code § 1-204.12(a)).
+Chairman
+Council ofthe District ofColumbia
+District ofColulnbia
+APPROVED
+MARCH 6, 2026
+
+COUNCIL OF THE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 26-0585
+[ JITEMON CONSENT CALENDAR.
+[XTACTION FinalReading
+[<qVOTEDATE Februar3y,2026
+{X]VOICEVoTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[] ROLLCALLVOTE—Result
+Council ember [aye [Nay [NV [AB [Ree] Colne Member Ree
+Charman Mendelson. x Frumin
+‘Alen x Henderson
+Bonds x Lonis George
+Doni x Nadeau
+Felder x Parker
+IndicateVoto AB—Absent NV-Present,NotVoting = Reo *Rocusod
+CERTIFICATIONRECORD
+Sai e DS-1O- 36
+Ta9Wre Coun
+Bate

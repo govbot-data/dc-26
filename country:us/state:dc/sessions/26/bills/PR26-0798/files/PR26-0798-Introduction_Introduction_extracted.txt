@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 
 ================================================================================
 
@@ -31,38 +33,36 @@ I urge the Council to take prompt and favorable action on the enclosed legislati
 Sincerely,
 Muriel Bowser
 
-v ~
-1
-2
-3
-4 a1: the 1equ.est of the Mayor
+i
+~
+4 at the request of the Mayor
 5
 6
-7 A P'lllOPOSEJ RESOLUTION
-:8
+7 A PROPOSED RESOLUTION
+8
 9
-10 IN fflE COUNCil. OF TI!E DISTRICT OJF COLUMBIA
+l 0 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 11
 12
 13
 14
-15 To decl!are the e.x.i&t,ence of m emerge-ncy uri1lh respect to the need to approve Modification Nos.
-16 M0009, M0010 and M0011 fo Contract No. CWl 1020& with Ram.jay Inc., and.t o
-17 amlrorizepaymmt for the gDOds md sen-ices 1ecen'"ed and to be received mid.er the
-1:S modificatioms:.
+15 To declare the existence of an emergency with respect to the need to approve Modification Nos.
+16 M0009, M00l0 and M00ll to Contract No. CWl 10208 with Ramjay Inc., and to
+17 authorize payment for the goods and services received and to be received under the
+18 modifications.
 19
-20 RESOL"\!E.U, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That iliis
-21 resolution ma.ybe cited as the "Modiification Nos. M0009, MOOlO and :MOOl 1 to Conb.actNo.
-22 CWl 10108 urifh lhmjay Inc., Approval and Payment Authorization Emagency Declautiom.
+20 RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+21 resolution may be cited as the "Modification Nos. M0009, MOO 10 and MOO 11 to Contract No.
+22 CW 110208 with Ramj ay Inc., Approval and Payment Authorization Emergency Declaration
 23 Resolution of 2026".
-24 Sec. 2 .. ·(a) Thme exists mimnediaf.e need to app1ov,eModificationNos. M0009, MOOlO
-15 and MOOl 1 to Contract No. CW'l l 0208 with Ramjay·I nc., and to amhorize piiyment for the
-26 good:s. and services.: received md to be :receil'l;'"OO imde:r 1lh.e modifications:.
-27 ~) By :Modification No. MOCI09,. jssued on July 27,. 2026,, the Office. ofC ontracting and
-Procurement ('~OCP"), on.b e.half af1 lh.e Offi.oe, of the Sta.re Supe.rintendmt ofEdnca.ticm,
-29 e:Xiacised .a.p artial option ofo ption ·yeu three of Contract No. C\"\i"'l l 0208 with R.amjay Inc., to
-30 provide transportation.: s.mvices to srudmts with d:iisabiliitie.s m, fhe not-~exoeed am.omd: of
-31 $311"&50 for the period ,of August 22,. 2026,, thml!llgh. September 30, 2®26.
+24 Sec. 2. (a) There exists an immediate need to approve Modification Nos. M0009, M00l0
+25 and M00l 1 to Contract No. CWl 10208 with Ramjay Inc., and to authorize payment for the
+26 goods and services received and to be received under the modifications.
+27 (b) By Modification No. M0009, issued on July 27, 2026, the Office of Contracting and
+28 Procurement ("OCP"), on behalf of the Office of the State Superintendent of Education,
+29 exercised a partial option of option year three of Contract No. CWl 10208 with Ram jay Inc., to
+30 provide transportation services to students with disabilities in the not-to-exceed amount of
+31 $311,850 for the period of August 22, 2026, through September 30, 2026.
 1
 
 32 (c) By Modification No. M0010, issued on August 22, 2026, OCP increased the not-to-

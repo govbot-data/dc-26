@@ -1,0 +1,397 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+ACT 26-375
+INTHE COUNCIL OFTHEDISTRICT OF COLUMBIA.
+SULY 22, 2026
+To amend the Schools ModernizationAmendment Actof2005 torepeal an annual reporting
+Tequirement; to amend theYouth BullyingPrevention Act of2012 to repeal anannual
+reportingrequirement; to amend theOffice ofOutofSchool Time Grants and Youth
+Outcomes Establishment Actof2016 to change the frequency ofa reportingrequirement;
+to amend the District ofColumbiaEmployees Child Care Facilities Act of1986 to repeal
+the establishment ofthe Child CareBureau; to amend AnActTo provide for compulsory
+school attendance, for the takingofa school census intheDistrictofColumbia, and for
+otherpurposes to focus attendance reporting on chronicabsenteeism and attendance
+outcomes; to amend the StateEducationOffice Establishment Act to extendgrantmaking
+and certain administrative subpoenaauthority to the Officeofthe State Superintendent of
+Education; to amendthe Healthy Schools Act to repeal certain reportingrequirements;
+and for otherpurposes.
+BE IT ENACTED BYTHE COUNCIL OFTHE DISTRICTOF COLUMBIA, That this
+act may be cited asthe“Education Code Adjustments Amendment Actof 2026”.
+Sec. 2. Section 4046ofthe Schools Modernization Amendment Act of2005, effective
+October 20, 2005 (D.C. Law 16-33; D.C. Official Code § 1-325.45), is repealed,
+Sec. 3. Section 8 oftheYouth Bullying Prevention Actof2012, effectiveSeptember 14,
+2012 (D.C. Law 19-167; D. C. Official Code § 2-1535.07), isrepealed.
+Sec. 4, TheOffice ofOut ofSchool Time Grantsand Youth Outcomes Establishment Act
+of2016, effectiveApril 7, 2017 (D.C. Law21-261; D.C. Official Code § 2-1555,01 etseq.), is
+amended as follows:
+(a) Section4(a) (D.C, Official Code § 2-1555.03(a)) is amended as follows:
+(1) Paragraph (5) is amended by strikingthephrase“an annual” and inserting the
+phrase“abiennial” in its place.
+(2) Paragraph (8) is amendedby strikingthe phrase “an annual” and inserting the
+phrase “abiennial” in its place,
+1
+
+ENGROSSED ORIGINAL
+(b) The lead-in languageofsection 5(g) (D.C. Official Code § 2-1555.04(g)) is amended
+by striking the phrase “November 1” and insertingthephrase “December 15” in its place.
+(©) Section8(a) (D.C. Official Code § 2-1555.07(a)) is amended as follows:
+(1) Paragraph (1) is amended by strikingthephrase “an annual” and inserting the
+phrase “abiennial” in its place.
+(2) Paragraph (2)(B) is amended by striking thephrase “theannual” and inserting
+the phrase “thebiennial” in its place.
+Sec. 5. Section 3ofthe DistrictofColumbia Employees Child CareFacilities Act of
+1986, effective February 24, 1987 (D.C. Law 6-169; D.C. Official Code § 4-902), isrepealed.
+Sec. 6, Section21a(g)(1) ofthe Child Development Facilities Regulation Act of 1998,
+effective September 23, 2017 (D.C. Law22-21; D.C. Official Code § 7-2051(g)(1)), is amended
+to read as follows:
+“(g)(1) Beginning in2027, DOEE, in consultation with OSSE, shall provide to the
+Mayor, the Council, and the Healthy Youth and Schools Commission, no later thanJune 30 of
+every otheryear, a biannual report on childdevelopment facility compliancewith this section.”.
+Sec. 7. The Public School Enrollment Census Act of1998, effective March 26, 1999
+(D.C. Law 12-175; D.C. Official Code § 38-159), is repealed.
+Sec. 8, Section 2 ofArticle II ofAn Act To provide for compulsory school attendance,
+forthe taking ofa school censusin theDistrict ofColumbia, and forother purposes, approved
+February 4, 1925 (43 Stat. 806; D.C. Official Code § 38-203), is amended as follows:
+(a) Subsection (i) is amended to read as follows:
+“()) Within60 daysafter the end ofa school year, each public, independent, private, or
+parochial school shallreport to the Officeofthe State SuperintendentofEducation, and make
+publicly available, thefollowing data for eachschool or campus underits authority based on the
+preceding school year:
+“(1) The number ofminors, categorized by grade, or equivalent grouping for
+ungraded schools, who had unexcused absences for:
+“(A) Oneto 5 days;
+“(B) Six to 10 days;
+“(C) Elevento 20 days; and
+“(D) Twenty-oneor more days;
+“(2) The work ofthe school-based student supportteams inreducing unexcused
+absences, including:
+“(A) The numberofstudents who were referred to aschool-based student
+support team;
+
+ENGROSSED ORIGINAL
+“(B)Thenumber ofstudents who met with aschool-based student support
+team;
+“(C) A summaryofthe actionplans and strategies implemented by the
+school-based student support team to eliminate or ameliorate unexcused absences;
+“(D) The numberof students whose attendance rate improvedafterreferral
+to a school-based student supportteaminthe following quarter ofthatschool year;
+“(B) A summaryofthe services utilized by studentsto reduce unexcused
+absences; and
+“(F) A summary ofthecommon barriersto implementing the
+recommendations ofthe school-based student support team;
+“(3) The numberofminors, categorized by grade, or equivalentgrouping for
+ungraded schools, thatthe school reported to the Child and Family Services Agency pursuant to
+section 2(b)(1)(B) ofAn ActToprovide forthe mandatory reporting by physicians and
+institutionsintheDistrictofColumbia ofcertain physical abuse ofchildren, approved November
+6, 1966 (80 Stat. 1354; D.C, Official Code § 4-1321.02(b)(1)(B))..
+“(4) The numberofminors categorized by grade, or equivalent grouping for
+ungraded schools, that the school referred tothe Court Social Services Division oftheFamily
+Courtofthe Superior Courtofthe DistrictofColumbiafor truancy;
+“(5) The numberofminors, categorized by grade, or equivalent grouping for
+ungraded schools, who were chronically absent;
+“(6) The total numberofminors, categorized by grade, or equivalent grouping for
+ungraded schools; and
+“(7)Thepolicy on absences, including defined categoriesofvalid excuses, that it
+used.”.
+(b) A new subsection (I) is added to read as follows:
+“() Beginning in 2026,the Officeofthe State Superintendent ofEducationshall maintain
+apublic dashboard thattracks attendance datafor each school inthe District ofColumbia Public
+Schools system and eachpublic charter school, which shall:
+“(1) Beupdated monthly to reflectthe rate ofchronically truantand chronically
+absent students for thatschool year;
+“(2) Provide historical data for a comparable reporting period; and
+“(3) Be filterableby grade level andwardofschool.”.
+Sec. 9. Section4072(b)ofthe AttendanceZone Boundaries Act of2013, effective
+December 24, 2013 (D.C. Law20-61; D.C. Official Code § 38-221(b)), is amended as follows:
+(a) The lead-in language is amended by striking the phrase “and examination” and
+insertingthe phrase “an examination” in its place.
+(b) Paragraph (3)(E) is amended by striking the period and inserting thephrase “; and” in
+its place.
+(c) A new paragraph (4) is added to read as follows:
+
+ENGROSSED ORIGINAL
+“(4) Studentpopulation trends and academic offerings available across DCPS and
+thepubliccharter school sector and implications for schoolplanning, openings, and closings in
+both sectors.”.
+Sec. 10, Title Il oftheAttendance AccountabilityAmendment Act of2013, effective
+August 25, 2018 (D. C. Law22-157; D.C. Official Code § 38-236.01 etseq.), is amended as
+follows:
+(a) Section206(d) (D.C. Official Code § 38-236.06(4)) is repealed.
+(b) Section208 (D.C. Official Code § 38-236.08) is repealed.
+(©) Section 209(d) (D.C. Official Code § 38-236.09(d)) is amended to read as follows:
+“(@)(1) By December 15 ofeach year, beginning in 2016, OSSEshall publiclyreport on
+thedataprovided by local education agencies pursuant to subsection (b) ofthis section during
+thepreceding school year, including arelevant trend analysis.
+“(2) Beginning in 2026 and every 5 years thereafter, OSSE shall submit,as an
+addendum to the annual report required by paragraph (1)ofthis subsection, an assessment ofthe
+longer-term impact ofDistrict disciplinary policies and practices pursuant to this title and
+providerecommendations for further actionby the Council, executive branch, orschools.”.
+Sec. 11. Title I ofthePre-k Enhancement and Expansion AmendmentAct of2008,
+effective July 18, 2008 (D.C. Law 17-202; D.C. Official Code § 38-271.01 efseq.), is amended
+as follows:
+(a) Section 103 (D.C. Oficial Code § 38-271.03) is repealed.
+(b) Section 104 (D.C. Official Code § 38-271.04) is amended as follows:
+(1) The lead-in language is amended by strikingthephrase “December
+30 ofeach year, beginning in 2008, a” and insertingthephrase “May 15 ofeach year, a” in its
+place.
+(2) Paragraph (1) is repealed.
+(©) Section 105(a) (D.C. Official Code § 38-271.05(a)) is amended as follows:
+(1) The lead-in language is amended by striking thephrase “December
+30 ofeach year, beginning in 2009,” and insertingthe phrase“May 15 ofeachyear” in its place.
+(2) A new paragraph (2A) is added to read as follows:
+QA) Benchmarks by which to measure annual achievements within the pre-k-
+education system;”.
+Sec. 12. The Healthy Tots Act of2014, effective February 26, 2015 (D.C. Law 20-155;
+D.C. Official Code § 38-281 efseq.), is amended as follows:
+(a) Section4073(d) (D.C. Official Code § 38-282(4)) is amended as follows:
+(1) Paragraph (1) is amended by strikingthe phrase “+; and” and inserting aperiod
+in its place.
+(2) Paragraph (2) is repealed.
+
+ENGROSSEDORIGINAL
+(©)Sect
+(
+i
+1
+o
+)
+n
+S
+4
+u
+0
+b
+7
+se
+4
+c
+(
+t
+D
+i
+.
+o
+C
+n
+.
+(a
+O
+)
+ff
+i
+i
+s
+c
+a
+ia
+m
+l
+e
+C
+n
+o
+d
+d
+e
+e
+da
+§
+s
+3
+f
+8
+o
+-
+l
+2
+l
+8
+o
+3
+w
+)
+s:
+isamendedas
+follows:
+(A)Paragraph(3)isrepealed,
+P d a e r v t e ic l i o p p a m te e s nt in fa t “ c h i e l @ i C ti A B es y C w ( F J i B u t ) P n h r e P o 5 a 3 g r 0 0 a r % g a o r m f o a , r e p ” a m h c o ( h r 4) y e e i a c s l r a i , g m p i e b u l b n e l d i c e s h d h il t t d o h r e r e e n n a a e d m nr a e o s s l f l a o e n l d l d o a l w n o s d c : a w t i i n o e n t s he o r f o l r ic n e o n t se t d he c fa h c i i l l d ity
+(2) Subsection(c)isrepealed,
+Sec. 13. Thelead.
+a Tu m i e t n i d o e n d Ac b t y , s e t f r f i e k c i t n i g ve th M e a p y hr 9 a , se 20 “ 1 w 2 it ( h D i . n C 3 . 0 L d a a w yso 19 f -1 J 2 u 6 l ; y D 3 . 1 C , . 20 Of 1 f 2 i , ci a a n l d C o o n de an § a 3 n 8 n - u 3 a 1 l 2. b 0 a 3 s ) i , s is
+P ( h P r C as . e L “; a Se w a c n . 1 d 9 1 ” - 5. i 1 ( n 4 @ S ) 2 i e ; t P c s a t D p r i . l o a C a n g c . r e 5 . a O 0 p f 4 h i o c ( i f 2 a ) l t ( h B C e ) o E i d a s r e a l m y § e 3 C n 8 h d - i 7 e l 5 d d 5 h . b o 0 y o 4 d ) S , t E r i d i s u ki a c n a m g t e i t n o h d n e e s A d e c m a t i s 2 c f 0 o o 1 l l 2 o l , n ow e a s f n : f d ec i t n i s v e e rt J i u n n g e th 19 e ,2012,
+periodinitspla
+(
+c
+b
+e
+)
+.
+Paragraph(3)(B)isamendedbystrikingthephrase“;
+and”andinsertinga
+(©)Paragraph(4)isrepealed,
+a P P e l a f a i r f g y t e n n c g e t w i i r i n v s t t © e h e h i t D p t i e h n f c N e t o o e o r P t m s a a w b o r g i l t e e t e n r n h - e s s c r 2 o s t y 4 u h a , r r i n c e p 2 d e s ' 0 i , s e 1 n a n 3 g r r o e c s ( n s h e D e - c p a . c t r r C o i o c . m o j h p n e L e a c a t 1 g t i 0 w s e t 9 n f i 2 4 d o v 0 a c e o - . t f 6 ” g e 1 r t c ; h a y e n D t o G . n r C a . a g e c r d O e e u f e c f A m i a d e c t m i n i i a t o n l s n is C f a t o o n r r d d a e u t w p i o § o r t n 1 0 k - f A $ 3 o c 1 2 r t 8 0 c . o 0 e 1 , f 3 0 d ) 2 0 e , 0 0 v 1 D e 3 i w l s , i o t t r p h i m c t e ta h n g e t en th c a i t es
+D.C. Of ( ( f ( S © ® a i e ) ) ) c c i S . S S a e e e l c 1 c c 7 t C t t , i i i o o o o T d n n n h e 5 e 4 2 0 § 0 0 H 2 5 8 3 e ( 8 a ( 2 ( - D l D ) 8 . . t 2 C C ( h 1 . D . y . .C 0 O S O . f 1 c f f f h i i e O o c r c f o i i f s l a a i e l s l c q i . C A C a ) o l c o , d t d C i e s e o of a d § . § m e 2 3 e 3 0 8 § 8 n 1 - - 0 d 8 3 8 , e 8 2 2 - d 5 e 2 8 . f . a 2 f 0 0 s 4 e 2 f 8 c , ) o ) t 0 l i i 5 i l s v s ( o e 2 a r w ) J m e s ) u p e : l e i n y a s d l 2 r e e 7 e d d , p , e a 2 a s 0 le 1 f d 0 o , l ( lo D w . s C : . Law18-209;
+5
+
+ENGROSSED ORIGINAL
+(1) Subsection (a)(6) is amended by strikingthe phrase “certificationas U.S.
+DepartmentofEducation Green Ribbon Schools” and insertingthe phrase “recognition for
+achievement in green and sustainable school initiatives”in its place.
+(2) Subsection(¢) is amended by strikingthe word “triennially” and inserting the
+word “biennially” in its place.
+(3) Subsection(d) is amended as follows:
+(A) Paragraph (2) is amended by striking the word “shall”and
+inserting the word “may” in its place.
+(B) Paragraph (3) is amended by strikingthe word “shall” and inserting
+the word“may” in its place.
+(@) Section 503(a)(8) (D.C. Official Code § 38-825.03(a)(8)) is amended by strikingthe
+phrase “certificationasU.S. Department ofEducationGreen Ribbon Schools” and insertingthe
+phrase “recognition forachievement in green and sustainable school initiatives” in its place.
+(©) Section 602(d) (D.C. Official Code § 38-826.02(d)) is amended by striking thephrase
+“within 30 daysof receipt.”and inserting thephrase “by March 15 ofeach year.” in its place.
+(B Section 701(c) (D.C. Official Code § 38-827.01(c)) isrepealed.
+Sec. 18, Section404ofthe DistrictofColumbia Public Higher Education Reorganization
+Act, approved October26, 1974 (88 Stat. 1430; D.C, Official Code § 38-1204.04), is amended
+by striking the phrase “The Trustees shall make an annual report to the general public, Mayor,
+Council, and the Congress on December 31st ofeach year” and inserting the phrase “By
+December 31 ofeachyear, theTrustees shall make public an annual report available to the
+general public, Mayor, and the Congress, and shall submitthe report to the Council” in its place,
+Sec. 19, Section 7(2)ofthe Education Licensure Commission Act of1976, effective
+April 6, 1977 (D.C. Law 1-104; D.C. Official Code § 38-1307(2)), is amended by striking the
+phrase “File with the Council and the Mayorquarterly reports” and inserting the phrase “Publish
+information on its website quarterly” in its place.
+Sec. 20. Section 2402(c) ofthe District ofColumbia School Reform Act of 1995,
+approvedApril 26, 1996 (110 Stat. 1321-137; D.C, Official Code § 38-1804,02(c)), is amended
+by strikingthephrase “December 31” and insertingthe phrase “March 15” in its place.
+Sec. 21. Section 111(¢) ofthe PlacementofStudentswith Disabilities inNonpublic
+Schools AmendmentAct of2006, effective March 14, 2007 (D.C. Law 16-269; D.C. Official
+Code § 38-2561.11(c)), is repealed.
+Sec. 22, The State Education Office Establishment Act of2000, effective October 21,
+2000 (D.C. Law 13-176; D.C. Official Code § 38-2601 etseq.) is amended as follows:
+(a) Section3(b) (D.C. Official Code § 38-2602(b)) is amended as follows:
+6
+
+ENGROSSED ORIGINAL
+(1) Paragraph (28) is repealed,
+(2) Paragraph (30A) is repealed.
+(3) Paragraph (32) is amended by striking the phrase “; and” and inserting a
+semicolon in its place.
+(4) Paragraph (33) is amendedby strikingtheperiod and insertingthe phrase “;
+and” in its place.
+(5) Newparagraphs (34) and (35) areto read as follows:
+“(34)Have the authority toissue grants, from fundsunderits administration, to
+District ofColumbiapublicschoolsorpublic charter schools, local education agencies,
+institutionsofhighereducation, non-profit organizations, community-basedorganizations,
+education serviceproviders, or any other entity serving or supportingDistrict learners forthe
+purpose ofincreasingaccess to educational opportunities in the District; and
+“(35) Havethe authority to issueadministrative subpoenas to obtainrecords and
+otherinformation necessary to conduct residency andenrollment investigations.”.
+(b) Section 7e(c)(2)(A) (D.C Official Code § 38-2609(c)(2)(A)) is amended by striking
+thephrase “and school levels shall be submittedto OSSE forthepurpose ofconstructing,
+updating, ormaintaining the EDW system” and insertingthephrase “coursework, curricula, and
+school levels shallbe submittedto OSSE forthepurpose ofconstructing, updating, or
+maintaining the EDW system orcourse-coding system” in its place.
+Sec. 23, Section4025(b) of the HigherEducation Financial Aid Assistance Act of2006,
+effective March2, 2007 (D.C. Law 16-192: D.C. Official Code § 38-2734(b)), is amended as
+follows:
+(a) Paragraph (1) is amended by striking thephrase “; and”andinserting aperiod in its
+place.
+(b) Paragraph (2) is repealed.
+Sec. 24, Section 1104 ofthe School-Based Budgetingand Accountability Actof1998,
+effective March 26, 1999 (D.C. Law 12-175; D.C, Official Code § 38-2803), is amended as
+follows:
+(@ The lead-in languageofsubsection(b)(2A) is amended by strikingthe phrase “every
+yearThereafter,”and inserting the phrase “every yearthereafter, exceptingyears whenthe 10-
+yearMasterFacilities Plan is published,” in itsplace.
+(b) Subsection(d)(1) is amended by strikingthe word“updated”and insertingthe word
+“included” in itsplace.
+Sec. 25, Section 104(b)ofthe Uniform Per Student Funding FormulaforPublic Schools
+and Public Charter Schools Actof1998, effective March 26, 1999 (D.C. Law 12-207; D.C.
+Official Code § 38-2903(b)), is amended by striking the phrase “. The Officeofthe State
+
+ENGROSSEDORIGINAL
+i “ 1 t 1 s 1 0 p 0 l 1 U a . . c 0 e S 1 , . ( C @ e ) . t S s § e e § q c . t ) 1 i , 2 o 0 n is 9 4 a ( a m 1 n ) e d n ( 1 d D 2 . e C 1 d . 1” a O s f a f f n i o d c l i l i a o n l w s s e C : r o t d in e g § th 4 e 9- p 1 h 1 r 0 a 1 s . e 0 “ 3 1 ( 0 1) U ) . i S s .C a , me C n h d ap e t d er b s y Of 1 s f t 2 i r c 0 i i 9 k a i l a n n g C d o th d 1 e e 2 p 1 § h 1 r 4 ” a 9 s i . n e
+Four”in (6 i ) ts S p e l c a t c ( i e 1 o , D n S 2 u 1 bs ( e D c . t C i , on Of ( f b i ) ci i a s l a C m o e d n e de § d 4 b 9 y -1 s 1 t 0 ri 1 k . i 2 n 0 g ) t i h s e a m m o e n n e de “F d i a v s e f ” ol a l n o d w i s n : sertingtheword
+Phrase“onetim
+(
+e
+2
+”
+)P
+in
+ar
+i
+a
+ts
+g
+p
+r
+l
+a
+a
+p
+c
+h
+e,
+(c)(2)isamendedbyStrikingthephrase“3
+times”andinsertingthe
+Sec, 28. Fiscal impact statement,
+a ‘i p m p p r a o c v t e s ‘ d t Th a O e t c e t C m o o e b u n e n t c r r i e 1 l 6 q , a u d i 2 o r 0 e p 0 d t 6 s by ( th 1 s e 2 e 0 f c i t S s i t c a o a t n l . 4 i 2 2 m 0 o p 3 a f 8 c t ; t h D e s . t C G a . e t n e O e m f r e f a n i l t ci i L a n e l g t i C h s o e l d a c e t o s i m v m e 1 i - P t 3 r t 0 o e 1 c . e e 4 d r 7 e u a p ) r o . e r s t A a c s t th o e f f 1 i 9 s 7 ca 5 l ,
+Sec.29. Effectivedate,
+Mayor, T a h c i ti s o a n ct by sh t a h l e l C t o a u ke nc e i f l fe t c o t o f v ol e l r o i w d i e ng th a e p V p e r t o o v ) al an b d y a th 3 e 0 M -d a a y y o p r e ( r o i r od in o t f h c e on e g v r e e n s t s o i f on v a e l to re b v y ie t w h s e
+
+ENGROSSED ORIGINAL,
+asprovided in section 602(c)(1)ofthe District ofColumbiaHome Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(¢)(1))..
+urman
+Councilof the DistrictofColumbia.
+Diswict'of Colutbia
+APPROVED
+JULY 22, 2026
+
+COUNCILOFTHE DISTRICTOFCOLUMBIA
+WASHINGTON,DG, 20004
+[X]]ITEMONCONSENTCALENDAR
+DGACTION FirstReading,CC
+[DX]VOTEDATE May8,2026
+DQVOICEVOTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ TROLLCALLVOTEResult
+(ouchember| | CatiaMember| Aye | Nay.
+(ChairmanMendelzon Frumin x Plato x
+‘Alen Henderwon |X R.wnte
+Bonds LewisGeorge_| x T.wte
+rawr Nadeau x
+Fete Pe x
+ow TTRrecuse
+CERTIFICATIONRECORD
+ae
+Dale
+DocketNo. B26-0430
+[ ]TEMONCONSENTCALENDAR
+DaacTion FinaRoading
+[X]VOTEDATE June30,2026
+{X]VOICEVOTE. Approved
+RECORDEDVOTEONREQUEST
+ABSENT R.White
+[ ]ROLLCALLVOTE—Result
+coursiamnber [Ale Fee|GbunciMerioar JAVE [Nay [Nv [AB ay| TABI ee
+CaimanMendelson, x Frumin x
+x Henderson |X x
+x LewisGeorge | x
+x Nadeau x
+x x
+i
+CERTIFICATION RECORD
+12
+ee‘othe=< Date

@@ -1,0 +1,133 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-127
+INTHE COUNCILOFTHE DISTRICT OF COLUMBIA.
+AUGUST 1, 2025
+To amend, on an emergency basis, the Language Access Act of2004 to include the District of
+Columbia Water and Sewer Authority as a covered entity with majorpublic contact; to
+amendtheDistrictofColumbiaPublic Works Act of1954 to require thattheDistrict of
+ColumbiaWater and SewerAuthority submitinformation regarding disconnections to the
+Council, the Officeofthe AttorneyGeneral, and the OfficeoftheTenant Advocateon a
+monthlybasis; to amend theWaterand SewerAuthority Establishment and Department
+of Public Works ReorganizationAct of 1996 to clarify the impositionofcharges and
+penalties forlate payment ofwaterservice charges andbills; and to amend section 431 of
+Title21 oftheDistrictofColumbiaMunicipal Regulations to modify thenotice
+requirements to building occupantspriorto a water service disconnection.
+BE IT ENACTED BYTHE COUNCIL OF THE DISTRICTOF COLUMBIA, Thatthis
+actmay be cited as the“DC Waterand SewerAuthority Billing and Disconnection Clarification
+Emergency AmendmentAct of2025”.
+Sec. 2. Section 2(3)(B)of the Language Access Act of2004, effectiveJune 19, 2004
+(D.C. Law 15-167; D.C, Official Code § 2-1931(3(B)), is amendedby addinganew sub-
+subparagraph(vii-1)to read as follows:
+“(vii-I) DistrictofColumbia Water and SewerAuthority;”,
+Sec, 3, Section 216(d)oftheWaterand SewerAuthority Establishment and Department
+ofPublic Works Reorganization Act of 1996, effective April 18, 1996 (D.C. Law 11-111; D.C.
+Official Code § 34-2202.16(d)), is amended to read as follows:
+“(d) The Authority may impose additional charges and penalties forlatepaymentofbills
+not exceeding acharge of10% for any charges orbills remainingunpaid formorethan 30 days,
+and apenalty at therate of1% permonth compounded monthly forany charges orbills that
+remain unpaid formore than 60 days.”.
+
+ENROLLED ORIGINAL,
+Sec, 4. Section 103ofthe District ofColumbia Public WorksActof 1954, approved May
+18, 1954(68 Stat. 1012 D.C. Official Code § 34-2407.01), is amended to readas follows:
+“Sec, 103. Discontinuanceofwater serviceforfailure topay water charges.
+“(a)(1) The District ofColumbia Water and SewerAuthority (“Authority”), established.
+pursuantto section 202(a) ofthe Water and SewerAuthority Establishmentand Department of
+Public Works ReorganizationActof1996, effectiveApril 18, 1996 (D.C. Law 11-111; D.C.
+Official Code § 34-2202.02(a)), mayprovide for thecollection ofwater charges, in advance or
+otherwise, from the owneror occupant ofany building, property, or other location furnished
+water or water service by the District.
+“(2) The Authority may shut offthe water supply to any such building, property,
+orother location upon failure ofthe owneroroccupant thereoftopay such water charges within
+30 days from thedate ofrenditionofthe bill therefor, regardless ofany change in ownership or
+‘occupancyof such building, property, orotherlocation.
+“(b)(1) If the Authority has shut offthewatersupply to any property for failure to pay
+Districtwater and sanitary sewer service charges, it shall be unlawful for anypersonto restore
+the water supply without the express authorizationofthe Authority.
+“(2) The Authority shall impose afine inan amount not less than20%ofthe
+delinquent charges or morethan$100, whichever is greater, upon the owner or occupantofthe
+property, unless theAuthority determinesthat the owneroroccupant didnotrestoreor solicit a
+personto restore the water.
+“(c)The Authority shall submit onthe 7th day ofeach month, the following information
+to the Council, the Officeofthe Attorney General, andthe Officeofthe Tenant Advocate for the
+preceding month:
+“(1) The numberofproperties thatreceived anotice ofdisconnection;
+(2) Ofthose properties that were issued anotice, thenumberofproperties that
+experienced adisconnection;
+“(3) Ofthose properties that experienced adisconnection, the number of
+properties that hadservice restored;
+“(4) The numberofproperties that entered into a payment plan;
+“(5) The numberofproperties that have had bill payment assumed by the tenants
+through atenant association; and
+“(6) The numberofproperties thathave been placed inreceivership.”
+Sec. 5. Section 431 ofTitle 21ofthe District ofColumbiaMunicipal Regulations (21
+DCMR§ 431), is amended as follows:
+(a) The section heading is amended by striking thephrase “TO TENANTS” and inserting
+the phrase “TO OCCUPANTS? in its place.
+(b) Subsection431.1 is amended to read as follows:
+
+ENROLLED ORIGINAL
+“431.1 Atleastthirty (30) working daysprior to terminating water and sewerservices
+to thepremises,the General Manager shall post notice outsideofthe premises, and at each unitif
+publicly accessible and wherepracticable, in English, Spanish, or anotherlanguage thatthe
+Authority reasonably determinesmay be spokenby occupants at the premises.”.
+(b) Subsection431.2 is amended as follows:
+(1) The lead-in language isamended to read as follows:
+“431.2 The notice shall be developed in consultationwith theOfficeofthe Tenant
+Advocate and providethe occupants, whethertenants orowners, with the following
+information:”.
+(2) Paragraph(a) is amended to read as follows
+“(a) Thatthe owner, condominium association, community association, orother
+common interestdevelopment is delinquentin the paymentofwater and sewerservice charges,
+includingthe current amount owed and thenumberof days the account is past due;”.
+(3) Paragraph (¢) is amended by strikingthe phrase“may permit” and inserting
+the phrase “shall permit” in its place.
+(4) Paragraph (d) is amended by strikingthe phrase “receivership,”and inserting
+thephrase “receivership, as provided in D.C. Official Code § 34-2304(a)(1);” in its place.
+(©) Subsection431.5 is amendedby strikingthe word “Director” and inserting the phrase
+“General Manager” in its place.
+Sec. 6. Applicability
+Section3 shall apply as ofApril 18, 1996.
+Sec. 7. Fiscal impactstatement.
+The Council adoptsthe fiscal impact statementofthe Budget Director asthe fiscal impact
+statementrequired by section4a ofthe General Legislative Procedures Act of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 8, Effective date.
+This actshall take effect following approval by the Mayor(or in the event ofveto by the
+Mayor, action by the Council to overridetheveto), and shall remain in effect forno longerthan
+90 days, as provided for emergency acts ofthe Council ofthe DistrictofColumbia in section
+
+ENROLLED ORIGINAL,
+412(a) ofthe District ofColumbiaHome Rule Act approved December24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+Vnn
+Chairman
+Councilof the District ofColumbia
+AUGUST 1, 2025
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+[ ]ITEMONCONSENTCALENDAR
+[XJACTION FinalReading
+[X]VOTE DATE July14,2026
+[X]VOICEVOTE Approved
+RECORDEDVOTEON REQUEST
+ABSENT
+[ ]ROLLCALLVOTE Result
+amino ‘eon es
+‘ CountMember! [Ae | Nay GounelMember (AB![Ree]
+ots cnc oa
+cons wa
+i = 9 Po
+CERTIFICATION RECORD
+SecretaryaS

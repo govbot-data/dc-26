@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -47,38 +49,37 @@ Phone: (202) 727-2476 * Fax: (202) 727-1643 * www.cfo.dc.gov
 
 1
 2
-3 ► . l . " ,. " L I• . t . i .. W ,; _ .IW _ WI. D Jc- l w .~ ;l , l U .. C ..- U -. U l- C 1 JI 1 S Oll
-4 at the request of the Chief Financia] Officer
+3 Chairman Phil Mendelson
+4 at the request of the Chief Financial Officer
 5
 6
 7
-;B, A PROPOSED RESOLUTION
+8 A PROPOSED RESOLUTION
 9
 10
 11
-12 IN THE COUNCil.. OF THE DIS.TIUCT OF COLUMBIA
+12 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 13
 14
 15
 16
-17 To declare the existence of. m e-mergency l\rifll respect to the need to approve file borrmring of
-U!, funds by the District fttro~ the issuance and sale of mcome tax sec.m:,ed bonds and note.s
-19 and g.eneral obligation bDDds and nores. in an aggregate pri:Dcipal not to exceed
-20 $2,031,320,,519.
+17 To declare the existence of an emergency with respect to the need to approve the borrowing of
+18 funds by the District through the issuance and sale of income tax secured bonds and notes
+19 and general obligation bonds and notes in an aggregate principal not to exceed
+20 $2,032,320,519.
 21
-22 RESOtV Eil', BY THE COUNCil.. OF THE DISTRICT OF COLUlfflIA. That
-23 this resolution may be cited u the "FiscaJ Year 2027 Inoo:me Tax. Secured Revame Bo~
-24 Genaal Obligation Bond.and General Obligation and Income Tax Secm,edBondA.nticipation
-25 Nate Isswmoe Amlhorizaticm Emagency Declamion Reso]mion of202.6'' ..
-26 Sec. 2. Eme.:m:g,ency legislation jjs necessary to ensure fllat file District cm issue,b onds in a
-27 timely mumer and take advantage of favorable mm.et conditicm.s m p:m,;-ide funding fur ar to
-reimburse the District fur funds .already expended on FiscaJ Year 2027 capital projects. approved
-29 and 1mdert.alren pmmmt to the District's FiscaJ Year 2027 Budget .md FinanciaJ PJ!an.
-30 Sec. 3,. The Council of the· District of Columbia detremrin.e:s that the ci..rcmmunoes
-m
-31 enmn.emed s.ecticm 2 cons.1itme emergency cin:um.sta:oces making it necessary that the,F iscal
-32 Yem:·1 -027 Income Tax Seemed Revenue Bond, General Obligation Bond ad General
-33 Obliga:tiDD.a nd Income Tax. Secured Bond Anticipation Note Issuance Amh.o:rizahon.E mm:g,ency
-34 Appro,va] Resolution of1 026 be· adopted a.flee a smg]e reading.
+22 RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That
+23 this resolution may be cited as the "Fiscal Year 2027 Income Tax Secured Revenue Bond,
+24 General Obligation Bond and General Obligation and Income Tax Secured Bond Anticipation
+25 Note Issuance Authorization Emergency Declaration Resolution of 2026".
+26 Sec. 2. Emergency legislation is necessary to ensure that the District can issue bonds in a
+27 timely manner and take advantage of favorable market conditions to provide funding for or to
+28 reimburse the District for funds already expended on Fiscal Year 2027 capital projects approved
+29 and undertaken pursuant to the District's Fiscal Year 2027 Budget and Financial Plan.
+30 Sec. 3. The Council of the District of Columbia determines that the circumstances
+31 enumerated in section 2 constitute emergency circumstances making it necessary that the Fiscal
+32 Year 2027 Income Tax Secured Revenue Bond, General Obligation Bond and General
+33 Obligation and Income Tax Secured Bond Anticipation Note Issuance Authorization Emergency
+34 Approval Resolution of 2026 be adopted after a single reading.
 
 35 Sec. 4. This resolution shall take effect immediately.

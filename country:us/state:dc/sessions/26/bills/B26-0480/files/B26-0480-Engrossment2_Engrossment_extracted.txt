@@ -1,0 +1,178 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-480
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7 _______________
+8
+9 To codify the ability of residents at Department of Corrections facilities to provide testimony to
+10 the Council of the District of Columbia; to ensure the ability of residents to engage with
+11 the Advisory Neighborhood Commissioner elected to represent them; to ensure access to
+12 electronic devices and internet service for the purpose of allowing residents to observe
+13 and testify before the Council; to require DOC to provide educational materials for
+14 distribution to residents regarding the legislative process and how to testify before the
+15 Council; and to require an annual report to the Mayor and Council regarding metrics and
+16 data on resident civic engagement.
+17 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+18 act may be cited as the “Ensuring Access and Supporting Engagement (EASE) Act of 2026”.
+19 Sec. 2. Definitions.
+20 For the purposes of this act, the term:
+21 (1) “ANC Commissioner” shall have the same meaning as provided in section
+22 2(c)(2A) of the Advisory Neighborhood Commissions Act of 1975, effective October 10, 1975
+23 (D.C. Law 1-21; D.C. Official Code § 1-309.01(c)(2A)).
+24 (2) “DOC facilities” means the Central Detention Facility, Correction Treatment
+25 Facility, or any other facility operated by the Department of Corrections to house incarcerated
+26 individuals. The term “DOC facilities” does not include the Central Cell Block.
+1
+
+ENGROSSED ORIGINAL
+27 (3) “Electronic device” means a device that enables access to, or use of, online
+28 and internet communication services, including a telephone, tablet, or computer.
+29 (4) “Resident” means an individual who is incarcerated in a DOC facility.
+30 (5) “Video conference” means conducting a conference between 2 or more
+31 participants at different sites using computer networks to transmit audio and video data using
+32 remote meeting technologies.
+33 Sec. 3. Observing and testifying before the Council.
+34 (a) DOC shall facilitate residents’ ability to observe public hearings, roundtables,
+35 and other proceedings of the Council that relate to residents, DOC facilities, or reentry,
+36 provided that observation may include timely access to a recording.
+37 (a) DOC shall facilitate residents’ ability to observe public hearings, roundtables,
+38 and other proceedings of the Council that relate to residents, DOC facilities, or reentry,
+39 provided that observation may be limited due to operational constraints and may include
+40 access to a recording.
+41 (b) DOC shall create a process to allow residents to provide to the Council of the District
+42 of Columbia:
+43 (1) Oral testimony by video conference and telephone for hearings and
+44 roundtables related to the residents, DOC facilities, and reentry; and
+45 (2) Written testimony on any topic.
+2
+
+ENGROSSED ORIGINAL
+46 (c) DOC shall work with the Council of the District of Columbia to establish the process
+47 described under subsection (b) of this section and promulgate policies and procedures to
+48 facilitate the opportunity for residents to testify to the Council, including providing alternative
+49 methods to provide testimony if a person is unable to meet the provisions under this section.
+50 (d) If a committee, in the publication of notice of a hearing or roundtable, sets a deadline
+51 before which a person must contact the committee to be permitted to be a witness at the public
+52 hearing, then at the time that the public hearing is held, each resident who complied with the
+53 committee’s requirements shall be allowed to testify.
+54 Sec. 4. Access to electronic devices and internet service.
+55 DOC shall provide access to electronic devices for the purpose of allowing residents to:
+56 (1) Register in a timely manner as a public witness to orally testify, by way of
+57 video conference and telephone, at a hearing or roundtable of the Council related to the residents,
+58 DOC facilities, and reentry;
+59 (2) Submit written testimony to the Council on any topic; and
+60 (3) Provide oral testimony, by way of video conference and telephone, and answer
+61 questions from councilmembers during any hearing or roundtable related to the residents, DOC
+62 facilities, and reentry for which they are registered.
+63 Sec. 5. Informing residents of ability to testify and related procedures.
+64 (a) DOC shall provide residents with informational and educational resources, including:
+3
+
+ENGROSSED ORIGINAL
+65 (1) The role of the Council and ANC Commissioners, including how to contact
+66 the Council and their ANC Commissioner; and
+67 (2) How to register to provide testimony to the Council and the policies and
+68 procedures for doing so.
+69 (b) DOC shall provide the materials required by subsection (a) of this section to residents
+70 upon intake, and after intake, upon request. The materials required by subsection (a) of this
+71 section shall also be available to residents in the law library and case manager offices and shall
+72 be posted in housing units of DOC facilities.
+73 Sec. 6. Testifying anonymously.
+74 Every resident shall have the ability to submit testimony anonymously, including by
+75 submitting oral testimony without the use of a camera or by submitting written testimony where
+76 only the relevant D.C. Council Committee has access to the individual’s personal identifying
+77 information.
+78 Sec. 7. Access to ANC.
+79 (a) All residents shall have the ability to contact their ANC Commissioner via
+80 communication procedures identified by DOC.
+81 (b) DOC shall provide residents with access to the ANC Commissioner by:
+82 (1) Providing all necessary materials, including phone numbers and access to
+83 electronic devices, to residents free of charge for the purpose of communicating with the ANC
+84 Commissioner; and
+4
+
+ENGROSSED ORIGINAL
+85 (2) Establishing a process that allows the ANC Commissioner to walk through the
+86 facilities to communicate and meet with residents at least quarterly.
+87 (c) Upon formal request from a resident and the ANC Commissioner, DOC shall, no later
+88 than 7 days after the date of the request, provide a written response scheduling a meeting
+89 between a resident and the ANC Commissioner no later than 15 days after the date of the
+90 request. If the meeting cannot occur within 15 days after the date of the request, DOC shall, no
+91 later than 7 days after the date of receipt of the request, provide the scheduled date of the
+92 meeting and a written explanation of the reason for the delay.
+93 Sec. 8. Reduction of cost barriers.
+94 DOC shall provide residents with a no-cost method for providing oral and written testimony to
+95 the Council, including by way of video conference and by telephone.
+96 Sec. 9. Tracking and reporting.
+97 (a) One year after the applicability date of this act, and annually thereafter, DOC shall
+98 submit a report to the Mayor and Council regarding the following:
+99 (1) To the extent known by DOC, the number of residents that sought to testify
+100 before the Council or communicate with or meet with the ANC Commissioner but were denied
+101 access by DOC, and the reasons for which their access was denied;
+102 (2) Information regarding the number of formal grievances, informal grievances,
+103 and requests to staff made by residents related to observing or testifying before the Council, and
+104 communicating and meeting with the ANC Commissioner;
+5
+
+ENGROSSED ORIGINAL
+105 (3) An analysis of this act’s implementation and any identifiable challenges; and
+106 (4) Any policy or legislative recommendations to ensure that all residents have
+107 meaningful opportunities to participate in civic engagement with the Council and the ANC
+108 Commissioner.
+109 (b) DOC shall publish quarterly reports on its website after the ANC Commissioner’s
+110 quarterly walkthrough described in section 7(b)(2), including:
+111 (1) The date of the walkthrough;
+112 (2) The time of the walkthrough; and
+113 (3) Each facility and unit visited during the walkthrough.
+114 Sec. 10. No private right of action.
+115 Nothing in this act shall be construed to create a private right of action.
+116 Sec. 13. Applicability.
+117 (a) Sections 3, 4 and 8 shall apply upon the date of inclusion of its fiscal effect in an
+118 approved budget and financial plan.
+119 (b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal
+120 effect in an approved budget and financial plan and provide notice to the Budget Director
+121 of the Council of the certification.
+122 (c)(1) The Budget Director shall cause the notice of the certification to be published
+123 in the District of Columbia Register.
+6
+
+ENGROSSED ORIGINAL
+124 (2) The date of publication of the notice of the certification shall not affect the
+125 applicability of the provisions identified in subsection (a) of this section.
+126 Sec. 13. Applicability.
+127 (a) This act shall apply upon the date of inclusion of its fiscal effect in an approved
+128 budget and financial plan.
+129 (b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal
+130 effect in an approved budget and financial plan and provide notice to the Budget Director
+131 of the Council of the certification.
+132 (c)(1) The Budget Director shall cause the notice of the certification to be published
+133 in the District of Columbia Register.
+134 (2) The date of publication of the notice of the certification shall not affect the
+135 applicability of this act.
+136 Sec. 11. Fiscal impact statement.
+137 The Council adopts the fiscal impact statement in the committee report as the fiscal
+138 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+139 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+140 Sec. 12. Effective date.
+141 This act shall take effect following approval by the Mayor (or in the event of veto by the
+142 Mayor, action by the Council to override the veto), a 30-day period of congressional review as
+143 provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+7
+
+ENGROSSED ORIGINAL
+144 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)), and publication in the District of
+145 Columbia Register.
+8
