@@ -1,0 +1,117 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT.
+D.C. ACT 26-134
+IN THE COUNCILOF THE DISTRICTOF COLUMBIA.
+AUGUST 11, 2025
+Toamend, on a temporary basis, Chapter3ofTitle20ofthe DistrictofColumbia Official Code
+to amend the definition ofabbreviated probate, to authorize theRegisterofWills to refer
+proceedings to the Courtto determineifone or more personal representatives should be
+appointed and the will be admittedto probate, and to strikethe reference towill
+admission in transfers by affidavit; andto amend the Strengthening Probate Amendment
+Actof2024 to clarify that the actappliestoestates for whom thedecedentdied on or
+after March 21, 2025.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICTOF COLUMBIA, That this
+actmay becited as the “StrengtheningProbate Administration Temporary Amendment Act of
+2025”.
+Sec. 2. Chapter3 ofTitle 20ofthe District ofColumbiaOfficial Code is amended as
+follows:
+(a) Section 20-311 is amended to read as follows:
+“§ 20-311.Nature ofproceeding.
+“(a) An abbreviated probate proceeding isaproceeding forprobateof a will or a
+determinationof a decedent's intestacy and fortheappointmentof a personal representative.
+Thisproceeding is instituted when an interestedperson filesapetition foran abbreviated probate
+proceedingwith the Court in accordance with the provisionsof § 20-304. Thisproceeding may
+be conducted without theprior noticerequired for formal probate under § 20-323.
+“(b) The finality ofabbreviated probate shall be governed by § 20-331.”.
+(b) Section 20-312 is amendedto read as follows:
+“§ 20-312. Action on petition.
+“(a) General, — Upon arequest forabbreviated probate filed in accordance § 20-304, the
+Courtor the Register ofWills shall appoint one or more personal representatives, except as
+provided in §20-322. The appointment ofa personal representative shall constitute an Order for
+unsupervised administration, unless the Order specifically providesforsupervised administration
+as provided in § 20-402. In no event,however, shall theappointmentof a personal representative
+
+ENROLLED ORIGINAL
+be delayed pending the Court’s decision with regard to whether the administration will be
+supervised or unsupervised.
+“(b) Wills. —Inthe caseofa petitionto admita will to abbreviated probate, due
+executionofthe will shall bepresumed and the Court orthe RegisterofWills may admita will
+to probate either: (1) ifthe will appears to have been duly executed and contains a recital by
+attestingwitnesses offactsconstituting due execution; or (2) upon the verified statement ofany
+person with personal knowledgeofthe circumstances ofexecution, whether or notthe person
+was in fact an attestingwitness,reciting facts showing dueexecutionofthewill.
+“(c)Additional Proof — The RegisterofWills may require additional verified proof,
+which shall be filed inthe proceeding.If the RegisterofWills requiresadditional proof, the
+mattermay be referred to the Court to determine ifoneormore personal representativesshall be
+appointedand whether the will shouldbe admitted toprobate.”.
+(c) Section20-361(a)(4) is repealed.
+Sec. 3. Section 7 ofthe Strengthening Probate Administration AmendmentAct of2024,
+effectiveMarch 21, 2025 (D.C. Law25-302; 72 DCR 780), is amended by addinga new
+subsection (d)to read as follows:
+“(d) This act shall apply toestates of decedents who died on orafterMarch 21, 2025.”.
+Sec. 4. Fiscal impact statement.
+‘The Council adopts the fiscal impact statementof the Budget Directoras the fiscal impact
+statement required by section 4a ofthe General Legislative Procedures Act of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a)..
+Sec. 5. Effective date.
+(a) This actshall take effect following approval by the Mayor(orinthe eventofveto by
+the Mayor, action by the Council to override the veto) and a 30-day periodofcongressional
+review
+
+ENROLLED ORIGINAL.
+as provided in section 602(c)(1) ofthe District ofColumbia Home Rule Act,approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+(b) This act shall expire after225 daysofits having taken effect.
+lipl-—
+‘hairman
+Councilofthe District ofColumbia
+AUGUST 11, 2025
+
+COUNCILOFTHE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+[ ]ITEMONCONSENTCALENDAR
+[XTACTION FirstReading
+[X]VOTEDATE July14,2025
+[DQVOICEvoTE ‘Approved
+RECORDEDVOTEONREQUEST
+‘ABSENT |
+[]ROLLCALLVOTE Result |
+[CounciMember [Aye[Nay[NV[AB[Rec|CounciMember [aye [Nay|Nv[AB[Rec CounciMember[Aye[Nay[A|BN[RVeo
+CChaiman Mendelson) X Henderson | X Pinto
+Alen x LewisGeorge |x White
+Bonds x MeDute x
+Felder x Nadeau x
+Frumin x Parker x
+X=IndicateVote {AB~Absent NV-Prosent,Not Voting Rec -Recused
+CERTIFICATION RECORD
+Po |
+Secretlfyore Coun Date
+DoNco,k826e-03t16
+[X] ITEMONCONSENT CALENDAR,
+[XTACTION FinalReading,CC
+[UX]VOTE DATE July28,2026
+Dx VoIcevoTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ JROLLCALLVO~TResEult
+[CounciMember [Aye [NayNV[AB|Rec|CounMecmibetr[Aye[NayNV[AB[Rec]CounciiMember_|Aye|Nay[|ABN[Rvee
+Chairman Mendelson) X Henderson x Pinto
+A llen x LewisGeorge |x R.White
+B onds x M cDuffie x
+Folder x Nadeau x
+F rumin x Parker x
+X -IndicateVote ‘AB~Absent NV--Present,NotVoting R-eRecucsed
+cenncsTonnecono
+YS
+_Seek
+oo bs
+ie

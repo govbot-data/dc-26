@@ -1,0 +1,141 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-414
+IN THE COUNCILOFTHE DISTRICTOF COLUMBIA,
+AUGUST 13, 2026
+‘To amend, on atemporary basis, the OfficeofCitizen Complaint Review Establishment Act of
+1998 to expand themembershipofthe Police Complaints Board and to allow the Office
+ofPolice Complaints’ Executive Directorto initiate their owncomplaintifthey discover
+evidenceof abuse ormisuse ofpolicepowers that was notalleged in the original
+complaint, including the failure to intervene or report to a supervisorwhen another
+officerusedexcessive force, engaged in other formsofmisconduct, orviolated a ruleor
+regulation; and to amend Chapter3 ofTitle 14 ofthe DistrictofColumbiaOfficial Code
+to clarify that certain provisions only apply to a victim who is under the ageof 18.
+BE ITENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+act may be cited as the “Comprehensive PolicingandJustice Reform Technical Temporary
+Amendment Act of2026”.
+Sec. 2. The OfficeofCitizen Complaint Review Establishment Act of1998, effective
+March 26, 1999 (D.C. Law 12-208; D.C. Official Code § 5-1101 et seq.), is amended as
+follows:
+(a) Section 4 (D.C. Official Code § 5-1103) is amended by adding a newparagraph (3B)
+to read as follows:
+“(B) “MPD” means the Metropolitan Police Department.”.
+(b) Section 5(a) (D.C. Official Code § 5-1104(a)) is amended by strikingthephrase
+“There is established a Police Complaints Board (“Board”). The Board shall be composedof $
+members, one ofwhom shall bea memberofthe MPD, and 4 ofwhom shall have no current
+affiliation with any law enforcement agency.”and inserting the phrase “There isestablished a
+Police ComplaintsBoard. The Board shall be composed of9members, which shall includeone
+memberfrom each Ward and one at-large member, none ofwhom, after the expirationofthe
+termofthe currently servingmemberofthe MPD, shall be affiliated with any law enforcement,
+agency.” in its place.
+(©) Section 8 (D.C. Official Code § 5-1107) is amended as follows:
+(1) A new subsection (g-1) is addedto read as follows:
+
+ENROLLED ORIGINAL,
+“(g-1)(1)Ifthe Executive Directordiscovers evidenceofabuse ormisuse ofpolice
+powersthatwas notalleged by thecomplainantin the complaint, the Executive Directormay:
+(A) Initiate the Executive Director'sown complaint against thesubject
+policeofficer; and
+“(B) Take any of the actions described insubsection (g)(2) through (6) of
+this section.
+“(2) The authority grantedpursuant to paragraph(1)ofthissubsection shall
+include circumstances in which the subjectpolice officer failed to:
+“(A) Intervene inor subsequently report any useofforce incident in which
+the subjectpolice officer observedanother law enforcement officer, includingan MPD officer,
+utilizingexcessive force orengaging in any type ofmisconduct,pursuant to MPD General Order
+901.07, its successordirective, or a similar local or federal directive; or
+“(B) Immediately report to theirsupervisor any violationsofthe rules and
+regulations ofthe MPD committed by any otherMPD officer, and each instanceoftheir use of
+force or auseofforce committed by another MPD officer, pursuant to MPD General Order
+201.26, or any successordirective.”,
+(2) Subsection (h) is amended by strikingthe phrase “subsection(g)” and
+insertingthe phrase “subsection (g) or(g-1)” in its place.
+Sec. 3. Chapter 3 ofTitle 14ofthe Districtof Columbia Official Code is amended as.
+follows:
+(a) Section 14-310(b)(4) is amended as follows:
+(1) Subparagraph (B) is amended by strikingthephrase“whom the victim has”
+and inserting the phrase “whom avictim under 18 yearsof age has” inits place.
+(2) Subparagraph (C) is amended by striking thephrase “the victim” and inserting
+the phrase “avictim who is under 18 yearsofage” in its place.
+(b) Section 14-31 1(b)(4) is amended as follows:
+(1) Subparagraph (B) is amended by striking thephrase “with whom thevictim
+has” and inserting the phrase “with whoma victim under 18 years ofage has” in itsplace.
+(2) Subparagraph (C) is amended by striking the phrase “the victim”and inserting
+the phrase “a victim who is under 18 yearsofage” in its place.
+(©) Section 14-312(b)(5) is amended as follows:
+(1) Subparagraph (B) is amended by striking thephrase“with whom the sexual
+assault victim has” and inserting the phrase “with whom a sexual assaultvictim under 18 years
+ofage has” in its place.
+(2) Subparagraph(C) is amended by striking the phrase “the sexual assault
+victim” and inserting the phrase “asexual assault victimwho is under 18 years ofage” in its
+place.
+
+ENROLLED ORIGINAL.
+Sec. 4. Applicability.
+(a) Section 2 shall expire on the applicability dateofsection 105 ofthe Comprehensive
+Policing andJustice Reform Amendment Act of2022, effective April 21, 2023 (D.C. Law 24-
+345; 70 DCR 6316).
+(b) Section 3 shall expire on the applicability date ofsection 4ofthe Leading Education
+Access for Reentry and Necessary Success (“LEARNS”) Amendment Act of2026, enacted on
+July 2, 2026 (D.C. Act 26-368; 73 DCR 9419).
+Sec. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statementof the Budget Directoras the fiscal impact
+statementrequired by section 4aofthe General Legislative Procedures Act of1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 6. Effective date.
+(a) This act shall take effect following approval by the Mayor(orin the eventofveto by
+the Mayor, action by the Council to override the veto) and a 30-day periodof congressional
+reviewas provided in section 602(c)(1)ofthe District ofColumbia Home Rule Act, approved
+December24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+(b) This act shall expire after225 daysofits having taken effect.
+hairman
+Councilofthe District ofColumbia
+UNSIGNED
+Mayor
+District ofColumbia
+AUGUST 10, 2026
+
+COUNCIL OFTHE DISTRICT OFCOLUMBIA
+WASHINGTON, DC, 20004
+[ JITEMONCONSENTCALENDAR,
+(XTACTION FirstReading
+{X]voTEDATE June30,2026
+Ix1VoIcevoTE Approved
+RECORDEDVOTE ONREQUEST
+ABSENT R.White
+[TROLLCALLVOTE~Resutt
+CouncilMember __|Ayo [Nay |NV. [AB |Rec|CounciiMember_[aye|Nay NV [AB [Rec|CounciiMember [Aye |Nay|NV [AB [Reo
+ChaimanMendelson] X Frumin x Pinto x
+Aion x Henderson x White x
+Bonds x LowisGeorge _| x T.Wiite x
+C rawhors x Nadeau x
+Felder x Parker x
+X-IndicateVote AB Absent __NV- PreseNotnVotting,_
+CERTIFICATIONRECORD ‘
+ez aCounch Tat
+Docket No, 826.0713
+{ ]ITEM ON CONSENTCALENDAR
+(XJACTION Final Reading, CC
+(x1 VOTE DATE aly14, 2028
+1X] VoIceoT Approved
+RECORDEDVOTEONREQUEST
+ABSENT Bonds
+[ JROLLCALLVOTE~Resutt
+CouncilMember Ay
+ChairmanMendelson) x Frumio x Pinto x
+Allen x Henderson x White x
+Bonds x LewisGeorge | x T.wihite x
+Crawiord Nadeau x
+Felder Parker x
+CERTIFICATION RECORD
+Rb
+tie Cobra Date

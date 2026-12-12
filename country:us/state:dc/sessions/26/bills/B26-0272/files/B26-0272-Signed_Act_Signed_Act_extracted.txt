@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-90
+IN THECOUNCILOF THE DISTRICTOF COLUMBIA
+JUNE 25, 2025
+Toamend, on an emergencybasis, section 205(f)of theRental HousingActof1985 to extend
+the deadline from90daysto 180 daysforhousingproviderstofileanew registration
+statement afterthecompletionofthepublicly accessiblerent control housingdatabase,
+and to requireownersofrental accommodationsthatareexemptfrom rent stabilization to
+reportcurrentand priorrent amounts forthe previous 2 calendaryearsatthe timeof
+registration.
+BE IT ENACTED BYTHE COUNCILOF THE DISTRICTOFCOLUMBIA, Thatthis
+act may be citedas the “Rental Housing Registration Extension Emergency Amendment Act of
+2025”.
+Sec.2. Section 205(f)ofthe Rental Housing Actof1985, effectiveJuly 17, 1985 (D.C.
+Law 6-10; D.C. Official Code § 42-3502.05(f), is amended as follows:
+(a)Paragraph (1) is amended by striking the number“90” and inserting the number“180”
+in itsplace.
+(b)Paragraph (2) isamended by striking the number“90”and inserting the number“180”
+in its place.
+(©) Paragraph (4) isamended as follows:
+(1) Subparagraph (A) isamended by striking the number“90” and inserting the
+number“180” in itsplace.
+(2) Subparagraph(B)(i) isamended by striking the number“91” and inserting the
+number“181” in itsplace.
+(@)A new paragraph (5) is added toread as follows:
+“(S5)(A)The ownerofa rental accommodation that isexempt from rent
+stabilization pursuant to subsection (a)ofthis section shall, atthe time ofregistration,provide
+the following information foreach rental unit:
+“() The current monthly rentamount; and
+“Gi) The monthly rentamountcharged forthesame unitduring
+eachofthe 2priorcalendaryears.
+
+ENROLLED ORIGINAL
+“(B) The information required under subparagraph (A)ofthis paragraph
+shall be submitted only at the timeofregistration and shall not be subject to any ongoing or
+annual reportingrequirements.”.
+Sec, 3. Fiscal impact statement.
+The Council adopts the fiscal impact statement ofthe Budget Director asthe fiscal impact
+statementrequired by section 4aof the General Legislative Procedures Act of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 4. Effective date.
+This act shall take effect following approval by the Mayor(or inthe eventofveto by the
+Mayor, action by the Council to override the veto), and shall remain ineffect forno longer than
+90 days, as provided foremergency acts ofthe Council ofthe District ofColumbia in section
+412(a)ofthe District of Columbia Home Rule Act, approved December24, 1973 (87 Stat. 788;
+D.C. Official Cod§e 1-204.12(a)).
+airman
+Councilof the District ofColumbia
+DistrictofColumbia
+APPROVED
+JUNE 25, 2025
+
+COUNCIL OF THE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+[ IITEMONCONSENTCALENDAR
+(DC1ACTION FinalReading
+{X]VOTE DATE June3,2025,
+(X]VOICEVOTE ‘Approved
+RECVOOTERONDREEQUEDST
+ABSENT
+TROLLCALLVO-TResEut
+CouncilMember Aye|Nay |AB|_Cou|ncRilMeembcer |Aye|Nay||RNecV|Co_unc|ilMAembBer_|Aye|Na|NyV_
+Caiman Mendelson]x Henderson |x Pinto
+Alen x LewisGeorge |x R. White
+Bonds x McDuffie x
+Feder x Naceau x
+Frumin x Parker x
+X-IndlateVote ‘AB ~Absont NV. Prosont,Not Voting Rec Recused
+CERTIFICATIONRECORD
+& ya
+‘Secretarytothe Council

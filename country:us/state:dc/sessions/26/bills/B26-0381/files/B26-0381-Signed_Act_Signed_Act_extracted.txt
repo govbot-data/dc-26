@@ -1,0 +1,123 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-177
+INTHE COUNCIL OF THE DISTRICTOF COLUMBIA,
+OCTOBER 30, 2025
+To amend, on an emergency basis, theOffice ofCitizen Complaint Review Establishment Act of
+1998 to expandthe membershipofthePolice Complaints Board, and to allow theOffice
+ofPolice Complaints’ ExecutiveDirectorto initiate their own complaintif theydiscover
+evidenceofabuseormisuseofpolicepowers that was not alleged in theoriginal
+complaint, including the failure to interveneorreportto asupervisorwhen another
+officerused excessiveforce, engaged in otherforms ofmisconduct, orviolated arule or
+regulation; and to amend Chapter3ofTitle 14ofthe District ofColumbia Official Code
+to clarify that certain provisions onlyapply to avictim who isunder theage of 18.
+BE IT ENACTED BYTHE COUNCIL OFTHE DISTRICTOF COLUMBIA, That this
+actmaybe cited as the“Comprehensive Policingand Justice Reform Technical Emergency
+AmendmentAct of2025”,
+Sec. 2. The OfficeofCitizen Complaint Review Establishment Act of 1998, effective
+March 26, 1999 (D.C. Law 12-208; D.C. Official Code § 5-1101 etseq.), is amended as follows:
+(a) Section4 (D.C. Official Code § 5-1103) is amended by adding anew paragraph (3B)
+toread as follows:
+“(3B) “MPD” means the Metropolitan Police Department.”.
+(b) Section 5(a) (D.C. Official Code § 5-1104(a)) is amended by strikingthephrase
+“There is established aPolice Complaints Board (“Board”). The Board shall be composed of 5
+members, one ofwhom shall be a memberoftheMPD, and 4 ofwhom shall have no current
+affiliation with any law enforcement agency.” and insertingthephrase “There is established a
+PoliceComplaints Board. ‘The Board shall be composedof9members, which shall includeone
+member from each Ward and one at-largemember, none ofwhom, afterthe expirationofthe
+term ofthe currently servingmember ofthe MPD, shall be affiliated with any law enforcement
+agency.”in its place.
+(c) Section 8 (D.C. Official Code § 5-1107) is amended as follows:
+(1) A new subsection (g-1) is addedto read as follows:
+1
+
+ENROLLED ORIGINAL
+“(g-1)(1) Ifthe ExecutiveDirector discovers evidenceofabuse or misuse of police
+powers that was not alleged by the complainant inthe complaint, theExecutive Directormay:
+“(A) Initiate the Executive Director’s owncomplaintagainstthesubject
+police officer; and
+“@B) Take any of the actions described in subsection (g)(2) through (6) of
+this section.
+“(2) The authority granted pursuantto paragraph(1) ofthis subsectionshall
+include circumstances inwhichthe subject police officer failed to:
+(A) Intervenein or subsequently report any use offorce incident in which
+the subject police officer observed another law enforcement officer, including an MPD officer,
+utilizing excessiveforce or engaging in any typeofmisconduct, pursuantto MPD General Order
+901.07, its suecessor directive, ora similarlocal or federal directive; or
+“(B) Immediately reportto their supervisorany violations ofthe rules and
+regulations oftheMPD committed by any other MPD officer, and each instanceoftheir useof
+force or auseofforce committed by another MPD officer, pursuant to MPD General Order
+201.26, or any successordirective.”,
+(2) Subsection (h) isamended by striking thephrase “subsection (g)” and
+insertingthephrase “subsection (g) or (g-1)” in its place,
+Sec. 3. Chapter 3 ofTitle 14ofthe DistrictofColumbiaOfficial Code is amended as
+follows:
+(a) Section 14-310(b)(4) is amended as follows:
+(1) Subparagraph (B) is amended by strikingthe phrase “whom the victim has”
+and inserting thephrase “whoma victimunder 18 years ofage has” in its place.
+(2) Subparagraph (C) is amended by strikingthe phrase “the victim” and inserting
+the phrase “avictim who is under 18 years ofage” in its place.
+(b) Section 14-31 1(b)(4) is amendedas follows:
+(1) Subparagraph (B) is amended by striking the phrase “with whom the victim
+has” and insertingthe phrase “with whom avictim under 18 years ofage has” in its place.
+(2) Subparagraph (C) is amended by striking the phrase “the victim” and inserting
+the phrase “avictim who is under 18 yearsofage” in its place.
+(©) Section 14-312(b)(5) is amended as follows:
+(1) Subparagraph (B) is amended by strikingthe phrase “with whom thesexual
+assault victim has” and inserting the phrase “with whom a sexual assault victim under 18 years
+ofage has” in its place.
+(2) Subparagraph (C) is amended by striking thephrase “the sexual assault
+victim” and inserting the phrase “a sexual assault victim who is under 18 years ofage” in its
+place.
+2
+
+ENROLLED ORIGINAL
+Sec. 4. Applicability.
+Section2 shall expire on theapplicability dateofsection 105ofthe Comprehensive
+Policingand Justice Reform Amendment Act of 2022, effectiveApril 21, 2023 (D.C. Law24-
+345; 70 DCR 953).
+Sec. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statementofthe Budget Director as the fiscal impact
+statementrequired by section 4a ofthe General Legislative Procedures Act of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 6, Effective date.
+This act shall takeeffectfollowing approval by the Mayor (orin theeventofveto by the
+Mayor, actionby the Council to override the veto) and shall remain in effect forno longerthan
+90 days, as provided foremergency acts ofthe Council ofthe DistrictofColumbia in section
+412(a)ofthe District ofColumbia Home Rule Act, approvedDecember24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+fin
+‘hairman
+Councilof the DistrictofColumbia
+UNSIGNED
+Mayor
+Bistisbahsymbls25
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DG, 20004
+[ ]ITEMONCONSENTCALENDAR
+DOACTION FinalReading
+[X]VOTEDATE Octobe7r,2025,
+[X]VOICEVOTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE-Result
+[Gouriier fegunil Merber Gone Meret
+Chairman Mendelson) X Henderson Pinto x
+Alen x LewisGeorge White
+B onds x M eDufie White
+x Nadeau
+x Patker
+aE:
+ie ic NV:PresNeotnVottin,g
+CERTIFICATION RECORD
+‘Secrettaorthye Council

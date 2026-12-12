@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -33,39 +35,37 @@ I urge the Council to take prompt and favorable action on the enclosed legislati
 Sincerely,
 Muriel Bowser
 
-~
-~ son
-4 a11: the :mrequest of the Mayor
+~ ~~
+3 ~Phil Mendelson
+4 at the request of the Mayor
 5
-6 ABILl
-1
-8,
+6 A BILL
+7
+8
 9
 10
-11 IN IBE COUNCII. OF THE DISTRICT OF COLlThmIA
+11 IN THE COUNCIL OF THE DISTRICT OF COLUMBlA
 12
 13
 14
 15
 16
-l7
-18, Jo app.roi.i-e, on an., eme.Jrgency basis. Mod.m,cation Nos. MD4, M05 .and M06 to Contract No.
-19 C\Vl 06884 with See Foreva·F oW1drion. and to authorize paym.ent for the goods and
-20 services reoeived and to be J,ece:i.ved unde:r the m'Odmcaticms.
+17
+18 To approve, on an emergency basis, Modification Nos. M04, MOS and M06 to Contract No.
+19 CW106884 with See Forever Foundation, and to authorize payment for the goods and
+20 services received and to be received under the modifications.
 21
-22 BE IT ENACTED BY THE COUNCil.. OF THE ]JJS.1R.ICT OF COLUMBIA. Th.at tlns
-23 act may be cited as the ..M oditicmon Nos. M04. . :M0:5 and :fi,,ffl6 ·to Contract No. C\Vl 068&4 wnh
-24 See Forever Fmmdation Approval and Payment Authorization Emergency Act of 2026".
-2S Sec. 2 .. Ptunmnt to section 451 of the District ,of Co.Jmnbja Home Rule Act. approved.
-26 Dooembe:r·24, 1'973, i(87 Stat :803; D.C. O:ffi.cia] Code§ 1-204.51), and not\\~g Ire
-27 requiirem;ems of section 202 of the Procmr,eme:nt P:ractices. R.efo:nn Act of 2010~e .ffecin""e April ,&.
-28. 20.11 (D.C. Llfflr l8-371~ D.C. Official Code§ 2-352.02), the Cmmtil apprcn.""es,Modifica.bcm
-29 Nos. M04 M05 and :t\1106, to Contta.ct No. C\Vl068S4 wiffl See F·o:rever Foundamon and
-7
-30 mnhomes payment in tbenot-to~ex.ceed ammmt: of$3,968,9:57.8:5 for the goods and,se:rv]ces
-31 received and to be·r eceived.u nder the llilOd.mcatiODB.
-32 Sec. 3,_ Fiscal impact natement
-1
+22 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+23 act may be cited as the "Modification Nos. M04, MOS and M06 to Contract No. CW106884 with
+24 See Forever Foundation Approval and Payment Authorization Emergency Act of 2026".
+25 Sec. 2. Pursuant to section 451 of the District of Columbia Home Rule Act, approved
+26 December 24, 1973 (87 Stat. 803; D.C. Official Code§ 1-204.51), and notwithstanding the
+27 requirements of section 202 of the Procurement Practices Reform Act of 2010, effective April 8,
+28 2011 (D.C. Law 18-371; D.C. Official Code§ 2-352.02), the Council approves Modification
+29 Nos. M04, MOS and M06 to Contract No. CW106884 with See Forever Foundation and
+30 authorizes payment in the not-to-exceed amount of $3,968,957.85 for the goods and services
+31 received and to be received under the modifications.
+32 Sec. 3. Fiscal impact statement.
 
 33 The Council adopts the fiscal impact statement of the Chief Financial Officer as the fiscal
 34 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
