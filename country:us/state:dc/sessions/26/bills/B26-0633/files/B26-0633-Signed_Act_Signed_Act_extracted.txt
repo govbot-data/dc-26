@@ -1,0 +1,161 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT.
+D.C. ACT 26-331
+IN THE COUNCILOFTHE DISTRICTOFCOLUMBIA,
+MAY 30, 2026
+‘To amend, on atemporary basis, the Open MeetingsActto clarify thedefinition ofmeeting, to
+provide forapublic body’sability to bebriefed about potential terrorist or public health
+threats so longas no official action istaken, to exempt from theact meetings between the
+Council and theMayor provided that noofficial action is taken at such meetings, and to
+provide that ameeting shall be deemed opento the public ifthe public bodytakes steps
+reasonably calculated to allow the public to view orhearthe meeting while the meeting is
+taking place, or,ifdoing so is not technologically feasible, assoonthereafter as
+reasonably practicable; and to amend section 5710ofTitle 3 oftheDistrict ofColumbia
+Municipal Regulations to further clarify the applicability date for expanded financial
+reporting requirements forcertain boards and commissions.
+BE IT ENACTED BY THECOUNCILOF THE DISTRICTOFCOLUMBIA,Thatthis
+act maybe cited as the “Open Meetings Clarification Temporary Amendment Actof2026”.
+Sec. 2. The OpenMeetings Act, effective March 31, 2011 (D.C. Law 18-350; D.C.
+Official Code § 2-571 etseq.), is amended as follows:
+(a) Section 404 (D.C. Official Code § 2-574) is amended asfollows:
+(1) Paragraph (1) is amended to read asfollows:
+“(1)(A) “Meeting” meansany gathering ofaquorum ofthemembers ofapublic
+body, including hearings and roundtables, whether formal or informal, regular, special, ot
+emergency, atwhich themembers consider, conduct, or advise on public business, including
+gathering information, taking testimony, discussing, deliberating, recommending, and voting,
+regardless ofwhether held in person,by telephone, electronically, or by other means of
+communication.
+“(B)The term “meeting” shall notinclude:
+“()A chance or social gathering; provided, that it is notheld to
+avoid theprovisionsofthis paragraph; or
+“(i) Apressconference.
+
+ENROLLED ORIGINAL
+“(C) Forthepurposes ofthe Councilofthe District ofColumbia, the term
+“meeting” means aregular oradditional legislative meeting, and committee meetings where
+votes are taken.”.
+(2)Paragraph (3) isamended as follows:
+(A) Subparagraph (E) is amended by striking the phrase“; or” and
+inserting a semicolon in its place;
+(B) Subparagraph (F) is amended by strikingtheperiod atthe end and
+inserting the phrase“; or” in itsplace.
+(C)Anewsubparagraph (G) is added to read as follows:
+“(G) The CriminalJustice Coordinating Council.”.
+(b) Section 405 (D.C. Official Code § 2-575) is amended as follows:
+(1) Subsection (a) is amended as follows:
+(A) Paragraph (2) isamended by strikingthephrase “; or” and inserting a
+semicolon in itsplace.
+(B) Paragraph (3) is amended by striking the phrase “televised.” and
+inserting the phrase “televised: or” in its place.
+(C)A newparagraph (4) isadded to read as follows:
+“(4) The public body takes stepsreasonably calculated to allow the public to view
+or hear the meeting while the meeting is taking place, or, ifdoing so is not technologically
+feasible, as soonthereafter as reasonably practicable.”.
+(2) Subsection (b)(8) is amended to readas follows:
+(8) To discuss and take action regarding specific methods and procedures to
+protect the public or apublic body from existingorpotential terroristactivity orothersubstantial
+dangers to public health and safety, or to receive briefings by staffmembers, legal counsel, law
+enforcementofficials, or emergency service officials concerningthese methods and procedures;
+provided, thatdisclosure could endanger the public orthepublic body;”.
+(3) Subsection (f) is amendedtoread as follows:
+*()Notwithstanding anyprovision ofthis act,the Council may adopt itsown rules to
+ensure the District'sopen meetings policy, as established in section 402, ismetwith respect to
+gatherings ofcouncilmembers; provided, that unless the Council adopts rules pursuant to this
+subsection, this titleshallapply to the Council.”
+(4A)new subsection (h) is added to read as follows:
+“(h) This title shall not apply to a meeting between membersofthe Council and the
+Mayor; provided, that no official action is decided at the meeting.”.
+(c) Section 406 (D.C. Official Code § 2-576) is amended as follows:
+(1)Paragraph (1) isamended by striking the phrase “Except for emergency
+meetings, a public body shall provide” and inserting the phrase “Apublic body shall attempt to
+provide” in itsplace.
+
+ENROLLED ORIGINAL
+(2) Paragraph (3) is amended by striking thephrase“Notwithstanding thenotice
+requirementofparagraph (2) ofthis subsection, except” and insertingtheword“Except” inits
+place.
+(3) Paragraph (4) is amended by striking the phrase“urgentmatter,” and inserting
+the phrase “urgentmatter, and notwithstanding paragraphs (1) and (3) ofthis subsection,” in its
+place.
+(@ Section 407(a) (D.C. Official Code § 2-577(a)) is amended as follows:
+(1) Paragraph (1) is amended to read as follows:
+“(1) Reasonable arrangements are madeto accommodate the public’srightto
+attend the meeting, or stepsare taken that are reasonably calculated to allowthe public toviewor
+to hear the meeting while the meeting is taking place, ot, ifdoing so is nottechnologically
+feasible, as soon thereafter as reasonably practicable;”.
+(2) Paragraph(3) isamended by striking the phrase “taken by roll call” and
+inserting the word “recorded”in its place.
+(c) Section 409(a) (D.C. Official Code § 2-579(a)) isamended by striking the phrase
+“Council meetings”and insertingthephrase “meetingsand gatheringsofcouncilmembers” in its
+place.
+Sec. 3. Section 5710.3ofTitle3 ofthe District ofColumbia Municipal Regulations (3
+DCMR§ 5170.3) is amended to read as follows:
+“5710.3. This section shall not apply before October 17, 2026.”.
+Sec. 4. Applicability.
+This act shall apply as ofMarch29, 2026.
+See. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statement ofthe Budget Director asthe fiscal impact
+statement required by section 4a ofthe General Legislative ProceduresAct of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 6. Effective date.
+(a) This act shall take effect following approvalof the Mayor (or inthe eventofveto by
+the Mayor, action by the Councilto overridethe veto) and a 30-day period ofcongressional
+reviewas provided in section 602(c)(1)ofthe District ofColumbia Home RuleAct, approved
+
+ENROLLED ORIGINAL
+December24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(¢)(1)).
+(b)This act shall expire after 225 days ofits having takeneffect.
+Chairman
+Councilofthe DistrictofColumbia
+UNSIGNED
+Mayor
+District ofColumbia
+MAY 29, 2026
+
+COUNCIL OFTHE DISTRICOTFCOLUMBIA
+WASHINGTON, DC, 20004
+1ITEMONCONSENT CALENDAR:
+First Reading
+[XJACTION
+March31,2028
+[DX]VOTEDATE
+[X]VOICEVOTE ‘Approved
+RECORDEDVOTEONREQUEST Allon, LewisGeorge,andT.White
+ABSENT
+[}ROLLCALLVOTE~Result
+(GounciMember [Aye [Nay [NV [AB [Ree] Counci Member [Aye [Nay[NV [AB [Rec] CouncilMember [Aye [Nay [NV [AB [Rec
+‘Chalman Mendelson] X Feumin x Pinto x
+Alen x Heneerson x R.White
+Bonds Lewis George x White x
+Crawtord Nadeau x
+Felder Parker x
+X-Indicate Vote AB Absent NV--Present,NotVoting Rec-Recused
+CERTIFICATIONRECORD
+wetothetCoundl wpe ee
+Docket No.826-0699
+[ ]ITEMON CONSENTCALENDAR:
+IX ACTION Final Reading
+(X]VOTEDATE M6a,20y26
+ixivomcevore ‘Approved
+RECORDED VOTE ON REQUEST Allen,and LewisGeorge
+ABSENT
+[ JROLLCALLVOTE-Result
+[CounciiMember [Aye [Ney [NV [AB [Rec[GounciMember [Aye [Nay|NV [AB [Rec|CounciMember [Aye [Nay [NV [AB [Rec
+ChairmanMendetson] x Frumin x Pinto
+Allen x Henderson x White
+LewisGeorge x T. White
+Nadeau x
+Patker x
+AB Absent NV Present, NotVoting Rec-Recused
+CERTIFICATIONRECORD
+“19-3
+oe ahColne E Date

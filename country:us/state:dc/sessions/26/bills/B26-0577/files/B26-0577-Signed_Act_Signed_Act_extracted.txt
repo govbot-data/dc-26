@@ -1,0 +1,145 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT26-271
+IN THE COUNCIL OF THE DISTRICTOF COLUMBIA
+MARCH 2, 2026
+To amend, onan emergencybasis, section47-813 ofthe District ofColumbia Official Code to
+provide formoretimely classification changes forcommercial properties thatareto be
+put to residential use, toprovidefor anapplication process to make classification
+changes, to provide for appeal rightsif such application is denied, and to provide fora
+claw back in the eventthereal property is nottimelyput to residential use.
+BE IT ENACTED BYTHE COUNCILOF THE DISTRICT OF COLUMBIA, That this
+act maybecited asthe “Residential Building Permit Classification EmergencyAmendmentAct
+of2026”.
+Sec. 2. Section47-813ofthe DistrictofColumbia Official Code is amended as follows:
+(a) Subsection (c-9)(2) is amended as follows:
+(1) Subparagraph(A) is amended to read as follows:
+“(2)(A) Except as otherwise provided in this paragraphand subject to paragraphs
+(4) and (5)ofthis subsection, Class 1A Property shall be comprised of:
+“(i) Residential real propertythatis improved and its legal useis
+fornontransient residential dwelling purposes, and that is not Class 1B Property; provided, that
+such propertymay be used to host transient guestspursuant to an unexpired short-termrental
+license endorsement issuedpursuantto § 30-201.04; or
+“(i) Real property ora portionofreal property for which a
+buildingpermithas been issued:
+“()To construct anew improvement forpredominantly
+nontransient residential dwellingpurpose; or
+“(I1) To substantially rehabilitatethat portion orall ofan.
+existingimprovementforexclusivelynontransient residential dwellingpurposes.”.
+(2) Subparagraph (C) is amendedby strikingthe phrase “designated as” and
+insertingthe phrase “designated solely as” in itsplace.
+
+ENROLLED ORIGINAL
+(b) The lead-in language ofsubsection (d-2) is amended by striking the phrase “Class 3
+Property orClass 4 Property,”andinsertingthephrase “Class 2 Property, Class 3 Property, or
+Class 4 Property,” in its place.
+(©)Anew subsection (d-4) is added to read as follows:
+“(¢-4)(1)Ifreal property changes classification to Class 1AProperty asdefined in
+subsection (¢-9)(2)(A)Gi) during the period:
+“(A) October 1 through March 31ofthe tax year, the newly reclassified
+Class 1A Property, or the portionthereof used exclusively forresidential purposesifalready
+improved or assessed under § 47-829, shall be taxedatthe Class 1AProperty tax rateforthe
+entire taxyear; or
+“(B)April | through September 30 ofthe tax year, the newly reclassified
+Class 1A Property, or theportion thereof used exclusively forresidential purposes ifalready
+improved orassessedunder § 47-829, shall be taxed at the Class 1A Property tax rate forthe
+second installmentonly.
+“(2) The ownershall apply forachange ofclassification to Class 1AProperty as
+defined in subsection (c-9)(2)(A)(ii) ofthis section and shall promptly providecomplete
+documentation in amanner prescribed by the Chief Financial Officerto substantiate any such
+classification change before it shall be effective.
+“(3)Achange in classification to Class 1AProperty as defined insubsection (c-
+9)(2)(A)()ofthissection shall be effective beginning inthehalf tax yearforwhichapplication
+is madeunderparagraph (2) ofthis subsection.
+“(4) Lfchange in classification to Class 1AProperty asdefined in subsection(c-
+9}(2)(A)Gi)ofthis section is determined to beerroneous because the real property was notput to
+predominantly residential useby the earlierofeither the issuanceofany neworamended
+certificate ofoccupancy (temporary orpermanent) forany partofthe improvementthereon, or 3
+years from issuanceofthe building permit, orthe building permit expiredand wasnotrenewed
+within one year, the Chief Financial Officershall reclassify and tax the real property without
+limitation foreach tax yearorhalftax yearin which the real property was improperly classified
+as Class 1AProperty, subject only to subsection(d-1)(5)(A-i) ofthis section,iftheproperty is
+determined to be Class 3 Property orClass 4 Property, orsubsection (d-2)ofthis section. In the
+eventofsuchreclassification, penalty and interest shall be added beginning from the day the
+correctamount oftax should have been due butnot paid ifthe property had been properly
+classified.
+“(5) Within45 days from the dateofthe noticeofdenial of Class 1AProperty
+reclassification underthis subsection, theowner may petition for anadministrative reviewofthe
+rescission ordenial and appeal from a final determinationthereofto the same extent as ifthe
+appeal were filed under § 47-825.01a(d)(2).
+(6) Notwithstanding the time limitations in paragraphs(4) and (5)ofthis
+subsection, the ChiefFinancial Officer, in his or her discretion, may grantan extension oftime to
+2
+
+ENROLLED ORIGINAL
+comply or waivepenalty and interestassessed pursuant toparagraph (4) ofthissubsection to
+prevent an undue hardshipto the owner.
+“(7)The provisions ofthis subsection, subsection (c-9)(2)(A)(ii)ofthis section,
+and § 47-829 shall not supersede therequirement to timely file for mixed-use classification for
+the upcomingtaxyearpursuant to subsection (f) ofthis section, whenthe annual assessmentfor
+such upcomingtaxyearis made under § 47-824 and the certificate ofoccupancy (final or
+temporary) was issued.”.
+Sec. 3. Section 2(a)oftheAvanti Real Estate Services, LLC Real PropertyTax Relief
+Emergency Actof2025, effective December 3, 2025 (D.C.Act 26-213; 72 DCR 13682), is
+amended by striking the phrase“Avanti Real Estate Services, LLC; provided, that the Property is
+occupied by Avanti Real Estate Services, LLC and is used to furtherthe purposesofproviding
+real estate and brokerage services, specializing in creating generational wealth through
+homeownership, employing District residents, and providing education and training for
+employment opportunities and careers within the real estate industry”and inserting thephrase
+“Avanti RealEstate Services, LLC” in its place.
+See. 4. Section2(a) oftheAvanti Real Estate Services, LLC Real PropertyTax Relief
+TemporaryAct of2025, enacted on December 19, 2025 (D.C.Act26-237; 73 DCR 68), is
+amended by striking thephrase“Avanti Real Estate Services, LLC; provided, that the Property is
+occupied byAvanti Real Estate Services, LLC andis used to furtherthe purposes ofproviding
+real estate andbrokerage services, specializing in creating generational wealththrough
+homeownership, employingDistrictresidents, and providing education and training for
+employment opportunities and careers within the real estate industry” and inserting thephrase
+“Avanti Real Estate Services, LLC” in its place.
+Sec. 5.Applicability.
+This act shall apply as ofJanuary28, 2026.
+Sec. 6. Fiscal impact statement.
+‘The Council adopts the fiscal impact statement ofthe BudgetDirector asthe fiscal impact
+statement required by section 4a ofthe General Legislative ProceduresAct of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Cod§e 1-301.47a).
+Sec. 7. Effective date,
+Thisact shall take effect following approval by the Mayor(orin the event ofveto by the
+Mayor, actionby the Council to override the veto), and shall remain ineffect forno longerthan
+90 days, as provided for emergency actsofthe Council ofthe District ofColumbia in section
+
+ENROLLED ORIGINAL
+412(a)ofthe District ofColumbia Home RuleAct, approved December24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+‘hairman
+Councilofthe DistrictofColumbia
+APPROVED
+MARCH 2, 2026
+
+COUNCILOF THE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+[IITEM ONCONSENTCALENDAR
+[xyacrion FinalReading
+[X]VOTE DATE February 3, 2026
+{X]VOICEVOTE ‘Approved
+RECORDEDVOTE ONREQUEST
+ABSENT
+[]ROLLCALLVOTE —Resuit
+Counc Member [Aye |Nay|Nv [AB [Rec|CounciMember [Aye |Nay| Nv [AB [Ree] Counc Member [Aye [Nay [NV [AB [Ree
+C hairmanMendelson]X Frumin x Pinto
+Allen x Henderson x R. White
+B onds x LewisGeorge _| x T.White
+Doni x Nadeau x
+Felder x Parker x
+X-IndicateVote ‘AB~Absent NV.Present,Not Voting Rec-Recused
+CERTIFICATIONRECORD
+210° We
+‘SecretaryTotheCounc
+Date

@@ -1,0 +1,1873 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+D.C. ACT 26-128
+INTHE COUNCILOF THE DISTRICTOF COLUMBIA.
+AUGUST 11, 2025
+Torequire the DepartmentofHousing and Community Developmentto createatangled title
+information sheetand torequire funeral service providers togivethe information sheetto
+survivorsofadeceased Districtresident; to amendTitle 18ofthe DistrictofColumbia
+Official Code to allow forthecreationof a will registryand to establish a single family
+home rehabilitationprogram; to amendTitle47ofthe DistrictofColumbia Official Code
+to establishpayment plans forthepaymentofdelinquentreal property taxes; to amend
+the DepartmentofBuildingsEstablishmentActof2020 to require thatcertain
+information regarding vacant and blightedbuildingsbe included in Strategic Enforcement
+Plans;to amend An Act To provide forthe abatementofnuisances inthe District of
+Columbiaby theCommissionersofsaid District,and forother purposesto amend
+definitions, factors forestablishingvacaney orblight, and exemptions from registration,
+to requirethe submission of vacant buildingmaintenance plans, and toallow the Mayor
+to petition the SuperiorCourtofthe District ofColumbia forvacantproperty receivership
+actions; toamend Title 47of the District ofColumbia Official Codeto establish
+proceduresgoverningan appealof adeterminationofvacancy; to amend theAbatement
+and CondemnationofNuisance Properties OmnibusAmendment Actof2000 toprovide
+adefinition fortheterm “blightedarea”:to amend the Construction CodesApproval and
+AmendmentsActof 1986 to requiretheDepartmentofBuildings to establish an.
+expedited permit review process forcertain construction and building permitsforClass3
+and4 properties; toamend Title47 oftheDistrict ofColumbia Official Code to establish
+new tax ratesforClass3 and4properties, toestablish anew process fortax salesof
+Class3 and 4 properties, to establish ataxcredit fortherenovationorrehabilitation of
+Class3 or4 properties, and toestablishatax abatementforthe renovation or
+rehabilitationofClass 3 or4propertiesthatareused forcommercial purposes.
+BEITENACTED BYTHE COUNCILOF THE DISTRICTOF COLUMBIA,Thatthis
+actmay becited asthe“VacanttoVibrantAmendmentActof2025”.
+
+ENROLLED ORIGINAL
+TABLE OFCONTENTS
+TITLE I. PREVENTION OFVACANTAND BLIGHTED PROPERTIES.
+e
+SUBTITLEA.TANGLED TITLE INFORMATION SHEET.. w
+SUBTITLE B. WILL REGISTRY... w
+SUBTITLE C. SINGLE FAMILY HOME REHABILITATION PROGRAM......ssss0000 n
+SUBTITLE D. REAL PROPERTYTAX PAYMENTPLANS. A
+TITLE I. VACANTAND BLIGHTED PROPERTY REGISTRATION REFINEMENTS
+sesssssscesssessscscsseee 11
+TITLE IIL. VACANTAND BLIGHTED PROPERTYINCENTIVESANDTAXES..........
+SUBTITLEA. EXPEDITED PERMIT REVIEW FOR VACANT AND BLIGHTED
+PROPERTIE!
+SUBTITLE B. VACANTAND BLIGHTED PROPERTY TAX RATE!
+SUBTITLE C. FORECLOSURE BYTHE OFFICE OFTHEATTORNEYGENERAL
+OFVACANTAND BLIGHTED PROPERTIES..
+SUBTITLE D. VACANT AND BLIGHTED HOME REVITALIZATION TAX
+CREDI
+SUBTITLE E. TAXABATEMENT FORTHE REDEVELOPMENT OFVACANT AND
+BLIGHTED COMMERCIAL PROPERTIES. 41
+TITLE IV.APPLICABILITY; FISCALIMPACT STATEMENT; EFFECTIVE
+DATE.
+
+ENROLLED ORIGINAL
+TITLE I. PREVENTION OF VACANTAND BLIGHTED PROPERTIES.
+SUBTITLE A.TANGLED TITLE INFORMATION SHEET.
+Sec. 101. Definitions.
+For purposesofthis subtitle, the term:
+(1)“Department” means the DepartmentofHousing and Community
+Development.
+(2)“Funeral services establishment” shall havethe same meaning as set forthin
+section 3(11)ofthe District ofColumbia Funeral Services RegulatoryAct of 1984, effective May
+22, 1984 (D.C. Law 5-84; D.C. Official Code § 3-402(11))..
+(3) “Heir” shall have the same meaning as set forth in section 101(c)ofthe
+DistrictofColumbia Probate Reform Act of 1980,effective June24, 1980 (D.C. Law 3-72; D.C.
+Official Code § 20-101(c))..
+(4) “Legatee”shall havethe same meaning assetforth in section 101(g) ofthe
+District ofColumbia Probate ReformAct of1980, effective June24, 1980 (D.C. Law3-72; D.C.
+Official Code § 20-101(g)).
+(5) “Survivorof the deceased”means any individual withwhom funeral services
+are being arranged.
+Sec. 102. Tangled titledisclosure.
+(a)No laterthan 180 days afterthe effectivedate ofthis subtitle, the Department shall, in
+consultation withthe Superior Courtofthe District ofColumbia and legal service providers,
+create and make publicly available a tangled title information sheetdetailing the steps necessary,
+afterthe deathof a real property owner, to legally transfer thereal property to a decedent's heirs
+orlegatees. The information sheetalso shall include informationon legal service providers who
+offer low-cost or no-cost representationin estate administration cases.
+(b)(1) No laterthan 5 days after the final disposition ofthe deceased, or at thetime of
+providing to survivorsofthe deceased anydeath certificateordeath certificatesordered by the
+funeral services establishment from the Department ofHealth, whichever occurs first, a funeral
+service establishmentshallprovidethe tangled title information sheet madeavailablebythe
+Departmentto survivorsof thedeceased.
+(2) Afuneral service establishmentthat fails to providea tangled titleinformation
+sheetpursuant to paragraph(1)ofthis subsection maybe subjectto acivil penalty nottoexceed
+$100 for eachoffense.
+SUBTITLE B. WILLREGISTRY.
+Sec. 111.Title 18ofthe District ofColumbia Official Code is amended as follows:
+
+ENROLLED ORIGINAL
+(a) Thetableofcontents is amended by adding a newchapterdesignationtoread as
+follows:
+“10. Will Registry.”.
+(b)Anewchapter 10 is addedto read as follows:
+“Chapter 10. Will Registry.
+“18-901. General provisions.
+“18-902. Depositofwill intestator’slife.
+“18-903. Custodian ofwill upon death oftestator.
+“§ 18-1001. General provisions.
+“(a)The provisions ofthissectionare solely for the purposeofproviding a safe and
+convenient repository for awill.The filingofawill with the registry shall not createany
+presumption asto the authenticity ofthe document, its signatures, orits admissibility in probate.
+Adeposited will shall notbe treated differently by theProbate Courtsolely becauseithas been
+deposited.
+“(b)The Register ofWillsshall not be liable forthe loss ofany document
+submittedto the registry.
+“(c) The RegisterofWills shall keep an indexofall wills deposited under this
+chapter.
+“§ 18-1002. Depositofwill in testator’s lifetime.
+“(a) Beginning January 1, 2028, an original will may be deposited by a domiciliary
+testator, thetestator’sagent, or the testator’s attorney, withthe RegisterofWills for safekeeping.
+‘The will shall be delivered and shall not beopened, exceptas provided in this section.
+“(b) Uponpaymentoftherequired fee, the RegisterofWills shall give a receipt.
+“(c)The will shall be enclosed inasealed wrapper, which shall haveendorsedon it“Will
+of”,followedby:
+“(1)Thenameofthe testator;
+“(2)Thetestator’s address intheDistrict ofColumbia;
+“(3)Thenameofthe personorpersons whomthetestatornominated inthe willto
+serveas a personal representativeupon the testator’sdeaths; and
+«(4)The testator’s Social Security number, ifavailable.
+“(@) The RegisterofWills shall endorseon the sealed wrapper containingthe will:
+“(1)The date itwasreceived; and
+“(2)The nameofthe person fromwhom itwas received.
+“(@)(1) Exceptas provided inparagraph (2)ofthissubsection, duringthe lifetimeofthe
+testator, adepositedwill may be delivered only to the testator orto aperson authorized bythe
+testator in writing to receive it.
+“() Ifa testatoris adjudicatedincapacitatedoran investigationorproceeding has
+been initiated inaccordance with § 22-931 efseq., orin accordance withChapter 5ofTitle21,
+andthe willwasdeposited with theregistry lessthan one year from the adjudication or
+investigation, a court-appointed guardian, conservator, guardianad litem, orcounsel inthe
+4
+
+ENROLLED ORIGINAL
+proceedings may be authorized to unseal and examine a deposited willoftestator under
+proceduresdesigned to maintain the confidential characterofthe document, to the extent
+possible, and to ensure that itwill be resealed and kept on deposit afterthe examination. Ifthe
+will ofan incapacitated testatorhas beendepositedcontinuously formore than one year, the will
+cannot be unsealed without acourt order.
+“§ 18-1003. Custodian ofwill upondeathoftestator.
+“(a) Upon notificationofthetestator’s death, theRegister ofWills shall:
+“(1) Unseal thewill;
+“(2) Deliverthe will to the Probate Courtfor filing in accordance with § 18-110.
+“(b)Ifthe testatorwas nota domiciliary ofthe DistrictofColumbia atthetimeofdeath,
+the RegisterofWills, uponorderofthe Probate Court, shall transfer the registered will to the
+probate officer or RegisterofWills for the county orstatewhere the decedent isalleged tohave
+been domiciled at thetimeofdeath.”.
+SUBTITLE C. SINGLE FAMILY HOMEREHABILITATION PROGRAM.
+Sec. 121. Definitions.
+Forpurposes ofthis subtitle, theterm:
+(3) “Area median income”means the area median incomeofthe Washington
+Metropolitan StatisticalArea as setforth in the periodic calculationprovided by the U.S.
+DepartmentofHousing and Urban Development.
+(2) “Department” means the DepartmentofHousing and Community
+Development.
+(3)“Eligible homeowner” means an ownerorowners who:
+(A) Ownsa single-family residential property;
+(B) Hasahousehold income that is 80%ofareamedian incomeor less;
+(C) Has resided inthe single-family residential property as aprimary
+residence forat least 3 years;
+(D) Is current on all mortgage payments for the last 3 months;
+(E) Is current on all District and federal taxes; provided,thatan owner
+who hasnotdefaulted on arealproperty taxpaymentplan entered into pursuant to D.C. Official
+Code § 47-811.05 andremains current onreal propertytaxesthat comedue shallbeconsidered
+currenton District real propertytaxes for purposes ofdetermining eligibility under this
+paragraph; and
+(F) Possesses currenthomeowners insurance.
+(4) “Single-family residential property” shallhave the same meaning as set forth
+inD.C. Official Code § 47 803(6).
+Sec. 122. Single-family homerehabilitation program.
+(a)The Departmentmay offer single-family home rehabilitation grants to eligible
+homeowners to pay for:
+
+ENROLLED ORIGINAL
+(1)Accessibility modifications to adjustphysical barrierswithin the property for
+persons with limited mobilityorotherphysical impairment;
+(2) Repairs to,orreplacement of, the roof;
+(3) Renovationsto correct code violations, including lead-based painthazard
+reduction and replacing or repairingdrywall or damaged flooring;
+(4) Energy-related improvements;
+(5) Repairs to the foundation ortoaddress other significant structural damage; or
+(6) Repairs to,or replacementof, electrical, plumbing, orheating and cooling
+systems.
+(b)(1) The Departmentshall workwith qualifyingapplicantsto develop a scope of work,
+select a licensedand certified contractor, and managethe construction.
+(2)Any paymentsto contractors shall be made by the Department on behalf of
+eligiblehomeowners.
+(c) The Mayor, pursuant to Title Iofthe District of ColumbiaAdministrative Procedure
+Act, approved October21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 ef seq.), shall issue
+tules to implementtheprovisionsofthis section.
+SUBTITLED. REALPROPERTYTAX PAYMENT PLANS.
+Sec. 131. Title47ofthe District ofColumbia Official Code isamended as follows:
+(a) Chapter 8 is amended as follows:
+(1) The table ofcontents is amended by adding a new sectiondesignationto read
+asfollows:
+“47-811.05. Real property tax payment plans.”.
+(2) Anewsection 47-811.05 is addedtoreadas follows:
+“§ 47-811.05, Real property taxpayment plans.
+“(a) For purposesofthis section,theterm:
+“(1) “Eligible homeowner” means an ownerorowners who receives the
+homestead deduction pursuant to § 47-850 and:
+“(A) Can demonstrate hardship;
+“(B)Has a household adjustedgross income that is lessthan$125,000,
+increasedannually, beginning October 1, 2025, by the seniorordisabled cost-of-living
+adjustment; provided, thatifthe adjustment does not result in a multiple of$50, the adjustment
+shall be rounded to thenext lowestmultipleof$50;
+“(C) Hasbeendetermined to have apermanent and total disability by the
+Social SecurityAdministration,is receiving Supplemental Security Income orSocial Security
+Disability Insurance, is receiving disability annuities pursuant to the Railroad RetirementActof
+1974, approved October 16, 1974 (88 Stat. 1305; 45 U.S.C. § 231 etseq.), oris receiving federal
+or District ofColumbiagovernment disabilitypayments; or
+“(D) Is 65 yearsofageor older.
+“(2) “Tax liabilities”means both real property taxesthataredelinquent and real
+6
+
+ENROLLED ORIGINAL
+propertytaxes that arecurrently duebutnot yetdelinquent. The term“tax liabilities”doesnot
+include:
+“(A) Business Improvement District(“BID”) taxes;
+“(B) Tax IncrementFinancing (“TIF”) payments;
+“(C) Payments In Lieu ofTaxes (“PILOTS”);
+“(D) SoutheastWaterand Sewer(“SEWS”)assessments;
+“(E) Special EnergyAssessment assessments; or
+“(F)Amounts certified by external agencies pursuant to § 47-1340.
+“(b) Real propertytax paymentplans with eligible homeowners are authorized for all
+amountsdueasreal propertytax liabilities subjectto thefollowing termsand conditions:
+“(1) Eligibility forapaymentplan shall be based onthe criteria set forth in the
+definition of“eligible homeowner” in subsection(a)(1)ofthis section;
+“(2) Payment plans may be computedona 12-month, 18-month, or 24-month
+basis, and tax liabilities are to be paid inequal installments overthe period agreed to in writing
+by the eligible homeowner pursuant tothe terms ofthepaymentplan;
+“(3)No down paymentshall be required;
+“(4) Payments may be madeby direct ACHdebitfromthe eligiblehomeowner’s
+bankaccountto the District or by check ormoney orderpayableto the “DCTreasurer”, and, if
+there areinsufficient funds for thedebitorcheck, the eligible homeownershall also be liable for
+afee imposed by the District forthe dishonored payment;
+“(5)Aneligible homeownercannothave morethan one paymentplan active at a
+time;
+©)An eligible homeownercannot apply forapayment plan forperiods covered
+under a payment planthat he or she previously defaulted on;
+“(7)Ifthere is areclassificationofa property,ahomestead orsenior/disabled
+audit, ofthe grantingof a tax reliefapplication during theterm oafpayment plan, the existing
+paymentplan shallterminate, and the eligiblehomeownercan reapply forthe sameperiods
+covered by the terminated plan;
+“(8) Property will notbesoldatatax sale duringthetime apaymentplan is
+active;
+“(9) While enrolled inapaymentplan,aneligiblehomeowner shall remain
+current onreal property taxesthatcomedue;
+“(10)The OfficeofTaxandRevenuemay declare aneligiblehomeowner in
+materialbreachoafpaymentplan ifhe orshe fails to make the required payments; provided, that
+a material breach may not be declaredearlierthan the 65th day from the agreed upon due date
+for amissed paymentand the45th day from themailingofa notice ofrisk ofmaterial breach;
+“(11)Aneligible homeowner who has been declared in material breach ofa
+paymentplan may have hisorherpaymentplan reinstatedifhe orshe paysalumpsum equalto
+twice the regularmonthly payment due,together with the missedpayments as well asany
+payments currently due; and
+
+ENROLLED ORIGINAL
+“(12) The Office ofTax and Revenue may declare an eligible homeowner in
+default ifhe or she has failed tocure amaterial breach within 45 daysofthedate theeligible
+homeowner is declaredto be inmaterialbreach, and, ifan eligiblehomeownerisdeclared in
+default ofapaymentplan, such plan shall be void.
+“(c) Requests for real property tax payment plans to be entered into pursuant to this
+section shall be made online at MyTax.DC.gov.The Office ofTax and Revenue shall provide a
+paymentplan agreement confirmation to the eligible homeowner. Theagreement shall contain
+the following information:
+“(1)The monthly paymentamount;
+“(2) The past-due date;
+“(3) The lengthofthe plan, includingthenumberof payments;
+“(4) The totalamountagreedto be due undertheplan;
+(5) A statementofthe delinquent tax periods covered by theplan as well as an
+itemized statement oftheamounts due for each period specifying the amount due forprincipal,
+interest, penalties, andanyothercharges orfees;
+(6) A statement thattheeligiblehomeowner is requiredto remain currenton real
+property taxesduring the lengthofthe agreement, as well as an explanationofhow current
+payments should be tendered in orderto avoid misapplication ofpaymentstodelinquenttaxes;
+“(7)Abriefexplanationof how payments will be appliedto the delinquency;
+“(8A)brief explanationofthe consequencesofbreach anddefault on thepayment
+plan; and
+“(9)A statementthatpayments are to be remitted tothe District electronically by
+direct debitor by check ormoney order payableto the “DC Treasurer”, thatpaymentsmade
+electronically will be withdrawn from the eligible homeowner’s accountonthe monthly payment
+duedate, andthat, ifthere areinsufficientfunds forthe debit,the eligible homeowneralso shall
+be liablefor afeeimposedbythe District for thedishonored payment.
+“(d)(1) Ifan eligible homeowner failsto makearequired payment within 20 daysofan
+agreed-uponpayment due date, the Office of Tax and Revenue shall send a noticeofrisk of
+material breach to theeligiblehomeowner. The notice shall includeastatementthattheeligible
+homeowner isatriskofmaterial breach, the entire amountrequiredtocure the missed payment
+‘or paymentsas well as any paymentscurrently due, and abrief descriptionof the consequences
+ofamaterial breach,
+“(2)If an eligible homeowner is declaredto be in material breachofa payment
+plan, the Office ofTax andRevenue shall send anoticeofmaterialbreach to theeligible
+homeownerthatincludesaclearstatementthathe orshe has been declared in material breach,
+thedate on which the material breach was declared, theentire amount required to cure the
+missed paymentorpayments as well as any paymentscurrently due and lump sum paymentsthat
+may be required, and a clear statement thatfailure to makethe required payment will resultin
+default.”.
+(b) Section 47-1341 isamended as follows:
+8
+
+ENROLLED ORIGINAL
+(1) Subsection (a)(2) is amended to readas follows:
+(2)The noticerequired pursuant toparagraph (1)ofthis subsection shall be in
+substantively thefollowing formand may include apayment coupon orenclosed bill:
+“THIS ISANOTICE OF DELINQUENCY. FAILURE TO PAYTAXES WILLHAVE
+SERIOUS CONSEQUENCES WHICH MAYINCLUDE LOSS OFTITLETO THE
+PROPERTY.
+“Subject Property: [Identify bytaxation square, suffix, and lotnumber, orparcel and lotnumber,
+and by premisesaddress, the real property to be sold]
+“TOAVOID TAX SALEYOU MUSTPAY $ [Amount Subjectto Sale] by May 31, 20_.
+“Theamount thatyoumustpayto avoidthe tax sale may be less thanthe total amount owed on
+the real property account. This amountmay include fees or fines due to other DC agencies that
+have been certified to the Office ofTax andRevenue to be included in a tax salepursuant to D.C.
+Code § 47-1340.
+“Accordingto the Mayor’s taxroll,you ownormay have an interestin thereal property listed
+above. Notice is given that unless youpaytheamount stated above orfall within oneofthe
+limitedexemptions from thetax sale, the Office ofTax and Revenue may sell thisreal property
+at tax sale.
+“Ifthe property is soldattaxsale, the purchasermay have therightto file a lawsuit to foreclose
+on theproperty. Youmust act now to avoid additional costs and significant expenses, as well as
+potential lossoftitletothe property.
+“Paymentto the“DCTreasurer” maybe madeonline at MyTax.DC.gov ormailed(withpayment
+coupon fromtaxbill) totheOfficeof Tax and Revenue, DC Government Real PropertyTaxes,
+P.O, Box 718095, Philadelphia, PA 19171-8095 (please writeyoursquare, suffix, and lot
+numbers onthe check). You shouldkeep acopy of your proofofpaymentin case there is alater
+dispute aboutthe payment.
+“Ifpayment is notmade beforeMay 31, 20__, the amountlisted on this notice may no longerbe
+accurate. Inthatcase, you must contact the Office ofTaxand Revenueat toobtainan
+updated payoffamount.
+“YOU MAYBEELIGIBLE FORASSISTANCE, INCLUDING AHARDSHIP
+FORBEARANCE, AREALPROPERTYTAX PAYMENT PLAN, OR FREE LEGAL
+SERVICES. PLEASE SEE THE NEXTPAGE FORADDITIONALINFORMATION.
+“Should you have additional questions, please callthe Customer Service Center for theOffice of
+‘Taxand Revenueat(202)727-4TAX (4829).
+“RESOURCES FORREALPROPERTYTAXPAYERS IN THE DISTRICTOF COLUMBIA
+“Real PropertyTax Ombudsman. Homeowners and otherinterested partics may be eligible for
+assistancefromthe Real Property Tax Ombudsman. Ifyou needassistancewithatax sale or
+related property taxmatters,contact the Real Property TaxOmbudsman at
+“Classification Disputes. If your real property is classifiedas vacantorblighted andyou believe
+this classificationis incorrect, contact theVacant Building Enforcement UnitoftheDepartment
+ofBuildings at for information onhowto appeal theproperty classification.
+9
+
+ENROLLED ORIGINAL
+“Hardship Forbearance. You may be eligible to defer, orpostpone, paymentofthe past due
+amount. For informationonhowto apply forthisdeferral, please contactthe Office ofTax and
+Revenue at :
+“SeniorCitizen and Low-IncomeTax Relief. Seniorcitizensand low-income households may
+have additional rights to deferproperty taxes. Ifyouthink youmay be eligible forthis tax relief,
+please contact the Office ofTax and Revenueat formore information.
+“Additional Legal Services. Freeand reduced-cost legal services may be available to low- and
+moderate-income households. You canget a list ofservice providers from the Real Property Tax
+Ombudsman (above).
+“Housing Counseling Services. The U.S. Departmentof Housing and Urban Development
+(“HUD”) sponsors housing counselingagenciesthroughout the country thatcanprovide advice
+‘on buyingahome, renting, defaults, foreclosures, andcredit issues. You can geta list ofHUD-
+approved housing counseling agencies from theReal Property Tax Ombudsman(above).”.
+(2) Subsection (b-1)(2) is amendedto read as follows:
+“(2) The notice required pursuant to paragraph (1) ofthissubsection shall be in
+substantively the following form, and may include apayment couponorenclosed bill:
+“THIS ISANOTICEOF DELINQUENCY. FAILURETO PAY TAXES IMMEDIATELYMAY
+HAVE SERIOUS CONSEQUENCES WHICH MAY INCLUDE LOSS OF TITLETOTHE
+PROPERTY.
+“Subject Property: [Identify by taxation square, suffix, and lotnumber,orparcel andlotnumber,
+and by premises address, the realproperty to be sold]
+“TOAVOIDTAX SALE YOU MUST PAY $[AmountSubject to Sale] by [LastBusiness Day
+before tax sale]
+“The amountthatyoumust pay to avoid thetaxsale may be lessthan the total amount owed on
+thereal property account. This amount may include fees or fines due to otherDC agenciesthat
+havebeen certified tothe OfficeofTax and Revenue to be included ina tax salepursuant to D.C.
+Code § 47-1340.
+“Accordingto the Mayor’s tax roll, you own or may have an interestin the real property listed
+above. Noticeis giventhat unless youpay theamountstated above or fall within one ofthe
+limitedexemptions from the tax sale, the Office ofTaxand Revenue may sell thisreal property
+attaxsale.
+“Iftheproperty is sold at tax sale, thepurchasermay have the rightto file a lawsuit to foreclose
+on theproperty.You must act now to avoid additionalcostsand significant expenses, as well as
+potential loss oftitle tothe property.
+“Payment to the“DCTreasurer” maybe made online at MyTax.DC.gov ormailed (withpayment
+coupon from tax bill) to the Office of Tax andRevenue, DC GovernmentReal PropertyTaxes,
+P.O. Box 718095, Philadelphia, PA 19171-8095 (please write your square, suffix, and lot
+numbers onthe check). You should keep acopy ofyour proooff payment in casethere is a later
+dispute aboutthe payment.
+10
+
+ENROLLED ORIGINAL
+“Ifpayment ismade lessthan 10calendar daysbefore [the lastbusinessday before tax sale], you
+mustprovide acopyofthe receipt directly to the Office ofTax and Revenue in orderto ensure
+thatyourproperty isremoved ftom thetax sale.
+“You may FAX thereceiptto (202) 478-5995; EMAILthereceiptto [email address]; or HAND-
+DELIVERacopy ofthe paidreceiptto aTax SaleUnitrepresentative intheCustomer Service
+Center located at 1101 4th Street, SW, Suite 270W,Washington, DC 20024.
+“Do not mail your paid receipt.
+“YOU MAY BEELIGIBLE FOR ASSISTANCE, INCLUDING AHARDSHIP
+FORBEARANCE, AREALPROPERTYTAX PAYMENTPLAN, ORFREELEGAL,
+SERVICES. PLEASE SEE THENEXTPAGE FOR ADDITIONALINFORMATION.
+“Should you have additional questions, please call theCustomer ServiceCenter for the Office of
+Tax and Revenue at(202) 727-4TAX(4829).
+“RESOURCES FOR REAL PROPERTYTAXPAYERS INTHEDISTRICTOF COLUMBIA
+“Real Property Tax Ombudsman. Homeowners and otherinterested parties may be eligible for
+assistance from the Real PropertyTax Ombudsman. Ifyou need assistancewith atax sale or
+related property taxmatters, contact theReal Property Tax Ombudsman at
+“ClassificationDisputes. If your real property isclassified as vacantor blighted and you believe
+this classificationis incorrect, contact theVacantBuildingEnforcement Unitofthe Department
+ofBuildings at for information on how to appeal theproperty classification,
+“Hardship Forbearance. You may be eligible to defer, or postpone, payment ofthe past due
+amount, Forinformationon howto apply forthis deferral, please contacttheOfficeofTaxand
+Revenue at
+“SeniorCitizen and Low-!‘Income ‘TaxRelief. Senior citizensandlow-income households may
+have additional rights to deferproperty taxes. If youthink youmay be eligiblefor thistax relief,
+please contact the Office ofTax and Revenue at for more information.
+“Additional Legal Services. Free and reduced-cost legal services may be available to low- and
+moderate-incomehouseholds. You canget alist ofservice providers fromthe Real Property Tax
+‘Ombudsman (above).
+“Housing Counseling Services. The U.S. Department ofHousingand Urban Development
+(“HUD”) sponsors housing counselingagencies throughoutthe country thatcanprovide advice
+on buying a home, renting, defaults, foreclosures, and credit issues. You canget a list of HUD-
+approved housing counseling agencies from the Real Property TaxOmbudsman (above).”.
+TITLE II. VACANTAND BLIGHTED PROPERTY REGISTRATION
+REFINEMENTS.
+Sec. 201. Section 201oftheDepartment ofBuildings EstablishmentActof2020,
+effectiveApril 5, 2021 (D.C. Law23-269; D.C. Official Code § 10-562.01), is amended by
+adding new subsections (d) and (¢) to read as follows:
+“(d) For theJanuary 1, 2026, Strategic EnforcementPlan requiredpursuant to subsection
+(a)ofthis section, thefollowinginformation shall be included:
+i
+
+ENROLLED ORIGINAL
+“(1)Adescription ofpredictive statistical models thatcould be used to identify
+properties atrisk ofbecoming vacantorblighted, as well asthedatasources and information
+technology infrastructure necessaryto effectively implement thesemodels;
+“(2)Adetailed descriptionofproactive measures utilized byotherjurisdictions in
+the United States to enforce vacant and blighted property regi st r ationordinances; and
+“(3)Ananalysisanddeterminationofthe feasibility ofutilizing proactive
+measures toenforce the District’s laws regarding registrationandmaintenanceofvacant and
+blighted buildings.
+“(@) Forthe January 1,2027, Strategic EnforcementPlan requiredpursuant to subsection
+(a)ofthis section, and for the Strategic EnforcementPlansissued every 3 years thereafter, the
+SEAshall include a vacantand blightedproperty rehabilitation strategic plan. In developingthe
+strategicplan, the SEAshall:
+“(1)Analyze theextent and natureofinteragency collaboration among District
+agencies with respect to:
+“(A) Enforcing legal requirements related to vacant andblightedbuildings
+inthe District; and
+“(B) Incentivizing the successful redevelopment orrehabilitationofvacant
+and blightedbuildings;
+“(2) Reviewthe useand effectivenessofexisting incentives inthe Districtthat
+supporttheredevelopmentorrehabilitation ofvacant and blighted buildings;
+(3) Reviewbest practices forpreventing vacancy and blight and best practices
+forredevelopingorrehabilitating vacant and blightedbuildings;
+“(4) Develop and refine performance metrics that measure the effectivenessofthe
+District’sprograms, interventions, and incentives regardingvacantand blighted properties; and
+“(5) Consult with stakeholders, including the following:
+“(A) AdvisoryNeighborhood Commissions;
+“(B) Organizationswith significant experience redeveloping or
+rehabilitating vacant orblightedbuildings; and
+“(C) Organizations or individuals with policy orresearchexpertise on:
+“(i Implementing strategic codeenforcement programs;
+“(ii) Housingdevelopment incentives; and
+“Gii) Developing performance measures.”,
+Sec. 202.An Act To provide forthe abatementof nuisances in theDistrictofColumbia
+by theCommissioners ofsaid District, and forother purposes, approvedApril 14, 1906 (34 Stat.
+114; D.C. Official Code § 42-3131.01 etseq.), isamended as follows:
+(a) Section 5 (D.C. Official Code § 42-3131.05) is amended to read as follows:
+“Sec. 5. Definitions.
+“Forpurposes ofsections 5 through 21,theterm:
+12
+
+ENROLLED ORIGINAL
+“(1) “Active construction” meansconstruction activity being performed pursuant
+toa validbuilding permit.
+“(2) “AdvisoryNeighborhood Commission certification” means aresolution
+approved by amajority voteoftheAdvisory Neighborhood Commission in whichabuilding is
+located requesting thatthe Mayorclassify thebuildingasvacantorblightedvacant.
+“G) “Blighted vacantbuilding” meansa vacantbuilding that is determined by the
+Mayorto be in such a condition as to pose a danger to the health, safety, or general welfare ofthe
+community.
+“(4) “Commercial unit” meansa building,orapart ofa building, zoned for
+commercial purposesunderthezoning regulations oftheDistrict ofColumbia.
+(5)“Dwelling unit” meansa room or groupofrooms forming asingleunit
+designed, or intendedto be used, for living and sleeping, whether or not designed or intended for
+thepreparation and eating ofmealsortobeunder the exclusive controlof the occupant.The
+term “dwellingunit” shall not include a room or group ofrooms forming a single unit ina hotel
+or motel licensed in the DistrictofColumbia, actively operatingas ahotel ormotel.
+““(6) “Fitfor occupancy” meansready for immediateoccupancy by atenant
+withoutmore thanminor cosmeticchanges and meeting minimum standards for safety.
+sanitation, andhabitability.
+“(7) “Multifamily residential building” means abuildingcontaining 3 ormore
+dwelling units.
+“(8) “Occupied” means:
+“(A) Forpurposesof a dwelling unit, theuseofone’s residence in
+improved real property ona regular orhabitual basis. Forpurposes ofa dwelling unit, the term
+“occupied” excludes incidental ornon-residential uses such as storage,occasional visits, social
+gatherings, or maintenance alone; or
+“(B) Forpurposes of acommercial unit,useconsistent with zoning
+regulations, forwhich there is a current valid certificateofoccupancy, and:
+“(i) Paidutility receipts forthe specified period, executed lease
+agreements,orsalestax return; or
+“(ii) Otherevidenceofuseofthe buildingthatthe Mayormay
+require by rule.
+“(9) “Owner” shall mean any person orentity who,aloneorjointly orseverally
+with others:
+“(A) Has legal title to the subject property; or
+“(B) Has charge, care, orcontrolofthe subject property, whetheras owner
+ormember, inwhole orinpart, ofthelegally titled owner, as agentofthe legally titledowner, or
+asa fiduciaryofthe estateofthe legallytitled ownerorany officer appointed by the court.
+“(10) “Ownerofrecord”meansthe person orpersons named inthe public record
+asthetitle holderoftheproperty.
+13
+
+ENROLLED ORIGINAL
+“(11) “Real property” shall have thesamemeaning as set forth inD.C. Official
+Code § 47-802(1).
+“(12) “Related owners” or“related ownership” exists when adeduction for aloss
+from the saleorexchange ofpropertiesbetween taxpayers would be disallowed under26 U.S.C.
+§ 267; provided, that theexclusion under 26 U.S.C. § 267(a)(1) fora loss ina distribution ina
+complete liquidation shall not apply.
+“(13) “Relative” means a spouse, domestic partner, sibling, parent, grandparent,
+child, or grandchild, or a sibling’s child, spouse, or domestic partner.
+“(14) “Vacant building”means any real property improved by abuilding thatis
+not lawfully occupied onaregularorhabitual basis bythe owneroratenant orotherperson
+having the permission oftheowner; provided, that, inthe caseofresidential buildings, the
+Mayordeterminesthatthere isno residentfor whom an intentto return and lawfully occupy the
+building can be shown.”.
+(b) Section Sa(D.C. Official Code § 42-3131.05a) is amendedto read as follows:
+“Sec. 5a. Notice.
+“(a)Notice shallbe deemedto be served properly onthedate whenmailed by first-class
+mail totheownerofrecord ofthe vacant building at theowner's mailing address as updated in
+the real property tax records ofthe Office ofTax and Revenue, or wheneffectuated in the
+mannerprovided in section 3.
+“(b) In additionto furnishingnotice in accordancewithsubsection (a)ofthissection, the
+Mayor shall cause noticeto be posted on thepremises.
+“(c)Acourtesy copyofthe noticeprovidedpursuant to subsection (a) ofthis section shall
+be mailed or electronically mailed to theAdvisory Neighborhood Commission inwhichthe
+vacantbuilding is located. The courtesy copy required by this subsection shall not be construed
+to satisfy, nor be construedas necessaryto satisfy, the noticerequirement ofsubsection (a)ofthis
+section.”.
+(c)Anew section 5bisadded to readasfollows:
+“Sec. 5b. Determinationofvacancy and blight.
+“(a) When makinga determination thata building is vacant, the Mayorshall considerthe
+following:
+“(1) Neighborcomplaints;
+“(2) AdvisoryNeighborhood Commissioncertification;
+“@) Accumulated mail, fliers, or newspapers;
+“(4) Past dueutility notices, disconnected ut
+ies, orlowutility usage
+inconsistent withregularand habitual occupancy;
+“(5) Presence ofovergrown vegetation,dead ordiseased trees, ornoxious weeds;
+“(6) Absence offurnishings or personal items consistent with habitation;
+“(7) Building is opentocasual entry ortrespass; and
+(8)Anyothercriteria theMayordeems relevant.
+4
+
+ENROLLED ORIGINAL
+“(b) When making a determinationthat a vacant building is a blighted vacant building,
+the Mayor shall consider the following:
+“(1) Incidence ofillegal activity, as documented by police reports;
+“(2) Whether thevacant building isthe subjectof a condemnation proceeding
+before the Board for the CondemnationofInsanitary Buildings;
+“(3) Referralsto the DepartmentofBuildingsfrom other District agencies;
+“(4) One or more windows, doors, or othermeans ofentry are missing or boarded
+up;
+“(5) Collapsing, missing, or deterioratingwalls, roof, stairs, porches, balconies,
+chimneys, and other building elements;
+“(6) Siding or exterior walls thatare seriously damaged,missing, or deteriorating;
+“(7) Trash anddebris are improperly stored or accumulated on thepremises;
+“(8) Building shows visible signsofvandalism, such as graffiti;
+“(9) Presenceofmold, algae, abandoned or wildanimals, orinsectorpest
+infestation; and
+“(10) Any othercriteria theMayordeems relevant.”.
+(d) Section 6 (D.C. Official Code § 42-3131.06) isamended to read as follows:
+“Sec. 6. Registration of vacantbuildings; renewal.
+“(a) Except as provided in section 6a, the ownerof a vacantbuildingshall, within90 days
+after itbecomes vacant, registerthe building and pay the registration fee. The Mayor may extend
+thetime forgood cause.
+“(b)(1) Each application for theregistrationof a vacant building shall be in a form
+prescribed by theMayorand shall contain the following information:
+“(A) The streetaddressofthe vacantbuilding;
+“(B) The date on which the building became vacant;
+“(C) The name, street address, telephone number, and electronic mailing
+address oftheownerofrecord;
+“(D) The name, address, telephone number, and electronic mailing address
+ofa personbased in theDistrictwho isresponsible for the security and maintenance of the
+property, ifotherthan theownerofrecord; and
+“(E) A signed vacant building maintenance plan required pursuant to
+section 12.
+“(2) Ifat any time the information provided pursuant to paragraph(1)ofthis
+subsection isno longer valid, the owner shall file a newregistrationwithin 10 days containing
+current information. ‘There shall be no additional feeto providecurrentinformationpursuantto
+this paragraph.
+“(c)At the time ofapplication forthe initial registrationor renewalofregistration ofa
+vacantbuilding, the owner shall arrange with the Mayor forthe inspectionofthe building. On
+receiving an application forthe initial registration or renewal ofregistrationof a vacantbuilding,
+15
+
+ENROLLED ORIGINAL
+theMayor shalll thereafter inspect the building. The Mayor shall approve the initial registration or
+the renewal ofregistration forone yearif:
+“(1) Theapplication for registration contains allofthe information required
+pursuantto subsection (b)ofthis section;
+“(2) Thebuildinghasbeenmaintained in accordance with therequirementsof
+section 12;
+“(3) Thevacancyofthebuildingwill not:
+“(A) Be detrimental tothe public health, safety, andwelfare;
+“(B)Unreasonably interfere with the reasonableand lawful use and
+enjoymentoftheotherpremiseswithin theneighborhood; or
+“(©) Pose ahazardto police officers orfirefighters enteringthe building in
+an emergency;
+“(4) Thebuilding complies with thefire, building, and housing codesofthe
+District ofColumbia;
+“(5)The continuanceofany maintenance workorconditionofoccupancy isnot
+dangerous to lifeorproperty;
+(6)No false statements ormisrepresentationshave been made upon the
+registrationapplication;
+“(7) Ordersona building have been complied with andthe building complies
+with any applicable occupancy requirements; and
+“(8)The Mayor ispermitted to inspect thebuildingbefore initial registration,
+duringthe registrationperiod, and before a renewal ofregistration.
+“(d) Ifthe ownerof a vacant building fails to comply with the provisionsof subsection
+(o)ofthis section, both initially and throughoutthe registration period, the Mayormay deny or
+revoke the owner’s registration and may subjectthe owner to the penaltiesprovided in section
+10.
+“(e)(1) Afterthe initial designation ofa property as vacantor blighted vacant, the Mayor
+shall notbe requiredto perform additional inspections orsurveys to sustainthatclassification.
+“(2)AftertheMayorhas madeafinal determinationthatabuilding is avacant
+building orablightedvacantbuilding,that final determinationshall remain ineffect untilthe
+ownersubmits information to the Mayor sufficientto warrantachange to thatclassification.
+“(Q(1)(A) Exceptas provided in subparagraph(B)ofthisparagraph, no personexceptthe
+ownerofrecord oranauthorizedagentoftheownerofrecord, with proofofauthorizationfrom.
+theownerofrecord,may register abuildingasvacant.
+“(B) The Mayor,upon a showing thatthe owner ofrecord isphysically
+unableto registertheproperty, may allowarelativeofthe ownerofrecord to registerthe
+buildingasvacant; provided, thatthe relative can showproofboeinfg arelativeand, to the
+satisfactionof the Mayor, that the owner ofrecord is physicallyunableto registerthe property.
+“(2) This subsection shall not in any way limitthe Mayor's authorityto register as
+vacantany property for which theowner failed to registeritas required by thisact.
+16
+
+ENROLLED ORIGINAL
+(e)Anewsection 6a is addedtoread as follows:
+“Sec. 6a. Exemptions.
+“(a)Avacant buildingshallnot be subject to the registration requirements ofsection 6,
+the registration fee pursuant to section 9, orthe increased realproperty tax rates forvacant
+buildings set forth inD.C. Official Code § 47-812(b-10), ifit is:
+“(1) Owned by the government ofthe United Statesorits instrumentalities; or
+“(2)Authorized asexempt from real-estate taxes by the United States Department
+ofState’s OfficeofForeign Missions on the basisofitsuse fordiplomatic orconsularpurposes
+orforthe official business ofan international organization.
+“(b)Avacant buildingshall not be subject tothe registration fee pursuantto section 9 or
+the increased real property taxrates for vacantbuildings set forth in D.C. Official Code § 47-
+812(b-10)ifit is:
+“(1) Exempted by theMayorin extraordinary circumstances and upon a showing
+ofsubstantial economic or personal hardship as determined pursuantto subsection(c)ofthis
+section;
+“(2) In compliance with the requirementsofsection 12 and applicable property
+maintenance code standards for the District ofColumbia, and, ifa rental, properly licensed in
+accordance with applicable Districtregulations, andthe owner orhis orher agenthasbeen
+actively seeking in good faithtorentorsell thebuilding; provided, thatan exemption under this
+paragraph shall only be available for a period not toexceed:
+“(A) Halaf tax year from the initial listing, offer, oradvertisement ofrent
+or sale in the caseof a single-family residential building;
+“(B) Two taxyears fromthe initial listing, offer, or advertisementofrent
+or salefora multifamily residential building; or
+“(C) Two taxyears from the initial listing,offer, or advertisementofrent
+or sale for a commercial ormixed-use building;
+“(3) Fora period not to exceed3 tax years, the subject ofaprobateproceeding or
+thetitle is the subjectoflitigation (not includingaforeclosureofthe rightofredemption action.
+brought under Chapter 13AofTitle 47ofthe DistrictofColumbia Official Code). The tax year
+in which theexemptionunder this paragraphcommences is determined by the filing date ofthe
+applicableprobateproceeding or litigation;
+“(4) Fora period not to exceed 2 taxyears, the subjectofa pending application
+foranecessary approval fordevelopmentbefore the Board ofZoningAdjustment, theZoning
+Commission for theDistrictofColumbia, the Commissionon FineArts, the Historic
+Preservation ReviewBoard, the Mayor’sAgent forHistoricPreservation, the Department of
+PublicWorks, orthe National Capital Planning Commission;
+“(5) Fora period not to exceed halaftaxyear, a building for which theownerof
+theproperty or his orher agent has an active buildingpermit application thatis being reviewed
+and processed bytheDistrict, and the owneris actively seeking ingood faithtoobtain abuilding
+permit for thepurposes ofmaking thebuilding fit for occupancy; or
+17
+
+ENROLLED ORIGINAL
+“(6) Fora period notto exceed 3 taxyears, underactiveconstruction or
+undergoing active rehabilitation, renovation, or repair, and there isa validactive buildingpermit
+to makethebuilding fitfor occupancy. Duringthe period forwhich theexemption isrequested,
+thebuildingmust beunderactive construction or undergoing activerehabilitation, renovation, or
+repair under a valid active building permit.
+“(c)(1)An ownermay qualify for an exemption forsubstantial economic orpersonal
+hardship by presentingevidence ofsuch hardship to the Mayor. In making adetermination of
+hardship,the Mayormay consider,butisnot limitedto, the following criteria:
+“(A) Theownerwas adebtorinan individual bankruptcy action withinthe
+last 12 months;
+“(B) The owner experienced a significantmedical eventthatprevented
+him or herfromengaging innormal work orbusinessactivities for atleastaperiod of30days;
+“(C) The ownerwas involuntarily terminatedfrom employment and was
+unemployed for atleast 60 days within the last 12 months;
+“(D) The owner is:
+“(i) 60 yearsofage orolderand is receiving social security
+disability insurance;
+“(ii) 65 years ofage orolderand has a household incomethat does
+notexceed 120%ofthe medianfamily income andhasexperiencedmedical, personal,or
+financial hardship inthe past 180days;
+“(E) The ownerwas impactedby a fire atthe property thatwas not the
+resultofcriminal activity ot negligence as identified by a Fire and Emergency Medical Services
+investigation; or
+“(F) Theownerwas impacted by a natural disasterat the property.
+(2)Ahardship exemption pursuantto this subsection may begranted for a period
+‘notto exceed 2taxyears from therequired registration date, subject toannual renewal on the
+basis ofcontinuing extraordinary circumstances and substantial undue economic hardship. The
+Mayormay withdraw the exemption at any time.
+(3)After granting a hardship exemptionpursuantto this subsection, the Mayor
+shall publish noticeofthe hardship exemption inthe District ofColumbia Register. The notice
+shall containthe nameofthe owner, the address oftheproperty, andthe tax yearin whichthe
+exemption applies.
+“(d)Thetotal cumulative time for exemptions granted under subsection (b) ofthis section
+toanyproperty shall not exceed 5 taxyears inany 12-yearperiod.
+“(e) Ifavacantbuilding is ownedby the District ofColumbiaorits instrumentalities, it
+shall be subject tothe registration requirements ofsection 6andthe maintenance requirements of
+section 12, but not subject tothe fee requirements ofsection 9,the fines and penaltiescollected
+undersection 10, orthe increasedreal property taxrates forvacant buildings set forthinD.C.
+Official Code § 47-812(b-10).”.
+(f) Section 7 (D.C. Official Code § 42-3131.07) isrepealed.
+18
+
+ENROLLED ORIGINAL
+(g) Section 9(D.C. Official Code § 42-3131.09) is amended to readas follows:
+“Sec. 9. Fees.
+“(a)The ownerof a vacant building shall registerthebuilding and pay registration fees
+within 90days afterit becomes avacant building.
+“(b) Fees for registration and renewal shall be as follows:
+“(1) The initial registration fee shall be $350; and
+“(2) The renewal registration fee shall be $500.
+“(c) The Mayormay increase the fees setforth in subsection (b) ofthis section through
+tules issued pursuantto section 21.”.
+(h) Section 10 (D.C. Official Code § 42-3131.10) is amended toread as follows:
+“Sec. 10. Penalties for noncompliance.
+“(a)(1) The failureof the ownerof a vacant buildingto pay all required fees under section
+9 afternoticeofthedesignationoftheowner’s building as vacant, the determinationof
+delinquencyof registration or fee payment, the denial or revocation ofregistration, the filing by
+an ownerofany falseormisleadingregistration-related information, orthe refusal oftheowner
+of avacant buildingto permit the Mayor to inspect thebuilding shall be subject to acivil penalty
+ofup to $1,000 for the firstviolation, $2,500 forthe second violation, and $5,000 for the third
+and subsequent violations.
+“(2) The Directorofthe DepartmentofBuildings shall providetheOfficeofthe
+Attorney General with a listofall ownerswho fail to pay therequired feeafter notice.
+*(b) Ifthe ownerof avacant buildingfailstomaintain thebuildingin compliance with
+the requirementsofsection 12 or, having obtainedavacant property registration, subsequently
+failsto comply with the otherregistration requirements under section6, the Mayor, inaddition to
+issuing civil penalties pursuantto subsection (a)ofthis section,may:
+(1) Chargetheowner with failure to comply andenforceall applicable penalties
+underthis act; and
+(2) Take other actionas required by the Construction Codes or Construction
+Codes Supplementofthe District ofColumbiato bringthe buildinginto compliance with those
+codes.
+“(c) Civil fines, penalties, and feesmay be imposedas additional sanctions forany
+infraction ofthe provisions ofsections 6, 8, 9,or 12, pursuantto theDepartmentofConsumer
+and RegulatoryAffairs Civil InfractionsActof1985, effective October 5, 1985 (D.C. Law 6-42;
+D.C. Official Code § 2-1801.01 efseq.).
+“(d) Criminal prosecutions undersections 5 through21 shall bebrought in the name of
+theDistrictofColumbia by the Attorney General forthe District ofColumbia.”.
+(i) Section 11(b) (D.C. Official Code § 42-3131.11(b)) is amendedby striking thephrase
+“Department ofConsumerand Regulatory Affairs” and inserting thephrase “Department of
+Buildings” in its place.
+(j) Section 12 (D.C. Official Code § 42-3131.12) isamendedto read as follows:
+“Sec. 12. Vacant building maintenance standardandplan.
+19
+
+ENROLLED ORIGINAL
+“(a)Theownerofavacantbuilding shall complywiththe following maintenance
+requirements:
+“(1)Theexteriorofthe building shall be maintained freeofgraffiti, tagging, or
+similarmarkings;
+“(2) Exteriorwalls shall be freeofholes, breaks, and loose orrottingmaterials;
+“(3) The interior ofthebuilding, and theproperty onwhichthe building is
+located, shall be free fromdebris,rubbish, and garbage;
+“(4) Exposed metal and wood surfaces on the exteriorof the buildingand any
+accessory orappurtenant structures shall beprotected from the elements andagainst decay or
+rust;
+“(5) The cornices, belt courses, corbels, terra cotta trim, wall facings, and similar
+decorative features shall be safe, anchored, and in good repair;
+“()Alll balconies, canopies, marquees, signs, metal awnings, stairways, fire
+escapes, standpipes, exhaustducts, and similarfeatures shall be in good repair, anchored, safe,
+and sound;
+“(7)Doors, windows, areaways, and otheropenings shall be weather-tightand
+secured against entry by birds, vermin, and trespassers, and missingor broken doors, windows,
+and otheropenings shall be covered with 1/2 inch CDX plywoodthat is painted in accordance
+with the predominanttoneofthebuilding and isweather protected, tightly fittedtothe opening,
+and securedby screws or bolts;
+“(8)Theroofandflashing shall be sound and tight, notadmit moisture, and
+drained to prevent dampness or deterioration in the wallsor interior;
+“(9) Thebuilding stormdrainage system shall be adequately sizedandinstalled in
+an approved manner and functional;
+(10) The structural members shall be freeofdeteriorationand capable ofsafely
+bearing imposed deadand live loads;
+“(11)The foundation walls shall beplumb, free from open cracksand breaks, and
+vermin-resistant;
+“(12) Chimneys, cooling towers, smokestacks, and similarappurtenances shall be
+structurally safe, sound, and in goodrepair;
+“(13) Openings in sidewalksshall be safe forpedestrian travel;
+“(14)Theproperty on which the building islocated shall be freefromexcessive
+vegetation; and
+““(15)Theproperty on which the buildingislocated, aswell as anyaccessoryor
+appurtenant structures, shall be free from safety, health,or fire hazards.
+“(b)The ownerofa vacantproperty orhis orheragent shall submitavacantproperty
+maintenance plan with the registration form required pursuant to section 6. Theplanshall include
+the following:
+“(1)Thename, address, and contact information (telephone numberand
+electronic mailingaddress where applicable)ofthe person submitting theplan;
+20
+
+ENROLLED ORIGINAL
+“(2) Contact information forthepersondesignated to manageand maintain the
+property;
+“@3) A copyof a letterornoticeto propertiesabuttingorimmediately adjacentto
+the vacant buildingadvisingresidentsofthe name and contact informationofthe person
+designated to manage and maintain the property;
+“(4A) plan foractively monitoring,maintaining, and securingtheproperty forthe
+anticipated or expected periodof vacancy that demonstrates howtheproperty will bemaintained
+in accordance with subsection(a) ofthis section; and
+“(5) Any other information deemed necessary by the Mayorforpurposes of
+effectuatingthis section.”.
+(k) Section 15 (D.C. Official Code § 42-3131.15) is amended to read as follows:
+“Sec. 15.Administrative reviewand appeal.
+“(a) Within 15 days after thedesignation ofan owner’sbuilding as avacant building, the
+determination ofdelinquencyofregistration orfee payment, the denial orrevocation of
+registration, orthe designation ofa vacant building as ablightedvacant building,the owner may
+petition the Mayor forreconsideration by filingthe formprescribed by the Mayor.
+“(b)(1)Within 60 daysafter receiving apetition pursuant to subsection (a)ofthis section,
+the Mayorshall issuea noticeoffinal determinationto theownerofthevacant building. The
+petition shall be deemed denied, and it shall havethe same effect ofthe issuanceof a notice of
+final determination, ifthe Mayordoes not actuponthe petition within60 days.
+“(2) Within45 days after the dateofthenotice offinal determination orwithin45
+daysofthe expirationofthe time period setforth in paragraph (1)ofthis subsection, anowner
+may fileanappeal with theReal PropertyTax Appeals Commission forthe DistrictofColumbia
+(‘Real PropertyTax Appeals Commission”) on the form prescribed by the Mayor; provided, that
+the issuanceof a noticeoffinal determination or the failure ofthe Mayor to issue a notice of
+final determination within 60 days shall be aprerequisite to filing an appeal with the Real
+PropertyTax Appeals Commission.The Real Property Tax Appeals Commission may notextend
+thetimeto file anappeal.
+“(c)Afterreceiving anotice ofappeal from an owneras required undersubsection(b)(2)
+ofthis section, the Real PropertyTax Appeals Commission shall provideby mail orelectronic
+mail to theAdvisory Neighborhood Commission in which the vacant building is located, at least
+15 days beforeany scheduled hearing on the appeal,thefollowing information relatedto the
+buildingat issue:
+“(1) The nameofthe ownerofthebuilding,and theaddress ofthebuilding,
+including square, suffix and lot numbers;
+“(2) The determination under review; and
+“(3) The date, time, and locationofthehearing.
+“(@) The District, through the Office ofthe Attoney General, may appeal adecision of
+theReal Property Tax Appeals Commission to the Superior Court ofthe DistrictofColumbia
+within 90 days afterthereceipt ofawritten decision.”.
+21
+
+ENROLLED ORIGINAL
+(Section 16 (D.C. Official Code § 42-3131.16) isamended to read as follows:
+“Sec. 16. Transmission oflist by Mayor.
+“(a) No less than oncea week,the Mayorshall transmitto the OfficeofTax and Revenue
+alist ofbuildings:
+“(1)Registered ordesignated as vacant;
+“(2)Designatedasblighted vacant; and
+“(3) For which thetime period to issuea noticeoffinal determination under
+section 15 has expiredora noticeoffinal determination hasbeen issued under section 15 and
+administrative appealshavebeen exhaustedorexpired.
+“(b) The list shall be inthe form and mediumprescribed by theOfficeof Tax and
+Revenue.
+(c) Buildings shall remain on the list required by this sectionuntil achange in
+classification isapproved.
+“(d) The Mayorand the Office ofTax and Revenue shall develop a procedureto reconcile
+any material differences between information retained by the DepartmentofBuildings regarding
+buildingsregistered ordesignated as vacantordesignated as blighted vacant, and buildingstaxed
+‘as Class 3 or4, on at leasta monthly basis.”.
+(m) Section 17 (D.C. Official Code § 42-3131.17) is repealed.
+(n) Section 18 (D.C. Official Code § 42-3131.18) isamended to read as follows:
+“Sec. 18. Publication ofvacant and blighted vacantbuilding information by the
+Deparimentof Buildings.
+(a) The Department ofBuildings shall maintain,onapublicly available website, a
+database orlist ofvacant buildings. The databaseor list shall,at a minimum, contain the
+following information:
+“(L) The addressofthebuilding, includingthe square, suffix, and lotnumber of
+the property on whichthe building is located;
+“(2) TheAdvisory Neighborhood Commission and Ward in which thebuilding is
+located;
+(3)Thedate on whichthe building wasdesignated avacant building orblighted
+vacant building orregistered as avacant building pursuantto section 6;
+“(4)Thetype ofexemption thebuilding has received, the dateon which the
+building received anexemption, and the numberofhalf tax years the building has been exempt,
+ifapplicable;
+“(5) The numberofmonthsthe buildinghas been registered or designated as
+vacant ordesignatedasblighted vacant;
+(6) The last date on which the property was inspected bythe Department; and
+“(7)The current tax classification oftheproperty.”.
+(0) Section 19 (D.C. Official Code § 42-3131.19) isrepealed.
+(p)New sections 20 and 21 are added to readas follows:
+“Sec. 20. Vacant andblighted vacantbuilding receivership.
+22
+
+ENROLLED ORIGINAL
+“(a)The OfficeoftheAttorney General may, in thenameofthe DistrictofColumbia,
+petition the SuperiorCourt ofthe District of Columbiaforthe appointmentof a receiverto
+rehabilitate, demolish,or sell a vacantbuilding, uponthe occurrenceofanyofthefollowing:
+“(1)Thevacant buildingis anuisance property as defined in subsection(n)ofthis
+section;
+“(2) A vacantbuilding isdesignatedas blighted vacantand all appeal rightsofthis
+designation have beenexhaustedby theowner;or
+“(3)The vacant building is subjectto acondemnation orderby theBoard for the
+Condemnationof InsanitaryBuildingspursuant to section 3 ofAn Act To create aboard for the
+condemnationofinsanitary buildings in theDistrictofColumbia, and for otherpurposes,
+approved May 1, 1906 (34 Stat. 157; D.C. Official Code § 6-903).
+“(b)The OfficeoftheAttomey General shallgive notice to the ownerofthebuilding,
+and his or her appointed personal representativeif applicable, no lessthan 90 days priorto the
+filingof a petition.
+“(c) The petition forappointment oafreceivershall include:
+#(1) A copyoftheregistration form or designation form;
+(2) Evidence thatthe owner failed to comply with the vacantbuilding
+maintenance requirementsunder section 12,if applicable;
+“(3)Acopyofthe final order from theOfficeofAdministrative Hearings, if
+applicable;
+“(4A)copy ofthecondemnation orderissued by the Board for the Condemnation
+of Insanitary Buildings,ifapplicable; and
+“(5A)verified pleading thatidentifies and statesthe qualificationsofthe
+proposed receiver.
+“(d)Thepetitionfor the appointmentof a receiver shall nameasrespondents:
+“(1)Theowner orownersoftheproperty including, inthe eventthe record owner
+is deceased and no personal representative ofthedeceased owner's estate hasbeen appointed, an
+heir or legate whose identity is revealed by a search in accordance with generally accepted
+standards ofprobate decisionsofthe Superior Court;
+(2)Any lienholderofrecord; and
+“(3) The plaintiffina proceedingto foreclose the right ofredemption; provided,
+that failure to nametheplaintiffshall not prevent the action from going forwardbut shallprevent
+the receiver’s lien for expenses incurred from rehabilitating,demolishing, or selling the building
+from having priority over theplaintiff’s lieninterest.
+“(e)(1)Afterfiling apetition andbefore areceiver is appointed, the Office ofthe
+Attorney General shall givenotice ofpendency and nature oftheproceedings by certified mail to
+thelastknownaddresses ofalljudgmentcreditors and lien holderswith arecorded interest in the
+property. This notice is notrequired forrespondents named undersubsection (4)ofthis section.
+“(2) Within 30 days afierthedate onwhichthe notice was mailed, ajudgment
+creditoror lien holder with a recorded interest intheproperty may apply to intervene in the
+23
+
+ENROLLED ORIGINAL
+proceeding and to be appointedareceiver.Acreditororlienholderwhoseinterest is not recorded
+does not have standing to intervene in theproceeding and isnot eligibleto be appointed a
+receiver.
+“(3) Failure to give noticetoanyjudgment creditors or lien holders as requiredby
+thissubsection shallnotprevent the action from goingforward butshall preventthe receiver's
+licnforexpenses incurred from rehabilitating, demolishing, or selling thebuilding from having
+priority overthatperson’s lieninterest.
+“(A)(1)Aftera hearing, instead ofappointing areceiverto rehabilitate, demolish, orsell
+the building, theCourtmay permitan owner, mortgagee, or otherperson with an interest inthe
+property to rehabilitate ordemolish it, iftheperson:
+“(A) Demonstrates the ability andexpertise to develop and supervisea
+viable financial and construction plan for therehabilitation or demolition ofthe property within a
+reasonable time;
+“(B)Agreestocomply with a specifiedschedule forrehabilitation or
+demolitionofthe building; and
+“(C) Posts bond, in an amount determined by the court, as security forthe
+performanceofthe requiredwork in compliance with aspecifiedschedule.
+“(2)(A) The Office oftheAttorney General may apply to thecourt for immediate
+revocationof aperson’s appointment pursuantto this subsection iftheperson appointed is not
+proceeding with due diligence or incompliance with the specified schedule.
+“(B) In theeventthatthecourtrevokes the person’s appointment and
+appointsareceiver, thebondpostedpursuant to paragraph (1)(C)ofthissubsection shall be
+applied to the subsequently appointed receiver's expenses for rehabilitating, demolishing, or
+sellingthebuilding.
+“(g)(1)Ifno qualified personwith an ownership interestrequests an appointment to
+rehabilitate or demolishtheproperty, orifan appointee is dismissed, the courtshall appointa
+receiveroftheproperty for the purposesofrehabilitating and managingtheproperty,
+demolishing the property, or selling itto a qualifiedbidder.
+“(2) Onthe appointmentof a receiverto rehabilitate,demolish, or sell the
+property,all partiesare divested fromany authority to act infurtheranceofthose goals and the
+receiver shall assume allrights to possessand usethe building, fixtures, furnishings,records, and
+otherrelated property and goods thatthe ownerorproperty managerwould have ifthereceiver
+hadnot been appointed.
+(3)Areceiver appointed to rehabilitate, demolish, or sell avacant buildinghas
+noduty, andis notpersonally liable forfailing, to maintain the property orprotecttheproperty
+from casualtyor loss. The receiver shall be personally liable only for his orheractsofgross
+negligence or intentional wrongdoing incarryingout the receivership.
+“(h)A receiver appointed torehabilitate ordemolish avacantbuilding, inaddition to all
+necessary and customary powers, hasthe rightofpossession with authority to:
+“(1) Contract for necessary laborand supplies for rehabilitation or demolition.
+24
+
+ENROLLED ORIGINAL
+“(2) Borrowmoney for rehabilitation or demolition from an approved lending
+institution orthrough agovernment agency orprogram, usingthereceiver’s lienagainst the
+propertyas security;
+(3) Receive and accept grantsordonations;
+“(4) Manage the property foraperiod ofupto2yearsandapply the rent received
+to current operatingexpenses and to repaymentofoutstanding rehabilitationexpenses; and
+“(5) Foreclose onthe receiver’s lienor acceptadeed in lieu offoreclosure.
+“(i)(1)Areceivermay, in addition to all necessary and customary powers, sell the
+propertytothehighest bidderat public auctionorconvey the propertyto a land bank.
+“(2)If thereceiver intends to sell theproperty to the high bidderatpublicauction,
+the receiver shall posta noticeofa public auction 60dayspriortothe dateon which theauction
+will beheld. Thenotice shallcontain:
+“(A) Theaddressofeach building for sale atthepublic auction;
+“(B) Adescription of each building forsale atthepublic auction, including
+the size and typeofthe building:
+“(C)The minimum bid required to purchaseeach buildingatthe public
+auction; and
+“(D) Any other information deemed necessary by thereceiver.
+“(3) Before any sale, applicants to bid in apublic auction shall demonstrate that:
+“(A) The applicants orproposed buyerhave financial resourcesavailable
+to rehabilitatethe property;
+“(B) The applicants or proposed buyer have experiencerehabilitating
+propertiesorhaveacontract oragreement with aperson ororganization that has experience
+rehabilitatingproperties; and
+«(C) The applicants or proposed buyers do not have any outstanding,
+property maintenance violations in the District, ifapplicable.
+(4) The receivermay charge areasonable fee to applicants in connectionwith an
+application to bidata public auctionor in connection withthe solicitationofoffers for aprivate
+sale.
+“(5)Afterdeducting the expenses ofthe sale, the amountofoutstanding taxes and
+othergovernment assessments, and the amountofthereceiver’s lien, the receivershall applythe
+remainingproceeds ofthe sale, firstto thepetitioner’s costsandexpenses, and then to the liens
+againsttheproperty in order ofpriority.
+“@(J)Anycosts orfeesincurred bythe receiverforpurposesofrehabilitating,
+demolishing, orsellinga buildingpursuant tothis subsection shall bea lien against theproperty.
+‘Thereceiver's lien shallhavepriorityoverall otherliens andencumbrances, except taxes or
+othergovernmentassessments. Thereceiver shall allowthe Office oftheAttorney General’s
+costsand expenses, includingreasonable attorneys’ fees, to be paid tothe extentthat proceedsof
+a sale permit.
+25
+
+ENROLLED ORIGINAL
+“(2)Areceivermay foreclose on the lien by asale ofthe building at apublic
+auction. Afierdeductingthe expensesofthe sale, the receivermust applythe proceeds ofthe sale
+to theliens againstthe building, inorderofpriority. Inlieu offoreclosure, and onlyifthe
+receiverhas rehabilitatedthe building, an owner may pay the receiver’s costs, fees, including
+attorneys’fees, andexpenses ormaytransfer all ownership intheproperty toeitherthereceiver
+or an agreed-onthird party for an amountagreed to by all parties to thereceivership as beingthe
+property’s fairmarket value.
+“(k) Following court ratification ofa sale madepursuant to subsection (i) ofthis section,
+thereceivershall sign a deed conveying title to thebuyer, free and clearofallliens,judgments
+andother encumbrances. On court ratificationofthe sale,any secured interestof a lien or
+judgmentcreditorautomatically attaches to theproceeds from the saletotheextent that those
+proceeds are available.
+“(I) Upon sale ofthe property, the receivershall:
+“(1) File with thecourta final accounting; and
+“(2)At the same time, file amotionwiththe court to dismissthe action.
+“(m) The OfficeoftheAttorney General may contract with a nonprofit orfor-profit
+organization to act as areceiverpursuant tothis section; provided, that any organization actingas
+a receiver shall:
+“(1)Notbedelinquentonany fees, fines, taxes, or financial penaltiesowed to the
+District; and
+“(2) Have:
+“(A) Demonstrated experiencewith themanagement or sale ofresidential
+or commercial properties; and
+“(B)Ifthe receiver will rehabilitateordemolish properties, have
+demonstrated experience andcapacity todevelopand supervise a viable financial and
+constructionplan forthe rehabilitation or demolitionofresidential or commercialproperties.
+“(n) For purposes ofthis section, a“nuisance property”means a vacant buildingthathas
+been registered ordesignatedas vacantforat least 24 months, excluding any buildingthat is
+exempted from the registration fee and increased real property taxrates for vacantbuildings
+pursuant to section 6a(b), and forwhich either:
+“(1)The ownerhas failed to comply withthe vacantbuilding maintenance
+requirements undersection 12; or
+(2)A violation oftheproperty maintenance code (12G DCMR § 101G et seq.)
+remainsunabated for at least 30 daysafterthe issuanceof a final order by the Officeof
+Administrative Hearings.
+“Sec. 21. Rules.
+“The Mayor, pursuantto Title I ofthe DistrictofColumbiaAdministrative ProcedureAct,
+approved October21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 ef seq.), may issue rules
+to implement sections 5through 20. The proposed rulesshall be submittedto the Council fora
+26
+
+ENROLLED ORIGINAL
+45-day period ofreview, excludingdaysofCouncil recess.Ifthe Council doesnotapprove or
+disapprove ofthe proposed rules, by resolution, within the45-day review period, theproposed
+rules shall be deemed approved.”.
+Sec. 203. Section 47-825.01a(e)(1)(B)ofthe DistrictofColumbia Official Code is
+amended to read as follows:
+“(B)(i) If'an owner is aggrieved by a noticeoffinal determination issued
+pursuant to § 42-3131.15 orthe time period to issue anotice offinal determination under that
+section has expired, theownermay file an appeal on the determinationofvacancy withthe
+Commissionwithin 45 days afterthedateofthe notice or expiration. The Commission may not
+extend thetimeto filean appeal. Notwithstanding any other provision ofthis section, the
+Commissionshall renderadecision on the appeal within 120 days afterthe filing.
+“(i)An appeal to theCommissionunderthis subparagraph shall be
+on the same terms and underthe sameconditions, to the extentreasonable, asiftheappeal were
+brought undersubparagraph(A)ofthis paragraph; except, thatno worksheet sball berequiredto
+bemailed, the DepartmentofBuildings shall be the responsible agency,and any supplemental
+filingshall beprovided to the Commission and the Departmentof Buildings.
+(iii) Aresponse from the DepartmentofBuildings shall be
+availableforinspection atleast 7 daysbefore the scheduled hearing.
+“(iv) The Department ofBuildings shall havethe authority, as
+provided to OTR undersubsection (f)ofthis section, to make redeterminationsofvacancy and
+blightand any reclassifications thatmay benecessary.
+“(v) The Departmentof Buildingsshall be entitledto a rehearing to
+establish theproperstatus, vacant or blight, and taxclassification oftherealproperty under the
+same conditionsand to the sameextent as underparagraph (6)ofthissubsection; provided,that
+paragraph(6)(D)ofthis subsection shall notapply.”.
+Sec. 204. Section 431(1A) ofthe Abatement andCondemnationofNuisance Properties
+Omnibus AmendmentActof2000,effective April 19, 2002 (D.C. Law 14-114; D.C. Official
+Code § 42-3171.01(1A)), is amendedto read asfollows:
+“(1A) “Blighted area” meansan area determined bythe Mayor:
+“(A) To be unsafe orunsanitary;
+“(B)To havean excessivepresenceofabandoned propertiesorvacant buildings,
+unimproved lots, or substandard structures; or
+“(C) By reason ofdeterioration, faulty planning, inadequate orimproper facilities,
+deleterious landuse,ortheexistence ofunsafe structures, orany combination ofthese factors, to
+be otherwise detrimental to the public health, safety, or welfare.”
+27
+
+ENROLLED ORIGINAL
+TITLEIII. VACANTAND BLIGHTED PROPERTYINCENTIVESANDTAXES.
+SUBTITLEA. EXPEDITED PERMIT REVIEW FOR VACANTAND BLIGHTED
+PROPERTIES.
+Sec, 301. The Construction CodesApproval and AmendmentsAct of 1986, effective
+March 21, 1987 (D.C. Law 6-216; D.C. Official Code § 6-1401 ef seq.), isamended by adding a
+new section 10eto read as follows:
+“Sec. 10e. Expedited permit review forvacant and blighted vacantproperties.
+“(@ No later than 180 days afiertheapplicability dateofthissection, the Department
+shall establish anexpeditedpermit review process for permitsdescribed in subsection (b)ofthis
+section; provided, thattheexpedited permitreviewprocessshall only apply to permits forClass
+3 and Class 4 propertiesregistered as vacant.
+“(b) The following permits shall be eligible foran expedited permit review process
+established pursuantto subsection(a)ofthis section:
+“(1)Ademolition permit;
+(2) Araze permit;
+“@3)An addition,alteration, and repair permit;
+“(4)An alteration and repair permit;
+“(5A) sheeting and shoringpermit;
+“(6)Anew building permit; and
+“(7) Tradepermits.
+“(©) The Department shall notcharge additional fees beyond the standardpermit fees for
+eligibleapplicantsto utilize theexpedited permitreviewprocessestablished pursuantto
+subsection (a)ofthis section.”.
+SUBTITLE B.VACANTAND BLIGHTED PROPERTY TAX RATES.
+Sec. 302. Chapter 8ofTitle47oftheDistrict ofColumbia Official Code isamended as
+follows:
+(a) Section 47-812 is amended by adding anew subsection (b-13) to read as follows:
+“(b-13)(1)Notwithstanding the provisions ofsubsection (a) ofthis section, thesumofthe
+realproperty taxrates and special property taxrates fortaxable Class 3 Properties inthe District
+ofColumbia forthetax yearbeginning October 1, 2027, and each taxyear thereafter, shall be as
+follows:
+“(A) Forthe first year inwhich the property isregistered or designated as.
+vacant, the tax rate shall be $2 foreach$100 ofassessedvalue.
+“(B) For the second year in whichtheproperty is registered ordesignated
+as vacant, thetax rate shall be $3 for each $100 ofassessed value.
+“(C) For thethird yearin whichthe property is registered ordesignated as
+vacant, the taxrate shall be $4 foreach $100ofassessed value.
+“(D) Forthe fourth year, and any subsequentyears, inwhich the property
+isregisteredordesignated as vacant, thetax rateshall be $5 foreach $100 ofassessed value.
+28
+
+ENROLLED ORIGINAL
+“(2) Notwithstanding the provisionsofsubsection(a)ofthissection,the sum of
+thereal propertytax ratesand specialreal propertytax rates fortaxable Class 4 Properties inthe
+District ofColumbia forthe taxyear beginningOctober 1, 2027,and each year thereafter, shall
+be as follows:
+“(A) Forthe firstyear inwhichtheproperty isdesignated as blighted
+vacant, the tax rate shall be $4 foreach$100 ofassessed value.
+“(B) Forthe second year in which the property is designated asblighted
+vacant, thetax rate shallbe$6 for each$100ofassessedvalue.
+“(C) For the third yearin which the property is designated as blighted
+vacant, the tax rate shall be$8 for cach $100 ofassessed value.
+“(D) Forthe fourth year, andany subsequentyears,inwhichtheproperty
+isdesignated as blighted vacant, the tax rate shall be $10 for each $100ofassessed value.
+(3) The Departmentof Buildings, whencertifyingreal propertiestothe Office of
+Tax andRevenue as vacant orblighted vacantunder § 42-3131.16, shall furtherdelineate the
+applicabletax rate for the applicablehalf tax yearfor each realproperty.
+“(4) Forpurposesofdetermining theapplicabletaxrate under paragraphs (1) or
+(2)ofthis subsection, an exemption period or period duringwhich realproperty wasnot properly
+classified shall be counted asyearsduringwhich aproperty was registered ordesignated as
+vacantor designated as blighted vacant, if:
+“(A) The real property receives an exemption from the tax rates
+established by this subsectionpursuant to § 42-3131.06a(b), and:
+(i)The DepartmentofBuildings withdraws the exemption; or
+“(ii) The applicableexemptionperiod expires and theproperty
+remains vacantor blighted vacant; or
+“(B) The real property was not properly classified as Class 3 or4 because
+the ownerofthe real property filed false ormisleadingregistration-related information.”,
+(b) Section47-813 is amended as follows:
+(1) Subsection(c-9) is amendedas follows:
+(A) Paragraph (2)(A) is amendedas follows:
+“(2)(A) Exceptas otherwise provided inthisparagraphand subject to paragraphs
+(4) and (5)ofthis subsection, Class 1AProperty shall becomprised of:
+“(i)Residential real property that is improvedand its legal use is
+fornontransientresidential dwelling purposes, and that is not Class 1B Property;provided, that
+such property may be usedtohosttransientguests pursuant toan unexpired short-termrental
+license endorsementissued pursuantto § 30-201.04; or
+“Gi) Real property oraportionofreal property forwhicharaze
+permit, ademolitionpermit, a sheetingand shoring permit, ora buildingpermithas been issued:
+“(1) Inordertoconstructanewimprovement for
+predominantly nontransient residential dwellingpurpose; or
+29
+
+ENROLLEDORIGINAL
+“(I) To substantially rehabilitate thatportionor all ofan
+existing improvementfor exclusively nontransient residential dwelling purposes.”.
+(B) Paragraph (4) is amended to read as follows:
+“(4)(A) Class 3 property shall be comprisedofall improved real property that
+‘appears asvacanton the listcompiled under § 42-3131.16(a)(1)..
+“(B) The Office of Tax and Revenue may request theMayorto inspect
+improved real property todetermine whether the property is correctly registered or designated as
+‘vacant onthe listcompiled under § 42-3131.16(a)(1).”.
+(C) Paragraph(5) isamended toread as follows:
+“(5)(A) Class 4 Property shall be comprisedofall improved real property that
+appears as blighted vacant onthe listcompiled under § 42-3131.16(a)(2).
+“(B)The Office ofTax and Revenuemay requestthe Mayorto inspect
+improvedreal propertyto determine whether the property is correctly designated as blighted
+vacanton the listcompiled under § 42-3131.16(a)(2).”.
+(2) Subsection (d-1) is amendedas follows:
+(A) Paragraph (4A) is amended by striking thephrase “under § 42-
+3131.16 or § 42-3131.17” and inserting thephrase “under § 42-3131.16” inits place.
+(B) Paragraph (5)(A-i), (B), and (C) are amended to read follows:
+“(A-i)(i) Whenevertheclassification ofimproved real property that
+appearson a list compiled unde§r 42-3131.16 shall changeto Class 3 or Class 4 Property:
+“()The ownershallnotify theDepartmentofBuildings
+within 30 daysofthe change by making applicationtoregisterthe property asvacantunder §
+42-3131.06, and thechange in classificationofthe realpropertyto Class 3 or4 Property shall be
+retroactive to thehalftaxyearduringwhichoneofthe following firstoccurred:
+“(aa)The ownerofthe real propertyregisteredthe
+real property asvacantunder § 42-3131.06; or
+“(bb)The ownerofrealproperty received anotice
+offinal determination under § 42-3131.15,orthe timeperiodto issueanoticeoffinal
+determination under thatsectionhas expired;
+“(IlThe OfficeofTax and Revenueshall re-classify the
+realproperty without limitation for eachtaxyearorhalftaxyear afterreceiptofthe listunder §
+42-3131.16; and
+“(II) Penalty and interest as prescribed under § 47-811(c)
+shall beassessedbeginning 30 days afterthedateofthereal propertytax bill thatissues afterany
+administrative appealshave beenexhausted.
+“(i)Wheneverimproved real property thatappears on a list,
+compiled unde§r 42-3131.16 shall ceasetobe Class3 orClass 4 Property, theownershall notify
+the DepartmentofBuildings within 30 days afterthe changeinthe manner asmay be prescribed
+by the Mayor. Ifthe requestforachange in classification is approved,the change in
+classification ofthe real property from Class 3 orClass4 Property shall be retroactiveto the half
+30
+
+ENROLLED ORIGINAL
+tax yearwhentheDepartmentofBuildingswas so notified. Iftherequest is denied, the owner
+shall havea right to administrative review ofthe determination asprovided under § 42-3131.15.
+“(B) Notwithstanding subparagraph(A-i)ofthisparagraph, if the real
+property istransferredand continued to qualify fortheclassification 30 days orlessbefore the
+dateofexecutionofthe deedoftransfer, thegrantor shall not be required to notify the applicable
+agency ofthechange in classification.
+“(C)Ifthe tax is paid within 30 days ofthecorresponding bill,timely
+notificationofthe change in classification shall precludeassessment ofpenalty and interest.”.
+(3) The lead-in languageof subsection(4-2) is amended by striking thephrase
+“Class 3 Property orClass4 Property,” and insertingthephrase “Class 2 Property, Class 3
+Property, or Class4 Property,” in itsplace.
+(4)Anewsubsection (4-3) isadded to readas follows:
+“(d-3)(1)Ifreal property changesclassificationto Class 1AProperty asdefined in
+subsection (c-9)(2)(A)(ii) during the periodof:
+“(A) October I through March 31 ofthetaxyear, the newly reclassified
+Class 1AProperty, or the portion thereofused exclusively for residential purposes ifalready
+improvedorassessedunde§r 47-829, shall betaxedatthe Class 1A Property tax rate forthe
+entire tax year; or
+“(B) April 1 through September 30ofthe tax year, the newly reclassified
+Class 1AProperty, ortheportionthereofused exclusively forresidentialpurposesifalready
+improved orassessed under § 47-829, shall betaxedatthe Class 1A Property taxrate forthe
+second installment only.
+“(2) The ownershall apply forachangeofclassification to Class 1APropertyas
+defined in subsection (c-9)(2)(A)(ii) ofthissection and shall promptly provide complete
+documentation in amanner prescribedby the ChiefFinancial Officer to substantiate any such
+classification change before itshall be effective.
+“(3A)change in classificationto Class 1AProperty as defined in subsection (c-
+9)(2\(A)Gi)of this section shall be effective beginning in thehalftax year forwhich application
+ismade under paragraph (2)ofthis subsection.
+“(4) Ifchange inclassification to Class 1AProperty as defined in subsection(c~
+9)(2\A\i) ofthis section is determined to be erroneous because the realproperty was not put to
+predominantly residential use 3 yearsfrom issuanceofthe permit, the ChiefFinancial Officer
+shall reclassify and tax the realproperty without limitation foreachtaxyear orhalftax year in
+which the real property was improperly classified as Class 1AProperty, subject only to
+subsection(d-1)(5)(A-i) ofthissection,ifthe property isdetermined to be Class3 Property or
+Class4 Property, orsubsection (d-2) ofthis section. In the eventofsuchreclassification, penalty
+and interest shall be added beginning fromthe day the correct amountoftax should have been
+due but notpaidifthe propertyhad beenproperly classified.
+(5) Within45 days from thedateofthenotice ofdenial ofClass 1AProperty
+reclassification under this subsection,the ownermaypetition foranadministrativereviewofthe
+31
+
+ENROLLED ORIGINAL
+rescission ordenial andappeal fromafinal determination thereofto thesame extentas ifthe
+appeal werefiled under § 47-825.01a(d)(2).
+“(6Notwithstanding the time limitations inparagraphs(4) and (5)ofthis
+subsection, the ChiefFinancial Officer, in hisorherdiscretion, may grantanextension oftimeto
+comply or waive penalty and interest assessedpursuant to paragraph (4)ofthis subsection to
+preventan undue hardship to theowner.
+“(7) The provisionsofthis subsection, subsection (c-9)(2)(A)(ii) ofthis section,
+and § 47-829 shall not supersede therequirementtotimely file for mixed-useclassification for
+theupcoming taxyearpursuantto subsection (f) ofthis section, when the annual assessment for
+suchupcomingtax year is madeunder § 47-824 and thecertificate ofoccupancy (final or
+temporary) was issued.”,
+SUBTITLE C. FORECLOSURE BY THE OFFICE OF THE ATTORNEY
+GENERAL OFVACANTAND BLIGHTED PROPERTIES.
+Sec. 303. Chapter 13AofTitle 47 ofthe District ofColumbia Official Code isamended
+as follows:
+(a) The table ofcontents isamended by adding a newsubchapter designation to read as
+follows:
+“SubchapterV. Foreclosure by theOfficeof the Attorney General ofClass 3 and 4 Properties.
+“47-1390. Eligibility to foreclose on aClass 3 or4 Property.
+“47-1391, Pre-complaint notice; publication requirements.
+“47-1392. Complaint form.
+“47-1393. Patties; serviceofprocess.
+“47-1394. Notice by publication.
+“47-1395, Foreclosure proceedings,
+“47-1396. Entry ofjudgment.
+“47-1397. Post-judgmentconveyanceorsale; excess.”.
+(b) Section 47-1330 is amended as follows:
+(1)New paragraphs (1A) and (1B) are addedto read as follows:
+(1A) “Class 3 property” shall have the same meaningasset forth in § 47-813(c-
+9)(4(A).
+“(1B) “Class 4 property” shall have the samemeaningas set forth in § 47-813(c-
+9)(5)(A).”.
+(2) Paragraph (4A) is redesignated as Paragraph (4B)
+(3)Anewparagraph(4A) is addedto read as follows:
+“(4A) “Interestedparty” means any person havingan interest inreal property:
+“(A) Who last appearsas owneroftheproperty on the Office ofTax and
+Revenue’s real property records;
+“(B) Who is amortgageeofthe property orassignee ofamortgage of
+record;
+32
+
+ENROLLED ORIGINAL
+“(C)Who isholderof abeneficial interestina deedoftrustrecorded
+againsttheproperty; or
+“(D) Whose identityand address are:
+“()Reasonably ascertainable from land records with the Recorder
+ofDeeds;
+“(ii) Revealed byafull title searchgoing backintimeat least 50
+years; or
+“(ii) Inthe event arecord owneris deceased and no personal
+representativeofthe deceased owner’s estate has been appointed, revealed by a search in
+accordance with generally accepted standardsofprobate decisionsofthe Superior Court.”.
+(c) Section47-1332(c)is amendedtoread as follows:
+“()The Mayorshallnotsell any realproperty if:
+“(1) A forbearance authorization hasbeen approved in writing by the Mayorfor
+the applicable taxsale;
+“(2) The owner enters into a payment plan pursuant to § 47-811.05 priorto the
+date ofthetax sale;
+“(3) Foran improved Class 1Aor 1B Property, thetax amount to be sold is less
+than $4,000;
+“(4) The real property is a Class 1Aor 1B Property that isreceiving a homestead
+deduction,with respect to which there is an outstanding non-void certificate ofsale; provided,
+that no real property shall be excluded from sale solelypursuant tothis paragraphifthenon-void
+certificateofsale has beenoutstandingfor3 years ormore; or
+(5) Fora Class 3 or Class4 property registered or designated as vacantor
+designated as blighted vacant, theowner has been delinquent for lessthan one year and the right
+to appeal a final determination ofvacancy or blight has been exhausted by the owner.”.
+(d) Anew subchapterV is addedtoread as follows:
+“SubchaptVer.Foreclosure by theAttorney General ofClass 3 and4 Properties.
+“§ 47-1390. Eligibility to foreclose on aClass 3 or4Property.
+“(a) Except as provided insubsection (6)ofthis section, theOfficeoftheAttorney
+General (“Office”) shall file a complaintwith the SuperiorCourtofthe District ofColumbiato
+foreclose theright ofredemption for a Class3 or 4 property for which there is a real property tax
+delinquency after:
+“(1)Theexpiration ofoneyear from the dateofdelinquency;
+“(2)Therightto appeal a final determination ofvacancy orblighthas been
+exhausted by the owner; and
+“(3)The Mayor has provided notice pursuant to § 47-1391.
+“(b) The Office may decline to filea complaint with Superior Court, or may dismiss a
+pending complaint, ifthe Officeascertains, throughapplication by an interested party orpursuant
+to theOffice’s own reviewand investigation, that:
+33
+
+ENROLLED ORIGINAL
+“(1)An interested party paidthe amount set forthinthepre-complaintnotice
+provided pursuant to § 47-1391;
+“(2) An interestedparty proves thatthereal property identified in thepre-
+complaintnoticeprovided pursuant to § 47-1391 meetsthe definition ofoccupied in § 42-
+3131.05(8)(A);
+“(3)An interested party proves:
+“(A)A failure of theMayortomail the noticesrequired by §§ 47-1341(a)
+or47-1391; or
+“(B) That the mailingaddressofthe person who lastappears as the record
+ownerofthe real property on thetax roll, as properlyupdated by therecord ownerbythe filing
+of achangeofaddresswith theOfficeofTax and Revenue in accordance with § 42-405, was not
+correctly orsubstantively updated by the Office ofTax and Revenuenotwithstanding proper
+filing;
+“(4)The foreclosure would result insubstantialpersonal andeconomichardship;
+(5)An interested party hasthe intentand ability to return and occupy,
+rehabilitate, or sell theproperty within one year’s time; or
+“(6) Proceeding withthe foreclosurewould notbe in thebest interestofthe
+District, including because it would delay the Office’s ability to timely pursue foreclosure
+litigationon other nuisanceproperties.
+(c)Afterdeclining to file a complaint or dismissinga complaintpursuantto subsection
+(b)ofthis section, the Office shall publish notice ofthe action inthe District ofColumbia
+Register. Thenotice shall contain the nameofthe owner,the addressofthe property, and the
+date on which the exemption from immediatesale was approved orthedateonwhich the
+pending complaint wasdismissed.
+“§ 47-1391. Pre-complaint notice; publication requirements.
+“(a)(1)(A) No lessthan 90 dayspriorto the filingofacomplaint with the Court pursuant
+to § 47-1392, the Mayorshall send written notice to the owner orowners ofrecordofthe
+property atsuch owner’s mailing address as updated intheOfficeofTax and Revenue’sreal
+property records.
+“(B) Thenotice shall inform theowneror ownersofrecordofthe property
+oftheintent to filea complaintto foreclose the rightofredemption. The notice shall also contain
+theamount ofreal property tax due as ofthedayofthe notice and statethatthe ownermay enter
+intoa real propertytaxpayment plan pursuant to § 47-811.05 orpay the amountdue, together
+with any additional interest andpenalties, whichmay be owedpriorto the filingdatetohaltthe
+filingofacomplaint pursuant to § 47-1392.
+(2) The written notice pursuant to paragraph (1)ofthissubsection shall be sent
+by first class or certified mail.
+“(b) At any time after60 days from the mailingofthe notice requiredby subsection (a) of
+this section, the Mayorshall causeto be advertisedonceinnot fewerthan 2newspapers of
+34
+
+ENROLLEDORIGINAL
+general circulation inthe District that are published once every2 weeks, noticethatthe listed
+propertywill besubject to foreclosure proceedings duetodelinquent real property taxes.
+“§ 47-1392. Complaint form.
+“(a)(1) Acomplaintfiledto foreclose the rightofredemption for a Class3 or4 Property
+based on a realproperty tax delinquency shall, for each property listed inthe complaint, contain:
+“(A)A descriptionofthe real property, by premises address, taxation
+square, suffix, and lotnumber, or parcel and lotnumber;
+“(B) Thenames and lastknownaddressesofall interested parties with an
+interest inthe property and,ifapplicable, a statement thattheaddressof a particularinterested
+party is unknown;
+“(CA) statement thatthe real property taxes aredelinquentatthe time of
+filing andthe amountoftaxes owed, includinginterestand penalties;
+“(D) The factthattherealproperty hasnotbeenredeemed by an interested
+party; and
+“(B) A request that the Court pass ajudgment to foreclose the rightof
+redemption ofall interested parties with an interest in therealproperty.
+“(2) Proofthatthe property hasbeen registered or designated as vacant or
+designated as blighted vacantand taxed as Class 3 or Class 4 shall be attachedto the complaint
+andshall be made partofthecomplaint.
+“(3)Acopyofthe notice issued pursuant to § 47-1391 shall be attached tothe
+complaintand shall be madepartofthe complaint.
+“(b) A complaint filed pursuant to subsection (a)ofthis section may be amended to
+include all delinquent taxes on the real property afterthecommencementofthe foreclosure
+action.
+“§ 47-1393. Parties; service ofprocess.
+“(a) Theplaintiffin acomplaint filed pursuant to § 47-1392 shall be theDistrict.
+“(b)(1) Each interested party with an interest inthe property shall be named asa
+defendant.
+“(2) The title ofthe complaint shall display the last knownaddress ofeach
+defendant, asobtained from:
+“(A) Any record examined as partofthe titleexamination fortheproperty;
+“(B) Therealproperty records with Office ofTax and Revenue or land
+records with the Recorder ofDeeds; and
+“(C)Any otherlikely address that isknown to the District.
+“(3) Other than themethods described inparagraph (2) ofthis subsection, the
+District isnot required toconduct any further investigations or to search any additional record to
+ascertain an address for a defendantpriorto filing the complaintand undertaking thepublication
+and notice as specified in § 47-1394.
+“(€)(1) Noticeto adefendant may bemade inany othermanner that results in actual
+noticeofthe pendency ofthe action.
+35
+
+ENROLLED ORIGINAL
+“(2) Ifnotice is made pursuant to this subsection, the OfficeoftheAttorney
+General shall file anaffidavitwith theCourtcertifying the notice with adescriptionof the
+method ofserviceused and thetimeofservice.
+“(d) Whenthe ownerof a real property cannot bereasonably ascertained, the unknown
+ownerto theproperty may be included asadefendantbythefollowingdesignation:
+“Unknownowner of[identify thenature ofthe interest: fee simple, leasehold, or
+reversionary] interestin the property [give adescriptionoftheproperty in substantiallythe same
+form as the descriptionthatappears onthepre-complaint notice], theunknown owner’sheirs,
+devisees, and personal representatives and their or anyoftheir heirs, devisees, executors,
+administrators, grantees, assigns, or successors in right, title, and interest.
+“(e)Any complaint filed pursuant to § 47-1392 against anunknownownershall attach to
+itan affidavitby the person makingthe search stating ata minimum that:
+“(1) The ownerofthe realproperty is unknown; and
+“(2) Acomplete searchofrecords forat least 50 yearsimmediately beforethe
+filingofthe action was performed in accordance with generally accepted standardsoftitle
+examinationofthe records oftheRecorderofDeedsand theprobatedecisions ofthe Superior
+Court.
+“Sec. 47-1394, Notice by publication,
+“(a) At the same time thesummons (orinitial summons) is issued, the Officeofthe
+Attorney General shall obtainan orderofpublication directed to all defendants, naming themas
+provided in § 47-1393. The orderofpublication shall:
+“(1) Describe the realproperty in the samemanner in which it isdescribedinthe
+complaint;
+(2) Warn any person thathas orclaimsto havean interestintheproperty:
+“(A) Toanswer thecomplaint or to redeem the property on or before the
+date specified in the orderofpublication; and
+“(B) That, inthe caseoffailure to appear, answer, or redeemthe property,
+ajudgment will be entered to foreclose theright ofredemptionand order ownershipofthereal
+property to be vested in the Mayor.
+“(3)The date specified in paragraph(2)(A)ofthis subsectionmay not be lessthan
+60 days from theissuanceoftheorderofpublication.
+“(4) Whentheorderofpublication isissued and published,any person that has
+anyright,title, interest, claim, lien, orequity ofredemption inthe property is bound by the
+judgmentofthe courtthatmay be passed inthe case as ifthe person were personally served with
+process.
+“(5) The order ofpublication shall be in substantially the following form:
+“OrderofPublication:
+“The object ofthisproceeding isto secure the foreclosureofall rights of redemption in andvest
+titleinthe Mayortothe following real property:
+36
+
+ENROLLED ORIGINAL
+“[Insertdescription ofproperty in substantially thesame form asthe description thatappears in
+the complaint.
+“The complaintstates thattheproperty has beenregistered ordesignated asvacant ordesignated
+as blighted vacant and taxed as Class 3 or Class4, taxes aredelinquent, and the realpropertyhas
+notbeenredeemed.
+“It is thereuponthis ... day of... 20.., by the SuperiorCourtofthe DistrictofColumbia, ordered,
+thatnotice be given by theinsertion ofa copyofthis order in some newspaper having ageneral
+circulation inthe Districtof Columbia, once aweek for 3 successive weeks, notifying all persons
+interested in thereal property appearin this Court by the ... day of...., 20... and redeem the real
+property by paymentof§... oranswerthe complaintor, thereafter, a finaljudgment will be
+entered foreclosing therightofredemption inthereal propertyand vesting in theDistrict atitle
+in fee simple.
+“(b)(1) Uponissuance ofthe orderofpublication pursuantto subsection(a) ofthis
+section, theOfficeoftheAttomey General shall send acopyoftheorderto eachdefendant, at
+thedefendant’s last knownaddress, by firstclassorcertified mail, postage prepaid.
+“(2) This subsection only applies to instances whenthe Office oftheAttorney
+General has ascertained a defendant’s last knownaddress.
+“§ 47-1395. Foreclosure proceedings.
+“(a)(1) Ifa hearing is scheduled, any interested party hasthe right to be heard and contest
+the delinquencyofthe taxes orthe adequacyoftheproceedings.
+(2) The hearing described in paragraph (1)ofthis subsection shall occur atleast
+30 days afterthe filingofthe complaintand 60 days fromthe dateofthe orderofpublication.
+“(bA) guardian ad litem shall be appointed to serve forall interestedparties who are or
+may be minors, orwho have been adjudicatedincompetent atthe date offiling such alist.
+“§47-1396. Entry ofjudgment.
+“(a)(1) In theeventthat no interestedparty provides an answeror,ifaftera hearingon
+the pleadingsand affidavits, the Courtfindsthat the OfficeoftheAttormey General sent notice
+and acopyofthecomplaintto each interested party, serviceofprocess and other notice
+requirements havebeen met, and the informationset forth inthe complaint is accurate, the Court
+shall enterajudgmentfinding:
+(A) Thatpropernoticehas beenprovided to all interested parties;
+“(B) The real property hasbeenregistered ordesignated as vacant or
+designated as blighted vacant and taxed as Class 3 orClass4; and
+“(© The real property was notredeemed by an interested party; and
+“(2) Orderthatthe ownershipofthereal property betransferredto theMayorin
+fee simple title.
+“(b) Thejudgment entered pursuantto subsection(a) ofthissection shall befinal and
+conclusive on all defendants, their heirs, devisees, and personal representatives and they, orany
+oftheirheirs, devisees, executors, administrators, assigns, or successorsin tight,title, or interest
+37
+
+ENROLLED ORIGINAL
+shall bebound bythejudgment as ifthey had beennamed inthe action and personally served
+with process.
+“(c)Afterentry ofajudgmentpursuant to subsection (a)ofthissection,the Mayorshall
+record ajudgment transferringtitletothe Mayorinthe landrecords with theRecorder ofDeeds.
+“§ 47-1397. Post-judgmentconveyance or sale; excess.
+“(a)After obtaining and recording ajudgment pursuant to § 47-1396, the Mayormay:
+“(1) Conveythe property to a landbank; or
+“(2) Sell the real property ata public auctionpursuant to subsection (b) ofthis
+section.
+“(b) IftheMayor intends to sell areal property at apublic auction, theMayorshall
+publicly noticeanyClass 3 and4 Properties that will be sold at apublic auction as follows:
+“(1)Innot fewerthan 2 newspapersofgeneral circulation inthe Districtthatare
+published once every 2 weeks, theMayor shall publish a public notice stating the listed real
+property will besold atpublicauctionand atthe placenamed inthepublic notice; and
+“(2) The Mayorshall include the realproperty ina listofreal property published
+ontheOffice ofTax and Revenue’s website. Thelisting shall containthe following:
+“(A) A descriptionofthe real property, by premises address, taxation
+square, suffix, and lotnumber, orparcel and lotnumber;
+“(B) The nameofthe person who lastappearson theMayor’s tax roll as,
+theownerofthereal property; and
+“(C) The minimum bidrequiredto purchase the property.
+“(3) The Mayor may sell thereal property atauction foran amount less than that
+requiredfrom the owner to redeem thereal property,
+“(4) Before any sale ata public auction, the potential purchasershall demonstrate
+that:
+“(A) He orshe has the financial resources available torehabilitatethe
+property;
+“(B) He orshe has experience rehabilitating propertiesorhas acontract or
+agreement with a person or organizationthathas experiencerehabilitating properties;
+“(C) He orshe doesnot have anyunresolved notices ofinfractions related
+to housing code orproperty maintenance violations in theDistrict, ifapplicable; and
+“(D) Heorshe iscurrent onall taxesand liabilities owedto the District.
+“(5) Before makingany bid, apotentialpurchaser shall have on deposit20%of
+thepurchaseprice. Thedeposit shall guarantee full and final settlementfor thepurchase. Ifthe
+requireddeposit is notsufficient,the real property shall be immediately re-auctioned.
+“(6)The personmaking thehighestbid shall pay the full bidamounttothe
+District ofColumbia within 5 business days afterthe lastdayofthe sale.Ifthe paymentisnot
+received within 5 days afterthelast day ofthe sale, 20% ofthedeposit ofthe defaulting
+purchaser shall be forfeited to the District,and the real property shall be deemedto have been bid
+off to and purchased by the Mayorin thenameofthe District.
+38
+
+ENROLLED ORIGINAL
+“(7) If thehighest bid fora property soldpursuantto this subsection exceeds the
+amountof taxesdue onthe real property, theexcess mustberefunded,followingpayment of any
+recorded liens,to theownerofthe record oftheproperty. Intheeventthat no claim forthe
+excess is received by the Mayorwithin 3 years afterthedateofthesale,the ChiefFinancial
+Officer shall deposit the excess intheGeneral FundoftheDistrictofColumbia.
+“(8) Afterpayment is received, theMayorshall issue adeed forany property
+purchasedby a bidderat a saleheldpursuant to this section. The deed shall be prima facie
+evidenceof a goodand perfecttitle in fee simpleto the realproperty.
+“(c) Real property conveyed to aLand Bank or soldata public auction pursuantto this
+section shall be conveyed orsold:
+“(1) “As is.”There is no guaranteeorwarrantyofany kind, expressorimplied,
+relative to: eligibility to build uponorsubdivide theproperty; zoningclassification; size;
+location; fitness forany useorpurpose; orany other featureor conditionof a foreclosedproperty
+soldpursuantto this section; and
+“(2) To thehighest bidder, ifthe real property is sold at apublic auction.”
+SUBTITLE D, VACANTAND BLIGHTED HOME REVITALIZATIONTAX
+CREDIT.
+Sec. 304. Chapter 18 ofTitle 47ofthe District ofColumbia Official Code isamended as
+follows:
+(a)The table ofcontents is amended by adding a new subchapter designation to read as
+follows:
+“SubchapterXIX. Vacant and Blighted Property RehabilitationCredit.”
+“47-1819.01. Definitions,
+“47-1819.02. Creditestablished.
+“47-1819.03. Annualcap.
+“47-1819.04.Application and Mayoral certification.”.
+(b) Anew subchapterXIX is addedto read as follows:
+“SubchapterXIX. Vacantand Blighted Property Rehabilitation Credit,
+“§ 47-1819.01. Definitions.
+“For purposesof§§ 47-1819.01 through47-1819.04, theterm:
+“(1)“Areamedian family income” means the median family income forthe
+Washington Metropolitan StatisticalAreaasset forth by theUnited States Departmentof
+Housing and Urban Development, adjusted for household size.
+“(2) “Class3 property” shall have the same meaning as set forth in § 47-813(c-
+MAYA).
+“@3)“Class 4 property” shall have the same meaningas set forth in § 47-813(c-
+95)(A)..
+39
+
+ENROLLED ORIGINAL
+“(4) “Eligible developmentcosts” meansamounts paid or incurredbya n eligible
+taxpayerafterDecember 31,2026, for theacquisition,construction, substantial rehabilitation,
+demolitionofstructures located on, orenvironmental remediationofaneligible property.
+“(5) “Eligible property” means a Class 3 or 4 property registered or designatedas
+vacant ordesignated as blightedvacant that is:
+“(A) A housecomprisedo4f orfewerresidential units or acondominium
+unit; and
+“(B) Located in aqualifying censustract as determined by the Mayoras of
+the dateof the application pursuant to § 47-1819.04,
+“(6) “Eligible taxpayer” means ataxpayercertifiedby the Mayorpursuant § 47-
+1819,04(b) as eligible to claim thecredit established underthis subchapter.
+“(7) “Qualifying censustract” means acensus tract whichhas:
+“(A) A median family incomewhich does not exceed 80%of themedian
+family income ofthe District;
+“(B)Apovertyratethat isnot lessthan 130%ofthe poverty rateofthe
+District; and
+“(C)Amedian valueforowner-occupied homes thatdoes notexceed the
+medianvalue for all owner-occupied homes intheDistrict.
+“(8) “Substantial rehabilitation” means amounts paid or incurred for rehabilitation
+ofan eligibleproperty ifsuch amounts exceed $150,000.
+“§ 47-1819.02. Credit established.
+“(a) Fortax years beginningafter December 31, 2026,thereis established a Districtof
+Columbia vacant and blighted homerevitalization taxcredit thatmay beclaimed against taxes
+imposedunder this chapter.
+“(b)Theamount ofthe credit shall be 50%oftheeligibledevelopment costsas certified
+by the Mayorto the ChiefFinancialOfficerpursuant to § 47-1819.04(b).
+“(c)Thecredit may exceed the tax liability under thischapter, including any minimum
+tax due under §§ 47-1807.02(b) or47-1808.03(b), forthattaxableyear and shall be refundableto
+theeligibletaxpayer, includingan organization exempt under§ 47-1802.01(a)(3) from taxation
+under this chapter.
+“(d) The credit may only be allowedifit:
+“(1) Hasbeen approved and certified by the Mayor to the ChiefFinancial Officer
+pursuant to § 47-1819.04:
+“(2) Is claimed by aneligibletaxpayer inthe taxable yearinwhichthe substantial
+rehabilitation oftheeligibleproperty is completed; and
+“(3) Is claimed in the mannerand formprescribed by the ChiefFinancial Officer.
+“§ 47-1819.03. Annual cap.
+“TheMayor may approve up to $2,000,000 in credits underthissubchaptereach fiscal
+year.
+“§ 47-1809.04. Application and Mayoral certification.
+40
+
+ENROLLED ORIGINAL
+“(a) Beforeataxpayer may claima creditpursuant this subchapter, thetaxpayermust
+apply to the Mayorrequestingapproval.
+“(b)Ifa taxpayer's application is approved in accordance with thissubchapter, the Mayor
+shall certify to the ChiefFinancial Officer the following onbefore December |ofthe calendar
+year following theendofthe fiscalyear inwhichthecreditwas approved:
+“(1) The name and taxpayer identification numberofthe eligibletaxpayer;
+“(2) The addressoftheeligibleproperty (including square and lot);
+(3) Thattheeligible taxpayer’s application in accordance with this section was
+approved;
+“(4) The date the substantial rehabilitation was completed;
+“(5) That theeligible taxpayer soldtheproperty to aqualifying homeowner,
+“(6) Thetotal amountoftheeligible development costs incurred by the eligible
+taxpayer;
+“(7) The total amount ofthecredit approved fortheeligible taxpayer; and
+“(8)Any other information requested by the ChiefFinancial Officer.”.
+SUBTITLE E. TAXABATEMENT FORTHE REDEVELOPMENTOFVACANT
+AND BLIGHTED COMMERCIALPROPERTIES.
+Sec, 305. Subchapter III ofChapter8ofTitle47 ofthe DistrictofColumbia Official
+Code is amended as follows:
+(a)Thetableofcontents is amended by adding newsection designations to readas
+follows:
+“47-861.01. Tax abatements for theredevelopmentofvacantandblighted commercial
+properties ~ Definitions.
+“47-861.02. Tax abatements for theredevelopment ofvacantandblighted commercial
+properties — Requirements.
+“47-861.03. Tax abatements for theredevelopment ofvacantand blighted vacant
+commercial properties-Abatementperiod, abatement amount, and caps.
+“47-861.04. Tax abatements for theredevelopment ofvacantandblighted commercial
+properties—Rules.
+(b) New sections 47-861.01,47-861.02, 47-861.03, and 47-861.04 are added toread as
+follows:
+“§ 47-861.01. Tax abatementsfor the redevelopment ofvacantand blightedcommercial
+properties—Definitions.
+“For purposes of §§ 47-861.01 through47-861.04, the term:
+“(1)“Class 3 property”shall have the same meaningas set forth in § 47-813(c-
+ANA).
+“(2) “Class 4 property”shall have the same meaningas set forth in § 47-813(c-
+9)(5)(A).
+41
+
+ENROLLED ORIGINAL
+“(3) “Eligibledevelopment costs”means amountspaidor incurredfor
+construction, substantialrehabilitation, demolition ofstructures, orenvironmental remediation of
+an eligible property. Eligible developmentcostsshall not include land acquisition costs.
+“(4)“Eligibleproperty” means a Class 3 orClass4 property that:
+*(A) Shall be redeveloped to be used for commercial purposes as defined
+inparagraph (5)ofthis section; and
+“(B) Has been registered ordesignatedas vacant ordesignatedblighted
+vacant for at least 12months without any exemptionspursuantto § 42—-3131.06a.
+“(5) “Used for commercial purposes” meansuseofreal property primarily for
+conducting any trade, business, or profession, whether for profitor not, including providing
+goodsor services or operating as a hotel or ina.
+“(6) “OTR” meansthe OfficeofTax and Revenue.
+“§ 47-861.02. Tax abatements for theredevelopmentofvacant and blighted commercial
+properties~Requirements.
+“(a) Subject to § 47-861.03, the Mayor may approvean abatement ofthetax otherwise
+imposed under thischapter, in an amount calculated pursuantto § 47-861.03(a), for an eligible
+property if:
+“(1) Eligible development costsexceed $1.5 million;
+“(2) The property owner, or itsdesignee or assignee, demonstrates to the
+satisfaction ofthe Mayorthat the abatement shall materially assistthe redevelopment project and
+the redevelopmentprojectwould not go forward without the abatement;
+“(3)Theproperty owner, oritsdesignee or assignee, enters into an agreement
+with the Districtthat requirestheowner, or its designeeorassignee, to, at aminimum, contract
+with certified business enterprisesforat least 35% ofthe contractdollarvolume ofthe
+constructionofthe project, inaccordance with § 2-218.46;
+“(4) The property owner, or itsdesignee or assignee, executesa First Source
+‘Agreement for theconstruction and operation oftheproject;
+“(5) The property owner, orits designee orassignee, requests a letter fromthe
+Mayor statingthatthe proposed redevelopment project is eligible for the tax abatement, setting
+forth the expected amountofthe abatement, asdetermined pursuant to § 47-861.03(a), and
+reserving thatamount for theproject; and
+“(6)The Mayortransmits totheownertheeligibility andreservation letter
+requested under paragraph(5)ofthissubsection, subject to such conditions as may be imposed
+by the Mayorand subject to the adjustmentoftheabatement amount basedon thecertifications
+provided for in § 47-860.03(a) and the abatementcap set forthin § 47-861.03(b).
+(b)The Mayorshall, as nearly as practicable, review requestsforeligibility and
+reservation letters intheorderin which each completed request is received.
+“(c)The Mayorshall transmitto theOfficeofTax and Revenue (“OTR”) acopyofeach
+eligibility and reservation lettertransmitted by the Mayorto an owner pursuantto subsection
+(a)(6) ofthis section.
+42
+
+ENROLLED ORIGINAL
+“(d) An abatementofthetaxotherwise imposedunderthis chapter shall not be provided
+for a property for which an eligibility andreservation letter wastransmittedby theMayor
+pursuantto subsection (a)(6)ofthis section if theproject thatwasthebasisupon whichthe
+eligibility andreservation letterwas issued has notreceived acertificate ofoccupancy within 24
+monthsafterthedate theeligibility and reservation letterwastransmitted; provided, thatthe
+Mayormay extend the 24-monthperiodforupto 8 months asdeemed necessary.
+“(e)(1) Afterthe completionof a projectforwhich an eligibilityand reservation letterwas
+issued, the Mayorshall, ifthe conditions set forth in this section andthe eligibility and
+reservation letter have beenmet,and subjectto theabatement cap set forth in § 47-860.03(b),
+issue theproperty ownera certificationoftax abatement, subject to such conditions asthe Mayor
+may impose. The Mayor shall provide a copyofthe certification letterto OTR.The certification
+shall identify:
+“(A) The property towhichthecertificationapplies by square and lot, or
+parcel or reservationnumber;
+*(B) The full legal name ofthepropertyowner, including taxpayer
+identification number;
+“(C) Thetaxtowhichthe certification applies;
+“(D) Theportionoftheproperty that is eligible;
+“(E) The commencement dateofthe abatement; and
+“(F)Any other informationthatOTRshall require to administerthe
+abatement.
+“(2) The Mayor shallnotify the property ownerand OTR ifanyproperty or owner
+certified under paragraph (1) ofthis subsectionbecomes ineligible forthe abatement. The notice
+shallbe writtenandshall identify the ineligibleproperty, the date thattheproperty became
+ineligible, andany otherinformation requiredby OTRtoterminate the abatement.
+“§ 47-861.03. Tax abatements for the redevelopment ofvacantandblightedvacant
+commercial properties —Abatementperiod, abatement amount, and caps.
+“(a) Foreachproperty forwhichacertificationofabatementwas issued under § 47-
+860.02(€), the real property tax imposed on theproperty underthischaptershall be abated as
+follows:
+“(1)Halfofthe otherwise applicable taxin eachofthe first6 taxyears following
+thetaxyearduringwhicha certificationoftaxabatementis issuedpursuant to § 47-860.02(e);
+“(2) Two-thirds ofthe applicable tax ineach ofthe 7thand 8thtaxyears following
+thetaxyearduring whicha certificationoftax abatement is issued pursuant to § 47-860.02(e);
+and
+“(3)Three-quartersof theapplicable tax in eachofthe9thand 10thtaxyears
+following thetax yearduringwhicha certification oftax abatementis issued pursuant to § 47-
+860.02(e).
+43
+
+ENROLLEDORIGINAL
+“(b)The total amount oftax abatements the Mayormay approve orcertify under § 47-
+860.02 in each fiscal year, including amounts certified in prior years, shall be cappedatthe
+following amounts, subjectto the availability offunding:
+“(1)For fiscal years2027, 2028, and 2029, up to $2,500,000; and
+“(2) For each succeeding fiscal year after Fiscal Year 2029,up to $3 million.
+“(©)(1)Priortothe preparation by OTRoftax bills for each half-year installmentoftax,
+theMayorshall certifyto OTR, by adate andin a form andmedium prescribed by OTR, each
+property eligibletoreceiveareal property tax abatementpursuant toa certification issued
+pursuantto § 47-860.02(e), and theportionofthe taxto be abated under subsection (a)ofthis
+section for each such property with respect to such half-yearinstallment bill.
+“(2)Thecertification required by paragraph (1) ofthis subsection shall be
+accompanied bya statement from theMayor specifying the total amountofthe tax abatement
+under subsection (b) ofthis section for the semiannual period ofthe certification that is available
+to abatethe taxes oftheproperties identifiedpursuant to paragraph (1) ofthis subsection.
+“(@)If theamountoftax tobe abated for any semiannual billing period for all properties
+certified under subsection (c)(1) ofthis section exceeds the total dollar amount oftax abatements
+availableas certified under subsection (c)(2)ofthis section, theavailable dollar amount shall be
+allocatedprorata among all properties certified undersubsection (c)(1)ofthis section.
+“§ 47-861.04. Tax abatements for theredevelopmentofvacant and blightedcommercial
+properties—Rules.
+“The Mayor, pursuant to § 2-501 ef seq., shall issue rules to implement §§ 47-861.01
+through47-861.03.”.
+TITLE IV.APPLICABILITY; FISCALIMPACT STATEME!
+3 EFFECTIVE
+DATE.
+Sec. 401.Applicability.
+(a) Sections 104, 105, 106,202), 202(p), 301, 302, 303, 304,and 305ofthisact shall
+apply uponthedate ofinclusionoftheirfiscal effect inan approvedbudget and financial plan.
+(b) The Chief Financial Officer shall certify the dateofthe inclusionofthe fiscal effect in
+an approved budget and financial planand provide noticeto the Budget Directorofthe Council
+ofthecertification.
+(©\(1) The Budget Directorshall cause thenoticeofthecertification to be published in
+the DistrictofColumbia Register.
+(2) The dateofpublicationofthe notice ofthe certification shall not affect the
+applicability oftheprovisions identified in subsection (a)ofthis section.
+Sec. 402. Fiscal impactstatement.
+The Counciladopts the fiscal impact statementoftheBudgetDirectorasthefiscal
+impact statementrequired by section 4aofthe General Legislative ProceduresActof1975,
+approvedOctober 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+44
+
+ENROLLED ORIGINAL
+Sec. 403. Effectivedate.
+This actshall take effect following approval by the Mayor (or inthe event ofveto by the
+Mayor, action by the Council to override the veto) and a 30-day periodofcongressional review
+asprovided in section 602(c)(1)ofthe DistrictofColumbiaHome RuleAct, approved December
+24, 1973, (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+oid —§
+Councilofth e District ofColumbia
+Mayor
+Rwidatgotme
+AUGUST 11, 2025
+45
+
+COUNCILOFTHE DISTRICT OF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 826-0053
+[DC]ITEMONCONSENTCALENDAR,
+v[XeAsCoTrIeOcNone ~FirstR—eading,CC
+vehvoevre a
+secew i
+[] ROLLCALLVOTE -Result
+‘CouncilMember |Aye[Nay[NV [AB[Rec|CouncilMember|Aye|Nay|NV|AB|Rec|CouncilMember|aye [Nay|NV|AB|Rec
+f a ; eee te =
+~——; nome
+et me
+X -IndicateVote cerumeavonecNoVn-oPresent,NotVoting ‘Rec -Recused
+vo
+ees
+7a:
+DLoycrkeettNoo.nB2c6o-0n0e53 eaenom
+tne —
+vesoreowe a
+venowevore aed
+essovoreonneous
+ow
+[] ROLLCALLVOTE -Result
+SSS SS SST
+i : cece te ot
+= ome
+oot ai
+aaa aa 5D ER
+SS qs oe
+‘Secreitatrhye Council

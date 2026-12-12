@@ -1,0 +1,157 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-215
+IN THE COUNCIL OF THE DISTRICTOF COLUMBIA
+DECEMBER 19, 2025
+To amend, on a temporary basis, the Housing ProductionTrust Fund Act of 1988 to insert net
+zero energyrequirements for residential and mixed-useconstruction projects receiving
+assistance from the Housing Production Trust Fund; to amend the Clean Energy DC
+Building Code Amendment Act of2022 to require periodic reportingon thedevelopment
+ofuniversal net zero energy building coderegulations that will apply to residential and
+mixed-use construction; and to amend the Green Building Act of2006 to remove those
+net zero energy compliance provisions insertedby the GreenerGovernment Buildings
+Amendment Act of 2022 that applyto residential andmixed-use projects and add a
+requirement for adding renewable energy systems when half ormoreof a rooftop is being
+replaced forresidential projects.
+BE ITENACTED BY THE COUNCIL OFTHE DISTRICT OF COLUMBIA, Thatthis
+actmay be cited as the“Green HousingCoordinationTemporary Amendment Actof2025”.
+Sec. 2. The Housing ProductionTrust Fund Act of 1988, effective March 16, 1989 (D.C.
+Law 7-202; D.C. Official Code §§ 42-2801 etseq.), is amended by adding a new section 6 to
+read as follows:
+“Sec. 6. Net zero energy requirements for subsidized projects.
+“(a) Any request, excluding substantial rehabilitation as that term is defined in section
+103(34) ofthe Rental HousingActof1985, effective July 17, 1985 (D.C. Law 6-10; D.C.
+Official Code § 42-3501.03(34)), for housing proposals involvingthe Fund shall include a
+requirement that proposals for new construction receivingFund support must be designed with
+the intent to obtain Enterprise Green Communities Certification Plus, as defined inthe EGCC or
+an equivalent standard as determinedbythe Department in consultationwith the Department of
+Buildings.
+“(b) Any request, excluding substantial rehabilitation as that term is defined in section
+103(34) oftheRental HousingAct of1985, effective July 17, 1985 (D.C. Law 6-10; D.C.
+Official Code § 42-3501.03(34)), forhousing proposals involving the Fund shall include a
+requirement thatproposals for new construction receiving Fund support be all-electric.
+I
+
+ENROLLED ORIGINAL
+“(c) Nothing in this section shall beconstrued to limittheapplicabilityofany other
+environmental standards, including the Green BuildingAct of2006, effective March 8, 2007
+(D.C. Law 16-234; D.C. Official Code § 6-1451.01 efseg.).
+“(d) This section shall expireupon theeffective dateoffinal regulations promulgated
+pursuant to section 2(b)(1)of the Clean Energy DC Building CodeAmendmentActof 2022,
+effective September21, 2022 (D.C. Law 24-177; D.C. Official Code §6-1453.01(b)(1)).
+“(e) Forpurposesofthis section, the term:
+“(1)“All-electric” means that nocombustionequipment is included in the
+buildingproject, except foremergency backup power.
+“(2) “EGCC™ means the current Enterprise Green Communities Criteria issuebd y
+Enterprise Community Partners.”.
+Sec. 3, The Clean Energy DC Building Code AmendmentActof2022, effective
+September21, 2022 (D.C. Law24-177;69 DCR 9924), is amended by addinganew section2ato
+read as follows:
+“Sec. 2a. Report on barriers to net zero energyreadyaffordable housingdevelopment.
+“(a)(1) No laterthan March 1, 2026, and every 6 monthsthereafter, the Department of
+Buildings (“Department”) shall submit to the Council areportdetailing its progresstoward
+developing theregulationsrequired by section 2.
+“(2) Each report shall include adiscussion ofmajorquestions thatthe Department
+needs to resolve before it can issue theregulations, plans to resolve those questions, and
+comments on any existing laws thatposesignificantchallenges to successful development and
+implementation ofthe regulations. The Departmentmay also include recommended changes to
+existing lawsthat would allowsubstantial affordable housingdevelopment andpreservationto
+continue while still securing meaningful, immediate reductions in energy waste, greenhousegas
+emissions, and onsite fossil fuel combustion.
+“(b) In preparingeachreportrequired underthis section, the Department shall hold at
+least one public meeting withthe Department ofEnergy and Environment, local climate
+advocacy organizations, and housing development and preservation professionals with
+substantial experience delivering high-efficiency projects in the District.
+“(©) Nothingin this section shall be construed to establish a newcauseofaction to
+challengethe validity ofany regulations issued pursuantto section2(b)(1).
+“(@) This sectionshall expire upon the effective date offinal regulations promulgated
+pursuantto section2(b)(1).”.
+Sec. 4, Section 3(a) ofthe Green BuildingActof2006, effectiveMarch 8, 2007 (D.C.
+Law 16-234; D.C. Official Code § 6-1451.02(a)), is amended as follows:
+(a) Paragraph (3)(C) is amended to read as follows:
+“(C) In the case ofnew construction or substantial rehabilitation,
+2
+
+ENROLLED ORIGINAL
+asthatterm is defined in section 103(34)ofthe Rental Housing Actof1985, eflective July 17,
+1985 (D.C. Law6-10; D.C. Official Code § 42-3501.03(34)), in which a roofreplacement or
+repairof50% ormoreoftheroofarea is within the scopeofthe project inaccordance withthe
+District ofColumbia Building Code (Title 12A ofthe Districtof ColumbiaMunicipal
+Regula tions), thedevelopershall incorporate rooftop renewable energy systems on-site wherever
+feasible except when:
+(@ There is notadequate solar access as determined by Chapter 13
+ofTitle 12-I[CE]ofthe DistrictofColumbia Municipal Regulations ;
+(ii) Mechanical equipment, HVAC systems,orotheressential
+rooflop infrastructure arepresent;
+(iii) Rooftop amenities suchas pools, decks, or recreational areas
+exist;
+(iv) Structural constraints, shading, ordesign limitations, as
+defined by DOB orDOEE, prevent effectivesolargeneration; or
+(v) Other conditions identified in regulations issued by DOB or
+DOEE that render installation impracticable.”
+(b) Paragraph(6) is amended by striking the phrase “shall maintain net zero energy
+compliance and fulfill” and insertingthe phrase “shall fulfill” in its place.
+Sec, 5. Fiscal impact statement.
+The Council adopts the fiscal impact statementoftheBudgetDirectoras the fiscal impact
+statement required by section4aofthe General Legislative ProceduresAct of1975, approved
+October 16, 2006 (120 Stat, 2038; D.C. Official Code § 1-301.47a).
+Sec. 6. Effective date.
+(a) Thisact shall take effect followingapproval by the Mayor (or in the event ofveto by
+the Mayor, action by the Council tooverride the veto)and a30-day periodof congressional
+
+ENROLLED ORIGINAL
+reviewas provided in section 602(c)(1)of the District ofColumbia Home Rule Act, approved
+December24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+(b) This act shall expire after 225 daysofits having taken effect.
+é lan ila
+Councilofthe District ofColumbia
+District of Goluimbia
+‘Approve!
+December 19, 2025
+
+COUNCILOF THE DISTRICTOFCOLUMBIA
+WASHINGTON, DC,20004
+[ITEM ON CONSENTCALENDAR
+[XTACTION First Reading
+(X]VOTE DATE Novembe4r, 2025
+[x1VoIcevore ‘Approved
+RECORDEDVOTE ONREQUEST
+‘ABSENT
+[ ]ROLLCALLVOTE -Result
+C ouncitMember [Aye[Nay[Nv[AB[Rec[Councitember [Aye[Nay|NV[AB[Rec]CouncilMember [Aye[Nay[NV[AB[Rec
+‘ChairmanMendelson] x Henderson x Pinto x
+A llen x Lewis George |x R.Wnite x
+B onds x M eDutfie x T. White x
+F elder x Nadeau x
+F rumin x Parker x
+X-IndicateVote AB-Absent NV-PresNoetnVotti,ng Rec -Recused
+CERTIFICATIONRECORD
+Je- 3
+Secrettaorthye Counc
+DocketNo. 826-0575
+[X]ITEM ON CONSENT CALENDAR
+[XTACTION FinalReading,CC
+[x]VOTEDATE Decem2b,2e02r5
+[x]voce vore ‘Approved
+RECORDEDVOTE ON REQUEST
+‘ABSENT
+[ ] ROLLCALLVO~TResEut
+C ounc Member [Aye[Nay|NV[AB[Rec CounciiMember[Aye[Nay|NV[AB [Rec|CounciMember [Aye[Nay[NV [AB[Rec
+ChairmanMendelson| X Henderson x Pinto x
+A llen x LewisGeorge _| x White x
+B onds x McDuffie x T. White x
+F elder x Nadeau x
+F rumin x Parker x
+X-IndicateVote AB~Absent NV-Present,NotVoting Rec-Recused
+CERTIFICATIONRECORD
+q o — g eo be 5
+‘Secretartoythe Counel

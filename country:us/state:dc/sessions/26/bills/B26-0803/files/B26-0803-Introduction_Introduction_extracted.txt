@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -63,41 +65,40 @@ cc: Uniform Law Commissioners
 2
 
 1
-~ ~-oe~.
-2
-3 District of Coimobi.a Umfmm I.aw Commission
+2 Chairm~delson at the request of the
+3 District of Columbia Uniform Law Commission
 4
 5
 6
 7
-;g A Blll..
+8 A BILL
 9
 10
 11
 12
-13 IN Tiffi COUNCU. OF THE D1STRICT OF COLUMBIA
+13 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 14
 15
 16
-17 To amend Chapt,er 28 of the District ofCol'llllllbia Officia11 Code to add a new Chapter 22 to enact
-1:& the Umfmm Assigmnent for Benefit of Creditors Act. to ·modernize the ]a:w and p:ra,;,'i.de
-19 clarify to assignors, auignees., and credit.ors by creating a. unifmm, predictable, local
-2.0 framework fur liquidating financially disbessed b'Llsmesses without federal bambuptcy.
+17 To amend Chapter 28 of the District of Columbia Official Code to add a new Chapter 22 to enact
+18 the Uniform Assignment for Benefit of Creditors Act, to modernize the law and provide
+19 clarity to assignors, assignees, and creditors by creating a uniform, predictable, local
+20 framework for liquidating financially distressed businesses without federal bankruptcy.
 21
-22 BE IT ENACTED·B Y THE COUNCll. OF TIIE DIS.TRICT OF COLUMBIA, tha.t this
-23 act may be cited as ffie ''Umfmm .Assigmmm.t for Bene-fit o:f Q:editou Act of2 -026_ .....
-24 Sec. 2. Subtitle Il o,f'fiitle 28 oft he District ofCohmilii.a official Code is amended as
-2S
-26 (a) The· table ofooments for the title is amended as :follicm"S.:
-27 (1) Strike the pmase ..2 1. Ass~gmnent fm·B enefit of Creditors ... §§ 21-.:n 01-
-28, 2110"; and
-2.9 (2) .Add the pmase "22. A.s.sigmnent :fm·t he Benefit afQ :editms; Uniform. Ad. ...
-30
-31 ~) Chapter 21 iis repealed.
+22 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, that this
+23 act may be cited as the "Unifonn Assignment for Benefit of Creditors Act of 2026."
+24 Sec. 2. Subtitle II of Title 28 of the District of Columbia official Code is amended as
+25 follows:
+26 (a) The table of contents for the title is amended as follows:
+27 (1) Strike the phrase "21. Assignment for Benefit of Creditors ... §§ 21-2101-
+28 2110"; and
+29 (2) Add the phrase "22. Assignment for the Benefit of Creditors; Uniform Act. ...
+30 §§ 28-2201 -- 28-2226."
+31 (b) Chapter 21 is repealed.
 32
-33 (c) A new Chapter 22 is. added to,r e.ad as follmlrs:
+33 ( c) A new Chapter 22 is added to read as follows:
 34
-35 '"CHAPTEt.22: ASSIGNiMENTFOR. THE BENEFIT OF CREDITORS; UNIFORM
+35 "CHAPTER 22: ASSIGNMENT FOR THE BENEFIT OF CREDITORS; UNIFORM
 36 ACT.
 1
 

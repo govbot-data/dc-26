@@ -1,0 +1,246 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C ACT 26-317
+IN THE COUNCIL OFTHE DISTRICT OF COLUMBIA.
+May 14, 2026
+‘To amend the JuvenileCurfew Act of 1995 to extend the applicability ofthe curfew to 17-year-
+olds, to replace references to thewordjuvenile withyouth, to authorize theMayorand
+ChiefofPolice to designate extended youth curfew zones, to establish specificnoticeand
+signagerequirements forextended youth curfew zones, to allow AdvisoryNeighborhood
+‘Commissions topetitionthe ChoifPeolifce for an extended youth curfew zone, to
+provide guardrails on the enforcementofcurfew violations in extended youth curfew
+zones, and to require theprovisionofyouthprogramming whenextended youth curfew
+zones areestablished.
+BE IT ENACTED BYTHE COUNCIL OF THE DISTRICTOF COLUMBIA, Thatthis
+act may be cited as the“Youth CurfewAmendment Actof2026”.
+Sec. 2. 'The Juvenile Curfew Act of 1995, effective September 20, 1995 (D.C. Law 11-48;
+D.C. Official Code § 2-1541 e¢seq.), is amended as follows:
+{a) Section 2 (D.C, Official Code § 2-1541) isamended as follows:
+(1) Strike the number “17”whereveritappears and insert thenumber“18” inits
+place.
+(2) Strike the word “juvenile” wherever it appears and insert theword “youth” in
+its place.
+(3) A new subsection(b-1) is added to read as follows:
+“(b-1) The Council hasdeterminedthat since 2023, theDistricthas seen arisein
+endangering situations involvingunaccompanied youth, such as self-described“takeovers”
+unsupervisedby adults orplanned fights, driven by socialmedia, Thefar-reaching nature of
+social mediais a novel problem that the Council mustaddress in new ways.”.
+(b) Section 3 (D.C. Official Code § 2-1542) is amended as follows:
+(1) Paragraph(1) is amended toread as follows:
+“(1) “ChieoffPolice” means theChiofethfe Metropolitan PoliceDepartment”,
+(2) A newparagraph(1A) is added to read as follows:
+“(LA) “Curfewhours”means:
+
+ENROLLED ORIGINAL
+“(A) From 11:00 p.m. on any Sunday, Monday, Tuesday, Wednesday, ot
+Thursday, until 6:00 a.m. onthe followingday, and from 12:01 a.m. until 6:00 a.m. on any
+Saturday orSunday; except, that during themonthsofJuly and August, theterm“curfewhours”
+means from 12:01 a.m. until 6:00 a.m.; and
+“(B) Extended curfew hours in extendedyouthcurfew zones established
+bythe Mayororthe ChiefofPolice pursuant to section 3a.”.
+(3) Anewparagraph (3A) is addedto readas follows:
+“@A)“Extendedyouthcurfewzone”meansa geographicallydefinedareainwhich
+extended curfew hours established pursuantto section 3a apply.”.
+(4) Paragraph(5)is amendedbystriking the phrase“under theageof17years”and
+inserting thephrase “underthe age of 18 years” in itsplace.
+(5) Anewparagraph (6A) is added to read as follows:
+“(6A) “Notice ofviolation ofcurfew” means averbal warningthatinformsa
+minororgroupofminors thatthey areviolatingthe termsof a curfewandthat they may be
+arrested ifthey continue to violate thecurfew, and identifiesreasonable steps the minororgroup
+ofminors can take to avoidarrest.”,
+(6) Anewparagraph (12) is addedto read as follows:
+“(12) “Youth” means any person underthe age of 18 years, butdoesnotinclude a
+judicially emancipated minorora marriedminor.”
+(c) Newsections 3a and 3bare addedtoread as follows:
+“Sec, 3a. Temporary extendedyouth curfewzones.
+“(a)(1) By issuanceofanorder, the Mayor orthe ChiefofPolicemay designateany part
+ofthe Districtas an extended youth curfew zone afterdetermining that suchadesignation is
+appropriateto protectpublic safety orpublic orprivateproperty. Within theextendedyouth
+curfew zone,the Mayororthe ChiefofPolice may extendthecurfewhours in the District
+beyond the hours established in section 3(1A)(A).
+“(2) Extended curfewhours established pursuant to paragraph (1) ofthis
+subsection shall not:
+“(A) Beginearlierthan 8:00 p.m. on any day, orextend past6:00 a.m, of
+the following day;
+“(B) Remain in effect formore than 4 consecutive days, except as
+provided forin subsection(e)ofthis section; or
+“(C) Apply to groups of 8 orfewerminors,
+“(3) Indetermining whetherto designate anextended youth curfew zone, the
+ChiefofPolice shall consider:
+“(A) Within thepreceding 30 days,the occurrence ofthe followingin the
+proposed extendedyouth curfewzone:
+“(i) Youth curfewviolations;
+“(ii) Police reports involving minors ofdisturbancesofthe public
+peace as described in section 1 ofAn Act To confer concurrentjurisdictiononthe police courtof
+2
+
+ENROLLED ORIGINAL
+the DistrictofColumbia incertain cases, approved July 16, 1912 (37 Stat. 192; D.C. Official
+Code § 22-1301), sections 6, 3, 9, or 16 ofAn act for thepreservationofthe public peace andthe
+protectionofproperty within the District ofColumbia, approved July 29, 1892 (27 Stat. 323:
+D.C, Official Code §§ 22-1307, 22-1309, 22-1312, or 22-1318), section 211ofthe District of
+ColumbiaLawEnforcement Act of 1953, approved June29, 1953 (67 Stat. 98; D.C. Official
+Code § 22-1321), or section 901 ofAn Actrelatingto crime andcriminal procedure inthe
+DistrictofColumbia, approved December27, 1967 (81 Stat. 742; D.C. Official Code § 22-
+1322);
+“(iii) Policereports involving minors ofdangerous crimes as that
+term is definedinD.C. Official Code § 23-1331(3);
+“(iv) Police reports involvingminorsof crimesofviolence, as that
+term is defined in D.C. Official Code § 23-1331(4); or
+“(v) Police reports involving minors ofdestructionofor damageto
+public or private property;
+“(B) Intelligence or verifiableinformation indicative ofan intentof9 or
+more minorsto gather in the proposed extended youth curfew zone insuch amanner that is
+likely to result in substantial harmtothepublic safety, the safety ofthosegathering, or
+substantial damage to public orprivateproperty; and
+“(C) Any otherverifiable information fromwhich the ChiefofPolice may
+ascertainthat public safety or public or private property in the proposed extendedyouth curfew
+zone is likely to be endangered by thepresence ofunaccompanied minors intheextendedyouth
+curfew zone,
+“(b)Anorder issued by the Mayor ortheChiefof Policepursuantto subsection(a) of
+this section shall:
+“(1) Statethe basis forthe designation ofthe extended youthcurfew zone;
+“(2) State theboundariesoftheextended youth curfew zone; and
+“(3) State the days and hours during which the extendedyouthcurfew zone shall
+bein effect.
+“(©)Except where emergency circumstances, as determinedby the Mayororthe Chiefof
+Policeand described inthe orderissued pursuant to subsection (a) ofthis section, warrant
+otherwise, extended youthcurfewzones imposed underthis section shall nottakeeffect until at
+least24 hours afterthepostingofthe orderpursuant to subsection (d)ofthis section.
+“(@) Notice of an order issued under this section shall be promptly posted on the main
+websiteofthe District governmentandonthe websiteofthe MetropolitanPolice Department. The
+Mayororthe ChiefofPolice shallensure thatconspicuous signs are posted inthe immediate area
+ofan extended youth curfewzone. Any digital noticeshalll include:
+“(1) Aplain-tanguage description oflawful activities thatremainpermitted for
+minors in the extended youth curfew zone; and
+*(2) Thelocations, days, times, and transportation options for alternative youth
+events required pursuantto section 3b.
+3
+
+ENROLLED ORIGINAL
+“(© The Mayor or the ChoifPeolifce may extend the time period during which an
+extended youth curfew zone imposed by this sectionshall remain ineffect by issuingsubsequent
+ordersextending the time period; provided, thateachsuchextensionofthetimeperiod shall not
+exceed30 days.
+“(f)Ifmembers ofthe MetropolitanPolice Departmentdiscoverminors inan extended
+youthcurfewzone duringthehours the extended curfew is ineffect, theMetropolitan Police
+Department shall:
+“(1) Wherethere:
+“(A) Is not an imminent dangerofbodily injury or significantdamageto
+property, issue atleast2 clearly audible and understandablenoticesofviolation ofcurfew prior
+to arrest ofany minorfor violationofthe curfew; or
+“(B) Is imminent dangerofbodily injury or significantdamage to
+property, issue atleastone clearly audible and understandable noticeofviolationofcurfewprior
+to arrestofany minor for violationofthe curfew;
+“(2) Provide minors with a reasonable and adequate time to disperse; and
+“(3) Capture onbody-worn camera each componentofthe notice described in
+paragraph (1)ofthis subsection,
+“(g)(1) AnAdvisoryNeighborhoodCommission(“ANC”) may petition the Chiefof
+Police to establish an extendedyouth curfew zone in an area within the bounds orjurisdiction of,
+or adjacent to thearea within the bounds orjurisdiction of, the ANC. Such petition shall be
+approved by a formal voteofthe membersofthe ANC.
+“() A petition submittedpursuant to this subsection shall include the following
+information:
+“(A) The proposedboundaries ofthe extended youth curfewzone;
+“(B) The proposedhoursofthe extended youth curfew zone;
+“(C) The proposedduration, in days, ofthe extended youth curfew zone;
+“(D) The reasons why the ANC isrequesting the designation ofan
+extended youth curfewzone; and
+“(E) Such other information as the ChoifPeolifce may require.
+“(3) Considerationof a petition submitted under this sectionand the
+determination ofwhether to designatean extended youth curfew zone inresponse to the petition
+shall be atthe sole discretionofthe ChoifPeolifce.
+“(h) Forpurposes ofenforcing a violationofcurfew underthis section, a police officer
+shall notstop, question, disperse, ortransporta minor based solely on:
+“(1) Presence in a designated extendedyouth curfew zone prior to the beginning
+ofcurfewhours;
+“(2) Presence in a group smaller than thethreshold setforth in section
+3a(a)(2)(C); or
+“(3) Any other factor that, standing alone, does not constitutea violation of
+curfewunder this act or any otherlaw.
+
+ENROLLED ORIGINAL
+“@) Notwithstanding subsection (h) ofthis section, the MetropolitanPoliceDepartment
+may issue verbal warningsofthe start ofcurfewhours to minorsbeginningnot more than30
+minutes before the startofcurfewhours.
+“Sec. 3b. Positiveyouthprogrammingduringextended youthcurfewzones,
+“(a) The Department ofParks and Recreation(“DPR”) ora community-based
+organizationdesignated by the Mayor, whichmay be supported with grant fundsprovidedby the
+District, shall host at leastone eveningevent forminors foreachperiodthatan extended youth
+curfew zoneis ineffect.
+“(b)Atthetimeofissuing an orderto establishanextended youth curfew zone, the
+Mayor or the ChiefofPolice shall publicly announce the locations, days, and timesofthe
+concurrenteventsrequired undersubsection (a) ofthis section.
+“(c) TheMayor ortheChiefof Police shall coordinate withthe Washington Metropolitan
+AreaTransitAuthority and Districtagencies, including DPRandthe Office ofNeighborhood
+Safety and Engagement, to supportsafe access forminors to and from events heldpursuantto
+subsection(a) ofthis section, including through outreachto minorsandon-the-groundpresence.
+“(d) DPR orthe designated community-basedorganization shall make good faithefforts
+to incorporate inputfromyouth intheplanningandimplementationofevents requiredunder
+subsection(2) ofthis section, including inputon thelocation,hours, andtypesofactivities
+offered. To meet thisrequirement, DPR orthedesignatedcommunity-based organizationmay:
+“(1) Conduct listening sessions, focus groups, or surveys withyouth;
+“(2) Partner withyouth-servingcommunity-based organizations; or
+“(3) Establish short-term, compensated opportunities foryouthto provide input
+on event designandprogramming.
+“(e)Notwithstanding section 4(a)(1), aminorshall not be deemed inviolationofcurfew
+hours whiletraveling directly to or from an event held pursuantto subsection (a) ofthis section;
+provided, that the minordoes not engage inany detour or stopunrelatedto suchactivity.”.
+(d) Section 4(c) (D.C. Official Code § 2-1543(c)) is amended as follows:
+(1) Paragraph (2) is amended by strikingthephrase “thenearest available Police
+District headquarters or substationorotherarea designated by the MetropolitanPolice
+Department” andinserting thephrase “adesignated place by theMetropolitanPolice
+Department; provided,that the designated place is notapolice districtstation orajuvenile
+detention center” inits place.
+(2) Paragraph (3) is amended toread as follows:
+“(3) A minor who violatesthis act andis subsequently detainedby the
+Metropolitan Police Department shall be released within areasonable time into the custody of
+the minor’s parent, guardian, oran adultpersonacting in locoparentis. Ifsuch personis not
+immediately available, the minormay be transported to:
+“(A) Theminor’s residence;
+“(B) Any youthprogramming event establishedundersection 3b;
+“(C) A 24-houryouth drop-incenter;
+5
+
+ENROLLED ORIGINAL
+“(D) Anothersafe location identifiedby theminor; or
+“(B) Ifnone oftheabove options are viable, the custodyofthe appropriate
+official at theChild and Family ServicesAgency.”.
+Sec. 3. Sunset.
+This act shall expire on December31, 2028.
+Sec. 4. Applicability.
+(a) Amendatory section 3b within section 2(c) and section 2(4) shall apply upon the date
+ofinclusionoftheirfiscal effect in anapproved budgetand financial plan.
+(b) The ChiefFinancial Officershall certify thedateofthe inclusionofthe fiscal effectin
+an approvedbudgetand financial plan and provide noticeto the Budget Director ofthe Council
+ofthe certification.
+(0)(1)The Budget Directorshall cause the notice ofthe certificationto be published in
+the District ofColumbia Register.
+(2) The dateofpublicationofthe noticeofthe certification shall not affect the
+applicabilityof theprovisions identifiedin subsection (a)ofthis section.
+Sec. 5. Fiscal impact statement.
+The Council adoptsthe fiscal impact statementin the committeereport as the fiscal
+impact statement required by section 4aofthe General Legislative Procedures Act of1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec, 6, Effective date.
+This actshall takeeffect followingapproval by the Mayor(orin the eventofveto by the
+Mayor, action by theCouncilto overridetheveto) and a30-day period ofcongressional review
+
+ENROLLED ORIGINAL
+as provided in section 602(c)(1) ofthe District ofColumbiaHome Rule Act, approvedDecember
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+) Yolo
+Chairman
+Councilofthe District ofColumbia
+District of Columbia
+HPPROVED
+MAY 14, 2026
