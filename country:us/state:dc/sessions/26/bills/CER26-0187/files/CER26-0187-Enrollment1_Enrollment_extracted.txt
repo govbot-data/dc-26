@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Enrollment
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -38,10 +40,10 @@ contribution he has made to our community.
 
 ENROLLED ORIGINAL
 RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That the
-resolution may be cited as the “Brett Green and American Management Corporation Recognition
-Resolution of 2026.”
-Sec. 2. The Council of the District of Columbia recognizes Brett Green for his leadership
-and congratulates him on the 25th anniversary of the American Management Corporation, with
-appreciation for his contributions to the economic life of the District.
+resolution may be cited as the “Brett Greene and American Management Corporation
+Recognition Resolution of 2026.”
+Sec. 2. The Council of the District of Columbia recognizes Brett Greene for his
+leadership and congratulates him on the 25th anniversary of the American Management
+Corporation, with appreciation for his contributions to the economic life of the District.
 Sec. 3. This resolution shall take effect immediately.
 2

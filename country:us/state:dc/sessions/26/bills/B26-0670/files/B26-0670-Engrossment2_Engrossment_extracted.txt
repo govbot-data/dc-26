@@ -1,0 +1,948 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-670
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7 _________________________
+8
+9 To establish a Chief Data Privacy Officer in the Executive Office of the Mayor, to convene a
+10 data privacy working group, to require phased implementation standards for data privacy,
+11 to establish comprehensive privacy protections governing the processing of covered
+12 individuals’ personal data by District government agencies, to establish requirements for
+13 service providers, authorized data recipients, and third party’s processing personal data of
+14 covered individuals, to provide covered individuals with enforceable rights regarding
+15 their personal data, to outline exemptions, and to create oversight and enforcement
+16 mechanisms for data privacy.
+17
+18 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+19 act may be cited as the “District of Columbia Government Data Privacy and Protection Act of
+20 2026”.
+21 Sec. 2. Definitions.
+22 For the purposes of this act, the term:
+23 (1)(A) “Agency” shall include agencies and independent agencies as defined in
+24 section 1, paragraphs (1) and (13) of the District of Columbia Government Comprehensive Merit
+25 Personnel Act of 1978, effective March 3, 1979 (D.C. Law 2-139, D.C. Official Code § 1–
+26 603.01).
+27 (B) The term “agency” shall not include the District of Columbia Health
+28 Benefit Exchange Authority established by section 3 of the Health Benefit Exchange Authority
+1
+
+ENGROSSED ORIGINAL
+29 Establishment Act of 2011, effective March 2, 2012 (D.C. Law 19-94; D.C. Official Code § 31-
+30 3171.02).
+31 (2) “Authenticate” means to use reasonable means to determine that a request to
+32 exercise any of the rights afforded under this act is being made by, or on behalf of, the covered
+33 individual who is entitled to exercise such rights with respect to the personal data at issue.
+34 (3)(A) “Authorized data recipient” means a person or entity that processes
+35 personal data from a District agency pursuant to a written data-sharing agreement for a specific
+36 and authorized research, evaluation, public-interest, community-service, or governmental
+37 function.
+38 (B) An authorized data recipient may include a nonprofit organization,
+39 research organization, educational institution, community-based organization, or other entity
+40 conducting research, analysis, evaluation, or other work in furtherance of a governmental
+41 function or public-interest purpose.
+42 (4) “CDPO” means the Chief Data Privacy Officer established pursuant to section
+43 3(a).
+44 (5)(A) “Covered individual” means a natural person who currently resides in the
+45 District of Columbia, who is currently employed in the District of Columbia, or who accesses,
+46 uses, or otherwise interacts with District services, programs, systems, or benefits provided by a
+47 District agency, regardless of the individual’s place of domicile or permanent residence.
+2
+
+ENGROSSED ORIGINAL
+48 (B) A parent, guardian, custodian, or other primary care giver may
+49 exercise the rights of a covered individual under the age of 18 to the extent authorized by
+50 applicable federal or District law. Nothing in this paragraph shall be construed to alter or
+51 supersede the rights, limitations, or requirements applicable to a parent, guardian, custodian,
+52 other primary care giver or eligible students under the Family Educational Rights and Privacy
+53 Act of 1974, approved August 21, 1974 (88 Stat. 571; 20 U.S.C. § 1232g), and any regulations
+54 issued pursuant to this act.
+55 (6) “DC Auditor” means the Office of the Auditor of the District of Columbia
+56 established by section 455 of the District of Columbia Charter Act of 1973, effective January 2,
+57 1975 (Pub. L. 93-198; D.C. Official Code § 1–204.55).
+58 (7) “Federal entity” means an agency, department, office, or other instrumentality
+59 of the United States Government.
+60 (8)(A) “Governmental function” means an action, service, responsibility, or
+61 activity performed by a District government agency that the agency is required by District law to
+62 perform or that is otherwise necessary for the agency to provide, administer, oversee, evaluate,
+63 enforce, or improve a District government service, program, or benefit. A governmental function
+64 does not include a request, activity, investigation, or enforcement action from or by a federal
+65 entity unless the District agency’s performance of the function is independently and expressly
+66 required by District law or is necessary to comply with a specific federal legal requirement
+67 applicable to the District agency.
+3
+
+ENGROSSED ORIGINAL
+68 (B) For the purposes of this act, a “governmental function” shall not
+69 include a function performed solely on behalf of, or at the direction of, a federal entity unless the
+70 District agency is independently authorized or required by federal or District law to perform that
+71 function or to participate in the applicable federal program.
+72 (9) “OCTO” means the Office of the Chief Technology Officer established by
+73 section 1812 of the Office of the Chief Technology Officer Establishment Act of 1998, effective
+74 March 26, 1999 (D.C. Law 12-175; D.C. Official Code § 1-1401).
+75 (10) “OIG” means the Office of the Inspector General established by section 208
+76 of the District of Columbia Procurement Practices Act of 1985, effective February 21, 1986
+77 (D.C. Law 6-85; D.C. Official Code § 1-301.115a).
+78 (11)(A) “Personal data” means any information that is linked or can be reasonably
+79 linked to an identified or identifiable covered individual, including:
+80 (i) Current, former, and historical:
+81 (I) Home addresses;
+82 (II) Telephone numbers;
+83 (III) Email addresses;
+84 (IV) Social media handles and usernames;
+85 (V) Relationships and family members;
+86 (VI) Employment history;
+87 (VII) Vehicle registration history; and,
+4
+
+ENGROSSED ORIGINAL
+88 (VIII) Property ownership history;
+89 (B) “Personal data” does not include de-identified or aggregated data.
+90 (12) “Precise geolocation data” means information derived from technology,
+91 including latitude and longitude coordinates from global positioning system mechanisms or other
+92 similar positional data, that reveals the past or present physical location of a covered individual
+93 or device that identifies or is linked or reasonably linkable to one or more covered individuals
+94 with precision and accuracy within a radius of one thousand seven hundred fifty feet. “Precise
+95 geolocation data” does not include the content of communications, a photograph or video,
+96 metadata associated with a photograph or video that cannot be linked to an individual, or any
+97 data generated by or connected to advanced utility metering infrastructure systems or equipment
+98 for use by a utility.
+99 (13) “Process”, “processing”, or “processing activity” means any operation or set
+100 of operations performed, whether by manual or automated means, on personal data or on sets of
+101 personal data, including use, storage, disclosure by transmission, analysis, transfer, collection,
+102 recording, organization, structuring, adaption, access, retrieval, consultation, dissemination,
+103 alignment, combination, alteration, erasure, deletion or modification.
+104 (14) “Security incident” means an occurrence that actually or potentially
+105 jeopardizes the confidentiality, integrity, or availability of an information system or the
+106 information the system processes that constitutes a violation or imminent threat of violation of
+107 security policies, security procedures, or acceptable use policies.
+5
+
+ENGROSSED ORIGINAL
+108 (15) “Sell”, “sale”, or “sale of personal data” means the transfer of personal data
+109 in exchange for monetary value or other forms of consideration by an agency to a service
+110 provider, authorized data recipient, third party, or other external entity, for the entity’s
+111 independent or commercial use of the personal data, or the resale of the personal data by the
+112 entity to a third party or other external entity.
+113 (16)(A) “Sensitive data” means personal data that reveals:
+114 (i) Racial or ethnic origin;
+115 (ii) Religious beliefs;
+116 (iii) Status as pregnant;
+117 (iv) Sex life;
+118 (v) Sexual orientation;
+119 (vi) Gender identity;
+120 (vii) Union membership;
+121 (viii) Income level or indebtedness;
+122 (ix) National origin
+123 (x) Citizenship or immigration status;
+124 (xi) Health data or medical information, including mental or
+125 physical health condition or diagnosis;
+126 (xii) Genetic or biometric data;
+127 (xiii) Precise geolocation data;
+6
+
+ENGROSSED ORIGINAL
+128 (xiv) Personal data of a covered individual that is under the age of
+129 18;
+130 (xv) A complete government-issued identifier, including a Social
+131 Security number, passport number, or driver's license number, that is not required by law to be
+132 displayed in public;
+133 (xvi) Credit card numbers; and,
+134 (xvii) IP addresses.
+135 (B) “Sensitive data” shall not include information used for a governmental
+136 function, research, analysis, evaluation, statistical reporting, or other authorized public-interest
+137 purpose, provided that the information is not used to identify a particular covered individual.
+138 (17) "Service provider" means a person or entity that processes personal data on
+139 behalf of an agency pursuant to a contract that limits the processing of personal data to specified
+140 purposes and solely as necessary to provide goods and services to the agency.
+141 (18) “Subcontractor” means a person or entity engaged by a service provider,
+142 authorized data recipient, third party, or other external entity to process personal data on behalf
+143 of the entity.
+144 (19) “Third party” means an external entity distinct from the District government
+145 that processes personal data from a District government agency, including data brokers and
+146 national research firms, but excluding service providers, authorized data recipients, and entities
+147 or persons whose access to the personal data is otherwise expressly required by District law.
+7
+
+ENGROSSED ORIGINAL
+148 (20) “Transfer” means to provide access to, preview, disclose, release,
+149 disseminate, make available, license, or share personal data with a third party orally, in writing,
+150 electronically, or by any other means.
+151 (21) “Working group” means the Data Privacy Working Group established
+152 pursuant to section 4.
+153 Sec. 3. Chief Data Privacy Officer.
+154 (a) There is established within the Executive Office of the Mayor a Chief Data Privacy
+155 Officer (“CDPO”) appointed by the Mayor.
+156 (b) The CDPO shall:
+157 (1) Serve as the District’s primary authority on data privacy, advising the Mayor
+158 and the Council on matters related to data privacy, protection, and compliance;
+159 (2) Coordinate with OCTO regarding cybersecurity, data governance, privacy,
+160 and the investigation and notification of breaches of personal data;
+161 (3) Develop written policies and procedures establishing government-wide
+162 standards on data privacy, pursuant to the findings and recommendations of the working group
+163 established under section 4, including a data privacy bill of rights, accessible on the CDPO’s
+164 website and directly linked on webpages of agencies that process personal data of covered
+165 individuals, outlining District data practices and the rights of covered individuals;
+166 (4) Coordinate the development of, and review, agency-specific privacy policies,
+167 accessible through a privacy page available on each agency’s website;
+8
+
+ENGROSSED ORIGINAL
+168 (5) Provide training and guidance to agencies regarding data privacy requirements
+169 and best practices;
+170 (6) Coordinate with an agency’s privacy officer or equivalent position to assist in
+171 overseeing compliance with this act and address matters related to the agency’s data privacy
+172 practices and processing of data;
+173 (7) Conduct periodic reviews of agency data practices and require additional
+174 reporting from agencies identified as high-risk or with repeated compliance issues;
+175 (8) Issue written findings, recommendations, or directives to an agency to ensure
+176 compliance with this act, including requiring the agency to modify its practices, implement
+177 safeguards, or cease unlawful data processing activities, and may coordinate with OCTO and the
+178 OIG to ensure compliance;
+179 (9) Ensure compliance with applicable federal and state laws and regulations
+180 relating to data privacy;
+181 (10) Assist agencies in assessing and resolving escalated complaints from covered
+182 individuals relating to an agency’s processing of personal data and related practices;
+183 (11) In partnership with OCTO, conduct or require privacy impact assessments
+184 for all applicable information technology systems or programs;
+185 (12)(A) Participate in audits related to data privacy conducted by the DC Auditor
+186 and the OIG.
+9
+
+ENGROSSED ORIGINAL
+187 (B) Within 2 years after the CDPO takes office, conduct an audit of all
+188 publicly accessible District government datasets and coordinate with OCTO and applicable
+189 agencies to remediate any datasets containing information that is not legally permitted or
+190 required to be made public in such datasets;
+191 (13) Coordinate with OCTO to establish minimum technical anti-scraping
+192 standards for any agency portal that surfaces personal data to minimize risk of automated data
+193 collection;
+194 (14) Develop, in consultation with OCTO, a recurring District data privacy
+195 progress report to be submitted to the Mayor and the Council before the end of each Council
+196 period, but no later than November 15. The first report shall be submitted no later than 2 years
+197 from the submission of the working group report pursuant to section 4(d), or by November 15,
+198 2031. Each report shall include the details listed below, as applicable; provided, that nothing in
+199 this paragraph shall require the publication of information that reveals data security
+200 vulnerabilities of the District government:
+201 (A) Educational and training materials that the CDPO intends to develop;
+202 (B) Recommendations on how to balance transparency against reasonable
+203 expectations of privacy and data protection;
+204 (C) Recommended updates or changes to:
+205 (i) The District’s data privacy policies, guiding standards, and best
+206 practices;
+10
+
+ENGROSSED ORIGINAL
+207 (ii) The structure or placement of the CDPO and related positions;
+208 (iii) Legislative language or regulatory practices, including existing
+209 or new definitions; and,
+210 (iv) Appropriate implementation timelines for any remaining
+211 provisions of this act or updated practices.
+212 (D) Agency privacy practices set to be reviewed by the CDPO and the
+213 results of any reviews the CDPO has conducted, including issues identified with an agency’s
+214 privacy practices.
+215 (E) Proposed changes to the framework governing the use of artificial
+216 intelligence in government based on evolving standards or issues identified with the existing
+217 structure, including:
+218 (i) Best practices and industry standards
+219 (ii) Privacy and security risks
+220 (iii) Compliance issues
+221 (iv) The need for enhanced transparency and human oversight;
+222 and,
+223 (v) Improved protections for covered individuals.
+224 (15)(A) Establish, in consultation with agencies and the public, a government-
+225 wide framework governing the use of artificial intelligence in District government, especially
+11
+
+ENGROSSED ORIGINAL
+226 relating to personal data. The framework shall consider standards for necessity, privacy risk,
+227 security, transparency, human oversight, and the protection of covered individuals.
+228 (B) Before issuing government-wide standards governing artificial
+229 intelligence, solicit and consider public input and relevant technical, legal, civil rights, privacy,
+230 and agency operational expertise.
+231 (C) The framework shall be reviewed and updated in a District data
+232 privacy progress report, as outlined in paragraph (14) of this section.
+233 (16) In consultation with OCTO, approve or disapprove an agency’s proposed use
+234 of personal data for training, development, operation, or deployment of an artificial intelligence
+235 model or system pursuant to the framework established under paragraph (15) of this subsection;
+236 Sec. 4. Data privacy working group.
+237 (a) The CDPO shall establish a working group composed of:
+238 (1) Representatives from agencies that process substantial amounts of personal
+239 data, including agencies centered on or related to education, health, human services, public
+240 safety, and technology;
+241 (2) Agencies that use or are considering the use of data collection technology;
+242 (3) Interested stakeholders or other external entities with expertise in information
+243 technology, data security and privacy, consumer protection, government privacy practices, and
+244 related fields; and,
+245 (4) Civil liberties organizations.
+12
+
+ENGROSSED ORIGINAL
+246 (b) The working group shall develop a report and recommend strategies to effectively
+247 create and maintain a data privacy framework. The working group shall:
+248 (1) Develop appropriate frameworks for governing the processing activities
+249 described under this act;
+250 (2) Identify the governmental functions served by the processing activities
+251 permitted under this act, and the privacy implications of said activities;
+252 (3) Recommend strategies to empower covered individuals to protect and control
+253 their personal data;
+254 (4) Enable purposeful information use and sharing among agencies;
+255 (5) Account for differences in an agency’s resources, capabilities, populations
+256 served, data types, and existing data privacy practices; and, Account for differences in an
+257 agency’s the resources, capabilities, populations served, data types, and existing data
+258 privacy practices of agencies, including the Metropolitan Police Department and the Office
+259 of Tax and Revenue; and[,]
+260 (6) Review statutory provisions related to governmental data privacy and records
+261 management to identify conflicts and gaps in data privacy law and standardize language.
+262 (c) The report shall also give recommendations on:
+263 (1) Achievable timelines for implementation of the provisions included in this act
+264 and recommended by the working group;
+265 (2) The processing of personal data, including:
+13
+
+ENGROSSED ORIGINAL
+266 (A) Whether the processing is required or voluntary, and the
+267 consequences, if any, of a covered individual declining to provide or allow the processing of the
+268 personal data, including whether declining to provide the personal data may affect the covered
+269 individual's eligibility for or ability to receive a service, program, or benefit;
+270 (B) Whether certain categories of personal data may be processed without
+271 the ability to provide notice or may not be subject to the requirements of this act;
+272 (C) Requirements to minimize exposure and limit processing of data or
+273 input of data related to artificial intelligence; and,
+274 (D) Potential agency specific or data related exemptions.
+275 (3) The rights of covered individuals, including:
+276 (A) Additional or expanded rights; and,
+277 (B) The process by which a covered individual may:
+278 (i) Submit a complaint regarding the agency’s processing of the
+279 covered individuals’ data or request the CDPO’s review of an agency’s determination;
+280 (ii) Request a correction or amendment of the covered individuals’
+281 personal data; or,
+282 (iii) Request the deletion or de-identification of the covered
+283 individuals’ personal data.
+284 (4) The duties of agencies and related agency procedures, including:
+285 (A) Reasonable requirements for authentication of a covered individual;
+14
+
+ENGROSSED ORIGINAL
+286 (B) Processing procedures based on the scope and complexity of the
+287 request and any applicable federal or District law;
+288 (C) The time and manner in which an agency shall respond to covered
+289 individuals’ requests, and circumstances that permit extensions;
+290 (D) Acceptable justifications for declining a covered individual’s request;
+291 and,
+292 (E) Reasonable limits on the frequency of requests within a set timeframe
+293 made by a covered individual to an agency to exercise the rights permitted under this act; and,
+294 (F) Restrictions on the use of personal data processed by the agency to
+295 train, develop or otherwise use, operate or deploy an artificial intelligence model or system and
+296 circumstances under which the restrictions may not apply.
+297 (5) The substance of the District’s data privacy bill of rights and individual
+298 agency privacy pages, including:
+299 (A) The categories of personal and sensitive data processed by the agency
+300 and the purpose for processing each category;
+301 (B) The length of time an agency retains each category of personal data,
+302 or, if the retention period varies, the criteria or applicable records-retention schedule used to
+303 determine the retention period;
+15
+
+ENGROSSED ORIGINAL
+304 (C) The categories of personal and sensitive data that the agency transfers
+305 to external entities, including the categories of recipients such as third parties, service providers,
+306 and data recipients, and the purposes for those transfers;
+307 (D) Any changes or additional requirements for categories of entities who
+308 process District data, as outlined under sections 7, 8, and 9; and,
+309 (E) Whether an agency may satisfy certain rights or requirements by
+310 directing a covered individual to the agency's privacy page, provided that the page is accessible
+311 and identifies the applicable processing purposes and the rights of covered individuals available
+312 under this act;
+313 (6) Any other recommendations pursuant to the findings of the working group and
+314 the CDPO.
+315 (d) The CDPO shall be permitted to convene meetings of the working group limited to
+316 the representatives of District agencies to discuss internal documents and sensitive sets of data or
+317 practices relating to the requirements of this act. The topics discussed shall be narrow and limited
+318 only to topics which would present liabilities, exposure, or other sensitive information.
+319 (e) The working group shall convene its first meeting no later than 120 days after the
+320 CDPO takes office.
+321 (f) The working group shall submit the findings and recommendations to the CDPO and
+322 the Council committee of jurisdiction within 2 years after the appointment of the CDPO, or by
+323 January 15, 2029; whichever comes first.
+16
+
+ENGROSSED ORIGINAL
+324 (g) Within 60 business days after the submission of the report by the working group or by
+325 March 16, 2029, whichever comes first, the CDPO shall submit, to the Mayor and the Council, a
+326 report that includes:
+327 (1) The findings and recommendations of the working group;
+328 (2) An independent analysis by the CDPO summarizing the timeline of next steps;
+329 and,
+330 (3) The identification of any working group recommendations that the CDPO
+331 disagrees with or proposes alternatives for, and a written rationale for each.
+332 (h) Nothing in this section shall be construed to require the publication of information
+333 that reveals a data security vulnerability of the District government. To the extent the findings
+334 and recommendations of the working group could be used to identify and exploit data security
+335 vulnerabilities of the District government if made public, the CDPO shall omit such findings and
+336 recommendations from any public reports but shall communicate them through an in-person
+337 briefing or other secure method to the Mayor and the Council committee of jurisdiction.
+338 Sec. 5. Phased implementation standards.
+339 (a) Sections 7, 8, and 9 establishing the requirements of service providers, data recipients,
+340 and third parties, shall apply to the District’s relationships with such entities as follows:
+341 (1) Within 90 days of taking office, the CDPO shall develop and disseminate to
+342 agencies, government-wide boilerplate contract and data sharing agreement language pursuant to
+343 the requirements outlined under sections 7, 8, and 9 of this act.
+17
+
+ENGROSSED ORIGINAL
+344 (2) Beginning 210 days after the CDPO takes office (“210-day deadline”),
+345 agencies shall prepare agency-specific templates and forms to comply with the requirements of
+346 sections 7, 8, and 9 of this act, taking into account the government-wide boilerplate language
+347 received pursuant to paragraph (1) of this subsection.
+348 (3) Agencies shall incorporate the agency-specific language developed pursuant
+349 to paragraph (2) of this subsection into agreements as follows:
+350 (A) New data-sharing agreements, contracts, or other applicable written
+351 agreements entered into on, or after, the 210-day deadline; and,
+352 (B) Existing data-sharing agreements, contracts, or other applicable
+353 written agreements with material modifications that expand the scope on, or after, the 210-day
+354 deadline.
+355 (4) Agreements executed prior to the 210-day deadline or that remain unmodified
+356 are exempt from this provision until the applicability of the CDPO’s final phased implementation
+357 schedule.
+358 (b) The CDPO, in consultation with the working group, shall develop phased
+359 implementation standards for the remaining substantive requirements of section 3 and sections 6
+360 through 12. The working group shall attempt to finalize standards as quickly as is feasible to
+361 assist the CDPO in implementing some or all of the requirements. The standards shall provide
+362 agencies with sufficient time, but no more than 2 calendar years from the submission of the
+363 working group report, to:
+18
+
+ENGROSSED ORIGINAL
+364 (1) Understand the requirements of this act;
+365 (2) Establish the technological and operational capability necessary to comply;
+366 (3) Establish the administrative capacity necessary to comply;
+367 (4) Review, update, and amend all remaining existing data-sharing agreements,
+368 contracts, and policies; and,
+369 (5) Implement procedures for responding to covered individuals’ requests and
+370 complaints.
+371 (c) The CDPO shall establish implementation dates for any remaining substantive
+372 requirements and shall publish those dates in the District of Columbia Register and on the
+373 CDPO’s website.
+374 (d) No requirement under this act shall be construed to apply retroactively to processing,
+375 disclosures, contracts, or data-sharing agreements completed before the applicable
+376 implementation dates established by the CDPO, except where necessary to prevent an ongoing
+377 violation of this act.
+378 Sec. 6. Duties of agencies.
+379 (a) The requirements of this section are subject to the phased implementation framework
+380 delineated in section 5(c).
+381 (b) An agency that processes personal data shall:
+382 (1) Establish, implement, and maintain administrative, technical, and physical
+383 data security practices consistent with the National Institute of Standards and Technology
+19
+
+ENGROSSED ORIGINAL
+384 Cybersecurity Framework, or an equivalent framework or standard designated by OCTO to
+385 protect the confidentiality, integrity, and accessibility of personal data;
+386 (2)(A) Designate a data privacy officer (“privacy officer”), as appointed by the
+387 Director of the agency, to oversee agency compliance with this act and coordinate with the
+388 CDPO on matters related to the agency’s data privacy and practices.
+389 (B) The privacy officer shall understand data privacy in the context of the
+390 agency or the public sector, and may have a background in law, information technology, data
+391 privacy practices, or freedom of information requirements. The privacy officer may be
+392 established as a new position or added to the duties of an existing agency employee; provided,
+393 that the duties assigned to the position is equal in scope to the processing practices of the agency;
+394 (3) Direct a covered individual to a clear, accessible privacy page available on the
+395 agency’s website that includes:
+396 (A) The agency’s data privacy practices;
+397 (B) The rights of covered individuals and how a covered individual may
+398 exercise their rights;
+399 (C) A link to the data privacy bill of rights available on the CDPO’s
+400 webpage; and
+401 (D) Additional requirements established by the CDPO and recommended
+402 by the working group.
+20
+
+ENGROSSED ORIGINAL
+403 (4) Not deny services or benefits to a covered individual, or otherwise
+404 discriminate against a covered individual for exercising rights under this act; provided, that an
+405 agency may decline to provide a service or benefit when the covered individual’s exercise of a
+406 right prevents the agency from processing information that is required by law or necessary to
+407 determine eligibility for or provide a service or benefit, subject to limitations established under
+408 section 10;
+409 (5) Not sell, license, rent, lease, or otherwise make available to a service provider,
+410 data recipient, third party, or other external entity, the personal data of any covered individual in
+411 exchange for monetary value or other consideration for the third party’s independent commercial
+412 use of the data or any other purpose not outlined in this section;
+413 (6) Not purchase personal data concerning a covered individual from a data
+414 broker or other third party for the purpose of obtaining information about a covered individual
+415 that the agency would be prohibited by federal or District law from accomplishing through direct
+416 collection of the personal data from the covered individual or through a legally authorized
+417 process;
+418 (7)(A) Notify OCTO within 24 hours after discovering any internal or external
+419 security incident or breach involving District data and provide to OCTO, within 30 days after
+420 discovery, a preliminary incident report describing the data affected. Within 60 days after
+421 discovery, the agency shall, in coordination with OCTO, provide a final incident report outlining,
+21
+
+ENGROSSED ORIGINAL
+422 at a minimum, a description of the data affected, remediation steps taken, and actions planned to
+423 prevent recurrence; and,
+424 (B) Notify the CDPO, in coordination with OCTO, within 24 hours after
+425 discovering any internal or external security incident or breach involving personal data of
+426 covered individuals and provide to the CDPO and OCTO, within 30 days, a preliminary incident
+427 report describing the data affected. The agency shall provide a final incident report to the CDPO,
+428 in coordination with OCTO, within 60 days after the discovery, provide to the CDPO and
+429 OCTO, a final incident report outlining, at a minimum, a description of the data affected,
+430 remediation steps taken, and actions planned to prevent recurrence;
+431 (8) Not voluntarily provide nor disclose personal data to a federal entity solely
+432 because the federal entity requests the data. A disclosure to a federal entity shall be limited to
+433 circumstances in which the disclosure is expressly required by federal or District law, a valid
+434 court order, subpoena, judicial warrant, or other legally binding process, or is necessary to
+435 administer a federal program in which the District agency is legally required or expressly
+436 authorized to participate;
+437 (9) Adhere to any additional duties established by the CDPO.
+438 (bc)(1) An agency shall only transfer personal data to a service provider, authorized data
+439 recipient, or third party pursuant to a written contract that includes the requirements set forth
+440 pursuant to sections 7, 8, and 9 and subject to the recommendations of the working group and
+441 standards established by the CDPO.
+22
+
+ENGROSSED ORIGINAL
+442 (2) Agencies shall limit processing of personal data to the minimum amount
+443 necessary to accomplish a specified purpose permitted under this act and shall adhere to data
+444 minimization principles.
+445 (3) In the event an agency requires personal data of a covered individual from a
+446 third party or other external entity named or unnamed under this act, the agency shall enter into
+447 appropriate agreements and request only the information required to meet a contractual or other
+448 purpose outlined under this act.
+449 (4)(A) An agency may transfer personal data to a service provider,
+450 authorized
+451 data recipient, or third party for the purposes of fraud prevention, security, and identity
+452 verification as necessary to detect, prevent, investigate, or respond to fraud, identity theft,
+453 security incidents, or illegal activity, provided that the data processed is:
+454 (i) Limited to what is reasonably necessary for that purpose;
+455 (ii) Not sold, licensed, or transferred to a data broker or for
+456 any third party’s independent commercial use;
+457 (iii) Not used for marketing, profiling, or any secondary
+458 purpose; and,
+459 (iv) Deleted or de-identified when the fraud-prevention
+460 purpose is fulfilled.
+23
+
+ENGROSSED ORIGINAL
+461 (B) This exception shall not authorize the bulk publication of personal
+462 data or the combination of personal data to build or enrich a commercial profile.
+463 (4)(A) An agency may transfer personal data to a service provider,
+464 authorized data recipient, or third party for the purposes of fraud prevention, security, and
+465 identity verification as necessary to detect, prevent, investigate, report or respond to fraud,
+466 identity theft, property theft, security incidents, or other illegal activity, provided that the
+467 data processed is:
+468 (i) Limited to what is required for that purpose and as outlined
+469 in the contract;
+470 (ii) Not sold, licensed, or transferred to a data broker or for
+471 any third party’s independent commercial use;
+472 (iii) Not used for marketing, profiling, or any secondary
+473 purpose; and[,]
+474 (iv) Deleted or de-identified when the fraud-prevention or
+475 other purpose outlined under this sub-paragraph is fulfilled.
+476 (B) This paragraph shall not authorize the bulk publication of
+477 personal data or the combination of personal data to build or enrich a commercial profile.
+478 Sec. 7. Requirements of a service provider.
+479 (a) Except as specified in section 5(b), the requirements of this section are subject to the
+480 phased implementation framework delineated in section 5(c).
+24
+
+ENGROSSED ORIGINAL
+481 (b) A contract entered into after the effective date of this act between an agency and a
+482 service provider, shall govern the service provider’s data processing procedures with respect to
+483 processing performed on behalf of the agency. The contract shall clearly set forth instructions for
+484 processing data. The service provider shall adhere to the instructions of the agency and only
+485 process the data it receives from the agency to the extent necessary to provide a service, function,
+486 or other service-related purpose requested by the agency and as set out in the contract.
+487 (c) The contract shall also require that a service provider:
+488 (1) Limit access to the personal data to persons authorized to access the data as
+489 necessary to carry out the authorized purpose;
+490 (2) Establish, implement and maintain reasonable administrative, technical, and
+491 physical data security practices to protect the confidentiality and integrity of personal data
+492 appropriate to the volume and nature of the personal data at issue;
+493 (3) Provide the agency, upon request, information necessary to demonstrate the
+494 service provider’s compliance with the obligations of this section and the requirements of the
+495 contract, including relevant records concerning access to, processing of, and security of personal
+496 data;
+497 (4) Upon the request of the agency, delete or return to the extent feasible, all
+498 personal data provided by or on behalf of the agency at the end of the provision of services, or
+499 when the personal data is no longer necessary to perform the services, in accordance with the
+500 terms of the contract, unless retention of the personal data is required by law;
+25
+
+ENGROSSED ORIGINAL
+501 (5) Not sell any personal data nor use any personal data for advertising or
+502 commercial solicitation;
+503 (6) Only engage a subcontractor to process personal data pursuant to a contract
+504 that requires the subcontractor to comply with the obligations of the service provider with respect
+505 to the personal data, and provide the agency with notice before the subcontractor is given access
+506 to the personal data;
+507 (7) Process personal data only to the extent necessary to fulfill the purpose for
+508 which the agency disclosed the personal data or as otherwise required or authorized by law, and
+509 limit, to the extent feasible, the access of employees and other entities to personal data processed
+510 from or on behalf of an agency;
+511 (8) Process sensitive data only to the extent that the processing is required to
+512 provide the services specified in the contract and expressly authorized by the agency. A service
+513 provider may not use sensitive data for any purpose unrelated to those services or retain sensitive
+514 data longer than necessary to provide the services as outlined in the contract;
+515 (9) Not input personal or sensitive data into any artificial intelligence system
+516 without prior written approval from both the agency and the CDPO, subject to standards set
+517 under section (3); and,
+518 (10) Not use personal data processed on behalf of or from the agency to train,
+519 fine-tune, develop, or otherwise use, operate, or deploy an artificial intelligence model or system,
+26
+
+ENGROSSED ORIGINAL
+520 except as it relates directly to the nature of the service being provided and is clearly outlined in
+521 the contract.
+522 (d) A service provider shall notify the agency of any breach of data or other security
+523 breach that involves the agency’s data within 24 hours after discovery.
+524 (e) Any service provider that processes personal data or sensitive data from or on behalf
+525 of an agency shall, upon receiving a request for such data from any federal, state, or local
+526 government entity not under the District government:
+527 (1) Not disclose personal data unless the request is accompanied by a warrant,
+528 subpoena, court order, or another form of legally binding process recognized under applicable
+529 law;
+530 (2) Review the legal validity of the request, including whether it is lawfully
+531 issued, within the authority of the requesting entity, and narrowly tailored to the data sought;
+532 (3) Notify the originating agency of the request within 24 hours after receiving the
+533 request, unless legally prohibited;
+534 (4) Not respond to the request until the agency has informed the service provider
+535 of whether the agency intends to challenge the request in court or allow the disclosure, unless
+536 legally prohibited;
+537 (5) Notify the agency at least 48 hours before complying with any request, unless
+538 legally prohibited; and
+27
+
+ENGROSSED ORIGINAL
+539 (6) If disclosure is required, disclose only the minimum amount of data necessary
+540 to comply with the request.
+541 (f) Any dispute between the District and a service provider regarding the validity or
+542 requirement of a transfer shall be determined by the opinion of the agency and the District.
+543 (g) A service provider may not voluntarily provide personal data to any federal, state, or
+544 local government entity outside of the District government unless the contract specifically
+545 identifies the necessity for the transfer, the recipients of the data, and the categories of data to be
+546 disclosed, and is consistent with District law.
+547 (h) A service provider’s failure to comply with this section shall constitute a material
+548 breach of contract and may result in termination, damages, and debarment from future District
+549 contracts.
+550 Sec. 8. Requirements of a data recipient.
+551 (a) Except as specified in section 5(b), the requirements of this section are subject to the
+552 phased implementation framework delineated in section 5(c).
+553 (b) An authorized data recipient (“data recipient”), that receives personal data from an
+554 agency shall agree, in a written data-sharing agreement, to comply with the privacy and data
+555 protection requirements applicable to the data recipient under this act. The written data-sharing
+556 agreement shall require that a data recipient:
+557 (1) Limit access to the personal data to persons authorized to access the data as
+558 necessary to carry out the authorized purpose;
+28
+
+ENGROSSED ORIGINAL
+559 (2) Maintain reasonable administrative, technical, and physical safeguards
+560 appropriate to the nature and sensitivity of the personal data;
+561 (3) At the request of the agency or as outlined in the data sharing agreement,
+562 delete or return the personal data when the authorized purpose has been fulfilled, unless retention
+563 is required or authorized by applicable law.
+564 (4) Not sell any personal data or use the personal data for advertising or
+565 commercial solicitation;
+566 (5) Not transfer personal data to any other entity without written consent from the
+567 agency or as otherwise authorized by the data sharing agreement;
+568 (6) Only process personal data provided by the agency to the extent necessary for
+569 the research, evaluation, analysis, public-interest, community-service, or other purpose for which
+570 the agency transferred the personal data or as otherwise authorized by the data sharing
+571 agreement;
+572 (7) Process sensitive data only when the data is necessary to the specific research,
+573 evaluation, analysis, public-interest, or community-service purpose authorized by the data-
+574 sharing agreement. The data-sharing agreement must specifically identify the categories of
+575 sensitive personal data to be disclosed and the necessity for their use; and,
+576 (8) Not use personal data processed on behalf of or from the agency to train, fine-
+577 tune, develop an artificial intelligence model or system, and not input personal data into any
+29
+
+ENGROSSED ORIGINAL
+578 artificial intelligence system without prior written approval from both the agency and the CDPO,
+579 pursuant to standards set under section (3).
+580 (c) A data recipient shall notify the agency within 24 hours after any breach of data or
+581 other security breach that involves the agency’s data.
+582 (d) Any data recipient that processes personal data or sensitive data from or on behalf of
+583 an agency shall, upon receiving a request for such data from any federal, state, or local
+584 government entity not under the District government:
+585 (1) Not disclose personal data unless the request is accompanied by a warrant,
+586 subpoena, court order, or another form of legally binding process recognized under applicable
+587 law;
+588 (2) Notify the originating agency of the request within 24 hours after receiving the
+589 request, unless legally prohibited;
+590 (3) Not respond to the request until the agency has informed the data recipient of
+591 whether the
+592 agency intends to challenge the request in court or allow the disclosure, unless legally prohibited;
+593 and,
+594 (4) Notify the agency at least 48 hours before complying with any request, unless
+595 legally prohibited.
+596 (e) Any dispute between the District and a data recipient regarding the validity or
+597 requirement of a transfer shall be determined by the opinion of the agency and the District.
+30
+
+ENGROSSED ORIGINAL
+598 (f) A data recipient may not voluntarily provide personal data or sensitive data to any
+599 federal, state, or local government entity outside of District government unless the data sharing
+600 agreement specifically identified the necessity for the transfer, the recipients of the data, and the
+601 categories of data to be disclosed, and is consistent with District law.
+602 Sec. 9. Requirements of third parties.
+603 (a) Except as specified in section 5(b), the requirements of this section are subject to the
+604 phased implementation framework delineated in section 5(c).
+605 (b)(1) A contract entered into after the effective date of this act between an agency and a
+606 third party, shall govern the third party’s data processing procedures with respect to the
+607 processing of an agency’s data.
+608 (2) The contract shall be binding and clearly set forth instructions for processing
+609 data, the nature and purpose of processing, the categories of personal data subject to processing,
+610 the duration of processing, and the rights and obligations of both parties. The third party shall
+611 adhere to the instructions of the agency and only process the data it receives from the agency to
+612 the extent necessary and as set out in the contract.
+613 (c) The contract shall require that the third party:
+614 (1) Limit access to the personal data to persons authorized to access the data as
+615 necessary to carry out the authorized purpose and require that any persons directly processing
+616 sensitive data is subject to a duty of confidentiality with respect to the data;
+31
+
+ENGROSSED ORIGINAL
+617 (2) Process personal data only to the extent necessary to fulfill the purpose for
+618 which the agency disclosed the data as specified in the contract, or as otherwise required or
+619 expressly authorized by the agency and District law, and not for any purpose unrelated to the
+620 purpose for which the agency was legally obligated to disclose the personal data;
+621 (3) Establish, implement and maintain administrative, technical, and physical data
+622 security practices to protect the confidentiality and integrity of personal data appropriate to the
+623 volume and nature of the personal data at issue;
+624 (4) Provide the agency, upon request, with information necessary to demonstrate
+625 the third party’s compliance with the obligations of this section and the requirements of the
+626 contract, including relevant records concerning access to, processing of, and security of personal
+627 data;
+628 (5) Return or delete the personal data when it is no longer necessary for the
+629 purpose for which it was disclosed, subject to any applicable legal requirement to retain the data.
+630 (6) Not sell the personal data, nor use the personal data for advertising or
+631 commercial solicitation;
+632 (7) Not transfer personal data to an external party except as necessary to fulfill the
+633 purpose for which the agency disclosed the personal data and only if the external party is
+634 required to comply with the obligations of the third party with respect to the processing of data
+635 pursuant to a written contract, and the third party provides the agency notice in the contract, or as
+636 required by law; and
+32
+
+ENGROSSED ORIGINAL
+637 (8) Not use personal data processed from an agency to train, fine-tune, or develop
+638 an artificial intelligence model or system, and not input personal data into any artificial
+639 intelligence system without prior written approval from both the agency and the CDPO, pursuant
+640 to standards set under section 3.
+641 (d)(1) An agency shall not allow the transfer of sensitive data to a third party unless the
+642 disclosure is expressly authorized or required by federal or District law, is pursuant to a court
+643 order or other legally enforceable process, is necessary to protect an individual's health or safety
+644 in an emergency, or falls within another specific exemption established under section 11.
+645 (2) Any dispute between the District and a third party on the validity or
+646 requirement of the transfer shall be determined by the opinion of the agency and the District.
+647 (e) Any third party that processes personal data from an agency shall, upon receiving a
+648 request for such data from any federal, state, or local government entity not under the District
+649 government:
+650 (1) Not disclose personal data unless the request is accompanied by a warrant,
+651 subpoena, court order, or another form of legally binding process recognized under applicable
+652 law.
+653 (2) Review the legal validity of the request, including whether it is lawfully
+654 issued, within the authority of the requesting entity, and narrowly tailored to the data sought;
+655 (3) Notify the originating agency of the request within 24 hours after receiving the
+656 request, unless legally prohibited;
+33
+
+ENGROSSED ORIGINAL
+657 (4) Not respond to the request until the agency has informed them of whether the
+658 agency intends to challenge the request in court or allow the disclosure, unless legally prohibited;
+659 (5) Notify the agency at least 48 hours before complying with any request, unless
+660 legally prohibited; and
+661 (6) If disclosure is required, the third party shall disclose only the minimum
+662 amount of data necessary to comply with the request, take reasonable steps to narrow or modify
+663 the request, and seek protective orders or confidentiality agreements where appropriate.
+664 (f) A third party may not voluntarily provide personal data or sensitive data to any
+665 federal, state, or local government entity outside of District government unless the contract or
+666 data sharing agreement specifically identified the necessity for the transfer, the recipients of the
+667 data, and the categories of data to be disclosed, and the transfer is consistent with District law.
+668 (g) A third party’s failure to comply with this section shall constitute a material breach of
+669 contract and may result in termination, damages, and debarment from future District contracts.
+670 Sec. 10. Rights of covered individuals
+671 (a) The requirements of this section are subject to the phased implementation framework
+672 delineated in section 5(c).
+673 (b) A covered individual shall have the right to:
+674 (1) Once within any 12-month period, review the agency’s processing of the
+675 covered individual’s personal data.
+34
+
+ENGROSSED ORIGINAL
+676 (2)(A) Once within any 6-month period, request the correction or amendment of
+677 personal data of the covered individual processed by the agency that the covered individual
+678 demonstrates is inaccurate or materially incomplete to the extent that the agency is the source of
+679 the personal data or is otherwise authorized to amend the data, and may, where practicable,
+680 identify or refer the covered individual to the entity responsible for maintaining or correcting the
+681 data.
+682 (B) Nothing in this paragraph shall require an agency to alter a record
+683 maintained by another entity, alter a record the agency is legally required to maintain, or change
+684 a record solely because the covered individual disputes the underlying event or determination
+685 reflected in the record.
+686 (3) Once within any 12-month period, submit a complaint regarding the agency’s
+687 processing of the covered individual’s personal data, subject to the requirements of this section
+688 and as established by the CDPO in coordination with the working group, pursuant to sections (3),
+689 (4), and (6); and
+690 (4) Be informed, at or before the time personal data is collected directly from the
+691 covered individual, in a manner established by the CDPO and the working group, which may
+692 include a disclaimer on a website or over the phone.
+693 (c)(1) Except as otherwise provided in this subsection, nothing in this act shall be
+694 construed to create a private right of action or any other private remedy for a violation of this act.
+35
+
+ENGROSSED ORIGINAL
+695 (2) Beginning 90 days after the deadline outlined under section 5(c) of this act, a
+696 covered individual may bring a civil action against an agency only for a violation of this act that
+697 occurs on or after that date and results in actual, measurable harm to the covered individual.
+698 (3) A civil action under this subsection may seek:
+699 (A) Actual damages resulting from the violation; and
+700 (B) Injunctive or declaratory relief to prevent or remedy the violation.
+701 (4) A covered individual shall not bring an action under this subsection unless the
+702 covered individual has first provided the agency with a written description of the alleged
+703 violation and the specific relief sought, submitted a complaint to the CDPO, and the agency has
+704 been afforded 120 days to investigate and, where appropriate, remedy the alleged violation. An
+705 agency may resolve the alleged violation by correcting the practice, providing the requested
+706 relief, or entering into an agreement with the covered individual.
+707 (5) Nothing in this section shall limit the authority of the CDPO, OCTO, or other
+708 relevant agency to enforce, or the OIG, DC Auditor, or other relevant agency to investigate,
+709 compliance with the requirements established under this act.
+710 (d) Nothing in this section shall be construed to hold an agency or the District liable for a
+711 service provider, authorized data recipient, third party, or external entity’s misuse of data, breach
+712 of contract, or other security incident.
+713 Sec. 11. Exemptions.
+714 (a) The following information and data are exempt from the requirements of this act:
+36
+
+ENGROSSED ORIGINAL
+715 (1) Protected health information, when the District is required to protect that
+716 information under HIPAA;
+717 (2) Patient-identifying information for purposes of 42 U.S.C. § 290dd-2;
+718 (3) Information to the extent it is used for public health, community health, or
+719 population health activities and purposes, as authorized by HIPAA;
+720 (4) Personal data regulated by the federal Family Educational Rights and Privacy
+721 Act;
+722 (5) Data processed:
+723 (A) As the emergency contact information of a covered individual if the
+724 data is used for emergency contact purposes; or
+725 (B) That is:
+726 (i) Necessary to retain to administer benefits for another individual
+727 relating to the covered individual who is the subject of the information under sub-paragraph (A)
+728 of this paragraph; and,
+729 (ii) Used for the purposes of administering the benefits;
+730 (6) Information processed by the Fire and Emergency Medical Services
+731 Department as necessary to respond to an emergency, disaster, threat to public safety, or other
+732 immediate risk to life or physical safety;
+733 (7) Information processed by the Metropolitan Police Department or another
+734 public safety agency when necessary to respond to an emergency, disaster, threat to public
+37
+
+ENGROSSED ORIGINAL
+735 safety, or other immediate risk to life or physical safety; provided, that the agency shall limit
+736 processing and disclosure to the information necessary for the authorized purpose and shall not
+737 provide personal information of a covered individual to federal immigration authorities;
+738 (b)(1) Federal entities shall remain subject to the following limitations, except where
+739 federal law expressly preempts the applicable requirement or pursuant to:
+740 (A) Section 2(19)
+741 (B) Section 9(a) through (d), and (g)
+742 (2) Nothing in this paragraph shall be construed to authorize a federal entity to
+743 obtain, access, or use personal data held by a District agency except when necessary to
+744 accomplish or perform an existing governmental function regulation, or other legally binding
+745 authority, or is otherwise required by applicable federal law or authorized by District law or
+746 another requirement under this act.
+747 (c) Nothing in this act shall preclude the District from accessing a database or service
+748 established or maintained by a federal, state, or local government that is necessary to accomplish
+749 or perform a governmental function and that is authorized by District law, regulation, or other
+750 legally binding authority. Nothing in this act shall require the District to impose conditions on
+751 such a database or service if the attempt to impose such conditions is infeasible in the judgment
+752 of the CDPO in consultation with the privacy officers of the relevant agencies.
+753 (d)(1) Personal data processed by a District agency that is exempt subject to the
+754 requirements under this subsection, or another federal privacy law that expressly governs the
+38
+
+ENGROSSED ORIGINAL
+755 agency’s use or disclosure of the data, is only exempt to the extent necessary to avoid conflict
+756 with federal law.
+757 (2) Nothing in this section shall be construed to exempt an agency from this act
+758 solely because the agency processes information in connection with a federal program or federal
+759 funding. An exemption shall apply only to the extent necessary to comply with the applicable
+760 federal law or requirement.
+761 (e) Nothing in this section shall be construed to exempt any entity from providing
+762 information to the District as required by another law.
+763 (f) Nothing in this act shall be construed to prevent the District from making information
+764 public in accordance with the Freedom of Information Act of 1976.
+765 Sec. 12. Enforcement and oversight.
+766 (a)(1) The OIG shall independently conduct audits, inspections, and investigations of an
+767 agency’s compliance with this act and the requirements established by the CDPO, subject to the
+768 Inspector General’s judgment or at the Mayor’s request.
+769 (2) An agency found to be in violation of this act may be subject to appropriate
+770 administrative remedies under District law. In determining the appropriate remedy or corrective
+771 action, the OIG may consider the nature and seriousness of the violation, the number of
+772 individuals affected, the sensitivity of the personal data involved, the risk or actual occurrence of
+773 harm, whether the violation was part of a pattern or practice, the duration of the violation, the
+39
+
+ENGROSSED ORIGINAL
+774 agency’s efforts to prevent or remedy the violation, and whether the violation resulted from
+775 human or technical error.
+776 (3) The OIG may issue written findings or directives recommending that an
+777 agency modify its data practices, implement safeguards, cease unlawful data processing
+778 activities, update training requirements, or other measures designed to remedy the violation and
+779 prevent reoccurrence.
+780 (b) The OIG may also recommend to the Mayor, the Council, and the CDPO:
+781 (1) An annual operational audit of an agency’s data privacy practices if that
+782 agency is found to be in violation or repeated violation of this act;
+783 (2) That an agency be required to enter into a compliance agreement with the
+784 CDPO establishing specific corrective actions and reasonable deadlines for implementation; and,
+785 (3) That an agency be required to provide remediation, risk assessments, and
+786 periodic reports regarding its data practices and be subject to monitoring or reporting as
+787 necessary to demonstrate compliance.
+788 (c) An agency subject to a corrective action under this section shall complete the required
+789 corrective action within the deadline recommended by the OIG and enforced by the CDPO,
+790 unless the CDPO determines that an extension is warranted based on the nature or complexity of
+791 the corrective action.
+40
+
+ENGROSSED ORIGINAL
+792 (d) Nothing in this section shall be construed to limit any authority of the OIG under
+793 District law or to impair the application of any other law governing the conduct of District
+794 agencies.
+795 Sec. 13. Applicability.
+796 (a) This act shall apply upon the date of inclusion of its fiscal effect in an approved
+797 budget and financial plan.
+798 (b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal effect in
+799 an approved budget and financial plan, and provide notice to the Budget Director of the Council
+800 of the certification.
+801 (c)(1) The Budget Director shall cause the notice of the certification to be published in
+802 the District of Columbia Register.
+803 (2) The date of publication of the notice of the certification shall not affect the
+804 applicability of this act.
+805 Sec. 14. Fiscal impact statement.
+806 The Council adopts the fiscal impact statement in the committee report as the fiscal
+807 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+808 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+809 Sec. 15. Effective date.
+810 This act shall take effect following approval by the Mayor (or in the event of veto by the
+811 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+41
+
+ENGROSSED ORIGINAL
+812 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+813 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+42

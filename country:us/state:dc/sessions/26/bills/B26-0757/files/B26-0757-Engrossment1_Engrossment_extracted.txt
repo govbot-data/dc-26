@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1
+2
+3 A BILL
+4
+5 26-757
+6
+7 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+8
+9
+10
+11
+12 To amend An Act To establish a code of law for the District of Columbia to provide that
+13 individuals who stay beyond the term of their rental, reservation, or other contractual
+14 agreement in a hotel, motel, or similar establishment that provides lodging to transient
+15 guests are without lawful authority to remain on the property; and to amend the Short-
+16 Term Rental Regulation Act of 2018 to clarify that a transient guest of a short-term
+17 rental, including a vacation rental, shall exit the premises at the conclusion of their rental
+18 and shall have no right to remain on the premises after the conclusion of their rental
+19 unless granted such right by the host.
+20
+21 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+22 act may be cited as the “Illegal Occupancy Enforcement Amendment Act of 2026”.
+23 Sec. 2. Section 824(a) of An Act To establish a code of law for the District of Columbia,
+24 approved March 3, 1901 (31 Stat. 1324; D.C. Official Code § 22-3302(a)), is amended by adding
+25 a new paragraph (3) to read as follows:
+26 “(3) For the purposes of this subsection, a person who, without lawful permission,
+27 remains in a hotel, motel, or similar establishment that provides lodging to transient guests
+28 beyond the term of the person’s rental, reservation, or other contractual agreement, or without
+29 timely making a contractually required payment for the rental or reservation, shall be deemed to
+30 be without lawful authority to remain in the property.”.
+1
+
+ENGROSSED ORIGINAL
+31 Sec. 3. Section 107 of the Short-Term Rental Regulation Act of 2018, effective April 25,
+32 2019 (D.C. Law 22-307; D.C. Official Code § 30-201.07), is amended as follows:
+33 (a) The existing text is designated as subsection (a).
+34 (b) Subsection (a) is amended by striking the phrase “short-term rental” and inserting the
+35 phrase “short-term rental, including a vacation rental,” in its place.
+36 (c) A new subsection (b) is added to read as follows:
+37 “(b) A transient guest of a short-term rental, including a vacation rental, shall exit the
+38 premises at the conclusion of their rental and shall have no right to remain on the premises after
+39 the conclusion of their rental unless granted such right by the host.”.
+40 Sec. 4. Fiscal impact statement.
+41 The Council adopts the fiscal impact statement in the committee report as the fiscal
+42 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+43 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+44 Sec. 5. Effective date.
+45 This act shall take effect following approval by the Mayor (or in the event of veto by the
+46 Mayor, action by the Council to override the veto) and a 60-day period of congressional review
+47 as provided in section 602(c)(2) of the District of Columbia Home Rule Act, approved December
+48 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.22(c)(2)).
+2

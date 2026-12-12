@@ -1,0 +1,285 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-603
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7 _________________________
+8
+9
+10 To amend section 3004 of the Body-Worn Camera Regulation and Reporting Requirements Act
+11 of 2015 and Chapter 39 of Title 24 of the District of Columbia Municipal Regulations to
+12 require the release of body-worn camera recordings of Metropolitan Police Department
+13 Officers present in the event of an officer-involved death or serious use of force by a
+14 National Guard member or law enforcement officer other than a Metropolitan Police
+15 Department officer; to require that the Metropolitan Police Department record and share
+16 information about law enforcement officers, other than MPD officers, and National
+17 Guard members present at roll calls; to require the Metropolitan Police Department to
+18 include in its annual report aggregate data on citywide arrest trends for D.C. Code
+19 offenses for all arrests, and to require the Mayor to issue guidance for District agencies
+20 and schools on handling interactions with immigration enforcement; and to amend
+21 section 7(b) of An Act To create a Department of Corrections in the District of Columbia
+22 to prohibit the District from inquiring into the immigration status of any individual.
+23
+24 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+25 act may be cited as the “Trust in Local Law Enforcement and Federal Accountability Omnibus
+26 Amendment Act of 2026”.
+27 Title I. Body-Worn Camera Transparency for Use of Force.
+28 Sec. 101. Section 3004 of the Body-Worn Camera Regulation and Reporting
+29 Requirements Act of 2015, effective October 22, 2015 (D.C. Law 21-36; D.C. Official Code § 5-
+30 116.33), is amended as follows:
+1
+
+ENGROSSED ORIGINAL
+31 (a) Subsection (c)(2)(A) is amended as follows:
+32 (1) Sub-subparagraph (i) is amended as follows:
+33 (A) Sub-sub-subparagraph (I) is amended to read as follows:
+34 “(I) The names and body-worn camera recordings of all
+35 Metropolitan Police Department officers, as well as the names, as available, of all other law
+36 enforcement officers or National Guard members, directly involved in the officer-involved death
+37 or serious use of force; and”.
+38 (B) Sub-sub-subparagraph (II) is amended by striking the phrase “; and”
+39 and inserting a semicolon in its place.
+40 (2) New sub-subparagraphs (i-I) and (i-II) are added to read as follows:
+41 “(i-I) Notwithstanding sub-subparagraph (i) of this subparagraph,
+42 for incidents occurring between August 1, 2025, and the effective date of the Body-Worn
+43 Camera Transparency for Use of Force Emergency Amendment Act of 2026, effective March
+44 23, 2026 (D.C. Act 26-282; 73 DCR 5081) (“Body-Worn Camera Transparency Emergency
+45 Act”), within 10 business days after the effective date of the Body-Worn Camera Transparency
+46 Emergency Act, publicly release:
+47 “(I) The names and body-worn camera recordings of all
+48 Metropolitan Police Department officers, as well as the names, as available, of all other law
+49 enforcement officers, directly involved in the officer-involved death or serious use of force; and
+50 “(II) A description of the incident;
+2
+
+ENGROSSED ORIGINAL
+51 (3) Sub-subparagraph (ii) is amended by striking the phrase “; and” and inserting
+52 the phrase “; provided, that for all officer-involved deaths since August 1, 2025, the information
+53 reported pursuant to this sub-subparagraph shall include the names of all Metropolitan Police
+54 Department officers as well as other law enforcement officers or National Guard members
+55 directly involved in the officer-involved death; and” in its place.
+56 (b) Subsection (e)(1) is amended to read as follows:
+57 “(e)(1) For any incident involving an officer-involved death directly involving an MPD
+58 officer or serious use of force directly involving an MPD officer, MPD officers shall not review
+59 any body-worn camera recordings to assist in initial report writing; provided, that MPD officers
+60 may review body-worn camera recordings to assist in initial report writing for incidents
+61 involving an officer-involved death directly involving a law enforcement officer other than an
+62 MPD officer or serious use of force directly involving a law enforcement officer other than an
+63 MPD officer prior to the effective date of the Body-Worn Camera Transparency Emergency
+64 Act.”.
+65 (c) Subsection (g) is amended as follows:
+66 (1) New paragraphs (1A) and (1B) are added to read as follows:
+67 “(1A) “Law enforcement officer” means any officer, agent, or employee of the
+68 United States or any state or local government authorized by law or by a government agency to
+69 engage in or supervise the prevention, detection, or investigation of any violation of criminal or
+70 civil law.
+3
+
+ENGROSSED ORIGINAL
+71 “(1B) “MPD” means the Metropolitan Police Department.”.
+72 (2) Paragraph (3) is amended as follows:
+73 (A) Subparagraph (A) is amended by striking the phrase “Metropolitan
+74 Police Department officer” and inserting the phrase “MPD officer, or any other law enforcement
+75 officer or National Guard member while an MPD officer is present” in its place.
+76 (B) Subparagraph (B) is amended by striking the phrase “Metropolitan
+77 Police Department officer” and inserting the phrase “MPD officer, or any other law enforcement
+78 officer or National Guard member while an MPD officer is present” in its place.
+79 (C) The lead-in language of subparagraph (C) is amended by striking the
+80 phrase “Metropolitan Police Department officer” and inserting the phrase “MPD officer, or any
+81 other law enforcement officer or National Guard member while an MPD officer is present” in its
+82 place.
+83 (D) Subparagraph (D) is amended by striking the phrase “Metropolitan
+84 Police Department canine” and inserting the phrase “MPD canine, or canine of any other law
+85 enforcement officer while an MPD officer is present” in its place.
+86 Sec. 102. Chapter 39 of Title 24 of the District of Columbia Municipal Regulations is
+87 amended as follows:
+88 (a) Section 3900 is amended as follows:
+89 (1) Subsection 3900.9 is amended to read as follows:
+4
+
+ENGROSSED ORIGINAL
+90 “3900.9.(a) For any incident involving an officer-involved death directly involving an
+91 MPD member or a serious use of force directly involving an MPD member, MPD members shall
+92 not review any BWC recordings to assist in initial report writing; provided, that MPD members
+93 may review body-worn camera recordings to assist in initial report writing for incidents
+94 involving an officer-involved death directly involving a law enforcement officer other than an
+95 MPD member or serious use of force directly involving a law enforcement officer other than an
+96 MPD member prior to the effective date of the Body-Worn Camera Transparency for Use of
+97 Force Emergency Amendment Act of 2026, effective March 23, 2026 (D.C. Act 26-282; 73 DCR
+98 5081).
+99 “(b) For an incident other than those described in paragraph (a) of this subsection,
+100 members shall indicate, when writing any initial or subsequent reports, whether the member
+101 viewed BWC footage prior to writing the report and specify what BWC footage the member
+102 viewed.”.
+103 (2) Subsection 3900.10(a)(1) is amended as follows:
+104 (A) Sub-subparagraph (A) is amended as follows:
+105 (i) Sub-sub-subparagraph (i) is amended to read as follows:
+106 “(i) The names and body-worn camera recordings of all
+107 Metropolitan Police Department officers, as well as the names, as available, of all other law
+108 enforcement officers or National Guard members, directly involved in the officer-involved death
+109 or serious use of force; and”.
+5
+
+ENGROSSED ORIGINAL
+110 (ii) Sub-sub-subparagraph (ii) is amended by striking the phrase “;
+111 and” and inserting a semicolon in its place.
+112 (B) New sub-subparagraphs (A-i) and (A-ii) are added to read as follows:
+113 “(A-i) Notwithstanding sub-subparagraph (A) of this subparagraph, for
+114 incidents occurring between August 1, 2025, and the effective date of the Body-Worn Camera
+115 Transparency for Use of Force Emergency Amendment Act of 2026, effective March 23, 2026
+116 (D.C. Act 26-282; 73 DCR 5081), within 10 business days after the effective date of the Body-
+117 Worn Camera Transparency for Use of Force Emergency Amendment Act of 2026, effective
+118 March 23, 2026 (D.C. Act 26-282; 73 DCR 5081), publicly release:
+119 “(i) The names and body-worn camera recordings of all
+120 Metropolitan Police Department officers, as well as the names, as available, of all other law
+121 enforcement officers, directly involved in the officer-involved death or serious use of force; and
+122 “(ii) A description of the incident;
+123 (C) Sub-subparagraph (B) is amended by striking the phrase “; and” and
+124 inserting the phrase “; provided, that for all officer-involved deaths since August 1, 2025, the
+125 information reported pursuant to this sub-subparagraph shall include the names of all
+126 Metropolitan Police Department officers as well as other law enforcement officers or National
+127 Guard members directly involved in the officer-involved death; and” in its place.
+128 (b) Section 3999.1 is amended by adding a new definition between the definitions of
+129 “FOIA” and “Metadata” to read as follows:
+6
+
+ENGROSSED ORIGINAL
+130 ““Law enforcement officer” - means any officer, agent, or employee of the United States
+131 or any state or local government authorized by law or by a government agency to engage in or
+132 supervise the prevention, detection, or investigation of any violation of criminal or civil law.”.
+133 Title II. Roll call transparency and annual reporting on arrests
+134 Sec. 201. Roll call transparency.
+135 (a) Beginning on the effective date of this act, the Metropolitan Police Department
+136 (“MPD”) shall record the following information for all law enforcement officers, other than
+137 MPD officers, and National Guard members present at any patrol roll call:
+138 (1) Full name;
+139 (2) Date;
+140 (3) Badge identification number or other identifying number;
+141 (4) Law enforcement agency or National Guard unit represented;
+142 (5) Assignment for the shift; and
+143 (6) Whether or not the officer is wearing a body-worn camera for the shift.
+144 (b)(1) MPD shall make the information recorded pursuant to subsection (a) of this section
+145 available to the Chairperson of the Council Committee with jurisdiction over MPD upon request
+146 within 5 business days after the request.
+147 (2) To the extent that MPD has records of information listed in subsection (a) of
+148 this section for law enforcement officers, other than MPD officers, and National Guard members
+149 present at any roll call between August 1, 2025, and the effective date of this act, MPD shall
+7
+
+ENGROSSED ORIGINAL
+150 make that information available to the Chairperson of the Council Committee with jurisdiction
+151 over MPD within 15 days after the effective date of this act.
+152 (c)(1) Beginning 15 days after the effective date of this act, and on a monthly basis
+153 thereafter, MPD shall provide aggregate information regarding subsection (a)(4), (5), and (6) of
+154 this section available to the public.
+155 (2) To the extent that MPD has records of information listed in subsection (a) for
+156 law enforcement officers, other than MPD officers, and National Guard members present at any
+157 roll call between August 1, 2025, and the effective date of this act, MPD shall provide aggregate
+158 information regarding subsection (a)(4), (5), and (6) of this section available to the public within
+159 15 days of the effective date of this act.
+160 Sec. 202. Reporting on D.C. Code offense arrests.
+161 The Metropolitan Police Department (“MPD”) shall include in its annual report aggregate
+162 data on citywide arrest trends for D.C. Code offenses for all arrests made by MPD and any other
+163 police departments, including which department or agency made the arrest, to the extent that
+164 MPD has access to that data.
+165 Title III. Guidance for District agencies and schools on handling interactions with
+166 immigration enforcement.
+167 Sec. 301. Requirement to issue guidance.
+168 Within 90 days after the effective date of this act, the Mayor shall, in consultation with
+169 the Attorney General, share guidelines with all District agencies, including D.C. Public Schools
+8
+
+ENGROSSED ORIGINAL
+170 and Public Charter Schools, on how to handle interactions with law enforcement officers
+171 involved in immigration enforcement, including guidance on:
+172 (1) Designating a contact person or persons to be notified of the presence of, or
+173 information requests from, law enforcement agents engaged in immigration enforcement;
+174 (2) Verifying the identity and authority of any law enforcement officer engaged in
+175 immigration enforcement;
+176 (3) Verifying the validity of any judicial warrant or judicial order provided;
+177 (4) Documenting and maintaining records of all interactions with law enforcement
+178 agents engaged in immigration enforcement; and
+179 (5) Informing all persons how to respond to requests relating to immigration
+180 enforcement.
+181 Title IV. Safe Communities and Policing.
+182 Sec. 401. Limitations on the transport of law enforcement officers or detainees and
+183 coordinated law enforcement activities for purposes of immigration enforcement.
+184 (a) Absent a judicial warrant or order issued by a federal judge appointed pursuant to
+185 Article III of the United States Constitution or a federal magistrate judge appointed pursuant to
+186 28 U.S.C. § 631 that authorizes a federal agency to take into custody the person who is the
+187 subject of such warrant or order, an officer or agent of the District shall not knowingly assist in:
+188 (1) Providing transportation to a law enforcement officer solely for purposes of
+189 immigration enforcement in a District-owned or operated vehicle, except mass public transit;
+9
+
+ENGROSSED ORIGINAL
+190 (2) Providing transportation to an individual detained by a law enforcement
+191 officer solely for purposes of immigration enforcement in a District-owned or operated vehicle,
+192 except mass public transit; or
+193 (3) Conducting surveillance, patrol, or other law enforcement operations solely
+194 for purposes of immigration enforcement.
+195 Sec. 402. Prohibition on inquiring into immigration status.
+196 An MPD officer shall not make inquiries into any person’s immigration status solely for
+197 purposes of immigration enforcement, except where otherwise required by law or treaty.
+198 Sec. 403. Rules of construction.
+199 (a) Nothing in this title shall be construed to prohibit cooperation required by federal law,
+200 or to restrict the sharing of information covered by section 642 of the Omnibus Consolidated
+201 Appropriations Act, 1997, approved September 30, 1996 (110 Stat. 3009-707; 8 U.S.C. § 1373).
+202 (b) Nothing in this title shall be construed to create a private right of action.
+203 Title V. Accountability in Arrest Reporting.
+204 Sec. 501. Arrest report and probable cause affidavit transparency requirements.
+205 (a) Following an arrest, a member of the Metropolitan Police Department shall include
+206 the following information, to the extent known at the time, in documentation supporting the
+207 arrest, including a probable cause affidavit:
+208 (1) The name, badge number or other identifying number, and employing agency
+209 or National Guard unit of each law enforcement officer and National Guard member present at
+10
+
+ENGROSSED ORIGINAL
+210 the scene;
+211 (2) Whether any law enforcement officer or National Guard member present at
+212 the scene used force during the arrest and, if so, a description of the force used; and
+213 (3) The number of unidentified law enforcement officers and National Guard
+214 members at the scene and whether any law enforcement officer or National Guard member
+215 declined to disclose their identity.
+216 Sec. 502. Rules of construction and failure to comply.
+217 (a) Nothing in this title shall be construed to:
+218 (1) Impose any legal obligation on any law enforcement officer other than a
+219 member of the Metropolitan Police Department or on any National Guard member; or
+220 (2) Create a private right of action.
+221 (b) Failure to comply with any provision in this title shall not be used as evidence or in
+222 any other way in any criminal or civil proceeding.
+223 Sec. 503. Definitions.
+224 For the purposes of this title, the term:
+225 (1) “Law enforcement officer” means any sworn member of the Metropolitan
+226 Police Department or any law enforcement officer, including federal officers.
+227 (2) “Probable cause affidavit” means any affidavit prepared by a member of the
+228 Metropolitan Police Department to establish probable cause following a warrantless arrest.
+229 Title VI. Applicability, Fiscal Impact, and Effective Date.
+11
+
+ENGROSSED ORIGINAL
+230 Sec. 601. Applicability.
+231 Title I shall apply as of August 1, 2025.
+232 Sec. 602. Fiscal impact statement.
+233 The Council adopts the fiscal impact statement in the committee report as the fiscal
+234 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+235 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+236 Sec. 603. Effective date.
+237 This act shall take effect after approval by the Mayor (or in the event of veto by the
+238 Mayor, action by the Council to override the veto) and a 60-day period of congressional review
+239 as provided in section 602(c)(2) of the District of Columbia Home Rule Act, approved December
+240 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(2)).
+12
