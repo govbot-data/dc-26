@@ -1,0 +1,430 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-44
+IN THE COUNCIL OF THE DISTRICTOF COLUMBIA
+APRIL 22, 2025
+‘To amend the Health Services Planning Program Re-establishmentAct of1996toexemptfrom
+thecertificate of need process digital-only telehealth platformsand providers, federally
+qualified health centers, outpatientor residential behavioral health services, and primary
+care, dental care, and specialty care providers, todefinegroup practice and nonpatient
+care project,to removethe 3 yearmaximum on certificate ofneed applications foractive
+projects, to increase the capital expenditure thresholds, and to require the StateHealth
+Planning and DevelopmentAgencyto updatethecapital expenditure and medical
+equipmentspendingthresholdsevery2 years, to increase the number ofbeds that must be
+added or removed ata healthcare facility in orderto triggeracertificateofneed; to
+amend theHealth-Careand Community Residence Facility Hospice and Home Care
+Licensure Act of 1983 to requirethe DepartmentofHealth to create aregistration process
+for entities offeringprimary, dental, and specialty care, virtual providernetworks, virtual
+telehealth platforms, and federally qualified health centers, andto requirethe Department
+ofHealth topost information aboutcertificate ofneed applications for theprevious 3
+yearson its website; to amendthe DistrictofColumbia Health Occupations Revision Act
+of1985 to rename the Board ofIntegrative Healthcare tothe Board ofAcupuncture,
+Chiropractic, and Naturopathic Physicians, todecreasethe sizeofthe Board of
+Acupuncture, Chiropractic, andNaturopathic Physicians from 9 to 7 members,to create a
+pathway forgraduatesocial workersto become licensed without passing an examination,
+and toclarify thatcottage food businesses can sell products wholesale; and to make other
+technical amendments.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+act may becitedas the “Certificate ofNeed Improvement Amendment Act of2025”.
+Sec. 2. The Health Services Planning Program Re-establishmentActof 1996, effective
+April 9, 1997 (D.C. Law 11-191; D.C. Official Code § 44-401 etseq.), is amended as follows:
+(a) Section 2 (D.C. Official Code § 44-401) is amended as follows:
+(1) Paragraph (3) isamended as follows:
+
+ENROLLED ORIGINAL
+(A) Subparagraph (A) isamended as follows:
+(i) Sub-subparagraph(i) is amended as follows:
+(1) Strike thephrase “$6 million” and insert thephrase “$15
+million” in its place.
+(11) Strike thephrase “SHPDA may, by rule, adjust this
+thresholdannually to reflect thechange in the Hospital Construction Cost Index issued by the
+U.S. Department ofCommerce;” and insert the phrase “SHPDA shall, by rule, adjust this
+thresholdevery 2 years to reflectthechange inthe Producer Price Index forNewHealth Care
+Building Construction issued by the United States BureauofLabor Statistics oracomparable
+index;” in its place.
+(ii) Sub-subparagraph (ii) isamended as follows:
+(1) Strike the phrase “$3.5 million” and insertthephrase
+“$5 million” in its place.
+(i1) Strike the phrase “SHPDA may, by rule, adjust this
+thresholdannually to reflectthe change in theHospital Construction Cost Index issued by the
+U.S. Department ofCommerce;” and insert the phrase “SHPDA shall, by rule, adjustthis
+thresholdevery 2 years to reflect thechange inthe Producer Price Index forNewHealthCare
+Building Construction issued by the United States BureauofLabor Statistics ora comparable
+index;” in its place.
+(iii) Sub-subparagraph (iii) is amended by striking the phrase
+“equipment;” and inserting thephrase“equipment; except, forthe replacement ofexisting major
+medical equipmentwith newequipment intended forthe same purpose;” in itsplace.
+(B) A new subparagraph (C) is added to readas follows:
+“(C) The term“capital expenditure” shall not includean expenditureon a
+nonpatient care projectorrenovations ofexisting facilities that do not increase ordecrease the
+number oflicensed beds ortypesofservices provided by thefacility.”.
+(2) Paragraph (6B)(B) is amendedto read as follows:
+“(B) The term“diagnostic health care facility”shall notinclude any
+facility that would be exempt from the definition ofhealthcare facility under paragraph (10) of
+this section.”.
+(3)A newparagraph (9B) are addedto read as follows:
+“(9B)(A) “Group practice” meansagroup of2 ormorehealth professionals
+legally organized as a partnership, professional corporation, foundation, not-for-profit
+corporation, faculty practice plan, orsimilar association authorized to do business in the District
+ofColumbia, for which:
+“() Each health professional who is a memberofthe group is
+licensed to practice in the District ofColumbia and provides substantially the full range of
+servicesthat ahealth professional with that license routinely provides, includingmedical care,
+
+ENROLLED ORIGINAL
+consultation, diagnosis, ortreatment,through thejoint useofshared office space, facilities,
+equipment and personnel;
+“Gi) Substantially allofthe servicesofthehealth professionals
+who are membersofthe groupare provided through the group and arebilled under a billing
+numberassigned to thegroup and amounts so received are treated as receiptsofthegroup:
+“Gii) The overhead expenses of, and the income generated from,
+the practice aredistributed inaccordance with methods previously determined by group
+members;
+“(iv) Except as provided in subparagraph (B) ofthis pararaph, no
+health professional who is amemberofthe group directly orindirectly receives compensation
+based on the volume or valueofreferrals made by thehealthprofessional; and
+“(v) Membersofthe group personally conduct no less than75
+percentofthe physician-patient encountersofthe group practice.
+“(B) A health professional in agrouppractice may be paid ashare of
+overall profitsofthe group, or a productivity bonus based on services personally performed or
+services incident to such personally performed services, so long as the share or bonus is not
+determined in any manner which is directly related to the volumeorvalueofreferrals made by
+such health professional.
+“(C) In the caseof a faculty practice plan associated with ahospital,
+institution of highereducation, ormedical schoo! with an approved medical residency training
+program inwhich health professionalmembers may provide a variety ofdifferent specialty
+services and provideprofessional services both withinand outside the group, as well as perform
+other tasks such as research, subparagraph (A)ofthis paragraph shall apply only with respectto
+the services provided withinthe faculty practice plan.”.
+(4) Paragraph(10) is amended to readas follows:
+*(10)(A) “Health care facility” or“HCF” meansany private general hospital,
+psychiatric hospital, other specialty hospital, rehabilitation facility, skilled nursing facility,
+intermediate carefacility, freestanding emergency department, urgent care facility, ambulatory
+surgical facility with at least one operating room, kidney disease treatmentcenter, freestanding
+hemodialysis facility, diagnostic health care facility, homehealth agency, hospice, or other
+comparable health care facility which has an annual operating budgetofat least$500,000.
+“(B) The term“health care facility” shall not include:
+“(i) A private office facility, clinic, orother establishment with no
+operating room where one ormorehealth professionals provide primary care services, specialty
+care services, ordental services accordingto the applicable scope ofpracticeof thehealth
+professional’s licensure;
+“Gii)A virtual provider network orvirtual telehealth platform:
+
+{
+|
+|
+|
+|
+ENROLLED ORIGINAL
+“Giii) A facility providing outpatientorresidential behavioral
+health services subject to the exclusiveregulatory authority ofthe Department ofBehavioral
+Health;
+“(iv) A federally qualified health center, as defined in section
+1861(aa)(4) of the Social Security Act,approved July 30, 1965 (79 Stat. 313; 42 U.S.C. §
+1395x(aa)(4)), oran entity that has been determined by the Health Resourcesand Services
+Administrationof the United States Department ofHealth and Human Services to meetthe
+definition ofa federally qualified health center, but does notreceive funding undersection 330 of
+the Public Health Service Act, approved October 11, 1996 (110 Stat. 3626; 42 U.S.C. § 254b)
+(“federally qualified healthcenter look-alike”); or
+“(v) A healthcare facility licensed orto be licensed as a
+community residence facility, except for an intermediate care facility, oran Assisted Living
+Residence as defined by section 201(4) ofthe Assisted Living Residence Regulatory Actof
+2000, effective June 24, 2000 (D.C. Law 13-127; D.C. Official Code § 44-102.01(4)).”.
+(5) Paragraph (12) is amended by striking the phrase“those outpatient behavioral
+healthservices subject to the exclusive regulatory authority oftheDepartmentofBehavioral
+Health and services provided by physicians, dentists, HMOs, andotherindividual providers in
+individual orgroup practice.” and insertingthephrase“any service providedby anentity that
+would be exempt from the definition ofhealth care facility under paragraph (10)ofthis section.”
+in its place.
+(6) Paragraph (14)(A) is amendedas follows:
+(A) Sub-subparagraph (i) isamended by striking the phrase“SHPDA may,
+by rule,adjust this threshold annually to reflect the change inthe ConsumerPrice Index issued
+by theBureau ofLaborStatistics, United States DepartmentofLabor;”and inserting thephrase
+“SHPDA shall, by rule, adjust this thresholdevery 2 years to reflectthe change in theProducer
+Price Index for Medical Equipment and Supplies Manufacturingissued by the United States
+Bureauof Labor Statisticsorsuch comparable index;” inits place.
+(B) Sub-subparagraph (ii) is amended by strikingthe phrase “$2 million;”
+and inserting the phrase “$2 million; except, thatthe SHPDA shall, by rule, adjust this threshold
+every 2 years toreflectthe change inthe ProducerPrice Index forMedical Equipmentand
+Supplies Manufacturing issued by the United States BureauofLabor Statistics or such
+comparable index;” in its place.
+(C) Sub-subparagraph (iii) is amended by striking the phrase “$350,000.
+and inserting the phrase “$350,000 ; except, that the SHPDA shall, by rule, adjustthis threshold
+every 2 yearsto reflect the change inthe Producer Price Index for Medical Equipment and
+Supplies Manufacturing issued by the United StatesBureau ofLabor Statisticsorsuch
+comparable index.”.
+(7) Paragraph(15) is amended as follows:
+(A) Subparagraph (A) is amended as follows:
+
+ENROLLED ORIGINAL
+(i) Sub-subparagraph (iii) is amended to read as follows:
+“(ii) Anynewhealth service with aphysical location; or”.
+(ii) Sub-subparagraph (iv) isamended by striking the phrase “or
+10%” and inserting thephrase “or20%” in itsplace.
+(B) Subparagraph(B) is amended by striking thephrase“SHPDA may, by
+tule, adjustthisthreshold annuallyto reflectthe change in the medical care componentofthe
+Consumer Price Indexissued by the Bureau ofLabor Statistics, U.S, Department ofLabor,” and
+inserting the phrase “SHPDA shall, by rule, adjust thisthreshold every 2 yearstoreflect the
+changeinthemedical carecomponentoftheConsumer Price Index issued by the Bureau of
+Labor Statistics, U.S. DepartmentofLabor or acomparable index,” in its place.
+(8) Anewparagraph (15A) is addedto read as follows:
+“(15A) “Nonpatient care project” means any capital project by ahealthcare
+facility orahospital that does not solely, directly or indirectly, impact clinical procedures,
+treatments, patient interactions, orclinical areas, such as the construction orrenovation of
+administrative offices, purchase ofnon-medical equipment, such as office furniture or
+informationtechnology systems, including electronic medical records, renovation or replacement
+ofelectrical, heating, cooling, ventilation systems,elevator and escalatorsorothermeans of
+ingress and egress, or fire and life safety systems, and otherprojectsthatare focused solely on
+supporting the administrative functions ofthe facility.”
+(9) Paragraph (20) is amended bystrik ing the phrase“tendered to patients” and
+inserting the phrase “rendered to apatient, regardlessofthe patient’s residency,” in its place.
+(10)New paragraphs (21) and (22) are added to read as follows:
+“(21) “Virtual providernetwork” means a provider-owned and managed entity
+which employs or contracts with licensed health care providers, and which exclusively provides
+telehealth ortelemedicinehealth care servicesthrough avirtualtelehealth platform. Theterm
+“virtualprovider network” shall not include an entity that maintains a physical facility, office, or
+othersimilarlocation in anyjurisdiction where a person may go to seek care in person.
+“(22)“Virtual telehealthplatform” means a digital-only telehealth or telemedicine
+entity whichfacilitates theability ofpatients to access licensed health care providers by
+exclusively providing health care servicesthrough a virtual provider network. Theterm “virtual
+telehealth platform” shall not include an entitythatmaintains aphysical facility, office, or other
+similarlocation in anyjurisdiction whereaperson may go to seek care in person.”,
+(b) Section3 (D.C. Official Code § 44-402) is amended by repealing subsection (b-1).
+(c) Section 4(c) (D.C. Official Code § 44-403(c)) is amended asfollows:
+(1) Paragraph (3) isamended by strikingthe phrase“Two representatives of
+incorporated associationsofhealth care facilities intheDistrict;” and insertingthe phrase “One
+representative ofan incorporated associationofhealthcare facilities in the District;” in its place.
+(2)A newparagraph (3A) is added to read as follows:
+
+ENROLLED ORIGINAL,
+“(3A) One representative ofan incorporated associationofhospitals in the
+Distriet;”.
+(@) Section 8(6) (D.C. Official Code § 44-407(b)) is amended as follows:
+(1) Paragraphs (3) and (14) arerepealed.
+(2) Paragraph (19) is amended by striking the phrase “; and” and inserting a
+semicolon in its place.
+(3) Paragraph (20) is amended by striking the period and inserting the phrase “;
+and”in its place.
+(4) A newparagraph (21) is added to read as follows:
+“(21) Any proposal by a virtual telehealth platformorvirtual providernetwork to
+provide access to, offer, or develop health care services exclusively viaavirtual telehealth
+platformto District residents.”.
+(©) Section 9(b) (D.C. Official Code § 44-408(b)) is amended by striking the phrase “no
+more than 3 years old.” and inserting the phrase “no more than 5 years old.”in its place.
+(8) Section 10(f) (D.C. Official Code § 44-409({)) is amended as follows:
+(1) The existing language is designatedasparagraph(1).
+(2) Anewparagraph (2) is added to read as follows:
+“(2) The Department shall post on its website alist ofcompletecertificateofneed
+applications received by the SHPDAin theprevious 3 years, including the nameofthe applicant,
+abrief description oftheproposed new health care entity or service, and the SHPDA’s
+determination regarding the application.”.
+(g) Section 12(a) (D.C. Official Code § 44-411(a)) is amended by striking the phrase “;
+except that no certificateofneed shall be effective for more than 3 years from theoriginal dateof
+issuance.” and insertinga period in its place.
+(h) Section21(c) (D.C. Official Code § 44-420(c)) is repealed,
+Sec. 3. Clarifyingand technical amendments.
+(a) The Health-Care and Community Residence Facility Hospice and Home Care
+Licensure Act of 1983, effective February 24, 1984 (D.C. Law 5-48; D.C. Official Code § 44-
+501 ef seq.), is amended as follows:
+(1) A new section 3a is added to read as follows:
+“Sec, 3a. Registrationofcertain health care entities.
+“(a) The Directorofthe DepartmentofHealth (“Department”) shall create aregistration
+process for the following entities:
+“(1)A privateoffice facility, clinic, orotherestablishment with no operating
+room where ahealthprofessional orgroupofhealth professionals provide primary careservices,
+specialty care services, or dental services accordingto the applicable scope ofpractice ofthe
+health professional’s licensure;
+
+ENROLLED ORIGINAL
+“(2)A virtual providernetwork or virtual telehealth platform operating in the
+District; and
+“()A federally qualified health center, asdefined in section1861(aa)(4)of the
+Social SecurityAct, approved July 30, 1965 (79 Stat. 313; 42 U.S.C. § 1395x(aa)(4)), oran
+entity that has been determined by the Health Resources and Services Administrationofthe
+UnitedStates Department ofHealth andHuman Servicesto meetthe definitionof afederally
+qualified health center, but does not receive funding under section330 ofthePublic Health
+ServiceAct, approved October 11, 1996 (110 Stat. 3626; 42 U.S.C. § 254b) (“federally qualified
+healthcenter look-alike”),
+“(b) The registrationprocess shall:
+“(1)Take less than a median of 10 business days forthe Departmentto review
+and approve once a completed application has been submitted, unless the Departmentnotifies the
+applicantofan issue;
+“(2) Require thatthe facility submit tothe Departmentonly information that is
+accessible andreasonable, such as its physical location, namesofproviders,providercapacity,
+andtypes ofinsurance accepted;
+“(3)Notrequire registrationrenewal morefrequently than every 3 years; and
+“(4)Notrequite aregistration or renewal feeabove $100 peryearofregistration;
+provided, that the Departmentmay adjustthis feeperiodically to reflectthe changeinthe
+Consumer Price Index issued by the Bureau ofLabor Statistics, United States Departmentof
+Laborthrough rulemaking.
+“(c) Anew entity thatmeets the requirementsofsubsection (a) ofthis section shall 1
+register withthe Departmentbefore beginningoperation. |
+“(d)Notwithstanding subsection (a)ofthis section, existingentities that meetthe |
+requirements ofsubsection (a) ofthis section forregistrationshall have 2 years from the |
+effectivedate ofthis section to complete theregistration process. |
+“(e) Entitiesthatown or operate more than one physical location shall complete the
+registration process foreach locationseparately.
+“(f) The revenue generated from the registrationorrenewal fees undersubsection(b)of
+this section shall be placed in the Health Occupations Regulation Fund, established by section
+4904ofthe Department ofHealth Functions Clarification Actof2001, effective October 3, 2001
+(D.C. Law 14-28; D.C. Official Code § 7-733).”.
+(2) Section 5 (D.C. Official Code § 44-504) is amendedas follows:
+(A) Subsection (2)(2)(A) is amended by striking the word “licenses” and
+inserting the phrase“licenses and registrations” in its place.
+(B) Subsection (j) is amended by strikingthephrase“rules that establish
+ormodify license fees”and inserting the phrase “rules that establish ormodify license or
+registration fees” inits place.
+(3) Section 10 (D.C. Official Code § 44-509) is amended as follows:
+7
+
+ENROLLED ORIGINAL,
+(A) Subsection (b) is amended by strikingthephrase “orother entity from
+operating a facility oragency”and inserting the phrase “entity described in section 3a, or other
+entity from operating a facility or agency” in its place.
+(B) Subsection (¢)(1) is amended by strikingthe phrase “a facility or
+agency”and insertingthe phrase “an entity described in section 3a or a facility or agency” in its
+place.
+(b) Section4931(3) ofthe Departmentof Health Functions Clarification Act of2001,
+fictive January 25, 2014 (D.C. Law 20-63; D.C. Official Code § 7-742.01(3)), isamended by
+striking the phrase “through direct, retail, and online sales,” and inserting the phrase “through
+direct, retail, wholesale to licensed food establishments, and online sales,” in its place.
+(©) The District of Columbia Health Occupations Revision Act of 1985, effective March
+25, 1986 (D.C. Law 6-99; D.C. Official Code § 3-1201.01 efseg.), is amended as follows:
+(1) The tableofcontents is amended by striking the phrase “Sec. 224. Board of
+Integrative Healthcare.” and inserting the phrase “Sec. 224. Board ofAcupuncture, Chiropractic,
+and Naturopathic Physicians.” in its place.
+(2) Section 101(1) (D.C. Official Code § 3-1201.01(1)) is amended by striking the
+phrase“IntegrativeHealthcare” and insertingthe phrase“Acupuncture, Chiropractic, and
+‘Naturopathic Physicians” in its place.
+(3) Section203(a)(2A) (D.C, Official Code § 3-1202.03(a)(2A)) is amended by
+striking the phrase “Integrative Healthcare” and insertingthe phrase“Acupuncture, Chiropractic,
+and Naturopathic Physicians” inits place.
+(4) Section 216(£) (D.C. Official Code § 3-1202.16(f)) is amended by strikingthe
+phrase “Integrative Healthcare” and insertingthe phrase“Acupuncture, Chiropractic, and
+Naturopathic Physicians” in its place.
+(5) Section 224 (D.C. Official Code § 3-1202.24) is amendedasfollows:
+(A) The section heading isamended by strikingthe phrase “Integrative
+Healthcare” and inserting thephrase “Acupuncture, Chiropractic, and Naturopathic Physicians”
+in its place.
+(B) Subsection (a) is amended by striking the phrase “Integrative
+Healthcare to consist of9members” and insertingthe phrase “Acupuncture, Chiropractic, and
+‘Naturopathic Physicians to consistof7members” in its place.
+(C) Subsection(c) is amended to read as follows:
+“(© Of the members ofthe Board, 2 shall be acupuncturists licensed in the District, 2
+shall bedoctorsofchiropractic licensed in the District, 2 shall be naturopathic physicians
+licensed in the District, and one shall be aconsumer member.”.
+(D) Subsection (¢) is amended by strikingthe phrase “Of the members
+initially appointed under this section, 3 shall be appointed foratermof one year, 3 shall be
+appointedforaterm o2f years, and 3 shall beappointed for atermof 3 years.” and inserting the
+phrase “Of the members initially appointed under this section, 2 shall beappointed foraterm of
+
+ENROLLED ORIGINAL
+one year, 2 shall beappointed fora termof 2 years, and 3 shall beappointed foraterm of3
+years.” in its place.
+(E) Subection (f) is amended as follows:
+(j) Paragraph (3) is amended by strikingthe semicolon and
+insertingthe phrase “; and” inits place.
+(ii) Paragraph(4)is repealed.
+(6) Section 504 (D.C. Official Code § 3-1205.04) is amended by striking the
+phrase “Integrative Healthcare” wherever it appears and inserting the phrase “Acupuncture,
+Chiropractic, and Naturopathic Physicians” in its place.
+(7) Section 506 (D.C. Official Code § 3-1205.06) is amended by adding anew
+subsection (f) to readas follows:
+|
+“() Notwithstanding any other provisionof this section, theexamination requirement
+under this section shall not apply to an individual applying forlicensure as a licensed graduate
+social worker under section 802.”.
+(8) Section 621 (D.C. Official Code § 3-1206.21) is amended by strikingthe
+phrase“IntegrativeHealthcare” whereverit appears and insertingthe phrase “Acupuncture,
+Chiropractic, and Naturopathic Physicians” in its place.
+(9) Section 802 (D.C. Official Code § 3-1208,02) is amended as follows:
+(A) Subsection (a) isamended to read as follows:
+“(a) The Board ofSocial Work shall license as a graduate social worker a person who, in
+addition to meetingthe requirements oftitle V,except the examination requirement under
+section 506, hasa master’s degree or a doctorate from a social work program accredited by the
+Council on Social Work Education.”.
+(B) A newsubsection (¢) isadded toread as follows:
+“(c) To renew their license as a licensed graduate social worker, aperson shall, prior to
+thefirsttimerenewingtheir license, either:
+“(1) Passa national examination ot
+“(2) Obtain 1,500 hours in the practice ofsocial workunder the supervision ofa
+social worker licensed under sections 803 or 804.”.
+(@) Section 2(£)(73) oftheConfirmation Act of 1978, effective March 3, 1979 (D.C. Law
+2-142; D.C. Code § 1-523.01(£)(73)) is amended by striking the phrase “Integrative Healthcare”
+and inserting thephrase “Acupuncture, Chiropractic, and Naturopathic Physicians” in its place.
+Sec. 4. Applicability.
+(a) Sections 2 and 3(a) shall apply upon the date ofinclusion oftheirfiscal effect in an
+approved budgetand financialplan.
+(b) The ChiefFinancial Officer shail certify the dateofthe inclusion ofthe fiscal effect in
+an approvedbudget and financial plan, and provide notice to the Budget Director of the Council
+ofthe certification.
+
+ENROLLED ORIGINAL.
+(c)(1) The Budget Directorshall cause the notice ofthe certification to be published in
+the DistrictofColumbia Register.
+(2) The date ofpublication ofthe noticeofthe certification shall not affect the
+applicabilityofthe provisions identified in subsection (a) ofthis section.
+Sec. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statement in thecommittee report as the fiscal
+impact statement required by section 4a ofthe General Legislative Procedures Act of1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 6. Effective date.
+This act shall take effect following approval by the Mayor (or inthe event ofveto by the
+Mayor, action by the Council to overridethe veto) and a 30-day periodofcongressional review
+as provided in section 602(c)(1)ofthe DistrictofColumbia Home RuleAct,approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+jyjroo—
+‘hairman
+Councilofthe District ofColumbia
+District ofColumbia
+APPROVED
+APRIL 22, 2025
+10
+
+COUNCILOFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DoNco.k826e-00t25
+[DXITEMONCONSENT CALENDAR
+[X1ACTION FirstReading,CC
+[X]VOTEDATE March 4, 2025
+[xvoicevore Approved
+RECORDEDVOTE ON REQUEST
+‘ABSENT
+[ ]RCALOLVOTLE~RLesutt
+[Counc Member [Aye[Nay Nv [AB[Rec|CounciMember[Aye|Nay[NV[AB[Rec|CounciMember[Aye[Nay[NV[AB[Rec
+Chairman Mendelson] X Henderson x Pinto x
+‘ Allen x LewisGeorge | x R.White
+Bonds. x MeDute x
+Felder x Nadeau x
+Frumin x Parker x
+X-IndicateVote AB-Absent NV-Present,NotVoting Rec -Recused
+CERTIFICATIONRECORD
+A e-2eS
+ccrel ary tothe Date
+DocketNo, 826-0025
+([X]ITEMONCONSENTCALENDAR:
+LX]ACTION, FinalReadingC,C
+[X]VOTE DATE ‘Ap1,r2i02l5
+[x]VOICEvote ‘Approved
+RECORDED VOTE ONREQUEST
+ABSENT
+{ JROLLCALLVOTE -Result
+CounciiMember Aye[Nay[NV [AB[Rec|CouncilMember [Aye[Nay|NV[AB [Rec[CouncilMember [Aye[Nay[A|B N[RVec
+Chairman Mendelson) X Henderson x Pinto
+Alen x LewisGeorge | x R.White
+Bonds x MeDutie x
+Felaer x Nadeau x
+Feumin x Parker x
+X -Indicate Vote AB~Absent NV-Present,NotVoting Rec-Recused
+CERTIFICATIONRECORD
+Ss} -2 25
+Secretarfoythe Gounal Date

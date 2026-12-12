@@ -1,0 +1,156 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-342
+INTHECOUNCIL OF THE DISTRICTOF COLUMBIA
+JULY 2, 2026
+To amend theRental Housing Actof 1985 to prohibithousing providersfrom separately
+charging tenants forthe utility charges accrued by thehousing accommodation forits
+common spaces orvacant units, to require that housing providers givenotification to a
+tenant ofany unpaid amounts owed to thehousing providerwithin 45 days after vacating
+arental unit and to obtain evidence that the tenant was served with the notification at
+least 60 days priorto sendingtheunpaid amount to a debt collector, and to clarify that
+housing providers cannot charge tenants for servicesrequiredunderthe implied warranty
+ofhabitability.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICTOF COLUMBIA, Thatthis
+act may be cited as the “FairHousing Practices Amendment Actof2026”.
+Sec. 2. The Rental HousingAct of 1985, effective July 17, 1985 (D.C. Law 6-10; D.C.
+Official Code § 42-3501.01 etseq.), is amended as follows:
+(a) Section 217 (D.C. Official Code § 42-3502.17) is amendedby adding a new
+subsection(e) toread as follows:
+“(@)(1) Upon terminationof a tenancy, thehousing provider shall requesta forwarding
+mailing address oremail address from thetenant forpurposesofprovidingany notices required
+pursuant to this section.
+“(2)(A) Within 45 days afterterminationofthetenancy, thehousing provider
+shall notify thetenant in writing, eitherpersonally, by email, orby certified mail at thetenant’s
+forwardingaddress, ofany alleged unpaid amounts due to thehousing providerpursuant to the
+termsofthe leaseagreement which may include:
+“(i) Unpaid rent arrearages;
+“(i) Damageto the rental unit beyond thestandards ofordinary
+wear and tear as defined in subsection (c)(3) ofthis section; or
+“(iii) Chargestothehousing provider forremoving furnishings and
+itemsleft by the tenant at moveout.
+“(B) The notification shall also include:
+1
+
+ENROLLED ORIGINAL
+“(i) Photographs or otherdocumentation supporting the housing
+provider's claim foralleged unpaid amounts; and
+“Gi) A statement informingthe tenantofhis or herright to dispute
+the alleged unpaid amounts and contact information forthehousingprovider.
+“(3)Tenants shall have 30 calendar daysafter the datethe housing provider's
+notice is served to dispute theallegedunpaid amounts. A tenant may provide to thehousing
+providerany evidence thatthealleged unpaid amount is inaccurate or incorrectly attributedto the
+tenant. The housing providershall provide awrittenresponse, which may be mail, electronic
+mail, orin person, to the tenant with respect to any informationprovided under this subsection
+within 10 days afterreceiptofthe information from the tenant.
+“(4) The housing provider shall keep documentation thatthe tenant wasserved
+with such notice required by this subsection forat least 60 days prior to sendingthe unpaid
+amount to adebt collector, as defined in D.C. Official Code § 28-3814(b)(5).”.
+(b) Title V is amended as follows:
+(1) Section 510(b-2) (D.C. Official Code § 42-3505.10(b-2)) is amended to read
+asfollows:
+*(b-2)(1)(A) A housing provider shalll notchargeafeetoaprospective tenant
+before move-in, duringa tenancy, or aftermove-out forservices requiredofthe housing provider
+to maintain ahousing accommodation orrental unit inacondition consistent with the implied
+warrantyofhabitability and with Titles 12 and 14ofthe DistrictofColumbia Municipal
+Regulations, orsubstantially similarsubsequent regulations, including any feecharged to tenants
+for services or facilities related to utilities, trash, locks, administrative fees for third-party billing,
+or otherservices or facilities required to be provided.
+*(B) Notwithstanding sub-paragraph (A) ofthis paragraph, nothing inthis,
+subsection shall prohibitahousing providerfrom withholding atenant’s security deposit to
+replace damaged itemsifthe tenant has causeddamage to the unit beyond the standardof
+ordinary wearand tear as defined in section 217(c)(3).”.
+(2) A newsection 511 is added to read as follows:
+“Sec 511. Prohibition on separately billingahousing accommodation’s utility charges to
+tenants.
+“(a) Beginning on January 1, 2027, a housing provider, or any third party contractedby
+thehousing provider, shall notseparately chargetenants, otherthanthrough monthly rent, forthe
+utility charges accrued by the housing accommodation for its common spaces or vacant units.
+“(b) Nothing in this section shall prevent ahousing provider from using a Ratio Utility
+Billing System to allocate master-metered utility charges to tenants, subject to the limitationsof
+this section.
+"(c) For the purposesofthis section, the term:
+“(1) “Common space”meansall portionsofthepremises used in common by the
+‘occupantsof a building or structure not undertheexclusive control ofa single tenant, including:
+“(A) Lobbies;
+
+ENROLLED ORIGINAL,
+“(B) Leasing offices;
+“(C) Business centers;
+“(D) Pools; and
+“() Fitnesscenters.
+“(2) “Ratio Utility Billing System” means aprogram thatutilizes amathematical
+formula for allocating, among the tenants and property ownership ina residential building, their
+share oftheactual or anticipated water, sewer, electrical, oil, ornatural gas charges billed to the
+housing providerfroma direct or third-party providerofany such utility service. Permitted
+allocation methods may include formulas based on square footage, occupancy, or number of
+bedrooms.
+“@) “Utility” means:
+“(A) Electricity usage;
+“(B) Gas usage;
+“(C) Wastewaterand sewage disposal serviceusage;
+“(D) Waterconsumption orusage; or
+“(E) Intemet ortelephone usage.”.
+Sec. 3. Fiscal impact statement.
+The Council adopts the fiscal impact statementin thecommittee report as the fiscal
+impact statement required by section 4a ofthe General Legislative Procedures Act of1975.
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 4. Effectivedate.
+This act shall take effect following approval by the Mayor (orin the eventofveto by the Mayor,
+
+ENROLLED ORIGINAL
+action by the Council to override the veto) and a 30-day periodofcongressional reviewas
+provided in section602(c)(1)ofthe DistrictofColumbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code§ 1-206.02(c)(1)).
+Lei Mme—
+Chairman
+Council ofthe District ofColumbia
+UNSIGNED
+Mayor
+Bistista6Colbie
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 826.0126
+[ ]ITEMONCONSENTCALENDAR
+[XJacTION FirstReading
+(XIVOTEDATE Ma5,2y026
+[X1VOICEVOTE Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE~Resuit
+CouncilMember [Aye [Nay [NV [AB [Rec|Counci Member [Aye [Nay[NV [AB [Rec|CounciMember [Aye [Nay [NV [AB [Rec
+Chainman Mende!son] x Frumin x Pinto
+‘Alien x Henderson |X R.White
+Bonds x LewisGeorge | x T. White
+C rawiord x Nadeau x
+Felder x Parker x
+X -IndicateVoto ‘AB~Absent NV.-Present, NotVoting
+CERTIFICATION RECORD
+‘SecretarytotheCounc
+DocketNo.B2é 26
+[ JITEMON CONSENTCALENDAR
+UXTACTION FinalReading
+[X]VOTEDATE Ju2,n20e26
+[LX]VOICEVOTE Approved
+RECORDEDVOTEON REQUEST
+ABSENT
+[JROLLCALLVOTE-Result
+CouncilMember [Aye [Nay [NV [AB [Rec[GounciMember [Aye [Nay |NV [AB [Rec|Counci Member [Aye [Nay [NV [AB [Rec
+Chairman Mendelsor] X Frumin x Pinto x
+‘ Allen x Henderson |x R. White
+Bonds. x LewisGeorge |x T. White x
+Crawford x Nadeau x
+Felder x Parker x
+X-IndicateVoto AB~Absent NV- Prosont, NotVoting R-eRecucsed
+CERTIFICATION RECORD
+jorelarytothe Councih Date

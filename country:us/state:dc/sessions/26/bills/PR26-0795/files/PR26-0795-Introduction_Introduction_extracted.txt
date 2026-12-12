@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -34,37 +36,38 @@ I urge the Council to take prompt and favorable action on the enclosed legislati
 Sincerely,
 Muriel Bowser
 
-~ ~
-4 at the 1,equ.est of the Mayor
+; ~~.wa--
+3 ~PhiJMendelson
+4 at the request of the Mayor
 5
 6
-1 A PlllOPOSED RESOLUTION
-:8,
+7 A PROPOSED RESOLUTION
+8
 9
-10 IN mE COUNCil. Of TIIE DISTRICT OF OOtUMB'.IA
+10 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
 11
 12
 13
 14
-15 Jo declare the existence of m emerg~ with respecit to the need to approve Modifi.catiion Nos_
-16 MOOIO, MOOl 1 and M0012 fu, Contract No_ CWl 10212 '""tith.U SA Guided Toms DC,
-17 11.C, and to mt.home payment fm tie~ end services rooeived md to be 1,ece:ived
-1:B under tire modificati.oms.
+15 To declare the existence of an emergency with respect to the need to approve Modification Nos.
+16 M00l0, M00l 1 and M0012 to Contract No. CWl 10212 with USA Guided Tours DC,
+17 LLC, and to authorize payment for the goods and services received and to be received
+18 under the modifications.
 19
-20 RESOLVED·, BY THE COUNCil.. Of THE D1STRICT OF COLUiMBIA, That this
-21 resolutiion ma.y be cited as Ire "Modmcatian Nos_M OOlO. . MOOl l and MDO 12 to Conbact No.
-22 C\VH0212 mil USA Gmdedl Toms DC, llC Approval and Payment Anthorizati.on Emergency
-23 Declaration Resolution of 2026" _
-24 Sec_2 _ (a) The:re· exists an immediate need to app1ov,e Modification Nos. MOOl 0, MOOl 1
-25 and M0012 to Contract No. CW'l l 0212 -with USA Guided TOlm! DC, UC, and to authorize
-26 p.ayme:nt fm the goods and services received and to be 1ecei\"ed under the uwdifica:tioms..
-27 (jb) By Modification No. MOOlO~i ssued on July 27.. 2026~t he Office ofConlraciing and
-2& Procurement ,e~OCP"), on beh.a]f of the Office· oft he State Superintendent ofE ducation,
-29 exiercis.ed a.p artial option of option ·yen three ofC omract No_C Wl 1C l2 l 2 with USA Guided
-30 101.IIs DC, ll.C to pmvide tinnsportation services to students trifh disahllitie.s. in the not-to-
-31 ex,ceedamountof$212;625 fo:rtb.e period ofAugus.t 23., .2026, through September 30., 2026.
-32 (c) By Mod:ificmion No. M0011, issued om.A ugust 28,, 2026, OCP incorporamd a r,e,.,ued
-33 price schedwe.
+20 RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+21 resolution may be cited as the "Modification Nos. M00l0, M00l 1 and M0012 to Contract No.
+22 CWl 10212 with USA Guided Tours DC, LLC Approval and Payment Authorization Emergency
+23 Declaration Resolution of 2026".
+24 Sec. 2. (a) There exists an immediate need to approve Modification Nos. M00l0, M00l 1
+25 and M0012 to Contract No. CWl 10212 with USA Guided Tours DC, LLC, and to authorize
+26 payment for the goods and services received and to be received under the modifications.
+27 (b) By Modification No. M00l0, issued on July 27, 2026, the Office of Contracting and
+28 Procurement ("OCP"), on behalf of the Office of the State Superintendent of Education,
+29 exercised a partial option of option year three of Contract No. CW 110212 with USA Guided
+30 Tours DC, LLC to provide transportation services to students with disabilities in the not-to-
+31 exceed amount of $212,625 for the period of August 23, 2026, through September 30, 2026.
+32 (c) By Modification No. M00l 1, issued on August 28, 2026, OCP incorporated a revised
+33 price schedule.
 1
 
 34 (d) Proposed Modification No. M0012 will exercise the remainder of option year three
