@@ -1,0 +1,98 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL,
+AN ACT
+D.C. ACT 26-53
+IN THECOUNCIL OF THE DISTRICTOF COLUMBIA
+APRIL 22, 2025
+To amend, on an emergency basis, due to congressional review, the Condominium Act of 1976
+toauthorizecondominium unit owners’ associations toconduct virtual meetingsand
+clarifyvoting and quorum requirements forsuch meetings; to amend section 29-910of
+the District ofColumbia Official Code toallow cooperatives to conductremote meetings;
+and to amend sections29-1005.06, 29-1005.07, and 29-1008.11(b)ofthe District of
+Columbia Official Codeto allow limited equity cooperativesto conduct remote meetings.
+BE ITENACTED BYTHECOUNCILOFTHE DISTRICT OF COLUMBIA, Thatthis
+Act may be cited as the “Association MeetingFlexibility Congressional Review Emergency
+Amendment Actof2025”.
+Sec. 2. Section 303ofthe Condominium Act of1976, effective March 29, 1977 (D.C.
+Law 1-89; D.C, Official Code § 42-1903.03), isamended as follows:
+(a) Subsection (b) is amended by repealingparagraph (4).
+(b)A new subsection (f) is addedto read as follows:
+“(®)Notwithstanding any language contained in this actor in thecondominium
+instruments:
+“(1) Meetingsofthe unit owners’ association, executive board, or committees
+may be conductedorattended bytelephoneconference, video conference, or similar electronic
+means. Ifameeting is conducted by telephone conference, video conference, orsimilar
+electronic means, theequipmentorsystemused mustpermit any unitowner in attendanceto hear
+and beheard by, and to comprehendwhat is said by,all otherunit owners participating in the
+‘meeting. Any unitowner, board member, or committeemember attending such meeting shall be
+deemed present forquorum purposes.
+“(2) A linkor instructions on how to access anelectronic meeting shall be
+included inthe noticerequired undersubsection(a) ofthis section.
+“(3)Any matters requiring a voteofthe unitowners’ association atan annual or
+regularmeeting may be set by theexecutive board fora vote, and a ballotmay be delivered with
+
+ENROLLED ORIGINAL
+the notice required under subsection (a) ofthis section. The executive board may set areasonable
+deadline for aballot to bereturnedto the association.
+“(4) The executiveboard may authorize unit ownersto submitvotes by electronic
+transmission up to 7 days beforethe scheduled date ofany meetingofthe unit owners, and unit
+‘owners who submitvotesduring such period shall be deemed to be present and voting inperson
+at such meeting.”.
+Sec. 3, Title 29 ofthe DistrictofColumbia Official Code is amended as follows:
+(a) Section 29-910 is amended by striking the phrase “Ifauthorized by the articles or
+bylaws”and insertingthe phrase “Regardless ofwhetherremoteregular and special meetings of
+members are authorized by the articles or bylaws” in its place.
+(b) Section 29-1005.06(c) is amended by strikingthe phrase “Unless the organic rules
+otherwiseprovide, members” and inserting theword “Members” in its place.
+(c)Section 29-1005.07(e) is amended by striking the phrase “Unless the organicrules
+otherwiseprovide, members” and insertingthe word“Members” in its place.
+(Section 29-1008.11(b) is amended by striking the phrase “Unless the organicrules
+otherwiseprovide, a” and inserting theword “A” in its place.
+See. 4. Fiscal impact statement.
+‘The Council adopts the fiscal impact statement ofthe Budget Directoras the fiscal impact
+statement required by section4a ofthe General Legislative Procedures Act of1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+This actshall take effect following approval by theMayor(orin the event ofveto by the
+Mayor, aetion bythe Couneil to overridethe veto), and shall remain in effect forno longer than
+90 days, as provided for emergency acts ofthe Council of the District ofColumbia in section
+
+ENROLLED ORIGINAL
+412(a)ofthe DistrictofColumbia Home Rule Act, approved December24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+to Fin —
+Councilof the District ofColumbia
+Mayoi
+DiaoCota i
+APPROVED
+APRIL 22, 2025
+
+COUNCILOFTHE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 826-0195,
+[DCIITEMONCONSENTCALENDAR
+[LXJACTION FinalReading,CC
+[VOTEDATE April1,2025
+[X]VOICEVOTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE -Result
+Counc Member [Aye [AB[Rec[CounciMember[Aye [NayNv[AB [Rec]Counc Member [Aye[Nay
+ChairmanMendelson] x Henderson |X Pinto x
+Alen x Lewis George _| x R. White x
+Bonds x MeDute x
+Felder x Nadeau x
+Frumin x Parker x
+X-IndicateVote AB-Absent NV-Present,NotVoting Rec
+CERTIFICATION RECORD
+Ae ee ee
+Secretary tothe Counc
+Date

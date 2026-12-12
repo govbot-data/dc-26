@@ -1,0 +1,92 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-149
+IN THE COUNCIL OFTHE DISTRICT OF COLUMBIA.
+SEPTEMBER 22, 2025
+To amend, on an emergency basis, the DistrictofColumbia Health Occupations Revision Act of
+1985 and the Consent for Vaccination ofMinors Amendment Act of2022 to authorize
+healthcare providers in the District to orderand administer immunizations recommended
+by competent medical and public health organizations designatedby the Directorofthe
+Department ofHealth.
+BE IT ENACTED BY THE COUNCIL OFTHE DISTRICT OF COLUMBIA, That this
+actmay be cited as the“Community Health Emergency Amendment Act of 2025”.
+Sec. 2. The DistrictofColumbia Health Occupations Revision Act of 1985, effective
+March 25, 1986 (D.C. Law6-99; D.C. Official Code § 3-1201.01 etseq.), is amended as follows:
+(a) Section 102(11)(A) (D.C. Official Code § 3-1201.02(11)(A)) is amendedby striking
+the phrase“in accordance with the Centers for DiseaseControl and Prevention’s published
+guidelines and recommended immunization schedules” and inserting the phrase “in accordance
+withthe published guidelines and recommended immunization schedulesofthe Advisory
+Committee on Immunization Practices oftheCenters forDiseaseControl and Prevention ora
+competent medical orpublichealth organization designatedby the Director ofthe Department of
+Health throughapublic notice” in its place.
+(b) Section 755(a-1) (D.C. Official Code § 3-1207.55(a-1)) is amended by strikingthe
+phrase “in accordance with theCenters for Disease Control and Prevention’s published
+guidelines and recommended immunization schedules” and inserting thephrase“in accordance
+with thepublished guidelines and recommended immunization schedules oftheAdvisory
+Committee on Immunization Practices oftheCenters forDisease Control and Preventionora
+competent medical or public health organization designated by the Directorof the Department of
+Health through a public notice” in its place.
+Sec. 3. Section 2ofthe Consent for Vaccinations ofMinors AmendmentActof 2022,
+effective March 10, 2023 (D.C. Law 24-312; D.C. Official Code § 7-1653.01) is amended as
+follows:
+
+ENROLLED ORIGINAL
+(a) Subsection (a) is amended by strikingthe phrase “recommended by the United States,
+Advisory Committee on Immunization Practices (“ACIP”), and where receiptofthe vaccine is in
+accordance with ACIP's recommended immunization schedule.” and inserting the phrase
+“recommended bythe Advisory Committee onImmunization Practices ofthe Centers for
+Disease Control and Prevention (“ACIP”) oracompetent medical or public health organization
+designated by the Directorofthe Department ofHealth (“Director”) through a public notice, and
+where receipt of the vaccineis in accordance with the recommended immunization schedule of
+ACIP orthe competent medical or public health organization designated by the Director.” in its
+place.
+(b) Subsection (b)(1) is amended by strikingthe phrase “recommended by ACIP in
+accordance with ACIP’s recommended immunization schedule”and inserting thephrase
+“recommended by ACIP orthe competent medical orpublic health organization designated by
+the Director, in accordance with the recommended immunization schedule of ACIP orthe
+competent medical or public healthorganization designated by the Director” in its place.
+See. 4, Fiscal impactstatement.
+‘The Council adopts the fiscal impact statementof the Budget Director as the fiscal impact
+statement required by section4a ofthe General Legislative ProceduresAct of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+This act shall takeeffect followingapproval by the Mayor (orinthe eventof veto by the
+Mayor, action by the Council to overridethe veto), and shall remain in effect forno longer than
+90 days, as provided foremergency acts of the Councilofthe DistrictofColumbia in section
+
+ENROLLED ORIGINAL
+412(a)ofthe District ofColumbia Home Rule Act, approved December24, 1973 (87 Stat.788;
+D.C. Official Code § 1-204.12(a)).
+airman
+Councilofthe District ofColumbia
+APPROVED
+SEPTEMBER 22, 2025
+
+COUNCILOFTHEDISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+[ ]ITEMONCONSENTCALENDAR
+[XTACTION FinalReading
+[<1VOTEDATE ‘September17, 2025
+[VOICEvoTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE-Result
+[CouncilMember __|Aye|Nay |NV_|AB_|Rec|CounciiMember_|Aye [Nay|NV[AB|Rec|CounciiMember [Aye|Nay[A|B[NReVc
+ChairmanMendelson) X Henderson x Pinto
+A llen x LewisGeorge _| X White
+B onds % McDuffie x T.White x
+Felder x Nadeau x
+F rumin x Parker x
+X -IndicateVote ‘AB-Absent NV-Present,NotVoting Rec-Recused
+CERTIFICATIONRECORD
+F-722-3T
+‘SecretarytotheCouncil
