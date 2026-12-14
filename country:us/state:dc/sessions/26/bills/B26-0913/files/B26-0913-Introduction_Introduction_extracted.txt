@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Introduction
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+1 ___________________________
+2 Chairman Phil Mendelson
+3
+4 A BILL
+5
+6 _____________
+7
+8 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+9
+10 _______________________
+11
+12 To amend, on a temporary basis, the State Education Office Establishment Act of 2000 to
+13 authorize the Office of the State Superintendent of Education to provide District funded
+14 postsecondary education benefits and financial assistance to otherwise eligible
+15 individuals regardless of federal immigration status.
+16
+17 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA,
+18 that this title may be cited as the "OSSE Postsecondary Eligibility Temporary Amendment Act of
+19 2026".
+20 Sec. 2. Section 3(b)(29A) of the State Education Office Establishment Act of 2000,
+21 effective October 21, 2000 (D.C. Law 13-176; D.C. Official Code § 38-2602(b)), is amended as
+22 follows:
+23 (a) The lead-in language is amended to read as follows:
+24 (29A) Have the authority to increase access, promote retention, and improve
+25 completion of postsecondary education of District residents and District public school graduates
+26 by:”.
+27 (b) Subparagraph (A) is amended as follows:
+28 (A) The lead-in language is amended by striking the word “Awarding” and
+29 inserting the phrase “Awarding District residents” in its place.
+
+30 (B) Sub-subparagraph (iv) is amended by striking the phrase “; and” and inserting
+31 a semicolon in its place.
+32 (c) A new subparagraph (A-i) is added to read as follows:
+33 “(A-i) Providing postsecondary education benefits funded with local funds
+34 to individuals regardless of federal immigration status, including to individuals who are not
+35 lawfully present in the United States, who:
+36 “(i) Graduated from a District of Columbia local education agency
+37 within the 15 years preceding their first year of award of postsecondary education benefits;
+38 “(ii) Are expected to graduate from a District of Columbia local
+39 education agency; or
+40 “(iii) Received a secondary credential in the District of Columbia
+41 through an alternative pathway such as the GED or the National External Diploma Program
+42 (NEDP) within the 15 years preceding their first year of award of postsecondary education
+43 benefits;”
+44 (d) Subparagraph (B) is amended by striking the phrase “subparagraph (A) of this
+45 paragraph” and inserting the phrase “subparagraphs (A) and (A-i) of this paragraph” in its place.
+46 Sec. 3. Fiscal impact statement.
+47 The Council adopts the fiscal impact statement of the Budget Director as the
+48 fiscal impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+49 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+50 Sec. 4. Effective date.
+51 (a) This act shall take effect following approval by the Mayor (or in the event of veto by
+
+52 the Mayor, action by the Council to override the veto) and a 30-day period of congressional
+53 review as provided in section 602(c)(1) f the District of Columbia Home Rule Act, approved
+54 December 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+55 (a) This act shall expire after 225 days of its having taken effect.

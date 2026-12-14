@@ -1,0 +1,1789 @@
+Title: 
+Official Title: 
+Source: versions - Introduction
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+MURIEL BOWSER
+MAYOR
+December 9, 2026
+The Honorable Phil Mendelson
+Chairman
+Council of the District of Columbia
+John A. Wilson Building
+1350 Pennsylvania Avenue, NW, Suite 504
+Washington, DC 20004
+Dear Chairman Mendelson:
+Pursuant to section 451 of the District of Columbia Home Rule Act (D.C. Official Code §
+1-204.51) and notwithstanding the requirements of sections 202, 301, and 302 of the Procurement
+Practices Reform Act of 2010 (D.C. Official Code §§ 2-352.02, 2-353.01, 2-353.02), and
+notwithstanding the requirements of section 2346 of the Small, Local, and Disadvantaged
+Business Enterprise Development and Assistance Act of 2005, effective October 20, 2005 (D.C.
+Law 16-33; D.C. Official Code § 2-218.46), enclosed for consideration and approval by the
+Council of the District of Columbia is a proposed bill, the “Modification Nos. M25, M26, M27,
+M28, M29, M30, M31, M32, M33, and M34 to Contract No. CW34843 with Covanta Fairfax,
+Inc. Approval and Payment Authorization Emergency Act of 2026,” and the accompanying
+emergency declaration resolution in the amount not-to-exceed $24,994,865.
+Under the proposed modifications, Covanta Fairfax, Inc. (aka Reworld Fairfax LLC) will provide
+municipal solid waste disposal services.
+My administration is available to discuss any questions you may have regarding the proposed
+contract. In order to facilitate a response to any questions you may have, please have your staff
+contact Marc Scott, Chief Operating Officer, Office of Contracting and Procurement, at (202)
+724-8759.
+I urge the Council to take prompt and favorable action on the enclosed legislation.
+Sincerely,
+Muriel Bowser
+
+1 ~~
+2
+3 ~P hil Mendelson
+4 at the request of the Mayor
+5
+6 A BILL
+7
+8
+9
+10
+11 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+12
+13
+14
+15
+16
+17 To approve, on an emergency basis, Modification Nos. M25, M26, M27, M28, M29, M30, M31
+18 M32, M33, and M34 to Contract No. CW34843 with Covanta Fairfax, Inc. and to
+19 authorize payment for the goods and services received and to be received under the
+20 contract.
+21
+22 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+23 act may be cited as the "Modification Nos. M25, M26, M27, M28, M29, M30, M31, M32, M33,
+24 and M34 to Contract No. CW34843 with Covanta Fairfax, Inc. Approval and Payment
+25 Authorization Emergency Act of 2026".
+26 Sec. 2. Pursuant to section 451 of the District of Columbia Horne Rule Act, approved
+27 December 24, 1973 (87 Stat. 803; D.C. Official Code § 1-204.51 ), and notwithstanding the
+28 requirements of sections 202, 301 and 302 of the Procurement Practices Reform Act of 2010,
+29 effective April 8, 2011 (D.C. Law 18-371; D.C. Official Code§§ 2-352.02, 2-353.01, 2-353.02),
+30 and notwithstanding the requirements of section 2346 of the Small, Local, and Disadvantaged
+31 Business Enterprise Development and Assistance Act of 2005, effective October 20, 2005 (D.C.
+32 Law 16-33; D.C. Official Code§ 2-218.46), the Council approves Modification Nos. M25, M26,
+33 M27, M28, M29, M30, M31, M32, M33, and M34 to Contract No. CW34843 with Covanta
+34 Fairfax, Inc (aka Reworld Fairfax LLC) and authorizes payment in the not-to-exceed amount of
+1
+
+35 $24,994,865 for the goods and services received and to be received under the contract and
+36 modifications.
+37 Sec. 3. Fiscal impact statement.
+38 The Council adopts the fiscal impact statement of the Chief Financial Officer as the fiscal
+39 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+40 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+41 Sec. 4. Effective date.
+42 This act shall take effect following approval by the Mayor (or in the event of veto by the
+43 Mayor, action by the Council to override the veto), and shall remain in effect for no longer than
+44 90 days, as provided for emergency acts of the Council of the District of Columbia in section
+45 412(a) of the District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 788;
+46 D.C. Official Code § 1-204.12(a)).
+2
+
+GOVERNMENT OF THE DISTRICT OF COLUMBIA
+Office of Contracting and Procurement
+Pursuant to section 202(c-1) of the Procurement Practices Reform Act of 2010, as amended, D.C.
+Official Code § 2-352.02(c-1), the following contract summary is provided:
+COUNCIL CONTRACT SUMMARY
+(Retroactive)
+(A) Contract Number: CW34843
+Proposed Contractor: Reworld Fairfax LLC (AKA Covanta Fairfax Inc.)
+Proposed Contractor’s Principals: Amir Hafzalla, South Region President
+Adel Orami, East Region President
+Contract Amount (Option Year Two): Not-to-exceed (NTE) $24,994,865
+Unit and Method of Compensation: Unit price per ton
+Term of Contract: January 1, 2024, through December 31, 2026
+Mod 20, exercised Year three of Option Period One for the
+period of January 1, 2023-December 31, 2023
+(CA24-0772).
+Mod 21, corrected the 2nd paragraph of Mod No 20 to read
+as follows:
+The estimated amount for the option period is $8,000,000
+(which includes the current approved CPI of $38.51 per ton
+pursuant to Section 4.1.b and B.4.2.
+Modification M24 saved as “M25” extended Partial OY1
+from February 1, 2024- May 30, 2024, in the amount of
+$24,000,000 (which included the current approved CPI of
+$38.51 per ton pursuant to Section B.4.1.b and B.4.2. That
+was adjusted for FY2024, FY2025, FY2026
+Modification M26 extended the term of the Partial OY1
+from June 1, 2024 – December 31, 2024, in the amount of
+$24,000,000.
+1
+
+Modification M28 was an administrative correction to the
+contract and M26. Pursuant to Section F.2, Option to
+Extend, the Term of the Contract, the District exercised
+Option Period Two-Year two for the period January 1,
+2025-December 31, 2025. The modification would be
+funded upon Council approval.
+Modification M29 Pursuant to Section F.2 “Option to
+Exercise Option Period Two-Year three for the period of
+January 1, 2026- December 31, 2026. The estimated
+amount for the period is $24,000,000.
+Type of Contract: Requirements with Economic Price Adjustment
+Source Selection Method: Request for Proposals
+(B) For a contract containing option periods, the contract amount for the base period and for
+each option period. If the contract amount for one or more of the option periods differs from
+the amount for the base period, provide an explanation of the reason for the difference:
+Base Period Amount: $35,661,880
+Council Approval Number: A21-0176
+Option Period One, 1st Year Amount: $9,419,750
+Council Approval Number: A24-0032
+Explanation of difference from base period (if applicable): The actual dollar value of option
+year one was for a three-year period with an estimated amount at $21,397,128; however, upon
+request from a Councilmember, only one year of the three-year option was exercised.
+Option Period One, Six Months of 2nd Year Amount: $ 3,526,777.01
+Explanation of difference from base period (if applicable): The dollar value reflects six months
+of the three-year period set forth in the contract. This six-month partial option exercise is being
+submitted at the request of a Councilmember.
+Option Period One, Remaining Six Months of 2nd Year Amount: $ 2,888,949.87
+Explanation of difference from base period (if applicable): The actual dollar value of option
+year one was for a three-year period with an estimated amount at $21,397,128.
+Option Period One, 3rd Year Amount: $ 8,000,000
+Council Approval Number: CA24-0772
+Explanation of difference from base period (if applicable): The dollar value reflects a 12 months
+of the three-year period set forth in the contract
+2
+
+Option Period Two, 1st, 2nd, 3rd Year Amount: $24,000,000 Estimated
+Explanation of difference from base period (if applicable): The dollar value reflects a three-year
+term set forth in the contract.
+(C) The goods or services to be provided, the methods of delivering goods or services, and any
+significant program changes reflected in the proposed contract:
+The Department of Public Works has a continued need for delivery and disposal of the District’s
+municipal solid waste (MSW) at a waste-to-energy (WTE) facility. MSW includes mixed
+combustible solid waste from residential and commercial sectors that is collected within the District
+and transported to the District’s Fort Totten and Benning Road Transfer Stations. Mixed
+combustible MSW includes but is not limited to the following items: household trash/garbage,
+paper, plastic, metal, glass, yard waste, food waste, tires, and other materials that can be burned.
+The contractor accepts the District's MSW and converts the waste into either (1) an energy form,
+such as electricity or (2) an energy product, such as ethanol. The contractor processes the residual
+ash to collect all metal for recycling and disposes of the residual ash at a licensed and permitted
+landfill facility as a waste or alternative daily cover; or reuses the ash into a legally approved
+product.
+(D) The selection process, including the number of offerors, the evaluation criteria, and the
+evaluation results, including price, technical or quality, and past performance components:
+The contract was awarded as a result of a competitive solicitation process. Reworld Fairfax, LLC
+(AKA Covanta Fairfax, Inc.). Reworld Fairfax LLC was the sole offeror. Following evaluation of
+the technical merits of the proposal, responsibility determination and pricing negotiations, award
+was made to Covanta.
+(E) A description of any bid protest related to the award of the contract, including whether the
+protest was resolved through litigation, withdrawal of the protest by the protestor, or
+voluntary corrective action by the District. Include the identity of the protestor, the grounds
+alleged in the protest, and any deficiencies identified by the District as a result of the protest:
+There have been no protests of this award.
+(F) A description of any other contracts the proposed contractor is currently seeking or holds
+with the District:
+Not applicable
+(G) The background and qualifications of the proposed contractor, including its organization,
+financial stability, personnel, and performance on past or current government or private
+sector contracts with requirements similar to those of the proposed contract:
+3
+
+Reworld Fairfax, LLC began commercial operation in June 1990 and is the largest Reworld Fairfax,
+LLC facility. The Fairfax facility processes more than 3,000 tons per day of municipal solid waste
+for a population of more than 900,000 in Fairfax County, Virginia. The facility sells over 93
+megawatts of renewable energy to Dominion Virginia Power Company, enough energy to meet the
+needs of over 67,000 homes annually. The facility recovers approximately 37, 300 tons of metal
+each year. The company transitioned from Covanta to Reworld in 2024, reflecting its acquisition by
+EQT Infrastructure and strategic shift toward sustainability and circular economy practices. They
+operated as a major waste-to-energy facility with strong technical expertise in high-volume
+processing and energy generation. Also, they maintain rigorous environmental compliance, safety
+and emissions standards.
+The District has utilized the Fairfax facility continuously since 2008.
+(H) The period of performance associated with the proposed change, including date as of which
+the proposed change is to be made effective:
+1 - 12/29/23 Modification M24 exercised partial option year three of Option Period One from
+January 1, 2024-January 31, 2024. This was a no cost extension while the package for the full term
+of the option year is approved.
+2 - 1/30/24 Modification M24 saved as “M25” extended Partial OY1 from February 1, 2024- May
+30, 2024, in the amount of $24,000,000 (which included the current approved CPI of $38.51 per ton
+pursuant to Section B.4.1.b and B.4.2. That was adjusted for FY2024, FY2025, FY2026
+3 - 6/1/24 Modification M26 extended the term of the Partial OY1 from June 1, 2024 – December
+31, 2024, in the amount of $24,000,000.
+4 - 12/31/24 Modification M28 was an administrative correction to the contract and M26. Pursuant
+to Section F.2, Option to Extend, the Term of the Contract, the District exercised Option Period
+Two-Year two for the period January 1, 2025-December 31, 2025. The modification would be
+funded upon Council approval.
+5 - 12/28/25 Modification M29 Pursuant to Section F.2 “Option to Exercise Option Period Two-
+Year three for the period of January 1, 2026- December 31, 2026. The estimated amount for the
+period is $24,000,000.
+(I) The value of any work or services performed pursuant to a proposed change for which the
+Council has not provided approval, disaggregated by each proposed change if more than one
+proposed change has been aggregated for Council review:
+Contract Period 1/1/24-12/31/24
+January 2024-$580,804.69
+February 2024-$524,227.48
+March 2024-$589,226.67
+4
+
+April 2024-$625,787.84
+May 2024-$655,163.63
+June 2024-$544,425.49
+July 2024-$773,011.69
+August 2024-$301,057.43
+September 2024-$382,085.25
+October 2024-$452,622.85
+November 2024-$435,746.16
+December 2024-$659,474.84
+Total Actual Spend-$6,523,636.02
+Contract Period 1/1/25-12/31/25
+January 2025-$550,412.22
+February 2025-$511,442.85
+March 2025-$705,598.31
+April 2025-$628,127.59
+May 2025-$565,832.69
+June 2025-$127,581.37
+July 2025-$534,207.83
+August 2025-$650,000.00
+September 2025-$655,179.94
+October 2025-$686,063.87
+November 2025-$628,900.34
+December 2025-$604,595.64
+Total Actual Spend-$6,847,942.65
+Contract Period 1/1/26-12/31/26
+January 2026-$550,412.22
+February 2026-$511,442.85
+March 2026-$570,661.88 (Anticipated Spend)
+April 2026-$570,661.88 (Anticipated Spend)
+May 2026-$570,661.88 (Anticipated Spend)
+June 2026-$570,611.88 (Anticipated Spend)
+July 2026-$570,611.88 (Anticipated Spend)
+August 2026-$570,611.88 (Anticipated Spend)
+September 2026-$570,611.88 (Anticipated Spend)
+October 2065-$570,611.88 (Anticipated Spend)
+November 2026-$570,611.88 (Anticipated Spend)
+December 2026-$570,611.88 (Anticipated Spend)
+Total-$6,847,942.65 (Anticipated Spend)
+Total Anticipated Spend Amount-$20,219,521.23
+(J) The aggregate dollar value of the proposed changes as compared with the amount of the
+contract as awarded:
+5
+
+1 - 12/29/23 Modification M24 exercised partial option year three of Option Period One from
+January 1, 2024-January 31, 2024. This was a no cost extension while the package for the full term
+of the option year is approved.
+2 - 1/30/24 Modification M24 (mistake should read as M25) extended Partial OY1 year three from
+February 1, 2024- May 30, 2024, in the amount of $24,000,000 (which included the current
+approved CPI of $38.51 per ton pursuant to Section B.4.1.b and B.4.2. That was adjusted for
+FY2024, FY2025, FY2026.
+3– 6/1/24 Modification M26 extended Option One Year Three for the period of June 1, 2024, through
+December 31, 2024, and increased the approved CPI to $38.51 per ton. At the estimated amount for the
+option period is $24,000,000.
+4-7/17/24 Modification M27 increased the approved CPI to $42.47, incorporated the revised
+Department of Labor Wage Determination No. 2015-4281, Revision No. 28 dated December 26,2023
+and revised 2024 Living Wage documents.
+5- 12/31/24 Modification M28 was an administrative correction to the contract and M26. Pursuant
+to Section F.2, Option to Extend, the Term of the Contract, the District exercised Option Period
+Two-Year two for the period January 1, 2025-December 31, 2025. Also, incorporated the revised
+Wage Determination No. 32 dated December 23, 2024, and incorporated the revised 2025 Living
+Wage documents. The modification would be funded upon Council approval.
+5- 12/28/25 Modification M29 Pursuant to Section F.2 “Option to Exercise Option Period Two-
+Year three for the period of January 1, 2026- December 31, 2026. The estimated amount for the
+period is $24,000,000.
+(K) The date on which the contracting officer was notified of the proposed change:
+On December 29, 2023, the contracting officer exercised partial option year three of Option Period
+Two. The contracting officer extended the partial option while further review of the longer-term
+contract extension continued so the critical services could continue uninterrupted.
+(L) The reason why the proposed change was sent to Council for approval after it is intended to
+take effect:
+OCP did not submit the procurement package to Council within the expected timeframe due to a
+combination of operational and staffing challenges. During this period, the program experienced a
+high monthly burn rate which required attention to ensure continuity of critical services.
+Simultaneously, the agency underwent a transition and loss of staff, including the staff member
+responsible for preparing and routing the package. The agency has enhanced internal tracking and
+escalated oversight to prevent similar delays going forward.
+(M) The reason for the proposed change:
+Due to the high monthly burn rate and to ensure continuity of service the option was exercised prior
+to the package submission to Council for approval.
+6
+
+(N) The legal, regulatory, or contractual authority for the proposed change:
+D.C. Official Code § 2-352.02, 27 DCMR 3601.2, 2008.1
+(O) A certification that the proposed contractor has been determined not to violate section 334a of
+the Board of Ethics and Government Accountability Establishment and Comprehensive
+Ethics Reform Amendment Act of 2011, D.C. Official Code § 1-1163.34a; and (2) A
+certification from the proposed contractor that it currently is not and will not be in violation
+of section 334a of the Board of Ethics and Government Accountability Establishment and
+Comprehensive Ethics Reform Amendment Act of 2011, D.C. Official Code § 1-1163.34a:
+The contractor has certified, via the Bidder/Offeror Certification form, that it is (1) not in violation
+of section 334a of the Board of Ethics and Government Accountability Establishment and
+Comprehensive Ethics Reform Amendment Act of 2011, D.C. Official Code § 1-1163.34a; and (2)
+currently is not and will not be in violation of section 334a of the Board of Ethics and Government
+Accountability Establishment and Comprehensive Ethics Reform Amendment Act of 2011, D.C.
+Official Code § 1-1163.34a.
+(P) A summary of the subcontracting plan required under section 2346 of the Small, Local, and
+Disadvantaged Business Enterprise Development and Assistance Act of 2005, as amended,
+D.C. Official Code § 2-218.01 et seq. (“Act”), including a certification that the subcontracting
+plan meets the minimum requirements of the Act and the dollar volume of the portion of the
+contract to be subcontracted, expressed both in total dollars and as a percentage of the total
+contract amount:
+A waiver of the 35% CBE subcontracting requirement was not submitted to the Department of
+Small and Local Business Development (DSLBD) due to administrative oversight during the
+contract renewal process. This oversight did not impact on the continuity of services but has
+prompted process improvements to prevent future occurrences.
+(Q) Performance standards and the expected outcome of the proposed contract:
+The contractor is expected to receive and dispose of all solid waste tonnage received from both
+transfer stations within the District. Failure to meet the performance standards will result in
+liquidated damages.
+(R) The amount and date of any expenditure of funds by the District pursuant to the contract
+prior to its submission to the Council for approval:
+Contract Period Two-Year One- 1/1/24-12/31/24-$6,523,636.02 (Actual Spend)
+Contract Period Two-Year Two-1/1/25-12/31/25-$6,847,942.65 (Actual Spend)
+Contract Period Two-Year Three-1/1/26-12/31/26-$8,994,865 (Anticipated)
+Total Anticipated Spend-$22,366,444.67
+7
+
+(S) A certification that the proposed contract is within the appropriated budget authority for the
+agency for the fiscal year and is consistent with the financial plan and budget adopted in
+accordance with D.C. Official Code §§ 47-392.01 and 47-392.02:
+The Office of the Chief Financial Officer from DPW has certified that there is sufficient funding for
+the minimum and maximum total price of the proposed contract.
+(T) A certification that the contract is legally sufficient, including whether the proposed
+contractor has any pending legal claims against the District:
+The contract action has been determined to be legally sufficient, and a certification has been issued
+by the Bidder Offeror Certification Form that the contractor has no pending legal claims against the
+District.
+(U) A certification that Citywide Clean Hands database indicates that the proposed contractor is
+current with its District taxes. If the Citywide Clean Hands Database indicates that the
+proposed contractor is not current with its District taxes, either: (1) a certification that the
+contractor has worked out and is current with a payment schedule approved by the District;
+or (2) a certification that the contractor will be current with its District taxes after the District
+recovers any outstanding debt as provided under D.C. Official Code § 2-353.01(b):
+A certification has been issued by the Citywide Clean Hands database indicates that the proposed
+contractor is current with its District taxes.
+(V) A certification from the proposed contractor that it is current with its federal taxes, or has
+worked out and is current with a payment schedule approved by the federal government:
+The contractor has self-certified its compliance with its federal taxes.
+(W) The status of the proposed contractor as a certified local, small, or disadvantaged business
+enterprise as defined in the Small, Local, and Disadvantaged Business Enterprise
+Development and Assistance Act of 2005, as amended, D.C. Official Code § 2-218.01 et seq.:
+The proposed contractor is not a certified small, local, or disadvantaged business enterprise.
+(X) Other aspects of the proposed contract that the Chief Procurement Officer considers
+significant:
+None
+(Y) A statement indicating whether the proposed contractor is currently debarred from providing
+services or goods to the District or federal government, the dates of the debarment, and the
+reasons for debarment:
+The contractor is not debarred or excluded from providing services to the District and Federal
+governments.
+8
+
+(Z) Any determination and findings issues relating to the contract’s formation, including any
+determination and findings made under D.C. Official Code § 2-352.05 (privatization
+contracts):
+• Determination and Findings for Price Reasonableness
+• Determination and Findings for Contractor Responsibility
+(AA) Where the contract, and any amendments or modifications, if executed, will be made
+available online:
+The contract when executed will be posted on the Office of Contracting and Procurement website –
+www.ocp.dc.gov.
+(BB) Where the original solicitation, and any amendments or modifications, will be made
+available online:
+Not applicable
+9
+
+(cid:5)(cid:6)(cid:3)
+:(cid:17);(cid:9)(cid:8)(cid:15)<(cid:9)(cid:15)(cid:5)(cid:3)(cid:17)=(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)(cid:18)(cid:14)(cid:13)(cid:5)(cid:8)(cid:14)>(cid:5)(cid:3)(cid:17)=(cid:3)(cid:19)(cid:17)?@<A(cid:14)(cid:12)
+B==(cid:14)>(cid:9)(cid:3)(cid:17)=(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)(cid:19)(cid:6)(cid:14)(cid:9)=(cid:3).(cid:14)(cid:15)(cid:12)(cid:15)>(cid:14)(cid:12)?(cid:3)B==(cid:14)>(cid:9)(cid:8) (cid:0)(cid:0)(cid:2)(cid:0)(cid:3)(cid:4)(cid:7)(cid:5)(cid:8)(cid:9)(cid:9)(cid:5)(cid:10)(cid:3)(cid:7)(cid:11)
+B==(cid:14)>(cid:9)(cid:3)(cid:17)=(cid:3)C(cid:12)D(cid:3)(cid:12)(cid:15)E(cid:3)F(cid:9);(cid:9)(cid:15)@(cid:9)(cid:3) (cid:11)(cid:12)(cid:13)(cid:6)(cid:14)(cid:15)(cid:16)(cid:5)(cid:17)(cid:15)(cid:10)(cid:3)(cid:18)(cid:19)(cid:3)(cid:20)(cid:2)(cid:2)(cid:20)(cid:4)
+(cid:21)(cid:22)(cid:23)(cid:24)(cid:3)(cid:25)(cid:26)(cid:3)(cid:27)(cid:25)(cid:23)(cid:28)(cid:29)(cid:24)(cid:30) (cid:31)(cid:29)(cid:23)(cid:25) (cid:24)!(cid:3)"#(cid:3)$%$" (cid:27)(cid:25)(cid:23)(cid:28)(cid:29)(cid:24)(cid:3)(cid:27),- (cid:24)!(cid:30)&%%’()))%*+
+F/(cid:11)BFG(cid:18)(cid:3)HBG(cid:18)01:(cid:3)(cid:19)BFIBFJC0B1 ./012(cid:3)334333(cid:0)(cid:20)56
+(cid:0)(cid:2)(cid:2)(cid:3)IJFK(cid:3)JL/ (cid:19)(cid:12)(cid:13)(cid:9)(cid:3)0(cid:18)2(cid:3)(cid:0)7(cid:0)(cid:2)789(cid:2)
+.GBFHJM(cid:3)IJFK(cid:3)1N(cid:3)(cid:3)(cid:2)678(cid:20)4(cid:0)(cid:2)(cid:4)7
+(cid:3)
+(cid:3)
+cdefghgcifd(cid:3)jh(cid:3)ckdil(cid:3)milno
+J(cid:13)(cid:3)(cid:8)(cid:9)](cid:17)(cid:8)(cid:5)(cid:9)E(cid:3)(cid:14)(cid:15)(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)(cid:19)?(cid:9)(cid:12)(cid:15)(cid:3)H(cid:12)(cid:15)E(cid:13)(cid:3)(cid:13)^(cid:13)(cid:5)(cid:9)<(cid:10)(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)(cid:12)A(cid:17);(cid:9)(cid:3)(cid:8)(cid:9)=(cid:9)(cid:8)(cid:9)(cid:15)>(cid:9)E(cid:3)(cid:14)(cid:15)E(cid:14);(cid:14)E@(cid:12)?p(cid:9)(cid:15)(cid:5)(cid:14)(cid:5)^(cid:3)(cid:6)(cid:12)(cid:13)(cid:3)(cid:15)(cid:17)(cid:3)(cid:17)@(cid:5)(cid:13)(cid:5)(cid:12)(cid:15)E(cid:14)(cid:15)(cid:16)
+?(cid:14)(cid:12)A(cid:14)?(cid:14)(cid:5)^(cid:3)q(cid:14)(cid:5)(cid:6)(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)(cid:18)(cid:14)(cid:13)(cid:5)(cid:8)(cid:14)>(cid:5)(cid:3)(cid:17)=(cid:3)(cid:19)(cid:17)?@<A(cid:14)(cid:12)(cid:3)B==(cid:14)>(cid:9)(cid:3)(cid:17)=(cid:3)C(cid:12)D(cid:3)(cid:12)(cid:15)E(cid:3)F(cid:9);(cid:9)(cid:15)@(cid:9)(cid:3)(cid:17)(cid:8)(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)(cid:18)(cid:9)](cid:12)(cid:8)(cid:5)<(cid:9)(cid:15)(cid:5)(cid:3)(cid:17)=(cid:3)/<]?(cid:17)^<(cid:9)(cid:15)(cid:5)
+(cid:7)(cid:9)(cid:8);(cid:14)>(cid:9)(cid:13)_(cid:3)J(cid:13)(cid:3)(cid:17)=(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)E(cid:12)(cid:5)(cid:9)(cid:3)(cid:12)A(cid:17);(cid:9)(cid:10)(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)(cid:14)(cid:15)E(cid:14);(cid:14)E@(cid:12)?p(cid:9)(cid:15)(cid:5)(cid:14)(cid:5)^(cid:3)(cid:6)(cid:12)(cid:13)(cid:3)>(cid:17)<]?(cid:14)(cid:9)E(cid:3)q(cid:14)(cid:5)(cid:6)(cid:3)(cid:18)(cid:19)(cid:3)(cid:19)(cid:17)E(cid:9)(cid:3)r(cid:3)(cid:4)64(cid:20)9s(cid:20)(cid:10)(cid:3)(cid:3)(cid:5)(cid:6)(cid:9)(cid:8)(cid:9)=(cid:17)(cid:8)(cid:9)
+(cid:5)(cid:6)(cid:14)(cid:13)(cid:3)(cid:19)(cid:9)(cid:8)(cid:5)(cid:14)=(cid:14)>(cid:12)(cid:5)(cid:9)(cid:3)(cid:17)=(cid:3)(cid:19)?(cid:9)(cid:12)(cid:15)(cid:3)H(cid:12)(cid:15)E(cid:13)(cid:3)(cid:14)(cid:13)(cid:3)(cid:14)(cid:13)(cid:13)@(cid:9)E_
+C0CG/(cid:3)(cid:4)6_(cid:3)CJtJC0B1(cid:10)(cid:3)G0(cid:19)/1(cid:7)01:(cid:10)(cid:3)I/FM0C(cid:7)(cid:10)(cid:3)J(cid:7)(cid:7)/(cid:7)(cid:7)M/1C(cid:7)(cid:10)(cid:3)J1(cid:18)(cid:3).//(cid:7)
+(cid:19)HJIC/F(cid:3)(cid:20)9(cid:3):/1/FJG(cid:3)G0(cid:19)/1(cid:7)/
+(cid:7)uv(cid:19)HJIC/F(cid:3)00_(cid:3)(cid:19)G/J1(cid:3)HJ1(cid:18)(cid:7)(cid:3)v/.BF/(cid:3)F/(cid:19)/0L01:(cid:3)J(cid:3)G0(cid:19)/1(cid:7)/(cid:3)BF(cid:3)I/FM0C
+(cid:18)_(cid:19)_(cid:3)(cid:19)B(cid:18)/(cid:3)r(cid:3)(cid:4)64(cid:20)9s(cid:20)(cid:3)w(cid:20)(cid:2)(cid:2)sx
+r(cid:3)(cid:4)64(cid:20)9s(cid:20)(cid:3)IFBH0v0C0B1(cid:3)J:J01(cid:7)C(cid:3)0(cid:7)(cid:7)uJ1(cid:19)/(cid:3)B.(cid:3)G0(cid:19)/1(cid:7)/(cid:3)BF(cid:3)I/FM0C
+V,(cid:23)Q(cid:25)!(cid:28)X(cid:24)T(cid:3)OY(cid:3)Z(cid:24)S(cid:28)PT(cid:22)(cid:3)[(cid:24)P\(cid:28)PW
+O!(cid:22)P(cid:29)Q(cid:3)RQ(cid:28)(cid:24)(cid:26)#(cid:3)R(cid:25)SS(cid:24)(cid:29)(cid:23)(cid:28)(cid:25)P(cid:3)(cid:22)PT(cid:3)UP(cid:26)(cid:25)!(cid:29)(cid:24)-(cid:24)P(cid:23)(cid:3)VT-(cid:28)P(cid:28)W(cid:23)!(cid:22)(cid:23)(cid:28)(cid:25)P
+C(cid:17)(cid:3);(cid:12)?(cid:14)E(cid:12)(cid:5)(cid:9)(cid:3)(cid:5)(cid:6)(cid:14)(cid:13)(cid:3)>(cid:9)(cid:8)(cid:5)(cid:14)=(cid:14)>(cid:12)(cid:5)(cid:9)(cid:10)(cid:3)]?(cid:9)(cid:12)(cid:13)(cid:9)(cid:3);(cid:14)(cid:13)(cid:14)(cid:5)(cid:3)M^C(cid:12)D_(cid:18)(cid:19)_(cid:16)(cid:17);_(cid:3)B(cid:15)(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)M^C(cid:12)D(cid:3)(cid:18)(cid:19)(cid:3)(cid:6)(cid:17)<(cid:9)](cid:12)(cid:16)(cid:9)(cid:10)(cid:3)>?(cid:14)>‘(cid:3)(cid:5)(cid:6)(cid:9)
+aL(cid:12)?(cid:14)E(cid:12)(cid:5)(cid:9)(cid:3)(cid:12)(cid:3)(cid:19)(cid:9)(cid:8)(cid:5)(cid:14)=(cid:14)>(cid:12)(cid:5)(cid:9)(cid:3)(cid:17)=(cid:3)(cid:19)?(cid:9)(cid:12)(cid:15)(cid:3)H(cid:12)(cid:15)E(cid:13)b(cid:3)(cid:6)^](cid:9)(cid:8)?(cid:14)(cid:15)‘(cid:3)@(cid:15)E(cid:9)(cid:8)(cid:3)(cid:5)(cid:6)(cid:9)(cid:3)(cid:19)?(cid:9)(cid:12)(cid:15)(cid:3)H(cid:12)(cid:15)E(cid:13)(cid:3)(cid:13)(cid:9)>(cid:5)(cid:14)(cid:17)(cid:15)_
+yyzy(cid:3){|}(cid:3)o|~(cid:127)(cid:127)|(cid:3)o(cid:128)(cid:129)(cid:3)o(cid:130)(cid:131)|(cid:127)(cid:3)(cid:128)(cid:132)(cid:133)z(cid:129)(cid:3)(cid:128)(cid:134)(cid:135)}(cid:131)(cid:136)(cid:137)|(cid:138)(cid:136)(cid:129)(cid:3)nc(cid:3)(cid:132)zz(cid:132){(cid:139)(cid:140)}(cid:138)(cid:136)(cid:127)(cid:141)(cid:3)(cid:142)(cid:132)z(cid:132)(cid:143)(cid:3)(cid:133)(cid:132){(cid:144)(cid:145)z{(cid:145)(cid:139)(cid:146)(cid:147)f(cid:134)(cid:148)(cid:149)nc(cid:149)(cid:137)(cid:138)(cid:150)
+
+GOVERNMENT OF THE DISTRICT OF COLUMBIA
+Office of the Attorney General
+ATTORNEY GENERAL
+BRIAN L. SCHWALB
+Commercial Division
+MEMORANDUM
+TO: Tomás Talamante
+Director
+Office of Policy and Legislative Affairs
+FROM: Robert Schildkraut
+Section Chief
+Government Contracts Section
+DATE: October 15, 2026
+SUBJECT: Approval of Option Two of Contract Award over One Million Dollars
+Contractor: Reworld Fairfax, LLC
+Contract Number: CW34843
+Option Two Amount: Est. $24,994,865
+This is to Certify that this Office has reviewed the above-referenced contract action. The process
+used to enter into option period two violated the requirements of DC Code § 2-352.02. (Criteria
+for Council review of multiyear contracts and contracts in excess of $1 million) because before
+entering into the second option period the District agreed to potentially pay over $1 million
+during a 12-month period for the relevant services before receiving Council approval. In
+addition, the exercise of the second option period did not meet the requirements of DC Code § 2-
+218.46(2)(A) because OAG did not receive a compliant subcontracting plan, or a waiver of the
+subcontracting requirements from DSLBD, for the final two years of option period two of the
+contract. The attached legislation, if approved, will remedy these deficiencies. If you have any
+questions in this regard, please do not hesitate to call me at (202) 724-4018.
+______________________________
+Robert Schildkraut
+400 6th Street NW, Suite 9100, Washington, DC 20001 (202) 727-3400
+
+GOVERNMENT OF THE DISTRICT OF COLUMBIA
+OFFICE OF THE CHIEFFINANCIAL OFFICER
+kkk
+er
+SES:
+FINANCIAL PLAN AND BUDGET CERTIFICATION
+CONTRACT NO.: cw34843
+CAPTION: SolidWaste Disposal Services ata “Waste-
+to-Energy”Facility
+CONTRACTOR NAME: Reworld Fairfax LLC (AKA Covanta
+Fairfax Inc.)
+PROPOSED CONTRACTAMOUNT:— $24,000,000.
+ORGANIZATION CODE: KTO
+PERIOD OF PERFORMANCE: January 1, 2024, Through December31, 2026
+The Office of the Chief Financial Officer (OCFO) certifies available funding in the
+Department ofPublic Works up tothe amount of$24,000,000. forproviding services.
+Funds are available contingent upon the identification of additional funding.
+Ifyou have any questions concerning this certification, please contact Perry Fitzpatrick,
+Agency Fiscal Officer, atperry.fitzpatrick@dc.gov .
+—— lS
+Le
+Bd \r g ac lt é oice\re 2
+
+1. Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 2
+2. Amendment/Modification Number 3. Effective Date 4. Requisition/Purchase Request No. 5. Solicitation Caption
+M21 January 1, 2023 Waste-to-Energy Facility
+6. Issued by: Code 7. Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Solid Waste Management Administration
+2000 14th Street, NW, 6th Floor 2750 South Capitol Street, SE
+Washington, DC 20009 Washington, DC 20032
+8. Name and Address of Contractor (No. street, city, county, state and zip code) 9A. Amendment of Solicitation No.
+Covanta Fairfax, Inc. 9B. Dated (See Item 11)
+9898 Furnace Road
+10A. Modification of Contract/Order No.
+Lorton, VA 22079
+X CW34843
+10B. Dated (See Item 13)
+Code Facility 01/01/16
+11. THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a) By completing Items 8 and 15, and returning __________ copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer
+submitted; or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO
+BE RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION
+OF YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12. Accounting and Appropriation Data (If Required)
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACT/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+A. This change order is issued pursuant to (Specify Authority): 27 DCMR, Chapter 36, Contract Modifications
+The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B. The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+X etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.2.
+C. This supplemental agreement is entered into pursuant to authority of:
+27 DCMR, Chapter 36, Section 3604 Equitable Adjustment
+D. Other (Specify type of modification and authority)
+27 DCMR,
+E. IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW34843 is amended as follows:
+1. This modification corrects the 2nd paragraph of Modification No. 20 to read as follows:
+The estimated amount for the option period is $8,000,000 (which includes the current
+approved CPI of $38.51 per ton pursuant to Section B.4.1.b and B.4.2. This will be
+adjusted for FY2023.
+2. See the revised pricing schedule affixed as Page 2 of 2 to this approved Modification No. 21
+Except as provided herein, all terms and conditions of the document is referenced in Item 9A or 10A remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Courtney B. Lattimore
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+Covanta Fairfax Inc. for 2/8/2 3
+(Signature of Contracting Officer)
+(Signature of person authorized to sign)
+
+CW34843
+Page 2 of 2
+REVISED
+B.3.2.1 OPTION PERIOD ONE – YEAR THREE (January 1, 2023 – December 31, 2023)
+Contract
+Line Item Estimated Unit Price Estimated
+Description
+Number Quantity per Ton Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposal of waste and Credits for metal
+1001 fines recovery– District DPW-delivered 200,000 tons $38.51 $7,702,000
+Municipal Solid Waste at the
+Contractor’s Facility
+Fee to Dispose at an Alternate Disposal
+1002 Site for any diverted waste (reference 7,738.249 tons $38.51 $298,000
+sections C.5.3.1 and C.5.4.1)
+Subtotal – Estimated Annual Price $8,000,000.00
+
+CW34843
+Page 1 of 2
+1. Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 2
+2. Amendment/Modification Number 3. Effective Date 4. Requisition/Purchase Request No. 5. Solicitation Caption
+M22 01/01/23 Waste-to-Energy Facility
+6. Issued by: Code 7. Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Solid Waste Management Administration
+2000 14th Street, NW, 6th Floor 2750 South Capitol Street, SE
+Washington, DC 20009 Washington, DC 20032
+8. Name and Address of Contractor (No. street, city, county, state and zip code) 9A. Amendment of Solicitation No.
+Covanta Fairfax, Inc. 9B. Dated (See Item 11)
+9898 Furnace Road
+10A. Modification of Contract/Order No.
+Lorton, VA 22079
+X CW34843
+10B. Dated (See Item 13)
+Code Facility 01/01/16
+11. THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a) By completing Items 8 and 15, and returning __________ copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer
+submitted; or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO
+BE RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION
+OF YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12. Accounting and Appropriation Data (If Required)
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACT/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+A. This change order is issued pursuant to (Specify Authority): 27 DCMR, Chapter 36, Contract Modifications
+X The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B. The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.2.
+C. This supplemental agreement is entered into pursuant to authority of:
+27 DCMR, Chapter 36, Section 3604 Equitable Adjustment
+D. Other (Specify type of modification and authority)
+27 DCMR,
+E. IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW34843 is amended as follows:
+1. Pursuant to 27 DCMR Chapter 3600, Changes, the District increases the approved CPI of $38.51 per
+ton pursuant to Section B.4.1.b and B.4.2 of the contract (to the new rate of $40.80 per ton). The CPI
+increase is calculated at 5.95% of the previous rate to determine the new rate ($38.51/ton x (5.95% or
+0.0596) = $40.80/ton)).
+Except as provided herein, all terms and conditions of the document is referenced in Item 9A or 10A remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Courtney B. Lattimore
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+Covanta Fairfax Inc.
+March 1 0, 2023
+(Signature of Contracting Officer)
+(Signature of person authorized to sign)
+
+1.Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 2 2
+2.Amendment/Modification Number 3.Effective Date 4.Requisition/Purchase Request No. 5.Solicitation Caption
+M22 01/01/23 Waste-to-Energy Facility
+2. This modification is executed pursuant to Section G.5. “Contracting Officer (CO)” to change the
+Contracting Officer to read as follows:
+Tonia C. Nixon
+Chief Contracting Officer
+Office of Contracting and Procurement
+2000 14th Street, NW, 6th Floor
+Washington, DC 20009
+(202) 671-0470
+Tonia.nixon@dc.gov
+
+1. Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 1
+2. Amendment/Modification Number 3. Effective Date 4. Requisition/Purchase Request 5. Solicitation Caption
+No.
+M23 See Block 16C Waste-To-Energy Facility
+6. Issued by: Code 7. Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Office of Administrative Services
+2000 14th Street, NW, 6th Floor 2000 14th Street, NW, 6th Floor
+Washington, DC 20009 Washington, DC 20009
+8. Name and Address of Contractor (No. Street, city, county, state and zip code) 9A. Amendment of Solicitation No.
+Mark Harlacker
+9898 Furnace Road 9B. Dated (See Item 11)
+Lorton, VA 22079
+X 10A. Modification of Contractor/Order No.
+CW34843
+10B. Dated (See Item 13)
+Code Facility January 1, 2016
+11. THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a) By completing Items 8 and 15, and returning 1 copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer submitted;
+or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO BE
+RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION OF
+YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12. Accounting and Appropriation Data (If Required):
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACTORS/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+A. This change order is issued pursuant to (Specify Authority): 27 DCMR, Chapter 36, Section 3601.2
+The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B. The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.3
+C. This supplemental agreement is entered into pursuant to authority of:
+X D. Other (Specify type of modification and authority)
+27 DCMR 2008 Exercise of an Option
+E. IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW109183 is hereby modified as follows:
+1) Pursuant to 27 DCMR Chapter 3600, Changes, the District increases the approved CPI of $40.80 per ton pursuant to
+Section B.4.1.b and B.4.2 of the contract to the new rate of $42.47 per ton. The CPI increase is calculated at 4.09% of
+the previous rate to determine the new rate ($40.80/ton x 4.09% = $42.47).
+2) The Department of Labor Wage Determination No. 2015-4281, Revision No. 28 dated December 26, 2023, is
+attached and hereby incorporated as Attachment A.
+3) In accordance with Section 38(d) of the Standard Contract Provisions (Way to Work Amendment Act of 2006), the
+living wage rate is hereby adjusted to $17.05 per hour from January 1, 2024, through June 30, 2024. Effective July 1,
+2024, the living wage will increase to $17.50 per hour.
+4) The Living Wage Act Fact Sheet for 2024 is attached and hereby incorporated as Attachment B.
+5) The Living Wage Act Notice for 2024 is attached and hereby incorporated as Attachment C.
+6) This modification is executed pursuant to Section G.5. “Contracting Officer (CO)” to change the
+Contracting Officer to read as follows:
+
+Angela Turner Chief Contracting Officer Office of Contracting and Procurement
+2000 14th Street, NW, 6th Floor
+Washington, DC 20009
+Angela.Turner@DC.Gov
+Except as provided herein, all terms and conditions of the document referenced in item (9A or 10A) remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Tonia Nixon
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+7/17/2024
+(Signature) (Signature of Contracting Officer)
+
+CW34843
+Page 1 of2
+7.ConiractNumber iz
+AMENDMENTOFSOLICITATION/MODIFICATION OF CONTRACT_| CW34843 i 2
+2.AmendmentiModicNuamtboenr|3. Effective Dato 4.Requistion/PRuerqucehstaNsoe,|5. SoltaionCaption
+M23 See Section 16C Below Waste-to-EnergyFacility
+6 Tesuodbye Code Reibny(fatiher tehantre 6)
+OfficeofContractingandProcurement DepartmentofPublicWorks
+Transportationand SpecialtyEquipmentCommodityGroup| Solid Waste ManagementAdministration
+2000 14" Street, NW, 6" Floor 2750South CapitolStreet, SE
+3. Wa N s a h m i e ng a t n o d n Ad , d D re C ss 2 o 0 f 0 C 0 o 9 ntract(oNor.seat,Gly,county,sateandipcade W ) a | shi | ng G t A o . n A , D m C e 20 n 03 odf 2 SomlcaetionnNto.
+9B. Da(Steeteom d77)
+CovantaFairfax, inc.
+‘9898Fumace Road "TOA. ModificationofConiracOrderNo-
+Lorton, VA22079 x| cws4s43
+“0B.Dated(Seetom13)
+Code Facility 01/01/16
+"i THISITEMONLYAPPLIESTOAMENOMENTSOFSOLICITATIONS.
+[
+‘
+i
+G
+t
+er
+n
+smu
+a
+s
+b
+t
+o
+a
+v
+c
+e
+k
+n
+n
+u
+e
+m
+w
+b
+l
+e
+s
+r
+d
+e
+g
+d
+e
+s
+r
+a
+o
+l
+c
+ctat
+o
+o
+f
+n
+i
+is
+s
+a
+e
+m
+m
+e
+e
+n
+r
+de
+s
+d
+o
+a
+n
+ss
+p
+e
+o
+t
+r
+f
+t
+or
+o
+th
+t
+i
+h
+n
+o
+t
+h
+e
+o
+m
+ura
+14
+n
+.
+d
+T
+d
+h
+a
+e
+te
+h
+s
+ou
+p
+r
+e
+a
+e
+n
+d
+dda
+n
+t
+t
+e
+h
+s
+e
+p
+o
+ec
+a
+if
+t
+ied
+o
+f
+n
+rr
+o
+e
+r
+ce
+a
+i
+n
+pt
+e
+o
+e
+f
+n
+O
+d
+ff
+e
+e
+d
+r
+,
+s
+b
+(
+y
+1)
+on
+is
+e
+e
+of
+x
+th
+t
+ef
+e
+ol
+n
+o
+1
+w
+d]
+in
+ei
+g
+sd
+m
+n
+e
+o.t
+th
+e
+o
+x
+d
+tended.
+(@)8ycomeiainglame 8and 5,andreturing copesofheamendment 2)Byacknowledging recatofhsamemantoneachcopyoftheoer
+ernearee)BY copslirefaxwihincdesareferencetothesobctatonandamend!artnumb.FAILUREOFYOURACKNOWLEDGMENTTO
+BeRECEIVEDATTHEPLACEDESIGNATEDFORTHERECEPT OFOFFERSPRIOR TOTHEHOURANDDATESPECIFIEDMAYRESULTINREJECTION
+OFYOUROFFER.I'byvueofisamendmentyoudesetochange anofrsaasuited,schmaybemadeby etera,providedeacheeror
+{loganmetsrion ftheconadhsamendment,and rectedprttheopeinghouraedsosped
+"12.AvcountianngdAppropriationData(ifRequired)
+7B.THISITEMAPPLIES ONLYTOMODIFICATIONSOFCONTRACTIORDERS,
+ITMODIFIESTHECONTRACTIORDNEOR.ASDESCRIINIBTEEM1D4
+"A.ThischangeorderTsIssuedpursuantto (SpecifyAuthorily. 27DCMR,Chapter36,ContractModifications:
+x “ThechangessetforthinItem 14aremadeinthecontractorderno.initem 108.
+TB Theabovenumberedcontraclorderismodifiedforeflec!theadminiavativechanges(euchaschangesinpayingoffice, appropriationdata
+eto.)setforthinterm 14, pursuanttotheauthorityof27DCMR,Chapter36,Section3601.2.
+Thissupplementalagreementi entered intopursuantfoauthority of
+27CMR,Chapter36, Section3604EquitableAdjustment
+.Other(Speci typeofmodificationandauthority)
+27DOM,
+EXIMPORTANT:—Coniractor[]fonot D2) irequiredtosigntisdocumentandretum 1copytothelssuingofc.
+7. DescofArmenidmepnt?tModiifiocatnon(OrbgyUaCFnSectiionzheaedindgs,includingsolicitastubijeoctnma/lioerowhnerierfeaasicblet.)
+Contract No. CW34843isamended asfollows:
+4. Pursuantto27 DCMR Chapter3600, Changes, the Districtherebyincorporatesthefollowing chartof
+Diversion Sitesthatwill be utilized bythe contractorduring diversion ofthe District’s waste in
+conjunction with Covanta FairfaxCold Ironschedule.The period ofthisdiversion shall begin on
+‘September7, 2023, and continue throughOctober23, 2023. Thechartlisted on Page2 of2showsthe
+location ofthese diversion sites. ‘©
+Ticapagproodpore atomsand ihedocumentsreferencedinWem GA or {0A remainunchangedandinfalforceandeffec
+TSA etea er i) TGA.NameofConracOitinesgr
+cg _ Tonia C. Nixon
+"158, NaofCmontaector 5G.DateSined |108. DiofCodun 76.DateSigned
+Covan g t e a e F s ai e rfaxIn n c. tti i‘ni.C2. theo (ora ctconactngoncen| 9/6/2023
+
+7. ContractNumber PaofgPanees
+2 A . M Am E e N n D cm M e E r N il T Mo O d F ii S cN O ua L mt I boe C nr I | TA 3. T E I ff O ec N iv / e M D O al D e IFICATION O “ F Req C u O is N ti T on R Pu A rc C h T a _ seR | e qu C e W s 3 tN 4 o 8 . 4 | 3 5.SolictaionCapt io 2 n
+M23 ‘See Section 16C Below Waste-to-Energy Facility
+Site Location
+Republic King&Queen Landfill VA
+WMCumberland County Landfill PA |
+Covanta Delaware Valley PA
+|
+|
+‘
+W
+W
+M
+M
+C
+K
+h
+i
+a
+n
+r
+g
+l
+G
+e
+e
+s
+o
+C
+r
+i
+g
+t
+e
+yL
+L
+a
+a
+n
+n
+d
+d
+f
+f
+i
+i
+l
+l
+l
+l V
+V
+A
+A |
+MountainViewReclamation PA
+‘SandyRunLandfill __ — PA |
+Thefollowing diversion dates are incorporated asfollows:
+© 9/7-CovantaFairfaxwillaccept 25loads.AllotherwasteshouldbedivertedtoRepublicKing &
+QueenLandfill, WMCumberlCoaunntdy Landfill,andWMKingGeorge Landfill
+© 9/8-CovantaFairfaxwill accept20loads. Allotherwasteshouldbe divertedtoRepublic King&
+QueenLandfill, WMCumberlandCountyLandfill,andWMKingGeorgeLandfill
+© 9/9- CovantaFairfaxwillaccept9 loads.AllotherwasteshouldbedivertedtoRepublicKing&
+QueenLandfill, WMCumberlandCounty Landfill, andWMKingGeorge Landfill
+9/11- CovantaFairfaxwillaccept 20loads.AllotherwasteshouldbedivertedtoRepublicKing &
+QueenLandfill, WM CumberlandCountyLandfill,WM KingGeorgeLandfill,andCovanta
+DelawareValley
+© 9/12-CovantaFairfaxwillaccept20loads.All otherwaste shouldbedivertedtoRepublic King&
+QueenLandfill,WMCumbeCoruntly aLanndfidll, WMKingGeorgeLandfill, andCovanta
+DelawareValley.
+*Vendorshall submitthe schedulewith the diversion sites one weekpriorto diverting,
+as informingthe District's haulerwhen theyarriveto Covanta’sfacilityis not consistent |
+with the contract. *
+2. Allothertermsandconditions remain unchangedfortheOptionYearNo. 1, 3"yearperiod.
+
+CW34843
+Page 1 of 1
+1. Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 2
+2. Amendment/Modification Number 3. Effective Date 4. Requisition/Purchase Request No. 5. Solicitation Caption
+M24 January 1, 2024 Waste-to-Energy Facility
+6. Issued by: Code 7. Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Solid Waste Management Administration
+2000 14th Street, NW, 6th Floor 2750 South Capitol Street, SE
+Washington, DC 20009 Washington, DC 20032
+8. Name and Address of Contractor (No. street, city, county, state and zip code) 9A. Amendment of Solicitation No.
+Covanta Fairfax, Inc. 9B. Dated (See Item 11)
+9898 Furnace Road
+10A. Modification of Contract/Order No.
+Lorton, VA 22079
+X CW34843
+10B. Dated (See Item 13)
+Code Facility 01/01/16
+11. THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a) By completing Items 8 and 15, and returning __________ copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer
+submitted; or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO
+BE RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION
+OF YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12. Accounting and Appropriation Data (If Required)
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACT/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+A. This change order is issued pursuant to (Specify Authority): 27 DCMR, Chapter 36, Contract Modifications
+X The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B. The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.2.
+C. This supplemental agreement is entered into pursuant to authority of:
+27 DCMR, Chapter 36, Section 3604 Equitable Adjustment
+D. Other (Specify type of modification and authority)
+27 DCMR,
+E. IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW34843 is amended as follows:
+1. Pursuant to Section F.2. “Option to Extend the Term of the Contract” the District hereby partially
+exercises Year Three of Option Period One to contract CW34843 for the period of January 1, 2024 –
+January 31, 2024. This is a no cost extension while the council package for the full term of the option
+year is approved.
+Except as provided herein, all terms and conditions of the document is referenced in Item 9A or 10A remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Tonia C. Nixon
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+Covanta Fairfax Inc.
+12/29/2023
+(Signature of Contracting Officer)
+(Signature of person authorized to sign)
+
+1. Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 2
+2. Amendment/Modification Number 3. Effective Date 4. Requisition/Purchase Request No. 5. Solicitation Caption
+M24 January 1, 2024 Waste-to-Energy Facility
+6. Issued by: Code 7. Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Solid Waste Management Administration
+2000 14th Street, NW, 6th Floor 2750 South Capitol Street, SE
+Washington, DC 20009 Washington, DC 20032
+8. Name and Address of Contractor (No. street, city, county, state and zip code) 9A. Amendment of Solicitation No.
+Covanta Fairfax, Inc. 9B. Dated (See Item 11)
+9898 Furnace Road
+10A. Modification of Contract/Order No.
+Lorton, VA 22079
+X CW34843
+10B. Dated (See Item 13)
+Code Facility 01/01/16
+11. THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a) By completing Items 8 and 15, and returning __________ copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer
+submitted; or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO
+BE RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION
+OF YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12. Accounting and Appropriation Data (If Required)
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACT/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+A. This change order is issued pursuant to (Specify Authority): 27 DCMR, Chapter 36, Contract Modifications
+X The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B. The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.2.
+C. This supplemental agreement is entered into pursuant to authority of:
+27 DCMR, Chapter 36, Section 3604 Equitable Adjustment
+D. Other (Specify type of modification and authority)
+27 DCMR,
+E. IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW34843 is amended as follows:
+1. Pursuant to Section F.2. “Option to Extend the Term of the Contract” the District hereby exercises Year
+Three of Option Period One to contract CW34843 for the period of February 1, 2024 – May 30, 2024.
+2. The estimated amount for the option period is $24,000,000 (which includes the current approved CPI of
+$38.51 per ton pursuant to Section B.4.1.b and B.4.2. This will be adjusted for FY2024, FY2025 and
+FY2026.
+3. The option year Price Schedule is provided on Page 2 of this modification.
+Except as provided herein, all terms and conditions of the document is referenced in Item 9A or 10A remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Tonia C. Nixon
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+Covanta Fairfax Inc.
+1/30/2024
+(Signature of Contracting Officer)
+(Signature of person authorized to sign)
+
+CW34843
+Page 2 of 2
+B.3.3.1 OPTION PERIOD TWO – YEAR ONE (January 1, 2024 – December 31, 2024)
+Contract
+Line Item Estimated Unit Price Estimated
+Description
+Number Quantity per Ton Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposal of waste and Credits for metal
+2001 fines recovery– District DPW-delivered 200,000 tons $38.51 $7,779,020
+Municipal Solid Waste at the
+Contractor’s Facility
+Fee to Dispose at an Alternate Disposal
+2002 Site for any diverted waste (reference 5,738 tons $38.51 $220,970
+sections C.5.3.1 and C.5.4.1)
+Subtotal – Estimated Annual Price $8,000,000
+B.3.3.1 OPTION PERIOD TWO – YEAR TWO (January 1, 2025 – December 31, 2025)
+Contract
+Line Item Estimated Unit Price Estimated
+Description
+Number Quantity per Ton Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposal of waste and Credits for metal
+2001 fines recovery– District DPW-delivered 200,000 tons $38.51 $7,779,020
+Municipal Solid Waste at the
+Contractor’s Facility
+Fee to Dispose at an Alternate Disposal
+2002 Site for any diverted waste (reference 5,738 tons $38.51 $220,970
+sections C.5.3.1 and C.5.4.1)
+Subtotal – Estimated Annual Price $8,000,000
+B.3.3.1 OPTION PERIOD TWO – YEAR THREE (January 1, 2026 – December 31, 2026)
+Contract
+Line Item Estimated Unit Price Estimated
+Description
+Number Quantity per Ton Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposal of waste and Credits for metal
+2001 fines recovery– District DPW-delivered 200,000 tons $38.51 $7,779,020
+Municipal Solid Waste at the
+Contractor’s Facility
+Fee to Dispose at an Alternate Disposal
+2002 Site for any diverted waste (reference 5,738 tons $38.51 $220,970
+sections C.5.3.1 and C.5.4.1)
+Subtotal – Estimated Annual Price $8,000,000
+Grand Total – Estimated Option Year Period 2 $24,000,000
+
+1. Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 2
+2. Amendment/Modification Number 3. Effective Date 4. Requisition/Purchase Request No. 5. Solicitation Caption
+M26 June 1, 2024 Waste-to-Energy Facility
+6. Issued by: Code 7. Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Solid Waste Management Administration
+2000 14th Street, NW, 6th Floor 2750 South Capitol Street, SE
+Washington, DC 20009 Washington, DC 20032
+8. Name and Address of Contractor (No. street, city, county, state and zip code) 9A. Amendment of Solicitation No.
+Covanta Fairfax, Inc. 9B. Dated (See Item 11)
+9898 Furnace Road
+10A. Modification of Contract/Order No.
+Lorton, VA 22079
+X CW34843
+10B. Dated (See Item 13)
+Code Facility 01/01/16
+11. THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a) By completing Items 8 and 15, and returning __________ copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer
+submitted; or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO
+BE RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION
+OF YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12. Accounting and Appropriation Data (If Required)
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACT/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+A. This change order is issued pursuant to (Specify Authority): 27 DCMR, Chapter 36, Contract Modifications
+X The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B. The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.2.
+C. This supplemental agreement is entered into pursuant to authority of:
+27 DCMR, Chapter 36, Section 3604 Equitable Adjustment
+D. Other (Specify type of modification and authority)
+27 DCMR,
+E. IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW34843 is amended as follows:
+1. Pursuant to Section F.2. “Option to Extend the Term of the Contract” the District hereby partially
+exercises Year Three of Option Period One to contract CW34843 for the period of June 1, 2024 –
+December 31, 2024.
+2. The estimated amount for the option period is $24,000,000 (which includes the current approved CPI of
+$38.51 per ton pursuant to Section B.4.1.b and B.4.2. This will be adjusted for FY2024, FY2025 and
+FY2026.
+3. The option year Price Schedule is provided on Page 2 of this modification.
+Except as provided herein, all terms and conditions of the document is referenced in Item 9A or 10A remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Tonia C. Nixon
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+Covanta Fairfax Inc. 6/1/20 24
+(Signature of Contracting Officer)
+(Signature of person authorized to sign)
+
+CW34843
+Page 2 of 2
+B.3.3.1 OPTION PERIOD TWO – YEAR ONE (January 1, 2024 – December 31, 2024)
+Contract
+Line Item Estimated Unit Price Estimated
+Description
+Number Quantity per Ton Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposal of waste and Credits for metal
+2001 fines recovery– District DPW-delivered 200,000 tons $38.51 $7,779,020
+Municipal Solid Waste at the
+Contractor’s Facility
+Fee to Dispose at an Alternate Disposal
+2002 Site for any diverted waste (reference 5,738 tons $38.51 $220,970
+sections C.5.3.1 and C.5.4.1)
+Subtotal – Estimated Annual Price $8,000,000
+B.3.3.1 OPTION PERIOD TWO – YEAR TWO (January 1, 2025 – December 31, 2025)
+Contract
+Line Item Estimated Unit Price Estimated
+Description
+Number Quantity per Ton Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposal of waste and Credits for metal
+2001 fines recovery– District DPW-delivered 200,000 tons $38.51 $7,779,020
+Municipal Solid Waste at the
+Contractor’s Facility
+Fee to Dispose at an Alternate Disposal
+2002 Site for any diverted waste (reference 5,738 tons $38.51 $220,970
+sections C.5.3.1 and C.5.4.1)
+Subtotal – Estimated Annual Price $8,000,000
+B.3.3.1 OPTION PERIOD TWO – YEAR THREE (January 1, 2026 – December 31, 2026)
+Contract
+Line Item Estimated Unit Price Estimated
+Description
+Number Quantity per Ton Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposal of waste and Credits for metal
+2001 fines recovery– District DPW-delivered 200,000 tons $38.51 $7,779,020
+Municipal Solid Waste at the
+Contractor’s Facility
+Fee to Dispose at an Alternate Disposal
+2002 Site for any diverted waste (reference 5,738 tons $38.51 $220,970
+sections C.5.3.1 and C.5.4.1)
+Subtotal – Estimated Annual Price $8,000,000
+Grand Total – Estimated Option Year Period 2 $24,000,000
+
+1. Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 1
+2. Amendment/Modification Number 3. Effective Date 4. Requisition/Purchase Request 5. Solicitation Caption
+No.
+M27 See Block 16C Waste-To-Energy Facility
+6. Issued by: Code 7. Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Office of Administrative Services
+2000 14th Street, NW, 6th Floor 2000 14th Street, NW, 6th Floor
+Washington, DC 20009 Washington, DC 20009
+8. Name and Address of Contractor (No. Street, city, county, state and zip code) 9A. Amendment of Solicitation No.
+Mark Harlacker
+9898 Furnace Road 9B. Dated (See Item 11)
+Lorton, VA 22079
+X 10A. Modification of Contractor/Order No.
+CW34843
+10B. Dated (See Item 13)
+Code Facility January 1, 2016
+11. THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a) By completing Items 8 and 15, and returning 1 copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer submitted;
+or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO BE
+RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION OF
+YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12. Accounting and Appropriation Data (If Required):
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACTORS/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+A. This change order is issued pursuant to (Specify Authority): 27 DCMR, Chapter 36, Section 3601.2
+The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B. The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.3
+C. This supplemental agreement is entered into pursuant to authority of:
+X D. Other (Specify type of modification and authority)
+27 DCMR 2008 Exercise of an Option
+E. IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW109183 is hereby modified as follows:
+1) Pursuant to 27 DCMR Chapter 3600, Changes, the District increases the approved CPI of $40.80 per ton pursuant to
+Section B.4.1.b and B.4.2 of the contract to the new rate of $42.47 per ton. The CPI increase is calculated at 4.09% of
+the previous rate to determine the new rate ($40.80/ton x 4.09% = $42.47).
+2) The Department of Labor Wage Determination No. 2015-4281, Revision No. 28 dated December 26, 2023, is
+attached and hereby incorporated as Attachment A.
+3) In accordance with Section 38(d) of the Standard Contract Provisions (Way to Work Amendment Act of 2006), the
+living wage rate is hereby adjusted to $17.05 per hour from January 1, 2024, through June 30, 2024. Effective July 1,
+2024, the living wage will increase to $17.50 per hour.
+4) The Living Wage Act Fact Sheet for 2024 is attached and hereby incorporated as Attachment B.
+5) The Living Wage Act Notice for 2024 is attached and hereby incorporated as Attachment C.
+6) This modification is executed pursuant to Section G.5. “Contracting Officer (CO)” to change the
+Contracting Officer to read as follows:
+
+Angela Turner Chief Contracting Officer Office of Contracting and Procurement
+2000 14th Street, NW, 6th Floor
+Washington, DC 20009
+Angela.Turner@DC.Gov
+Except as provided herein, all terms and conditions of the document referenced in item (9A or 10A) remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Tonia Nixon
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+7/17/2024
+(Signature) (Signature of Contracting Officer)
+
+1.Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 2
+2. Amendment/Modification Number 3.Effective Date 4. Requisition/Purchase Request No. 5.Solicitation Caption
+Waste-to-Energy Facility
+M28 See Section 16C
+6.Issued by: Code 7.Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Solid Waste Management Administration
+899 North Capital, NE 5th Floor 2750 South Capitol Street, SE
+Washington, DC 20002 Washington, DC 20032
+8.Name and Address of Contractor (No. street, city, county, state and zip code ) 9A. Amendment of Solicitation
+Reworld Fairfax LLC
+9B. Dated (See Item 11)
+FKA Covanta Fairfax, Inc.
+X 10A. Modification of Contract Order No.
+9898 Furnace Road
+CW34843
+Lorton, VA 22079
+10B. Dated (See Item 13)
+Code Facility 01/01/2016
+11.THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a)By completing Items 8 and 15, and returning copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer
+submitted; or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO
+BE RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION
+OF YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12.Accounting and Appropriation Data (If Required)
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACTORS/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+X A. This change order is issued pursuant to (Specify Authority): Standard Contract Provisions, July 2010, Changes (General Scope)
+The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B.The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.2.
+C.This supplemental agreement is entered into pursuant to authority of:
+X D.Other (Specify type of modification and authority)
+Exercise of Option
+E.IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW34843 is hereby modified as follows:
+This contract modification is written as an administrative correction to contract and M26. Pursuant to Section F.2.,
+Option to Extend, the Term of the Contract, the District hereby exercises Option Period Two -Year Two for the period
+January 1, 2025 – December 31, 2025. This modification will be funded upon Council approval.
+Except as provided herein, all terms and conditions of the document referenced in item (9A or 10A) remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Angela Turner
+Chief Contracting Officer
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+for
+12/31/2024
+(Signature of person authorized to sign) (Signature of Contracting Officer)
+
+1.Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 !!2! 2
+Incorporate the revised US Department of Labor Service Contract Act Wage Determination No. 2015-4281, Revision No. 32
+dated December 23, 2024. (Attachment A)
+In accordance with the Way to Work Amendment Act of 2006 provisions and Section 38d of the Standard Contract Provisions,
+the living wage rate is hereby adjusted to $17.50.00 per hour (effective as of January 1, 2025 until June 30, 2025) and
+incorporated. Effective July 1, 2025 the District's Minimum Wage and Living Wags rates will increase to $18.00 per hour.
+The Living Wage Act Notice (effective January 1, 2025) is attached and hereby incorporated (Attachment B)
+The Living Wage Act Fact Sheet (effective January 1, 2025) is attached and hereby incorporated. (Attachment C)
+
+1. Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 1
+2. Amendment/Modification Number 3. Effective Date 4. Requisition/Purchase Request 5. Solicitation Caption
+No.
+M29 See Block 16C Waste-To-Energy Facility
+6. Issued by: Code 7. Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Office of Administrative Services
+2000 14th Street, NW, 6th Floor 2000 14th Street, NW, 6th Floor
+Washington, DC 20009 Washington, DC 20009
+8. Name and Address of Contractor (No. Street, city, county, state and zip code) 9A. Amendment of Solicitation No.
+Reworld Holding Corp fka Covanta Holding Corporation
+9898 Furnace Road 9B. Dated (See Item 11)
+Lorton, VA 22079
+Mark Harlacker X 10A. Modification of Contractor/Order No.
+CW34843
+10B. Dated (See Item 13)
+Code Facility January 1, 2016
+11. THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a) By completing Items 8 and 15, and returning 1 copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer submitted;
+or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO BE
+RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION OF
+YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12. Accounting and Appropriation Data (If Required):
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACTORS/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+A. This change order is issued pursuant to (Specify Authority): 27 DCMR, Chapter 36, Section 3601.2
+The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B. The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.3
+C. This supplemental agreement is entered into pursuant to authority of:
+X D. Other (Specify type of modification and authority)
+27 DCMR Chapter 3600
+E. IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW34843 is hereby modified as follows:
+1) Pursuant to 27 DCMR Chapter 3600, Changes, the District increases the approved CPI of $42.47 per ton pursuant to
+Section B.4.1.b and B.4.2 of the contract to the new rate of $43.72 per ton. The CPI increase is calculated at 2.94% of
+the previous rate to determine the new rate ($42.47/ton x 2.94% = $43.72).
+2) The Department of Labor Wage Determination No. 2015-4281, Revision No. 28 dated December 26, 2023, is
+attached and hereby incorporated as Attachment A.
+3) In accordance with Section 38(d) of the Standard Contract Provisions (Way to Work Amendment Act of 2006), the
+living wage rate is hereby adjusted to $17.50 per hour from January 1, 2025, through June 30, 2025. Effective July 1,
+2025, the District’s Minimum Wage and Living Wage will increase to $18.00 per hour.
+4) The Living Wage Act Fact Sheet for 2025 is attached and hereby incorporated as Attachment B.
+5) The Living Wage Act Notice for 2025 is attached and hereby incorporated as Attachment C.
+Except as provided herein, all terms and conditions of the document referenced in item (9A or 10A) remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Angela Turner
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+6 /3/2025
+(Signature) (Signature of Contracting Officer)
+
+(cid:15)(cid:16)(cid:17)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)(cid:24)(cid:25)(cid:26)(cid:27)(cid:28)(cid:29)(cid:21) "(cid:22)#(cid:29)(cid:18)$(cid:24)"(cid:22)#(cid:29)%
+&(cid:16)’(cid:27)(cid:29)(cid:19)((cid:27)(cid:29)(cid:19)(cid:20))*(cid:18)(+$+(cid:23)(cid:22)(cid:20)+(cid:18)(cid:19)(cid:25)(cid:26)(cid:27)(cid:28)(cid:29)(cid:21) (cid:31)(cid:16)-$$(cid:29)(cid:23)(cid:20)+.(cid:29)/(cid:22)(cid:20)(cid:29) (cid:16)3(cid:29)4(cid:26)+%+(cid:20)+(cid:18)(cid:19))"(cid:26)(cid:21)(cid:23)5(cid:22)%(cid:29)3(cid:29)4(cid:26)(cid:29)%(cid:20)(cid:25)(cid:18)(cid:16) 2(cid:16)6(cid:18)7+(cid:23)+(cid:20)(cid:22)(cid:20)+(cid:18)(cid:19)(cid:17)(cid:22)8(cid:20)+(cid:18)(cid:19)
+(cid:17)(cid:30)(cid:31) ! (cid:31) (cid:15) &
+(cid:0)(cid:2)(cid:3)(cid:4)(cid:5)(cid:2)(cid:3)(cid:4)(cid:6)(cid:7)(cid:8)(cid:9)(cid:7)(cid:10)(cid:11)(cid:12)(cid:11)(cid:6)(cid:0)(cid:6)(cid:11)(cid:7)(cid:4)(cid:13)(cid:2)(cid:7)(cid:5)(cid:11)(cid:8)(cid:11)(cid:12)(cid:0)(cid:6)(cid:11)(cid:7)(cid:4)(cid:7)(cid:8)(cid:12)(cid:7)(cid:4)(cid:6)(cid:14)(cid:0)(cid:12)(cid:6)
+*(cid:18)((cid:16)(cid:24)&, /(cid:29)(cid:23)(cid:29)(cid:27)(cid:28)(cid:29)(cid:21)(cid:24)(cid:31)(cid:15)0(cid:24)&1&2 (cid:30)(cid:22)%(cid:20)(cid:29)9(cid:20)(cid:18)9-(cid:19)(cid:29)(cid:21)#:(cid:24);(cid:22)(cid:23)+7+(cid:20):
+<(cid:16)=%%(cid:26)(cid:29)((cid:24)(cid:28):> (cid:17)(cid:18)((cid:29) ?(cid:16)’((cid:27)+(cid:19)+%(cid:20)(cid:29)(cid:21)(cid:29)((cid:28):@=$(cid:18)(cid:20)5(cid:29)(cid:21)(cid:20)5(cid:22)(cid:19)7+(cid:19)(cid:29)<A
+(cid:20)5
+C$$+(cid:23)(cid:29)(cid:18)$(cid:17)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)+(cid:19)#(cid:22)(cid:19)("(cid:21)(cid:18)(cid:23)(cid:26)(cid:21)(cid:29)(cid:27)(cid:29)(cid:19)(cid:20) /(cid:29)8(cid:22)(cid:21)(cid:20)(cid:27)(cid:29)(cid:19)(cid:20)(cid:18)$"(cid:26)(cid:28)7+(cid:23)(cid:30)(cid:18)(cid:21)B%
+D(cid:21)(cid:22)(cid:19)%8(cid:18)(cid:21)(cid:20)(cid:22)(cid:20)+(cid:18)(cid:19)(cid:22)(cid:19)(68(cid:29)(cid:23)+(cid:22)7(cid:20):-4(cid:26)+8(cid:27)(cid:29)(cid:19)(cid:20)(cid:17)(cid:18)(cid:27)(cid:27)(cid:18)(+(cid:20):E(cid:21)(cid:18)(cid:26)8(cid:24)(cid:24) 6(cid:18)7+((cid:24)(cid:30)(cid:22)%(cid:20)(cid:29)(cid:24)*(cid:22)(cid:19)(cid:22)#(cid:29)(cid:27)(cid:29)(cid:19)(cid:20)(cid:24)’((cid:27)+(cid:19)+%(cid:20)(cid:21)(cid:22)(cid:20)+(cid:18)(cid:19)
+!,,(cid:24)(cid:25)(cid:18)(cid:21)(cid:20)5(cid:24)(cid:17)(cid:22)8+(cid:20)(cid:18)7(cid:24)6(cid:20)(cid:21)(cid:29)(cid:29)(cid:20)0(cid:24)2 ;7(cid:18)(cid:18)(cid:21) &?21(cid:24)6(cid:18)(cid:26)(cid:20)5(cid:24)(cid:17)(cid:22)8+(cid:20)(cid:18)7(cid:24)6(cid:20)(cid:21)(cid:29)(cid:29)(cid:20)0(cid:24)6-
+!(cid:16)(cid:25)(cid:22)(cid:27)(cid:29)(cid:22)(cid:19)((cid:24)’(((cid:21)(cid:29)%%(cid:18)$(cid:17)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)(cid:18)(cid:21)@(cid:25)(cid:18)(cid:16)(cid:24)%(cid:20)(cid:21)(cid:29)(cid:29)(cid:20)0(cid:23)+(cid:20):0(cid:23)(cid:18)(cid:26)(cid:19)(cid:20):0%(cid:20)(cid:22)(cid:20)(cid:29)(cid:22)(cid:19)(F+8(cid:23)(cid:18)((cid:29)A ,’(cid:16)’(cid:27)(cid:29)(cid:19)((cid:27)(cid:29)(cid:19)(cid:20)(cid:18)$6(cid:18)7+(cid:23)+(cid:20)(cid:22)(cid:20)+(cid:18)(cid:19)(cid:25)(cid:18)(cid:16)
+(cid:30)(cid:22)%5+(cid:19)#(cid:20)(cid:18)(cid:19)0/(cid:17)&111& (cid:30)(cid:22)%5+(cid:19)#(cid:20)(cid:18)(cid:19)0(cid:24)/(cid:17)(cid:24)&11(cid:31)&
+,L(cid:16)/(cid:22)(cid:20)(cid:29)(@6(cid:29)(cid:29)=(cid:20)(cid:29)(cid:27)(cid:15)(cid:15)A
+3(cid:29)G(cid:18)(cid:21)7((cid:24);(cid:22)+(cid:21)$(cid:22)H(cid:24)II(cid:17)(cid:24);J’(cid:24)(cid:17)(cid:18).(cid:22)(cid:19)(cid:20)(cid:22)(cid:24);(cid:22)+(cid:21)$(cid:22)H0(cid:24)=(cid:19)(cid:23)(cid:16)(cid:24) (cid:15)1’(cid:16)*(cid:18)(+$+(cid:23)(cid:22)(cid:20)+(cid:18)(cid:19)(cid:18)$(cid:17)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20))C(cid:21)((cid:29)(cid:21)(cid:25)(cid:18)(cid:16)
+,!,!(cid:24);(cid:26)(cid:21)(cid:19)(cid:22)(cid:23)(cid:29)3(cid:18)(cid:22)(
+I(cid:18)(cid:21)(cid:20)(cid:18)(cid:19)0(cid:24)K’(cid:24)&&1?, (cid:15)1L(cid:16)/(cid:22)(cid:20)(cid:29)(@6(cid:29)(cid:29)=(cid:20)(cid:29)(cid:27)(cid:15)(cid:31)A
+(cid:17)(cid:18)((cid:29) ;(cid:22)(cid:23)+7+(cid:20):
+M(cid:24)(cid:17)(cid:30)(cid:31) ! (cid:31)
+(cid:15)(cid:15)(cid:16)DO=6=D-*C(cid:25)IP’""I=-6(cid:24)DC’*-(cid:25)/*-(cid:25)D6C;6CI=(cid:17)=D’D=C(cid:25)6
+N(cid:22)(cid:19)(cid:26)(cid:22)(cid:21):(cid:15)0(cid:24)&1(cid:15)<
+D5(cid:29)(cid:22)(cid:28)(cid:18).(cid:29)(cid:19)(cid:26)(cid:27)(cid:28)(cid:29)(cid:21)(cid:29)(%(cid:18)7+(cid:23)+(cid:20)(cid:22)(cid:20)+(cid:18)(cid:19)+%(cid:22)(cid:27)(cid:29)(cid:19)((cid:29)((cid:22)%%(cid:29)(cid:20)$(cid:18)(cid:21)(cid:20)5(cid:24)+(cid:19)(cid:24)+(cid:20)(cid:29)(cid:27)(cid:15) (cid:16)D5(cid:29)5(cid:18)(cid:26)(cid:21)(cid:22)(cid:19)(((cid:22)(cid:20)(cid:29)%8(cid:29)(cid:23)+$+(cid:29)($(cid:18)(cid:21)(cid:21)(cid:29)(cid:23)(cid:29)+8(cid:20)(cid:18)$C$$(cid:29)(cid:21)%(cid:24) +%(cid:24)(cid:29)H(cid:20)(cid:29)(cid:19)((cid:29)((cid:16)(cid:24) +%(cid:24)(cid:19)(cid:18)(cid:20)(cid:29)H(cid:20)(cid:29)(cid:19)((cid:29)((cid:16)
+C$$(cid:29)(cid:21)%(cid:27)(cid:26)%(cid:20)(cid:22)(cid:23)B(cid:19)(cid:18)G7(cid:29)(#(cid:29)(cid:21)(cid:29)(cid:23)(cid:29)+8(cid:20)(cid:18)$(cid:20)5+%(cid:22)(cid:27)(cid:29)(cid:19)((cid:27)(cid:29)(cid:19)(cid:20)8(cid:21)+(cid:18)(cid:21)(cid:20)(cid:18)(cid:20)5(cid:29)5(cid:18)(cid:26)(cid:21)(cid:22)(cid:19)(((cid:22)(cid:20)(cid:29)%8(cid:29)(cid:23)+$+(cid:29)((cid:24)+(cid:19)(cid:24)(cid:20)5(cid:29)(cid:24)%(cid:18)7+(cid:23)+(cid:20)(cid:22)(cid:20)+(cid:18)(cid:19)(cid:24)(cid:18)(cid:21)(cid:22)%(cid:22)(cid:27)(cid:29)(cid:19)((cid:29)(0(cid:28):(cid:18)(cid:19)(cid:29)(cid:18)$(cid:20)5(cid:29)(cid:24)$(cid:18)77(cid:18)G+(cid:19)#(cid:24)(cid:27)(cid:29)(cid:20)5(cid:18)(%>
+@(cid:22)AL:(cid:24)(cid:23)(cid:18)(cid:27)87(cid:29)(cid:20)+(cid:19)#(cid:24)=(cid:20)(cid:29)(cid:27)%(cid:24)!(cid:24)(cid:22)(cid:19)((cid:24)(cid:15)20(cid:22)(cid:19)((cid:24)(cid:21)(cid:29)(cid:20)(cid:26)(cid:21)(cid:19)+(cid:19)#(cid:24) (cid:23)(cid:18)8+(cid:29)%(cid:18)$(cid:20)5(cid:29)(cid:22)(cid:27)(cid:29)(cid:19)((cid:27)(cid:29)(cid:19)(cid:20)>@(cid:28)AL:(cid:22)(cid:23)B(cid:19)(cid:18)G7(cid:29)(#+(cid:19)#(cid:21)(cid:29)(cid:23)(cid:29)+8(cid:20)(cid:18)$(cid:20)5+%(cid:22)(cid:27)(cid:29)(cid:19)((cid:27)(cid:29)(cid:19)(cid:20)(cid:18)(cid:19)(cid:24)(cid:29)(cid:22)(cid:23)5(cid:23)(cid:18)8:(cid:18)$(cid:20)5(cid:29)(cid:18)$$(cid:29)(cid:21)(cid:24)
+%(cid:26)(cid:28)(cid:27)+(cid:20)(cid:20)(cid:29)(Q(cid:24)(cid:18)(cid:21)(cid:24)@(cid:23)A(cid:24)LP(cid:24)%(cid:29)8(cid:22)(cid:21)(cid:22)(cid:20)(cid:29)(cid:24)7(cid:29)(cid:20)(cid:20)(cid:29)(cid:21)(cid:24)(cid:18)(cid:21)(cid:24)$(cid:22)H(cid:24)G5+(cid:23)5(cid:24)+(cid:19)(cid:23)7(cid:26)((cid:29)%(cid:24)(cid:22)(cid:24)(cid:21)(cid:29)$(cid:29)(cid:21)(cid:29)(cid:19)(cid:23)(cid:29)(cid:20)(cid:18)(cid:24)(cid:20)5(cid:29)(cid:24)%(cid:18)7+(cid:23)+(cid:20)(cid:22)(cid:20)+(cid:18)(cid:19)(cid:24)(cid:22)(cid:19)((cid:24)(cid:22)(cid:27)(cid:29)(cid:19)((cid:27)(cid:29)(cid:19)(cid:20)(cid:24)(cid:19)(cid:26)(cid:27)(cid:28)(cid:29)(cid:21)(cid:16);’=IR3-(cid:24)C;(cid:24)PCR3(cid:24)’(cid:17)J(cid:25)C(cid:30)I-/E*-(cid:25)DDC(cid:24)
+L-(cid:24)3-(cid:17)-=K-/’DDO-"I’(cid:17)-/-6=E(cid:25)’D-/;C3DO-(cid:24)3-(cid:17)-="DC;C;;-36(cid:24)"3=C3DCDO-OCR3’(cid:25)/(cid:24)/’D-6"-(cid:17)=;=-/*’P3-6RID=(cid:25)3-N-(cid:17)D=C(cid:25)
+C;(cid:24)PCR3C;;-3(cid:16)=$(cid:28):.+(cid:21)(cid:20)(cid:26)(cid:29)(cid:18)$(cid:20)5+%(cid:22)(cid:27)(cid:29)(cid:19)((cid:27)(cid:29)(cid:19)(cid:20):(cid:18)(cid:26)((cid:29)%+(cid:21)(cid:29)(cid:20)(cid:18)(cid:23)5(cid:22)(cid:19)#(cid:29)(cid:22)(cid:19)(cid:24)(cid:18)$$(cid:29)(cid:21)(cid:22)7(cid:21)(cid:29)(cid:22)(:%(cid:26)(cid:28)(cid:27)+(cid:20)(cid:20)(cid:29)(0%(cid:26)(cid:23)5(cid:27)(cid:22):(cid:28)(cid:29)(cid:27)(cid:22)((cid:29)(cid:28):7(cid:29)(cid:20)(cid:20)(cid:29)(cid:21)(cid:18)(cid:21)$(cid:22)H08(cid:21)(cid:18).+((cid:29)((cid:29)(cid:22)(cid:23)57(cid:29)(cid:20)(cid:20)(cid:29)(cid:21)(cid:18)(cid:21)(cid:24)
+(cid:20)(cid:29)7(cid:29)#(cid:21)(cid:22)(cid:27)(cid:24)(cid:27)(cid:22)B(cid:29)%(cid:24)(cid:21)(cid:29)$(cid:29)(cid:21)(cid:29)(cid:19)(cid:23)(cid:29)(cid:24)(cid:20)(cid:18)(cid:24)(cid:20)5(cid:29)(cid:24)%(cid:18)7+(cid:23)+(cid:20)(cid:22)(cid:20)+(cid:18)(cid:19)(cid:24)(cid:22)(cid:19)((cid:24)(cid:20)5+%(cid:24)(cid:22)(cid:27)(cid:29)(cid:19)((cid:27)(cid:29)(cid:19)(cid:20)0(cid:24)(cid:22)(cid:19)((cid:24)+%(cid:24)(cid:21)(cid:29)(cid:23)(cid:29)+.(cid:29)((cid:24)8(cid:21)+(cid:18)(cid:21)(cid:24)(cid:20)(cid:18)(cid:24)(cid:20)5(cid:29)(cid:24)(cid:18)8(cid:29)(cid:19)+(cid:19)#(cid:24)5(cid:18)(cid:26)(cid:21)(cid:24)(cid:22)(cid:19)((cid:24)((cid:22)(cid:20)(cid:29)(cid:24)%8(cid:29)(cid:23)+$+(cid:29)((cid:16)
+(cid:15)&(cid:16)’(cid:23)(cid:23)(cid:18)(cid:26)(cid:19)(cid:20)+(cid:19)#(cid:22)(cid:19)(’88(cid:21)(cid:18)8(cid:21)+(cid:22)(cid:20)+(cid:18)(cid:19)/(cid:22)(cid:20)(cid:22)@=$3(cid:29)4(cid:26)+(cid:21)(cid:29)(A
+(cid:15)(cid:31)(cid:16)DO=6=D-*’""I=-6C(cid:25)IPDC*C/=;=(cid:17)’D=C(cid:25)6C;(cid:17)C(cid:25)D3’(cid:17)D)C3/-360
+=D*C/=;=-6DO-(cid:17)C(cid:25)D3’(cid:17)D)C3/-3(cid:25)C(cid:16)’6/-6(cid:17)3=L-/=(cid:25)=D-*(cid:24)(cid:15)
+’(cid:16)D5+%(cid:23)5(cid:22)(cid:19)#(cid:29)(cid:18)(cid:21)((cid:29)(cid:21)+%+%%(cid:26)(cid:29)(8(cid:26)(cid:21)%(cid:26)(cid:22)(cid:19)(cid:20)(cid:20)(cid:18)@68(cid:29)(cid:23)+$:’(cid:26)(cid:20)5(cid:18)(cid:21)+(cid:20):A>&?/(cid:17)*30(cid:17)5(cid:22)8(cid:20)(cid:29)(cid:21)(cid:31)<0(cid:17)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)*(cid:18)(+$+(cid:23)(cid:22)(cid:20)+(cid:18)(cid:19)%
+D5(cid:29)(cid:24)(cid:23)5(cid:22)(cid:19)#(cid:29)%(cid:24)%(cid:29)(cid:20)(cid:24)$(cid:18)(cid:21)(cid:20)5(cid:24)+(cid:19)(cid:24)=(cid:20)(cid:29)(cid:27)(cid:24)(cid:15) (cid:24)(cid:22)(cid:21)(cid:29)(cid:24)(cid:27)(cid:22)((cid:29)(cid:24)+(cid:19)(cid:24)(cid:20)5(cid:29)(cid:24)(cid:23)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20))(cid:18)(cid:21)((cid:29)(cid:21)(cid:24)(cid:19)(cid:18)(cid:16)(cid:24)+(cid:19)(cid:24)+(cid:20)(cid:29)(cid:27)(cid:24)(cid:15)1’(cid:16)
+M
+L(cid:16)D5(cid:29)(cid:22)(cid:28)(cid:18).(cid:29)(cid:19)(cid:26)(cid:27)(cid:28)(cid:29)(cid:21)(cid:29)((cid:23)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20))(cid:18)(cid:21)((cid:29)(cid:21)+%(cid:27)(cid:18)(+$+(cid:29)((cid:20)(cid:18)(cid:21)(cid:29)$7(cid:29)(cid:23)(cid:20)(cid:20)5(cid:29)(cid:22)((cid:27)+(cid:19)+%(cid:20)(cid:21)(cid:22)(cid:20)+.(cid:29)(cid:23)5(cid:22)(cid:19)#(cid:29)%@%(cid:26)(cid:23)5(cid:22)%(cid:23)5(cid:22)(cid:19)#(cid:29)%+(cid:19)8(cid:22):+(cid:19)#(cid:18)$$+(cid:23)(cid:29)0(cid:22)88(cid:21)(cid:18)8(cid:21)+(cid:22)(cid:20)+(cid:18)(cid:19)((cid:22)(cid:20)(cid:22)
+(cid:29)(cid:20)(cid:23)(cid:16)A%(cid:29)(cid:20)$(cid:18)(cid:21)(cid:20)5+(cid:19)+(cid:20)(cid:29)(cid:27)(cid:15) 08(cid:26)(cid:21)%(cid:26)(cid:22)(cid:19)(cid:20)(cid:20)(cid:18)(cid:20)5(cid:29)(cid:22)(cid:26)(cid:20)5(cid:18)(cid:21)+(cid:20):(cid:18)$(cid:24)&?/(cid:17)*30(cid:17)5(cid:22)8(cid:20)(cid:29)(cid:21)(cid:31)<06(cid:29)(cid:23)(cid:20)+(cid:18)(cid:19)(cid:31)<1(cid:15)(cid:16)&(cid:16)
+(cid:17)(cid:16)D5+%%(cid:26)887(cid:29)(cid:27)(cid:29)(cid:19)(cid:20)(cid:22)7(cid:22)#(cid:21)(cid:29)(cid:29)(cid:27)(cid:29)(cid:19)(cid:20)+%(cid:29)(cid:19)(cid:20)(cid:29)(cid:21)(cid:29)(+(cid:19)(cid:20)(cid:18)8(cid:26)(cid:21)%(cid:26)(cid:22)(cid:19)(cid:20)(cid:20)(cid:18)(cid:22)(cid:26)(cid:20)5(cid:18)(cid:21)+(cid:20):(cid:18)$>
+/(cid:16)C(cid:20)5(cid:29)(cid:21)@68(cid:29)(cid:23)+$:(cid:20):8(cid:29)(cid:18)$(cid:27)(cid:18)(+$+(cid:23)(cid:22)(cid:20)+(cid:18)(cid:19)(cid:22)(cid:19)((cid:24)(cid:22)(cid:26)(cid:20)5(cid:18)(cid:21)+(cid:20):A
+&?/(cid:17)*30(cid:17)5(cid:22)8(cid:20)(cid:29)(cid:21)&16(cid:29)(cid:23)(cid:20)+(cid:18)(cid:19)&11!-H(cid:29)(cid:21)(cid:23)+%(cid:29)(cid:18)$C8(cid:20)+(cid:18)(cid:19)%
+(cid:17)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)(cid:18)(cid:21) +%(cid:19)(cid:18)(cid:20) +%(cid:24)(cid:21)(cid:29)4(cid:26)+(cid:21)(cid:29)((cid:24)(cid:20)(cid:18)(cid:24)%+#(cid:19)(cid:24)(cid:20)5+%(cid:24)((cid:18)(cid:23)(cid:26)(cid:27)(cid:29)(cid:19)(cid:20)(cid:24)(cid:22)(cid:19)((cid:24)(cid:21)(cid:29)(cid:20)(cid:26)(cid:21)(cid:19)(cid:24)(cid:15)(cid:24)(cid:23)(cid:18)8:(cid:24)(cid:20)(cid:18)(cid:24)(cid:20)5(cid:29)(cid:24)+%%(cid:26)+(cid:19)#(cid:24)(cid:18)$$+(cid:23)(cid:29)(cid:16)
+(cid:3)(cid:15) S(cid:16)(cid:11)/(cid:2)(cid:29)T%(cid:7)(cid:23)(cid:21)(cid:14)+8(cid:6)(cid:20)+(cid:18)(cid:0)(cid:19)(cid:4)(cid:18)(cid:6)$U’(cid:27)(cid:29)(cid:19)((cid:27)(cid:29)(cid:19)(cid:20))*(cid:18)(+$+(cid:23)(cid:22)(cid:20)+(cid:18)(cid:19)@C(cid:21)#(cid:22)(cid:19)+F(cid:29)((cid:28):R(cid:17);6(cid:29)(cid:23)(cid:20)+(cid:18)(cid:19)5(cid:29)(cid:22)(+(cid:19)#%0+(cid:19)(cid:23)7(cid:26)(+(cid:19)#%(cid:18)7+(cid:23)+(cid:20)(cid:22)(cid:20)+(cid:18)(cid:19))(cid:23)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)%(cid:26)(cid:28)V(cid:29)(cid:23)(cid:20)(cid:27)(cid:22)(cid:20)(cid:20)(cid:29)(cid:21)G5(cid:29)(cid:21)(cid:29)$(cid:29)(cid:22)%+(cid:28)7(cid:29)(cid:16)A
+~
+WXYZ[\]Z(cid:24)^X_(cid:24)W‘abcba(cid:24)de(cid:24)\fgYhgh(cid:24)\e(cid:24)iXjjXkel
+(cid:15)(cid:16) "(cid:26)(cid:21)%(cid:22)(cid:19)(cid:20)(cid:24)(cid:20)(cid:18)(cid:24)6(cid:29)(cid:23)(cid:20)+(cid:18)(cid:19)(cid:24);(cid:16)&(cid:16)(cid:24)mC8(cid:20)+(cid:18)(cid:19)(cid:20)(cid:18)(cid:24)-H(cid:29)(cid:21)(cid:23)+%(cid:29)(cid:24)C8(cid:20)+(cid:18)(cid:19)(cid:24)"(cid:29)(cid:21)+(cid:18)((cid:24)DG(cid:18)(cid:24)n(cid:24)P(cid:29)(cid:22)(cid:21)(cid:24)D5(cid:21)(cid:29)(cid:29)(cid:24)(cid:20)(cid:18)(cid:24)(cid:17)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)(cid:24)(cid:25)(cid:18)(cid:16)(cid:24)(cid:17)(cid:30)(cid:31) ! (cid:31)
+$(cid:18)(cid:21)(cid:24)(cid:20)5(cid:29)(cid:24)8(cid:29)(cid:21)+(cid:18)((cid:24)(cid:18)$(cid:24)N(cid:22)(cid:19)(cid:26)(cid:22)(cid:21):(cid:24)(cid:15)0(cid:24)&1&<(cid:24)n(cid:24)/(cid:29)(cid:23)(cid:29)(cid:27)(cid:28)(cid:29)(cid:21)(cid:24)(cid:31)(cid:15)0(cid:24)&1&<(cid:16)
+&(cid:16)D5(cid:29)(cid:24)(cid:29)%(cid:20)+(cid:27)(cid:22)(cid:20)(cid:29)((cid:24)(cid:22)(cid:27)(cid:18)(cid:26)(cid:19)(cid:20)(cid:24)$(cid:18)(cid:21)(cid:24)(cid:20)5(cid:29)(cid:24)8(cid:29)(cid:21)+(cid:18)((cid:24)+%(cid:24)o& 01110111(cid:24)@G5+(cid:23)5(cid:24)+%(cid:24)(cid:20)5(cid:29)(cid:24)(cid:23)(cid:26)(cid:21)(cid:21)(cid:29)(cid:19)(cid:20)(cid:24)(cid:22)88(cid:21)(cid:18).(cid:29)((cid:24)(cid:17)"=(cid:24)(cid:18)$(cid:24)o(cid:31)!(cid:16)2(cid:15)(cid:24)8(cid:29)(cid:21)(cid:24)(cid:20)(cid:18)(cid:19)
+(cid:20)(cid:18)(cid:24)6(cid:29)(cid:23)(cid:20)+(cid:18)(cid:19)(cid:24)L(cid:16) (cid:16)(cid:15)(cid:16)(cid:28)(cid:24)(cid:22)(cid:19)((cid:24)L(cid:16) (cid:16)&(cid:16)
+(cid:31)(cid:16) D5(cid:29)(cid:24)(cid:18)8(cid:20)+(cid:18)(cid:19)(cid:24):(cid:29)(cid:22)(cid:21)(cid:24)"(cid:21)+(cid:23)(cid:29)(cid:24)6(cid:23)5(cid:29)((cid:26)7(cid:29)(cid:24)+%(cid:24)8(cid:21)(cid:18).+((cid:29)((cid:24)(cid:18)(cid:19)(cid:24)"(cid:22)#(cid:29)(cid:24)&(cid:16)
+’77(cid:24)(cid:18)(cid:20)5(cid:29)(cid:21)(cid:24)(cid:20)(cid:29)(cid:21)(cid:27)%(cid:24)(cid:22)(cid:19)((cid:24)(cid:23)(cid:18)(cid:19)(+(cid:20)+(cid:18)(cid:19)%(cid:24)(cid:21)(cid:29)(cid:27)(cid:22)+(cid:19)(cid:24)(cid:26)(cid:19)(cid:23)5(cid:22)(cid:19)#(cid:29)((cid:16)
+-H(cid:23)(cid:29)8(cid:20)(cid:22)%8(cid:21)(cid:18).+((cid:29)((cid:24)5(cid:29)(cid:21)(cid:29)+(cid:19)0(cid:22)77(cid:20)(cid:29)(cid:21)(cid:27)%(cid:22)(cid:19)((cid:23)(cid:18)(cid:19)(+(cid:20)+(cid:18)(cid:19)%(cid:18)$(cid:20)5(cid:29)((cid:18)(cid:23)(cid:26)(cid:27)(cid:29)(cid:19)(cid:20)(cid:24)+%(cid:21)(cid:29)$(cid:29)(cid:21)(cid:29)(cid:19)(cid:23)(cid:29)(+(cid:19)=(cid:20)(cid:29)(cid:27),’(cid:18)(cid:21)(cid:15)1’(cid:24)(cid:21)(cid:29)(cid:27)(cid:22)+(cid:19)(cid:26)(cid:19)(cid:23)5(cid:22)(cid:19)#(cid:29)((cid:22)(cid:19)(+(cid:19)$(cid:26)77$(cid:18)(cid:21)(cid:23)(cid:29)(cid:22)(cid:19)((cid:24)(cid:29)$$(cid:29)(cid:23)(cid:20)(cid:16)
+(cid:15)2’(cid:16)(cid:24)(cid:25)(cid:22)(cid:27)(cid:29)(cid:22)(cid:19)(D+(cid:20)7(cid:29)(cid:18)$6+#(cid:19)(cid:29)(cid:21)@D:8(cid:29)(cid:18)(cid:21)8(cid:21)+(cid:19)(cid:20)A (cid:15)<’(cid:16)(cid:24)(cid:25)(cid:22)(cid:27)(cid:29)(cid:18)$(cid:17)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)+(cid:19)#(cid:24)C$$+(cid:23)(cid:29)(cid:21)
+(cid:15)2L(cid:16)(cid:24)(cid:25)(cid:22)(cid:27)(cid:29)(cid:18)$(cid:17)(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)(cid:18)(cid:21) (cid:15)2(cid:17)(cid:16)/(cid:22)(cid:20)(cid:29)6+#(cid:19)(cid:29)( (cid:15)<L(cid:16)/+%%(cid:20)(cid:20)(cid:21)(cid:21)++(cid:23)(cid:23)(cid:20)(cid:20)(cid:18)(cid:18)$$(cid:17)(cid:17)(cid:18)(cid:18)77(cid:26)(cid:26)(cid:27)(cid:27)(cid:28)(cid:28)++(cid:22)(cid:22) (cid:15)<(cid:17)(cid:16)/(cid:22)(cid:20)(cid:29)6+#(cid:19)(cid:29)(
+@6+#(cid:19)(cid:22)(cid:20)(cid:26)(cid:21)(cid:29)(cid:18)$8(cid:29)(cid:21)%(cid:18)(cid:19)(cid:22)(cid:26)(cid:20)5(cid:18)(cid:21)+F(cid:29)((cid:20)(cid:18)%+#(cid:19)A pqrstus@@(cid:24)66v++##(cid:19)(cid:19)u(cid:22)(cid:22)(cid:20)(cid:20)(cid:26)(cid:26)w(cid:21)(cid:21)(cid:29)(cid:29)w(cid:18)(cid:18)$u(cid:17)t(cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:20)+(cid:19)#C$$+(cid:23)(cid:29)(cid:21)A
+xyzy{zy|y}
+
+CW34843
+Page 2 of2
+B.3.3.1 OPTION PERIOD TWO~ YEAR ONE (January 1, 2024~ December 31, 2024)
+Contract
+Line Item Description Estimated | UnitPrice | Estimated
+Number iP Quantity per Ton Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposalofwaste andCredits formetal
+2001 fines recovery— District DPW-delivered 200,000tons $38.51 $7,779,020
+Municipal SolidWaste at the
+Contractor’ Facility
+Fee to Dispose at an Alternate Disposal
+2002_| Site foranydiverted waste (reference 5,738 tons $38.51 $220,970
+sections C.5.3.1 and C.5.4.1)
+Subtotal - Estimated Annual Price $8,000,000
+B.3.3.1 OPTION PERIOD TWO —YEAR TWO (January 1, 2025 —December 31, 2025)
+Contract
+LineItem a Estimated UnitPrice Estimated
+‘Number Description Quantity perTon | Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposal ofwaste andCredits formetal
+2001 | fines recovery-District DPW-delivered 200,000 tons $38.51 $7,779,020
+‘Municipal Solid Waste at the
+Contractor’s Facility
+Feeto Dispose atanAlternate Disposal
+2002_| Site foranydiverted waste (reference 5,738 tons $38.51 $220,970
+sections C.5.3.1 and C.5.4.1)
+Subtotal - Estimated Annual Price $8,000,000
+B.3.3.1 OPTION PERIOD TWO —YEARTHREE (January 1, 2026—December31, 2026)
+Contract
+LineItem Description Estimated | UnitPrice | Estimated
+‘Number P Quantity per Ton Total Price
+(CLIN)
+Tipping Fee including Processing,
+Disposalof waste and Credits formetal
+2001 _| fines recovery- District DPW-delivered 200,000tons $38.51 $7,779,020
+Municipal Solid Waste at the
+Contractor’s Facility
+Fee to Dispose at an Alternate Disposal
+2002 _| Site forany divertedwaste (reference 5,738 tons $38.51 $220,970
+sections C.5.3.1 and C.5.4.1)
+Subtotal—Estimated AnnualPrice $8,000,000
+Grand Total —Estimated Option Year Period 2 $24,000,000
+
+6/6/2025
+
+1Canaamor PagelPasse
+A MENOMENT OFSOLICITATION/MODIFICATION oFconTRAcT_| cws48s3 1 [2
+Ekerar[3Che Oo <TReaitonPucassR enta |©SSSA
+‘TM33ay ‘See Sectionoe1r6B Tao TTS ‘Waste-to-EnergyFacility
+Officeof Contracting andProcurement DeparoftPunbliecWonrkts
+‘TransportationandSpetlyEquipmentCommodity Group|SolidWasteDisposal Divison
+£99NorthCapitalStNE5*Foor 1728 13"SweetNE
+WashingtonBe70002, Washington, DC20002
+FN SRI OEDEOLSUNT)||SR ST
+9R8e9wo8rlFduFrnaaicrefaRxoLaLdCFKACovantaFairfax,Inc. ‘98,DaReg(GeTsHenT1 OT
+LortonVA 22079 x lewsasas
+ETAT
+owe rae January 12016
+“TTS TEM ONLYAPPLIESTOAMENDUENTSOFSOUCTATIONS
+‘
+‘
+L
+G
+i
+e
+t
+s
+e
+mu
+s
+n
+t
+t
+ov
+c
+e
+t
+n
+n
+u
+o
+r
+aioe
+s
+r
+t
+e
+ct
+a
+aso
+o
+n
+ts
+a
+a
+me
+n
+nd
+d
+ed
+a
+as
+p
+xf
+t
+h
+h
+no
+N
+m
+ear
+¥
+a
+4
+n
+.T
+d
+h
+a
+e
+t
+h
+s
+ou
+p
+an
+t
+dda
+n
+le
+e
+s
+cl
+p
+ea
+e
+n
+ecittoef
+n
+Os
+d
+tr
+e
+or
+,
+s
+b
+[
+yon
+e
+a
+x
+af
+t
+eo
+e
+wn
+n
+g
+n
+e
+od
+a
+tex
+s
+ete
+e
+ndded
+2
+(GeYourGreer Wyws smear Soechugersymera,SchaybemadeyeraPeato
+mua eeetseacitorandiearar a acespata opt Har986
+"2:AetourngandApproOpsar(aFRtegoarnd)
+"TTEMAPSPLIESONLY TOMODICATIONSOFCONTRACTORSIOROERS.
+ITMODIFIESTHECONTRNAO_CASHDESOCRIRBEDDINIETEMR1
+"ATisciaae advrata ery27OCMR.Cte 3,Secon9012)
+“Thecuesstxin aumadetheCnotbern"OA
+'-Theabovehaardcaacoa modeoletheent angesSASas agWVSCR,SPPOPTSTOA e
+5) fhem1 prsantoeaur
+Z| Essplomerasareonatsonoiopursunr ANG O27 DONA TT
+sree
+5.her(atNp SaNBOAT
+TEIMPORTANT:—ConractorBd not]rouredto gnisdocumenten rainan (icopy he sang ca
+7.Doar Ananda ican(Organza byUGFGasionhesecingSolowSoireewaeware asia)
+ContracNto.CW34843isherebymodifiedasfollows:
+A. InaccordancewithSection H.84oftheWaytoWorkAmendmentActof2006provisionoftheStandardContract
+ProvistiheoLinvisn,g WageRateisherebyadjustot$e17d.95per hour, effectiveofJanuary 1,2026.On July1,2026,The
+LivingWageRateandtheMinimum WageRatewillincreaseto$18.40perhour.
+B.TheLivingWageAct FactShectisreplacedwiththeLivingWagePactShecteffectiveJanuary1,2026,is attached.
+©.TheDeparoftLmabeorWnatgeDeterNom.20i15-n428a1,tReviisioonNno,35datedDec12e/3/m25,bisateachred.
+D. ModificationM20hasanerrorinthesignature datesigned“12/21/2020”. Thesignaturedateshouldreadas
+“12812022",
+E.ComrectingMod.#sequence-M23signed7/17/24,Sec2sthouildroeadnas“M24”.
+FCorrectingMod.#sequence-M24signed 12/29/23,Section2shouldreadas"M25".
+G.CorrectingMod.isequence-SaasvMe25dsigned1/30/24,Section2shouldreadas“M26”.
+Ti neadcondothSosa reerncea Rom(GAorWOR]roanmeaWTnedsweSoSS
+"A:Neon TeofSer ypeot TEANoneofConstOinag
+Mee6, Hania ieee AngelaTurner
+aaa
+pad tafe A ipeleTae eal
+
+cws4843
+Page2of3
+H.CorrectingMod.isequMe2n6scigene-d6/1/24,Section2shouldreadas“M27”
+1.CorrectingMod.#sequence-M27signed7/17/24,Sec2sthouildroeadnas “M23”,
+43, ComectingMod.#sequence-M28signed 12/31/24,Section2shouldreadas "M29".
+K.CorrectingMod.isequence-M29signed6/3/25, Section2shouldreadas“M30”.
+1CorrectingMod.#sequence-M30signed66/25,Section2shouldreadas“M31”.
+M,ComrectingMod.#sequensicgneed-12/M282/295,Section 2shouldreadas“M32”.Section14,Sent#e2nDecleete
+a
+sentanedinnsceret“Theestimatedamountfortheperiod is$24,994,865 (whichistheeurentapprovedCPI$43.72per
+N.RevisedPriceScheduleisbelow.
+B.33.1 OPTIONPERIODTWO- YEONEA(JanRuary 1,2024~Decembe31r,2024)
+Contract |
+|
+LineItem | | Estimated | UnitPrice | Estimated
+xamber | Deseriotion ‘Quantity perTon | TotalPrice
+|TippingFeeincludingProcessing, [~~
+DisposalofwaasndtCreedisformetal
+2001 |finesrecovery-DistrictDPW-delivered 200,000tons = $38.51 ‘$7,779,020
+| MunicipalSolidWaste atthe | |
+2002 | | | C F S o e n t e t e t ra o f c D o t r i o a s r n p ' y s o F s d a e i c a v i t e l r a i t n t e y d A w l a t s e t m e ate Disposa | l) | S73810ms =| | 38.51 | sean - g70
+seston 53.1 nd 54.1) |
+Subtotal Estimated AnnualPrice $8,000,000
+B33.1OPTIONPERIODTWO-YEARTWO
+(Januar1y,2025-December31.
+| Contract
+LineItem
+‘Number Description
+AN)
+TippingFeeinciuing Processing.
+DisposalofwasteandCreditsformetal
+|
+2001 | finesrecovery-DistrictDPW-delivered
+| MunicipalSolidWaste atthe |
+___|Contractor's Facility
+|FeetoDisposeatanAlternateDisposal
+2002 |Siteforanyd ivertedwaste(reference 5.738tons $38.51
+___|sectionsC.5.3.1andC.5.4.1)
+|
+[
+__SubtotalE-stimate4dAnnualPrice
+
+cws4843,
+Page3 of3
+833.1 OPTIONPERIODTWO-YEARTHREE (January1,2026-December31,2026)
+|Con tract
+-
+‘LineItem Estimated | UnitPrice ‘Estimated
+‘N c um u be m r | Description a Quantity perTon ‘ a TotalPrice
+TippingFoincladingProcessing,
+2001 |Dfinseproescaolvoefrywa-sDtiesatnndcCtrDedPiWtsefiorvmeertdal| 200000tme || Se3.72 $8,744,000, |
+| MunicipalSolidWaste atthe
+_|contractors Facility __| | _|
+2002 a | s S " i e t e e t f o o D r i a s n p y os d e iv a e t rt a e n d A w l a t s e t r e na ( t r e ef D e i r s en p c o e sal | 5,738ton - s $43.72 -_ $250,868.
+L sectionsC53..andC541) | L
+Subtotal-EstimatedAnnualPrice —_S8.994865.
+| GrandTotal-EstimateeddOptionYearPeriod2
+$24,994,865,
+
+1. Contract Number Page of Pages
+AMENDMENT OF SOLICITATION / MODIFICATION OF CONTRACT CW34843 1 1
+2. Amendment/Modification Number 3. Effective Date 4. Requisition/Purchase Request 5. Solicitation Caption
+No.
+M34 See Block 16C Waste-To-Energy Facility
+6. Issued by: Code 7. Administered by (If other than line 6)
+Office of Contracting and Procurement Department of Public Works
+Transportation and Specialty Equipment Commodity Group Office of Administrative Services
+2000 14th Street, NW, 6th Floor 2000 14th Street, NW, 6th Floor
+Washington, DC 20009 Washington, DC 20009
+8. Name and Address of Contractor (No. Street, city, county, state and zip code) 9A. Amendment of Solicitation No.
+Mark Harlacker
+9898 Furnace Road 9B. Dated (See Item 11)
+Lorton, VA 22079
+X 10A. Modification of Contractor/Order No.
+CW34843
+10B. Dated (See Item 13)
+Code Facility January 1, 2016
+11. THIS ITEM ONLY APPLIES TO AMENDMENTS OF SOLICITATIONS
+The above numbered solicitation is amended as set forth in item 14. The hour and date specified for receipt of Offers is extended. is not extended.
+Offers must acknowledge receipt of this amendment prior to the hour and date specified in the solicitation or as amended, by one of the following methods:
+(a) By completing Items 8 and 15, and returning 1 copies of the amendment: (b) By acknowledging receipt of this amendment on each copy of the offer submitted;
+or (c) BY separate letter or fax which includes a reference to the solicitation and amendment number. FAILURE OF YOUR ACKNOWLEDGMENT TO BE
+RECEIVED AT THE PLACE DESIGNATED FOR THE RECEIPT OF OFFERS PRIOR TO THE HOUR AND DATE SPECIFIED MAY RESULT IN REJECTION OF
+YOUR OFFER. If by virtue of this amendment you desire to change an offer already submitted, such may be made by letter or fax, provided each letter or
+telegram makes reference to the solicitation and this amendment, and is received prior to the opening hour and date specified.
+12. Accounting and Appropriation Data (If Required):
+13. THIS ITEM APPLIES ONLY TO MODIFICATIONS OF CONTRACTORS/ORDERS,
+IT MODIFIES THE CONTRACT/ORDER NO. AS DESCRIBED IN ITEM 14
+A. This change order is issued pursuant to (Specify Authority): 27 DCMR, Chapter 36, Section 3601.2
+The changes set forth in Item 14 are made in the contract/order no. in item 10A.
+B. The above numbered contract/order is modified to reflect the administrative changes (such as changes in paying office, appropriation data
+etc.) set forth in item 14, pursuant to the authority of 27 DCMR, Chapter 36, Section 3601.3
+C. This supplemental agreement is entered into pursuant to authority of:
+X D. Other (Specify type of modification and authority)
+27 DCMR 2008 Exercise of an Option
+E. IMPORTANT: Contractor is not is required to sign this document and return 1 copy to the issuing office.
+14. Description of Amendment/Modification (Organized by UCF Section headings, including solicitation/contract subject matter where feasible.)
+Contract No. CW109183 is hereby modified as follows:
+1) Pursuant to 27 DCMR Chapter 3600, Changes, the District increases the approved CPI of $40.80 per ton pursuant to
+Section B.4.1.b and B.4.2 of the contract to the new rate of $44.79 per ton. The CPI increase is calculated at 2.46% of
+the previous rate to determine the new rate ($43.72 x 2.46% = $44.79).
+2) This modification is executed pursuant to Section G.5. “Contracting Officer (CO)” to change the
+Contracting Officer to read as follows:
+Matthew Thompson
+Contracting Officer Office of Contracting and Procurement
+899 North Capital St., NE 5th Floor
+Washington, DC 20012
+Matthew.thompson@dc.gov
+Except as provided herein, all terms and conditions of the document referenced in item (9A or 10A) remain unchanged and in full force and effect.
+15A. Name and Title of Signer (Type or print) 16A. Name of Contracting Officer
+Angela Turner
+15B. Name of Contractor 15C. Date Signed 16B. District of Columbia 16C. Date Signed
+4 /10/2026
+(Signature) (Signature of Contracting Officer)
