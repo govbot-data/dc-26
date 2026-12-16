@@ -1,0 +1,778 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 B26-332
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7 _________________________
+8
+9 To amend the Vending Regulation Act of 2009 to establish a new sidewalk vending license and
+10 mobile vending license, to repeal vending development zones, to establish mobile
+11 vending locations, to authorize sidewalk vending zone managers to submit vending cart
+12 designs for vendors in the sidewalk vending zone, to authorize the Mayor to seize goods,
+13 merchandise, vending carts, and vending stands from illegally operating vendors, to
+14 authorize the Mayor to tow and impound illegally operating vending trucks, to authorize
+15 the Mayor to tow and impound vending trucks that are parked in prohibited areas, to
+16 authorize the Mayor to tow and impound vehicles that are illegally parked in mobile
+17 vending locations, to create a brick-and-mortar partnership, and to require the Mayor to
+18 create a centralized vending portal; to amend Chapter 20 of Title 47 of the District of
+19 Columbia Official Code to extend eligibility of the Vendor Amnesty Program and amend
+20 minimum sales tax amounts; and to amend the Department of Health Functions
+21 Clarification Act of 2001 to clarify that the Department of Buildings issues certificates of
+22 occupancy.
+23
+24 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+25 act may be cited as the “Vending Modernization Amendment Act of 2026”.
+26 Sec. 2. The Vending Regulation Act of 2009, effective October 22, 2009 (D.C. Law 18-
+27 71; D.C. Official Code § 37-131.01 et seq.), is amended as follows:
+28 (a) Section 2 (D.C. Official Code § 37-131.01) is amended to read as follows:
+29 “Sec. 2. Definitions.
+1
+
+ENGROSSED ORIGINAL
+30 “For the purposes of this act, the term:
+31 “(1) Civil enforcement officer" means a person authorized to enforce the
+32 provisions of this act; provided, that this shall not include an officer or member of the
+33 Metropolitan Police Department of the District of Columbia.
+34 “(2) “Farmers market” shall have the same meaning as provided in section
+35 4938(2) of the Department of Health Functions Clarification Act of 2001, effective October 3,
+36 2001 (D.C. Law 14-28; D.C. Official Code § 7-742.21(2)).
+37 “(3) “Farm stand” shall have the same meaning as provided in section 4938(4) of
+38 the Department of Health Functions Clarification Act of 2001, effective October 3, 2001 (D.C.
+39 Law 14-28; D.C. Official Code § 7-742.21(4)).
+40 “(4) “Fund” means the Vending Regulation Fund established by section 8(b).
+41 “(5) “Mobile market” shall have the same meaning as provided in section 4938(8)
+42 of the Department of Health Functions Clarification Act of 2001, effective October 3, 2001 (D.C.
+43 Law 14-28; D.C. Official Code § 7-742.21(8)).
+44 “(6) “Mobile vending license” means a basic business license that authorizes a
+45 person to sell food, goods, merchandise, and services from a mobile vending location.
+46 “(7) “Mobile vending location” means a specific location, in the portion of a
+47 roadway reserved for vehicular parking, that is designated by the Mayor as a location at which a
+48 properly licensed and authorized person may vend from a vending truck.
+2
+
+ENGROSSED ORIGINAL
+49 “(8) “Mobile vendor” means a person who sells or offers food, goods,
+50 merchandise, or services while occupying a portion of roadway.
+51 “(9) “Public market” means a vending operation that takes place in an area of
+52 public space set aside and permitted on a regular basis for the sale of goods, merchandise, or
+53 services provided onsite, including a flea market or antique market.
+54 “(10) “Public right-of-way” means all the publicly owned property between
+55 property lines shown on the records of the District, and includes any roadway, tree space,
+56 sidewalk, or parking between such property lines.
+57 “(11) “Public space” means:
+58 “(A) The public right-of-way; and
+59 “(B) Other property owned by or under the administrative control or
+60 jurisdiction of the District that is generally open and accessible to the public, including public
+61 squares, plazas, and parks.
+62 “(12) “Reasonable identification” means any form of identification that includes a
+63 person's legal name and current address.
+64 “(13) “Required authorization” means a vending license, vending location permit,
+65 or other license, permit, or authorization required under section 3(a) or (a-1), or any other
+66 license, permit, or authorization required by applicable law or regulation to lawfully vend from a
+67 sidewalk, roadway, or other public space.
+3
+
+ENGROSSED ORIGINAL
+68 “(14) “Roadway” means the portion of the public right-of-way that is reserved for
+69 vehicular travel or parking.
+70 “(15) “Sidewalk vending license” means a basic business license that authorizes a
+71 person to sell food, goods, merchandise, and services at a sidewalk vending location.
+72 “(16) “Sidewalk vending location” means a specific location, on a sidewalk or
+73 other portion of the public space other than a roadway, designated pursuant to this act as a
+74 location where a person may vend.
+75 “(17) “Sidewalk vending zone” means a geographically defined area with 3 or
+76 more sidewalk vending locations at which a person may vend.
+77 “(18) “Sidewalk vending zone manager” means an organization that oversees
+78 sidewalk vendors operating within a sidewalk vending zone.
+79 “(19) “Sidewalk vendor” means a person who sells or offers food, goods,
+80 merchandise, or services from public space other than a roadway.
+81 “(20) “Vending cart” means a wheeled, non-motorized, self-contained apparatus
+82 designed to be pulled by a vehicle or pushed by hand, designed to be operated from a sidewalk
+83 vending location, and from which food, products, merchandise, or services are intended to be
+84 vended.
+85 “(21) “Vending license” means a sidewalk vending license or a mobile vending
+86 license.
+4
+
+ENGROSSED ORIGINAL
+87 “(22) “Vending location” means any of the specific locations designated by the
+88 Mayor on sidewalks, roadways, and other public space at which a person may vend. This
+89 includes sidewalk vending locations and mobile vending locations.
+90 “(23) “Vending location permit” means a permit or other authorization issued by
+91 the Mayor authorizing a vendor to vend in public space at a specific location. This includes a
+92 sidewalk vending license and a mobile vending license.
+93 “(24) “Vending stand” means a table, tent, canopy, or similar temporary structure
+94 that is used to display or sell food, goods, merchandise, or services.
+95 “(25) “Vending truck” means a mobile unit or vehicle equipped to store, cook,
+96 prepare, serve, or sell food, or to store, prepare, and sell goods, merchandise, or services.
+97 “(26) “Vending truck operator” means a person who controls or manages a
+98 vending truck.
+99 “(27) “Vending truck owner” means a person listed in the records of the
+100 Department of Motor Vehicles, or the records of a motor vehicle agency of another jurisdiction,
+101 as an owner of a vending truck.
+102 “(28) “Vendor” means a person who sells or offers for sale any food, goods,
+103 merchandise, or services from public space. The term “vendor” includes a mobile vendor and
+104 sidewalk vendor.”.
+105 (b) Section 3 (D.C. Official Code § 37-131.02) is amended as follows:
+5
+
+ENGROSSED ORIGINAL
+106 (1) Subsection (a) is amended to read as follows:
+107 “(a) Except as provided in subsection (b) of this section, a person shall not vend from a
+108 sidewalk or other public space other than a roadway unless the person:
+109 “(1) Holds a sidewalk vending license;
+110 “(2) Holds such other licenses, permits, and authorizations, including a vending
+111 location permit, as the Mayor may require by rule;
+112 “(3) Is vending at a designated sidewalk vending location, at which the person is
+113 authorized to vend, during the hours that vending is authorized at the location; and
+114 “(4) Is otherwise operating in compliance with District law.”.
+115 (2) A new subsection (a-1) is added to read as follows:
+116 “(a-1) A person shall not vend from a roadway unless the person:
+117 “(1) Holds a mobile vending license;
+118 “(2) Holds such other licenses, permits, and authorizations as the Mayor may
+119 require by rule;
+120 “(3) Is vending at a designated mobile vending location, at which the person is
+121 authorized to vend, pursuant to a vending location permit when required under this act or rules
+122 issued pursuant to this act, during the hours that vending is authorized at the location; and
+123 “(4) Is otherwise operating in compliance with District law.”.
+6
+
+ENGROSSED ORIGINAL
+124 (3) Subsection (b) is amended to read as follows:
+125 “(b) The Mayor may authorize the following persons to vend from public space without a
+126 sidewalk vending license or mobile vending license:
+127 “(1) An employee or youth assistant of a licensed vendor;
+128 “(2) A person vending at a licensed special event;
+129 “(3) A person vending at a licensed public market that has been issued a valid
+130 license, authorization, or permit by the Mayor;
+131 “(4) A person or entity authorized to vend from public space without a license
+132 pursuant to subsection (d) of this section; or
+133 “(5) A person vending as a brick-and-mortar partner, as established in section 9e.”
+134 (4) A new subsection (e)(3) is added to read as follows:
+135 “(3) A vendor shall not leave merchandise, goods, vending carts, vending stands,
+136 vending trucks, or other vending property or equipment in public space outside of the hours
+137 authorized in this section.”.
+138 (c) Section 4 (D.C. Official Code § 37-131.03) is amended by adding a new subsection
+139 (a-1) to read as follows:
+140 “(a-1) The Mayor may identify vending locations and sidewalk vending zones with
+141 pavement markings, signs, or other visual indicators.”.
+7
+
+ENGROSSED ORIGINAL
+142 (d) Section 5 (D.C. Official Code § 37-131.04) is amended to read as follows:
+143 “Sec. 5. Sidewalk vending locations.
+144 “(a) The Mayor shall designate sidewalk vending locations in the District; provided, that
+145 a sidewalk vending location shall not be located within:
+146 “(1) 20 feet of a driveway entrance to a police or fire station;
+147 “(2) 10 feet of any other driveway;
+148 “(3) 10 feet of an alley;
+149 “(4) 20 feet of a street-level entry to a Metrorail escalator;
+150 “(5) 10 feet of a street-level door to a Metrorail elevator;
+151 “(6) A marked loading zone, entrance zone, or parking space designated for
+152 diplomatic parking, or other curbside location restricted for certain vehicles or uses;
+153 “(7) 10 feet of a fire hydrant or in-ground fire standpipe;
+154 “(8) 5 feet from a building’s marked fire control room; or
+155 “(9) A Metrobus stop zone, a commuter bus stop zone, an intercity bus stop zone,
+156 or other curbside zone specifically designated as being for transit use.
+157 “(b)(1) A person that holds a sidewalk vending license and any other required
+158 authorizations may vend from any sidewalk vending location designated by the Mayor pursuant
+8
+
+ENGROSSED ORIGINAL
+159 to subsection (a) of this section, unless:
+160 “(A) The location is assigned to another person as described in paragraph
+161 (2) of this subsection;
+162 “(B) The Mayor establishes, by rule, a system by which sidewalk vending
+163 locations are assigned to specified sidewalk vendors, and the person is not the sidewalk vendor
+164 assigned to the sidewalk vending location;
+165 “(C) The sidewalk vending location is located in a sidewalk vending zone
+166 established in accordance with section 9a, in which case the sidewalk vending location may be
+167 assigned by such means as may be established for the sidewalk vending zone; or
+168 “(D) The sidewalk vending location is located in a public market
+169 established in accordance with section 7.
+170 “(2) A sidewalk vendor that holds a license issued before the effective date of the
+171 Vending Modernization Amendment Act of 2026, passed on 2nd reading on ___ (Enrolled
+172 version of Bill 26-332), shall be permitted to continue to vend at the vending location designated
+173 in that license until the expiration date of the license or its revocation, and no other sidewalk
+174 vendor may vend in that location until after such expiration date or revocation.”.
+175 “(c) The Mayor may designate specific hours, other than those established pursuant to
+176 section 3(e), during which vending is allowed at a sidewalk vending location.”.
+177 (e) A new section 5a is added to read as follows:
+9
+
+ENGROSSED ORIGINAL
+178 “Sec. 5a. Mobile vending locations.
+179 “(a) The Mayor shall designate mobile vending locations in the District; provided, that a
+180 mobile vending location shall not be located:
+181 “(1) Within an area under the exclusive jurisdiction of the United States Park
+182 Police, the United States Capitol Police, or any other agency of the United States government;
+183 “(2) Within a designated loading zone, entrance zone, parking space designated
+184 for diplomatic parking or valet parking, or other curbside zone restricted for certain vehicles or
+185 uses;
+186 “(3) Along the length of a Metrobus stop zone, a commuter bus stop zone, an
+187 intercity bus stop zone, or other curbside zone specifically designated for transit use;
+188 “(4) Within 40 feet of the driveway entrance to a police or fire station, or within
+189 20 feet of any other driveway;
+190 “(5) Within 20 feet of an alley;
+191 “(6) Within 40 feet of a crosswalk;
+192 “(7) Within 10 feet of a fire hydrant;
+193 “(8) Within any of the locations enumerated in 24 DCMR § 535.3;
+194 “(9) Within any location that is immediately adjacent to a permitted sidewalk
+195 café; or
+10
+
+ENGROSSED ORIGINAL
+196 “(10) Within 5 feet from a building’s marked fire control room.
+197 “(b) A person may vend from a mobile vending location only if the person is a licensed
+198 mobile vendor who holds a vending location permit issued by the Mayor for the specific mobile
+199 vending location.
+200 “(c) Vending location permits for mobile vending locations shall be assigned by lotteries
+201 conducted by the Mayor, unless:
+202 “(1) The Mayor establishes an alternate means of assignment by rule; or
+203 “(2) The mobile vending location is located in a public market established in
+204 accordance with section 7.
+205 “(d) The Mayor may limit vending in a mobile vending location to food vending trucks.
+206 “(e) The Mayor may designate specific hours, other than the hours established pursuant to
+207 section 3(e), during which vending is allowed at a mobile vending location.
+208 “(f) It shall be unlawful to park, leave unattended, or store a vehicle at a mobile vending
+209 location if that vehicle is not a vending truck authorized to operate from the mobile vending
+210 location, or if the vehicle is parked, left unattended, or stored outside the authorized vending
+211 operating hours for the mobile vending location.”.”
+212 (f) Section 6 (D.C. Official Code § 37-131.05) is repealed.
+213 (g) Section 7(b) (D.C. Official Code § 37-131.06(b)) is repealed.
+11
+
+ENGROSSED ORIGINAL
+214 (h) Section 7a (D.C. Official Code § 37-131.06a) is amended by striking the phrase
+215 “basic business license, a vending site permit” and inserting the phrase “sidewalk vending
+216 license, mobile vending license, vending location permit” in its place.
+217 (i) Section 7b (D.C. Official Code § 37-131.06b) is amended as follows:
+218 (1) The section heading is amended to read as follows:
+219 “Sec. 7b. Vending truck, cart, and stand design standards.”
+220 (2) Subsection (a) is amended as follows:
+221 (A) Strike the phrase “Food vending cart and vehicle” and insert the
+222 phrase “Vending truck, cart, and stand” in its place.
+223 (B) Strike the phrase “food vending carts and vehicles for vendors” and
+224 insert the phrase “food vending trucks, carts, and stands” in its place.
+225 (3) Subsection (b) is amended as follows:
+226 (A) Paragraph (1) is amended by striking the phrase “businesses,
+227 community-based organizations, and vendors can submit food vending cart” and inserting the
+228 phrase “businesses, community-based organizations, sidewalk vending zone managers, and
+229 vendors can submit vending vehicle, cart, and stand” in its place.
+230 (B) Paragraph (2) is amended as follows:
+231 (i) The lead-in language is amended by striking the phrase “food
+12
+
+ENGROSSED ORIGINAL
+232 vending cart” and inserting the phrase “food vending truck, cart, or stand” in its place.
+233 (ii) Subparagraph (A) is amended as follows:
+234 (I) The lead-in language is amended by striking the phrase
+235 “food vending cart” wherever it appears and inserting the phrase “the food vending truck, cart, or
+236 stand” in its place.
+237 (II) Sub-subparagraph (ii) is amended by striking the phrase
+238 “the cart” and inserting the phrase “food vending vehicle, cart, or stand” in its place.
+239 (III) Sub-subparagraph (iii) is amended by striking the
+240 phrase “the cart” and inserting the phrase “the food vending truck, cart, or stand” in its place.
+241 (iii) Subparagraph (B) is amended by striking the phrase “food
+242 cart” and inserting the phrase “food vending vehicle, cart, or stand” in its place.
+243 (iv) Subparagraph (C) is amended as follows:
+244 (I) Strike the phrase “existing food cart” and insert the
+245 phrase “existing food vending truck, cart, or stand” in its place.
+246 (II) Strike the phrase “the cart” and insert the phrase “the
+247 food vending truck, cart, or stand” in its place.
+248 (C) Paragraph (3) is amended as follows:
+249 (i) Strike the phrase “food vending cart” both times it appears and
+13
+
+ENGROSSED ORIGINAL
+250 insert the phrase “food vending truck, cart, or stand” in its place; and
+251 (ii) Strike the phrase “business, non-profit, community-based
+252 organization, or vendor” and insert the word “applicant” in its place.
+253 (4) Subsection (c) is amended as follows:
+254 (A) Strike the phrase “food vending cart” and insert the phrase “food
+255 vending truck, cart, or stand” in its place; and
+256 (B) Strike the phrase “the cart” and insert the phrase “the food vending
+257 truck, cart, or stand” in its place.
+258 (5) A new subsection (d) is added to read as follows:
+259 “(d) The Mayor may, by rule, establish other design standards for vending, including
+260 design standards for signage, and other furniture and equipment.”.
+261 (j) Section 8 (D.C. Official Code § 37-131.07) is amended as follows:
+262 (1) Subsection (a)(1) is amended as follows:
+263 (A) Subparagraph (A) is amended by striking the phrase “basic business
+264 license” and inserting the phrase “sidewalk vending license or mobile vending license” in its
+265 place.
+266 (B) Subparagraph (B) is amended by striking the phrase “vending site
+267 permit” and inserting the phrase “vending location permit” in its place.
+14
+
+ENGROSSED ORIGINAL
+268 (C) Subparagraph (C) is amended by striking the phrase “mobile roadway
+269 vending site permit” and inserting the phrase “mobile vending location permit” in its place.
+270 (D) Subparagraph (D) is amended by striking the phrase “vending site
+271 permit” and inserting the phrase “vending location permit” in its place.
+272 (E) Subparagraph (E) is amended by striking the phrase “vending site
+273 permit” and inserting the phrase “vending location permit” in its place.
+274 (2) Subsection (b) is amended as follows:
+275 (A) Paragraph (2) is amended as follows:
+276 (i) Subparagraph (A) is amended by striking the phrase “basic
+277 business license endorsed for vending” and inserting the phrase “sidewalk vending license or
+278 mobile vending license including late fees” in its place.
+279 (ii) Subparagraph (B) is amended by striking the phrase “vending
+280 site permit” and inserting the phrase “vending location permit” in its place.
+281 (B) Paragraph (4) is amended by striking the phrase “a basic business
+282 license” and inserting the phrase “a sidewalk vending license or mobile vending license” in its
+283 place.
+284 (k) New sections 8a and 8b are added to read as follows:
+285 “Sec. 8a. Seizure of unlawfully vended merchandise and associated vending property.
+15
+
+ENGROSSED ORIGINAL
+286 “(a) The Mayor may, without providing a prior opportunity to be heard, seize any
+287 merchandise being sold from public space, as well as any property, including vending carts,
+288 vending stands, and other vending equipment, but not including a vending truck or other motor
+289 vehicle; provided, that:
+290 “(1) The person in possession of the merchandise or property is vending the
+291 merchandise without a required authorization and:
+292 “(A) Fails to provide proof of a required authorization upon the request of
+293 a civil enforcement officer; or
+294 “(B) Offers or provides to a civil enforcement officer an altered or
+295 falsified required authorization.
+296 “(2) An altered or falsified required authorization is displayed at the location
+297 where the merchandise is being vended; or
+298 “(3) The merchandise or vending property is left in public space in violation of
+299 section 3(e)(3).
+300 “(b)(1) Except as provided in paragraph (3) of this subsection, if the Mayor seizes a
+301 person’s merchandise or property pursuant to (a) of this section, the Mayor shall hand deliver the
+302 notice of infraction and seizure to the person, and the notice of infraction and seizure shall be
+303 treated for purposes of answering, hearing, adjudication, decision, and appeal as a notice of
+304 infraction under section 201 of the Department of Consumer and Regulatory Affairs Civil
+305 Infractions Act of 1985, effective October 5, 1985 (D.C. Law 6-42; D.C. Official Code § 2-
+16
+
+ENGROSSED ORIGINAL
+306 1802.01).
+307 “(2) If the person vending the merchandise is identified as someone other than the
+308 individual listed in the Mayor’s records as the business owner associated with the location of
+309 seizure or identifiable property seized, then the Mayor shall also provide the notice of infraction
+310 and seizure, by first-class mail, no later than 5 business days after the merchandise or property is
+311 seized, to the last known address of the business owner in the Mayor’s records. If the Mayor has
+312 no record of the business owner, providing the notice of infraction and seizure to the person
+313 vending the merchandise shall be considered constructive notice to the owner of the
+314 merchandise.
+315 “(3) If the Mayor cannot identify the person vending or the owner of the
+316 merchandise or property, the Mayor shall provide a notice of seizure. The notice shall be given to
+317 the person vending, if present, or posted at the location of the seizure and on a District
+318 government webpage dedicated to the posting of such notices.
+319 “(4) A notice of infraction and seizure issued pursuant to paragraph (1) or (2) of
+320 this subsection or a notice of seizure issued pursuant to paragraph (3) of this subsection shall
+321 include the following information:
+322 “(A) The violation for which the merchandise or property was seized and
+323 the date and location of the seizure;
+324 “(B) A description of the action taken by the Mayor, including a
+325 description of the seized merchandise and property;
+17
+
+ENGROSSED ORIGINAL
+326 “(C) A statement that the respondent or owner of the merchandise or
+327 property has a right to request an expedited hearing by making a request for an expedited hearing
+328 in writing within 3 business days after service or posting of the notice;
+329 “(D) The method by which the merchandise or property may be recovered,
+330 if applicable;
+331 “(E) The date by which the merchandise or property must be recovered,
+332 before it may be subject to forfeiture and disposal pursuant to this section, which date shall be at
+333 least 21 days after the date of seizure, except where the merchandise or property is likely to
+334 perish or be greatly reduced in value after seizure or the expense of keeping the merchandise or
+335 property is disproportionate to its value;
+336 “(F) A statement that the merchandise or property shall be considered
+337 forfeited and will be sold or otherwise disposed of if it is not recovered within 21 days of seizure;
+338 except as provided in subparagraph (G) of this paragraph; and
+339 “(G) A statement that if the merchandise or property is likely to perish or
+340 be greatly reduced in value by or after its seizure, or the expense of keeping the merchandise or
+341 property is disproportionate to its value, the Mayor may immediately sell or otherwise dispose of
+342 the merchandise or property.
+343 “(5) A notice of infraction and seizure issued pursuant to paragraph (1) or (2) of
+344 this subsection shall include the information required by section 201(b) of the Department of
+345 Consumer and Regulatory Affairs Civil Infractions Act of 1985, effective October 5, 1985 (D.C.
+18
+
+ENGROSSED ORIGINAL
+346 Law 6-42; D.C. Official Code § 2-1802.01(b))”.
+347 “(c) If a respondent requests an expedited hearing within 3 business days after service or
+348 posting of the notice of infraction and seizure or the notice of seizure, the Office of
+349 Administrative Hearings shall conduct the hearing within 3 business days after receipt of the
+350 request and shall issue a decision within 10 business days after the hearing.
+351 “(d)(1) When merchandise or property is seized pursuant to this section, the Mayor shall:
+352 “(A) Place the merchandise and property in an area designated by the
+353 Mayor for safe storage until disposition, except as provided in subsection (e) of this section;
+354 “(B) Create an inventory of the seized merchandise and property with a
+355 description of all merchandise and property seized; and
+356 “(C) Assign an identification number to each item of merchandise and
+357 property seized, except as provided in paragraph (2) of this subsection.
+358 “(2) For the purposes of this subsection:
+359 “(A) A sum of currency shall be deemed to be a single item of property;
+360 and
+361 “(B) Identical items may be identified by a single identification number;
+362 provided, that the quantity of the item is listed with the identification number.
+363 “(e)(1) If seized merchandise or property is likely to perish or be greatly reduced in value
+364 by or after its seizure, or the expense of keeping the merchandise or property is disproportionate
+19
+
+ENGROSSED ORIGINAL
+365 to its value, the Mayor may immediately sell or otherwise dispose of the merchandise or
+366 property.
+367 “(2) If, pursuant to paragraph (1) of this subsection, the Mayor sells seized
+368 merchandise or property, the sale proceeds shall become substitute property for the original
+369 seized merchandise or property and shall be subject to forfeiture in accordance with the standards
+370 and procedures set forth in this section.
+371 “(3) If, pursuant to paragraph (1) of this subsection, the Mayor discards seized
+372 property, the fair market value of the discarded property before it is discarded shall become
+373 substitute property for the original seized property and shall be subject to forfeiture in
+374 accordance with the standards and procedures set forth in this section.
+375 “(4) The Mayor shall maintain records of merchandise and property sold or
+376 otherwise disposed of under this subsection, including the purchase price of any merchandise or
+377 property sold, and shall maintain the disposition records with the associated inventory of seized
+378 merchandise and property.
+379 “(f)(1) The vendor, or the owner if different from the vendor, whose merchandise or
+380 property is seized pursuant to this section, or a person duly authorized by such person, may
+381 secure the release of the merchandise or property by paying the seizure fee, transportation fee,
+382 and storage fee, if any, for the merchandise or property.
+383 “(2) A person reclaiming merchandise or property for which a notice of seizure
+384 was provided under subsection (b)(3) of this section, or requesting a hearing on such a seizure,
+20
+
+ENGROSSED ORIGINAL
+385 shall provide the person’s legal name, current address, and reasonable identification and
+386 demonstrate ownership of, or the right to possess, the merchandise or property. Upon being
+387 provided that information, the Mayor may issue a notice of infraction to the person for the
+388 violation stated in the notice of seizure.
+389 “(3) The Mayor shall establish the seizure, transportation, and storage fees listed
+390 in paragraph (1) of this subsection by rule, in amounts no more than that which the Mayor
+391 reasonably calculates would compensate the District for the anticipated costs of property seizure,
+392 transportation and storage, respectively.
+393 “(g) The person to whom the merchandise or property is returned shall acknowledge
+394 receipt and possession of each item of returned merchandise or property by reference to the
+395 specific property identification number assigned to the item.
+396 “(h) A person whose merchandise or property is seized pursuant to this section shall be
+397 entitled to a refund of the seizure fee, transportation fee, and storage fees if the violations or
+398 infractions giving rise to the seizure are dismissed or overturned and such dismissal or
+399 overturning is neither subject to appeal nor under appeal by the District.
+400 “(i) If a person whose merchandise or property is seized pursuant to this section does not
+401 claim the seized merchandise or property by the date set forth in the notice of infraction and
+402 seizure or notice of seizure, the merchandise and property shall be deemed forfeited and the
+403 Mayor may sell, destroy, or otherwise dispose of the merchandise and property.
+404 “(j)(1) A person whose merchandise or property is seized pursuant to this section and
+21
+
+ENGROSSED ORIGINAL
+405 fails to reclaim their merchandise or property within 21 days after seizure, or such later date as
+406 may be set forth in the notice of infraction or seizure, or such earlier date in the case of seized
+407 merchandise or property that is likely to perish or be greatly reduced in value by or after its
+408 seizure or for which the expense of keeping the merchandise or property is disproportionate to its
+409 value, and whose property is thereafter sold, destroyed, or otherwise disposed of by the Mayor
+410 shall nevertheless be entitled to recover the fair market value of any merchandise or property
+411 sold, destroyed, or otherwise disposed of; provided, that:
+412 “(A) The person timely requests a hearing on the applicable notice of
+413 infraction and seizure;
+414 “(B) The administrative law judge issues an order dismissing the notice of
+415 infraction and seizure or finding no violation and the order is neither subject to appeal nor under
+416 appeal by the District; and
+417 “(C) The person establishes the merchandise or property’s fair market
+418 value by a preponderance of the evidence.
+419 “(2) If the Mayor has sold the merchandise or property, the price paid by a good
+420 faith purchaser, other than the person whose property was seized, shall establish a rebuttable
+421 presumption of the fair market value of the property.
+422 “Sec. 8b. Towing and impoundment of unlawfully operating vending trucks.
+423 “(a)(1) The Mayor may, upon issuance of a notice of infraction and impoundment and
+424 without providing a prior opportunity to be heard, seize, tow, and impound:
+22
+
+ENGROSSED ORIGINAL
+425 “(A) A vending truck if the vending truck owner, vending truck operator,
+426 or an agent or employee of the vending truck owner or vending truck operator is vending from
+427 the vending truck without a required authorization and:
+428 “(i) Fails to provide proof of a required authorization upon request
+429 by a civil enforcement officer;
+430 “(ii) Offers or provides to a civil enforcement officer an altered or
+431 falsified required authorization; or
+432 “(iii) Operates the vending truck illegally in public space.”
+433 “(B) A vending truck that:
+434 “(i) Is illegally parked in public space;
+435 “(ii) Displays an altered or falsified required authorization; or
+436 “(iii) Is left in public space in violation of section 3(e)3.
+437 “(C) A vehicle that is illegally parked in a mobile vending location.
+438 “(2) If towing services are not immediately available, the Mayor may immobilize
+439 the vehicle until towing services are available.
+440 “(b)(1) If the Mayor impounds a vending truck under this subsection, the Mayor shall, as
+441 further described in this subsection, provide a written notice of infraction and impoundment to:
+442 “(A) The vending truck owner;
+23
+
+ENGROSSED ORIGINAL
+443 “(B) The vending truck operator if different than the vending truck owner;
+444 and
+445 “(C) Any lienholders of record of the vending truck, if applicable.
+446 “(2) A notice of infraction and impoundment issued pursuant to this section shall
+447 be treated for purposes of answering, hearing, adjudication, decision, and appeal as a notice of
+448 infraction under section 201 of the Department of Consumer and Regulatory Affairs Civil
+449 Infractions Act of 1985, effective October 5, 1985 (D.C. Law 6-42; D.C. Official Code § 2-
+450 1802.01).
+451 “(3) A notice of infraction and impoundment issued pursuant to this section shall
+452 include the information required by section 201(b) of the Department of Consumer and
+453 Regulatory Affairs Civil Infractions Act of 1985, effective October 5, 1985 (D.C. Law 6-42;
+454 D.C. Official Code § 2-1802.01(b)) and the following additional information:
+455 “(A) The vehicle identification number of the vending truck, if applicable;
+456 “(B) The amount of any fees imposed or to be imposed;
+457 “(C) A statement that the vending truck will be kept for 72 hours and a
+458 description of the procedures for reclaiming the vending truck, which shall be the procedures
+459 described in section 9 of the Removal and Disposition of Abandoned and Other Unlawfully
+460 Parked Vehicles Reform Act of 2003, effective October 28, 2003 (D.C. Law 15-35; D.C. Official
+461 Code § 50-2421.09);
+462 “(D) The date by which the person must reclaim the vending truck before
+24
+
+ENGROSSED ORIGINAL
+463 it shall be subject to forfeiture and disposal pursuant to this section, which date shall be at least
+464 28 days after the date of impoundment;
+465 “(E) A statement that the vending truck shall be considered forfeited and
+466 will be sold or otherwise disposed of if it is not reclaimed by the expiration of the reclamation
+467 period, and that any food, merchandise, or equipment on the vending truck shall also be
+468 considered forfeited and disposed of in accordance with section 8a; and
+469 “(F) A statement that the person has the right to request an expedited
+470 hearing from the Office of Administrative Hearings, by making a request for an expedited
+471 hearing in writing within 3 business days after service of the notice.
+472 “(4)(A) The maximum rates that may be charged for the towing of a vending
+473 truck pursuant to this section shall be as follows:
+474 “(i) $750 for preparation, hoist, and tow (including use of a roll
+475 back or wheel lift) to a location within the District;
+476 “(ii) $20 per mile for towing beyond the District line; and
+477 “(iii) $75 for storage per 24-hour period or part thereof.
+478 “(B) Upon written request, and if approved by the Director of the
+479 Department of Licensing and Consumer Protection, a private tow company employed to remove
+480 a vending truck pursuant to this section may charge a towing fee greater than that which is set
+481 forth in this subsection, but no greater than 3 times the amount.
+25
+
+ENGROSSED ORIGINAL
+482 “(5)(A) The notice of infraction and impoundment shall be provided by hand to
+483 the vending truck operator, if the vending truck operator is present at the time the notice is
+484 issued. If a vending truck operator is not present at the time the notice is issued, the notice shall
+485 be posted in a prominent location on the vending truck.
+486 “(B) The notice of infraction and impoundment shall be provided to the
+487 vending truck owner, if different than the vending truck operator or if the vending truck operator
+488 is not present at the time the notice is issued, by first-class mail, no later than 5 days after the
+489 vehicle is seized, towed, or impounded, to the last known address of the vending truck owner, as
+490 that information is indicated in the records of the Department of Motor Vehicles or in the records
+491 of the appropriate agency of the jurisdiction where the vending truck is registered, if applicable.
+492 “(C) If neither the vending truck owner nor a vending truck operator is
+493 present at the time the notice of infraction and impoundment is issued, and the vending truck
+494 does not have a license plate attached to it, then the notice shall be posted on a District
+495 government webpage dedicated to the posting of such notices.
+496 “(D) A notice to a lienholder of record, if applicable, shall be provided by
+497 first-class mail to their last known address as that information is indicated in the records of the
+498 Department of Motor Vehicles or in the records of the appropriate agency of the jurisdiction
+499 where the vending truck is registered.
+500 “(6) If a respondent requests an expedited hearing within 3 business days after
+501 service of the notice, the Office of Administrative Hearings shall conduct the hearing within 3
+502 business days after receipt of the request and shall issue a decision within 10 business days after
+26
+
+ENGROSSED ORIGINAL
+503 the hearing.
+504 “(7) After the vending truck has been held for 72 hours in accordance with
+505 paragraph (3)(C) of this subsection, a vending truck owner, or a person duly authorized by a
+506 vending truck owner, may secure the release of an impounded vending truck by becoming
+507 licensed to operate in the District or demonstrating a reasonable effort to become licensed,
+508 paying the impoundment fee, towing fee, and immobilization fee, if applicable, for the
+509 impounded vending truck, and furnishing proof of entitlement to possession of the vehicle,
+510 including proof of licensure to operate a vehicle, title, and registration.
+511 “(8) A vending truck owner shall be entitled to a refund of the impoundment fee,
+512 towing fee, and immobilization fee, if applicable, and no more than 3 business days storage
+513 costs, if applicable, if the violations or infractions giving rise to the impoundment are dismissed
+514 or overturned and such dismissal or overturning is neither subject to appeal nor under appeal by
+515 the District.
+516 “(9) A vending truck impounded under this section may be disposed of pursuant
+517 to section 10 of the Removal and Disposition of Abandoned and Other Unlawfully Parked
+518 Vehicles Reform Act of 2003, effective October 28, 2003 (D.C. Law 15-35; D.C. Official Code
+519 § 50-2421.10).
+520 “(10) The Mayor may contract with, or otherwise engage, a private entity to tow,
+521 impound, store, and release vending trucks pursuant to this section and to perform ancillary
+522 services.”
+27
+
+ENGROSSED ORIGINAL
+523 (l) Section 9 (D.C. Official Code § 37-131.08) is amended as follows:
+524 (1) The section heading is amended to read as follows:
+525 “Sec. 9. Penalties; enforcement procedures.
+526 (2) Subsection (a) is amended to read as follows:
+527 “(a) The following violations shall be Class 1 civil infractions and subject to the removal
+528 or impoundment of vending-related materials pursuant to sections 8a and 8b, fines pursuant to
+529 section 3201 of Title 16 of the District of Columbia Municipal Regulations (16 DCMR § 3201),
+530 or both:
+531 “(1) Vending without a valid license, permit, or other required authorization, as
+532 prohibited by section 3(a);
+533 “(2) Vending from a location from which the vendor is not authorized to vend, as
+534 prohibited by section 3(a);
+535 “(3) Failure to display a vending license;
+536 “(4) Knowingly altering, falsifying, or misrepresenting any license, permit, or
+537 required authorization; and
+538 “(5) Failing to produce a vending license or other required authorization upon the
+539 request of a civil enforcement officer.”
+540 (3) Subsection (b) is added to read as follows:
+28
+
+ENGROSSED ORIGINAL
+541 “(b) The Mayor may impose civil fines for any other violation of this act, or any rule
+542 issued pursuant to this act, pursuant to the Department of Consumer and Regulatory Affairs Civil
+543 Infractions Act of 1985, effective October 5, 1985 (D.C. Law 6-42; D.C. Official Code § 2-
+544 1801.01 et seq.). The adjudication of such fines shall be pursuant to such act.”.
+545 (4) Subsection (d) is amended as follows:
+546 (A) Paragraph (1) is amended by striking the phrase “enforcement officer”
+547 wherever it appears and inserting the phrase “civil enforcement officer” in its place.
+548 (B) Paragraph (2) is amended by striking the phrase “enforcement officer”
+549 and inserting the phrase “civil enforcement officer” in its place.
+550 (C) Paragraph (3) is amended as follows:
+551 (i) Subparagraph (B) is repealed.
+552 (ii) Subparagraph (C) is repealed.
+553 (D) A new paragraph (4) is added to read as follows:
+554 "(4) Nothing in this section shall be construed to restrict the authority of a law
+555 enforcement officer as defined in D.C. Official Code § 23–501 to enforce any other provisions of
+556 the law against a person who is vending.”.
+557 (m) Section 9a (D.C. Official Code § 37-131.08a) is amended as follows:
+558 (1) Subsection (a) is amended as follows:
+29
+
+ENGROSSED ORIGINAL
+559 (A) Paragraph (1) is amended to read as follows:
+560 “(1) Establish sidewalk vending locations, pursuant to an approved vending site
+561 plan submitted by a sidewalk vending zone manager; provided, that no such sidewalk vending
+562 location shall be in a location prohibited by section 5(a);”.”
+563 (B) Paragraph (3) is amended by striking the phrase “basic business
+564 license” and inserting the phrase “sidewalk vending license” in its place.
+565 (C) Paragraph (4) is amended to read as follows:
+566 “(4) Require all sidewalk vendors to vend from a vending stand or cart that is able
+567 to be moved by hand; or an approved stationary kiosk in which merchandise can be locked and
+568 secured.”.
+569 (2) Subsection (b)(1) is amended as follows:
+570 (A) Subparagraph (D) is repealed.
+571 (B) Subparagraph (E) is amended to read as follows:
+572 “(E) A Business Improvement District, as that term is defined in section
+573 3(7) of the Business Improvement Districts Act of 1996, effective May 29, 1996 (D.C. Law 11-
+574 134; D.C. Official Code § 2-1215.02(7)), within the affected area.”.
+575 (C) A new subparagraph (F) is added to read as follows:
+576 “(F) A theatre, sports, or entertainment venue within the affected area.
+30
+
+ENGROSSED ORIGINAL
+577 (n) Section 9c(a)(2) (D.C. Official Code § 37-131.08c(a)(2)) is amended by striking the
+578 phrase “Street Vendor Advancement Amendment Act of 2023, passed on 2nd reading on April 4,
+579 2023 (Enrolled version of Bill 25-68)” and inserting the phrase “Vending Modernization
+580 Amendment Act of 2026, passed on 2nd reading on __ (Enrolled version of Bill 26-332)” in its
+581 place.
+582 (o) A new section 9e is added to read as follows:
+583 “Sec. 9e. Sidewalk vendor brick-and-mortar partnership.
+584 “The Mayor may establish a program to facilitate partnership agreements between a
+585 sidewalk vendor and a brick-and-mortar business, in which a sidewalk vendor is permitted to sell
+586 merchandise or consumables produced by a business licensed in the District.”.
+587 (p) Section 11 (D.C. Official Code § 37-131.10) is amended by striking the phrase “,
+588 including rules regulating the location, the design, and the maintenance of vendor carts, stands,
+589 vehicles, and other equipment, and rules requiring that persons vending from public space
+590 maintain insurance in such form and amount as may be required by the Mayor. The proposed
+591 rules shall be submitted to the Council for a 60-day period of review, excluding weekends,
+592 holidays, and days of Council recess. If the Council does not approve or disapprove the proposed
+593 rules, by resolution, within the 60-day review period, the proposed rules shall be deemed
+594 disapproved.” and inserting a period in its place.
+595 (q) A new section 10b is added to read as follows:
+596 “Sec. 10b. Centralized vending portal.
+31
+
+ENGROSSED ORIGINAL
+597 “(a) By January 1, 2028, the Mayor shall establish a centralized application system for
+598 the purpose of streamlining the licensing and permitting of sidewalk vendors, mobile vendors,
+599 and farmers markets that shall:
+600 “(1) Enable an applicant to provide the required documentation to one
+601 government agency through an online portal;
+602 “(2) Make the documentation available to any other relevant agency for review,
+603 including for a permit to operate on public space;
+604 “(3) Clearly communicate to applicants through the online portal the status of
+605 their application, including whether they are missing any required documents and which
+606 approvals are still pending; and
+607 “(4) Notify the applicant when each necessary license or permit has been
+608 approved.
+609 “(b) The Mayor shall post on a public facing website the standard requirements for a
+610 license, permit, or authorization to vend or operate a market on public space in the District.”.
+611 Sec. 3. Section 4935(3)(C) of the Department of Health Functions Clarification Act of
+612 2001, effective October 3, 2001 (D.C. Law 21-428; D.C. Official Code § 7-742.11(3)(C)), is
+613 amended by striking the phrase “Department of Licensing and Consumer Protection” and
+614 inserting the phrase “Department of Buildings” in its place.
+615 Sec. 4. Section 47-2002.01 of the District of Columbia Official Code is amended as
+32
+
+ENGROSSED ORIGINAL
+616 follows:
+617 (a) Subsection (a) is amended as follows:
+618 (1) A new paragraphs (2A) is added to read as follows:
+619 “(2A) “Mobile vendor” means a person licensed to vend from a roadway under
+620 Chapter 1A of Title 37.
+621 (2) A new paragraph (3A) is added to read as follows:
+622 “(3A) “Sidewalk vendor” means a person licensed to vend from public space
+623 other than a roadway under Chapter 1A of Title 37.”
+624 (2) Paragraph (4) is amended to read as follows:
+625 “(4) “Street vendor” means a mobile vendor or a sidewalk vendor.”.
+626 (b) Subsection (b) is amended to read as follows:
+627 “(b)(1) Except as provided in subsection (c) or (d) of this section, a street vendor
+628 who holds a license, including a temporary license, and has collected less than the applicable
+629 MST amount in sales tax for the quarter shall file a return pursuant to § 47-2002 and as required
+630 by the Office of the Chief Financial Officer’s Office of Tax and Revenue and remit the
+631 applicable MST payment for the quarter being reported.
+632 “(1A) The applicable MST amount shall be:
+633 “(A) $500 for a mobile vendor; and
+33
+
+ENGROSSED ORIGINAL
+634 “(B) $50 for a sidewalk vendor.
+635 “(2) A MST payment shall be made in a manner prescribed by the Office of the
+636 Chief Financial Officer’s Office of Tax and Revenue.
+637 “(3) If a MST payment is not timely remitted, the unpaid MST payment shall
+638 be considered unpaid sales tax and all sections of this chapter applicable to the collection
+639 and assessment of unpaid sales tax and the imposition of interest and penalties shall apply.”.
+640 (c) Subsection (c) is amended by striking the figure “$375” and inserting the phrase “the
+641 applicable MST amount under subsection (b)(1A) of this section” in its place.
+642 (d) Subsection (e)(3) is amended by striking the phrase “Street Vendor Advancement
+643 Amendment Act of 2023, passed on 2nd reading on April 4, 2023 (Enrolled version of Bill 25-
+644 68)” and inserting the phrase “Vending Modernization Amendment Act of 2026, passed on 2nd
+645 reading on __ (Enrolled version of Bill 26-332)” in its place.
+646 Sec. 5. Applicability.
+647 (a) This act shall apply upon the date of inclusion of the fiscal effect in an approved
+648 budget and financial plan.
+649 (b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal effect in
+650 an approved budget and financial plan and provide notice to the Budget Director of the Council
+651 of the certification.
+652 (c)(1) The Budget Director shall cause the notice of the certification to be published in
+34
+
+ENGROSSED ORIGINAL
+653 the District of Columbia Register.
+654 (2) The date of publication of the notice of the certification shall not affect the
+655 applicability of this act.
+656 Sec. 6. Fiscal impact statement.
+657 The Council adopts the fiscal impact statement in the committee report as the fiscal
+658 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+659 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+660 Sec. 7. Effective date.
+661 This act shall take effect following approval by the Mayor (or in the event of veto by the
+662 Mayor, action by the Council to override the veto), and a 30-day period of congressional review
+663 as provided in Section 602(c)(1) of the District of Columbia Home Rule Act, approved
+664 December 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.602(c)(1).
+35
