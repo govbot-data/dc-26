@@ -84,6 +84,16 @@
       "_processing": {
         "log_file_created": "2026-12-09T19:19:43Z"
       }
+    },
+    {
+      "description": "Act A26-0495 Published in DC Register Vol 73 and Page 015446, Expires on Mar 07, 2027",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:46:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -152,7 +162,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-09T19:19:43Z",
+    "logs_latest_update": "2026-12-16T01:46:26Z",
     "text_extraction_latest_update": "2026-12-12T16:59:44.277839Z",
     "text_extraction_from_logs_update": "2026-12-09T19:19:43Z"
   }

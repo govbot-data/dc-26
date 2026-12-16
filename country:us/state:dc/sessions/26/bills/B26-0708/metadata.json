@@ -161,6 +161,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Enrollment",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62162/Meeting2/Enrollment/B26-0708-Enrollment2.pdf?Id=252296",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -180,6 +191,17 @@
       "links": [
         {
           "url": "https://lims.dccouncil.gov/downloads/LIMS/62162/Hearing_Record/B26-0708-Hearing_Record1.pdf?Id=247404",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment (Mendelson)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62162/Meeting2/Amendment/B26-0708-Amendment1.pdf?Id=252273",
           "media_type": "application/pdf"
         }
       ],

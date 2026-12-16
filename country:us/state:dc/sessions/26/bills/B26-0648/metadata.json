@@ -111,6 +111,30 @@
       "_processing": {
         "log_file_created": "2026-12-05T14:14:03Z"
       }
+    },
+    {
+      "description": "Amendment in the Nature of a Substitute (Nadeau)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:46:27Z"
+      }
+    },
+    {
+      "description": "Amendment (Pinto)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:46:27Z"
+      }
     }
   ],
   "sponsorships": [
@@ -172,6 +196,28 @@
       "classification": ""
     },
     {
+      "note": "Amendment in the Nature of a Substitute (Nadeau)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/61559/Meeting2/Amendment/B26-0648-Amendment2.pdf?Id=252371",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment (Pinto)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/61559/Meeting2/Amendment/B26-0648-Amendment3.pdf?Id=252372",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Committee Markup",
       "links": [
         {
@@ -202,7 +248,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T14:14:03Z",
+    "logs_latest_update": "2026-12-16T01:46:27Z",
     "text_extraction_latest_update": "2026-12-12T17:01:33.396386Z",
     "text_extraction_from_logs_update": "2026-12-05T14:14:03Z"
   }

@@ -83,6 +83,16 @@
       "_processing": {
         "log_file_created": "2026-12-09T19:19:42Z"
       }
+    },
+    {
+      "description": "Act A26-0496 Published in DC Register Vol 73 and Page 015451, Expires on Mar 10, 2027",
+      "date": "2026-12-11T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:46:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -151,7 +161,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-09T19:19:42Z",
+    "logs_latest_update": "2026-12-16T01:46:26Z",
     "text_extraction_latest_update": "2026-12-12T16:24:09.910607Z",
     "text_extraction_from_logs_update": "2026-12-09T19:19:42Z"
   }

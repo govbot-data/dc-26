@@ -154,6 +154,18 @@
       "_processing": {
         "log_file_created": "2026-12-05T14:14:03Z"
       }
+    },
+    {
+      "description": "Amendment (Mendelson)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:46:27Z"
+      }
     }
   ],
   "sponsorships": [
@@ -245,6 +257,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Amendment (Mendelson)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/60463/Meeting3/Amendment/B26-0403-Amendment1.pdf?Id=252370",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -266,7 +289,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T14:14:03Z",
+    "logs_latest_update": "2026-12-16T01:46:27Z",
     "text_extraction_latest_update": "2026-12-12T16:50:03.704444Z",
     "text_extraction_from_logs_update": "2026-12-05T14:14:03Z"
   }

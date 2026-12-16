@@ -166,6 +166,18 @@
       "_processing": {
         "log_file_created": "2026-12-05T14:14:04Z"
       }
+    },
+    {
+      "description": "Amendment (Pinto)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T01:46:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -193,6 +205,17 @@
       "links": [
         {
           "url": "https://lims.dccouncil.gov/downloads/LIMS/58171/Introduction/B26-0332-Introduction.pdf?Id=217593",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Engrossment",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/58171/Meeting1/Engrossment/B26-0332-Engrossment1.pdf?Id=252241",
           "media_type": "application/pdf"
         }
       ],
@@ -239,6 +262,17 @@
       "classification": ""
     },
     {
+      "note": "Amendment (Pinto)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/58171/Meeting2/Amendment/B26-0332-Amendment1.pdf?Id=252366",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Committee Markup",
       "links": [
         {
@@ -269,7 +303,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T14:14:04Z",
+    "logs_latest_update": "2026-12-16T01:46:26Z",
     "text_extraction_latest_update": "2026-12-12T16:53:32.333698Z",
     "text_extraction_from_logs_update": "2026-12-05T14:14:04Z"
   }
