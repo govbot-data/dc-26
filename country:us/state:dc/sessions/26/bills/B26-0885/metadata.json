@@ -48,6 +48,43 @@
       "_processing": {
         "log_file_created": "2026-12-05T14:14:03Z"
       }
+    },
+    {
+      "description": "Final Reading, CC",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:25:31Z"
+      }
+    },
+    {
+      "description": "Amendment (Bonds)",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:25:31Z"
+      }
+    },
+    {
+      "description": "Transmitted to Mayor, Response Due on Dec 31, 2026",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt",
+        "receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T12:25:31Z"
+      }
     }
   ],
   "sponsorships": [
@@ -67,6 +104,17 @@
       "links": [
         {
           "url": "https://lims.dccouncil.gov/downloads/LIMS/63857/Introduction/B26-0885-Introduction.pdf?Id=250965",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Enrollment",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63857/Meeting2/Enrollment/B26-0885-Enrollment1.pdf?Id=252385",
           "media_type": "application/pdf"
         }
       ],
@@ -94,7 +142,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T14:14:03Z",
+    "logs_latest_update": "2026-12-17T12:25:31Z",
     "text_extraction_latest_update": "2026-12-12T16:20:14.640973Z",
     "text_extraction_from_logs_update": "2026-12-05T14:14:03Z"
   }
