@@ -1,0 +1,395 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3
+4 26-771
+5
+6
+7 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+8
+9
+10
+11
+12 To amend the District of Columbia Deed Recordation Tax Act to permit the collection of
+13 delinquent recordation tax through tax sale; to amend An Act To provide for the
+14 abatement of nuisances in the District of Columbia by the Commissioners of said District,
+15 and for other purposes to define a tax sale purchasers as a property owner for purposes of
+16 addressing vacant property conditions; and to amend Chapter 13A of Title 47 of the
+17 District of Columbia Official Code to modernize the tax sale process and enhance equity
+18 protections for District property owners.
+19
+20 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+21 act may be cited as the “Tax Sale Equity Amendment Act of 2026”.
+22 Sec. 2. Section 308a of the District of Columbia Deed Recordation Tax Act, effective
+23 April 4, 2003 (D.C. Law 14-282; D.C. Official Code § 42-1108.01) is amended by striking the
+24 phrase “chapters 41,” and inserting the phrase “chapters 13A, 41,” in its place.
+25 Sec. 3. Section 5(9) An Act To provide for the abatement of nuisances in the District of
+26 Columbia by the Commissioners of said District, and for other purposes, effective April 27,
+27 2001 (D.C. Law 13-281; D.C. Official Code § 42-3131.05(9)), is amended as follows:
+28 (a) Subparagraph (A) is amended by striking the phrase “property; or” and inserting the
+1
+
+ENGROSSED ORIGINAL
+29 phrase “property;” in its place.
+30 (b) Subparagraph (B) is amended by striking the phrase “by the court.” and inserting the
+31 phrase “by the court; or” in its place.
+32 (c) A new subparagraph (C) is added to read as follows:
+33 (C) A tax sale purchaser under Chapter 13A of Title 47 or the purchaser’s
+34 assignee, as applicable, except where the owner of record is challenging or appealing the vacant
+35 status of the real property for the same period.”.
+36 Sec. 4. Chapter 13A of Title 47 of the District of Columbia Official Code is amended as
+37 follows:
+38 (a) The table of contents is amended by striking the section designation “§ 47–1376.
+39 Validity of taxes and sale presumed unless attacked in answer.” and inserting the section
+40 designation “47-1376. Validity of taxes and sale presumed unless attacked in answer; claim for
+41 trustee sale.” in its place.
+42 (b) D.C. Official Code § 47-1330(8) is amended by striking the phrase “business
+43 improvement district.” and inserting the phrase “business improvement district and the Recorder
+44 of Deeds.” in its place.
+45 (c) D.C. Official Code § 47-1336(e)(2) is amended by adding a new subparagraph (C-i)
+46 to read as follows:
+47 “(C-i) An owner or interested party may redeem the real property by
+48 making the payments listed in § 47-1361(a), or if the property is subject to trustee sale pursuant
+2
+
+ENGROSSED ORIGINAL
+49 to § 47-1382.01 may claim any distribution due to the owner or interested party within two years
+50 after the sale occurs.
+51 (d) D.C. Official Code § 47-1353(b)(1)(H) is amended by striking the phrase “periods
+52 and amounts” and inserting the word “amount” in its place.
+53 (e) D.C. Official Code § 47-1353.01(b) is amended as follows:
+54 (1) Strike the phrase “an additional $381.50” and insert the phrase “an additional
+55 $531.50” in its place.
+56 (2) Strike the phrase “to obtain title to the property.” and insert the phrase “to
+57 obtain title to the property or cause a judicial sale to occur. If the purchaser forecloses on the
+58 property through a lawsuit, you may file a claim for the equity within two years after a judicial
+59 sale takes place or for the remaining surplus within two years after a final judgment is entered.”.
+60 (f) D.C. Official Code § 47-1361(a) is amended as follows:
+61 (1) The lead-in language is amended by striking the phrase “paragraph (6A) of”
+62 and insert the phrase “paragraphs (6A) and (9) of” in its place.
+63 (2) Paragraph (6) is amended by striking the phrase “; and” and inserting a
+64 semicolon in its place.
+65 (3) Paragraph (6A) is amended to read as follows:
+66 “(6A) Where an action to foreclose the right of redemption has been properly
+67 filed, the person redeeming shall pay directly to the applicable purchaser:
+68 “(A) All expenses to which the purchaser is entitled to reimbursement
+3
+
+ENGROSSED ORIGINAL
+69 under § 47-1377(a)(1)(B); and
+70 “(B) Unless there is fraud in the conduct of the action to foreclose, if
+71 judgment of foreclosure of the right of redemption of the sale is reopened after the purchaser
+72 received the deed, all expenses reasonably incurred by the purchaser and the purchaser’s
+73 successors in interest to improve or maintain the real property, including payments commonly
+74 associated with real property ownership;”.
+75 (3) Paragraph (8) is amended to read as follows:
+76 “(8) The reasonable expenses due to the District under § 47-1363; and”.
+77 (4) A new paragraph (9) is added to read as follows:
+78 “(9) If judgment of foreclosure of the right of redemption of the sale is reopened
+79 or set aside, the reasonable compensation and reasonable expenses due to the trustee or to any
+80 other person (including an auctioneer) who provided services relating to the sale of the real
+81 property under § 47-1382.01 to the date the judgment is reopened or set aside.”.
+82 (g) D.C. Official Code § 47-1370 is amended as follows:
+83 (1) Subsection (b) is amended as follows:
+84 (A) Paragraph (2) is amended by striking the phrase “purchaser; or” and
+85 inserting the phrase “purchaser, subject to the requirements for issuance of a deed in § 47-1382;”
+86 in its place.
+87 (B) A new paragraph (2-A) is added to read as follows:
+88 “(2-A) Appoint a trustee to sell the property and distribute the proceeds pursuant
+4
+
+ENGROSSED ORIGINAL
+89 to § 47-1382.01; or”.
+90 (2) Subsection (c)(1) is amended as follows:
+91 (A) Subparagraph (E) is amended by striking the phrase “property; and”
+92 and inserting the phrase “property;” in its place.
+93 (B) Subparagraph (F) is amended by striking the semicolon and inserting
+94 the phrase “; and” in its place.
+95 (C) A new subparagraph (G) is added to read as follows:
+96 “(G) The right of an owner or interested party to redeem the real property
+97 by making the payments listed in § 47-1361(a).”.
+98 (h) D.C. Official Code § 47-1371 is amended as follows:
+99 (1) Subsection (b)(1)(B) is amended to read as follows:
+100 “(B) The legal title holder, if different from the record title holder and if
+101 known based on the search for defendants required by paragraph (2) of this subsection, including
+102 reasonably ascertainable heirs of a record or legal title holder known to be deceased for whom no
+103 estate was opened or personal representative appointed;”.
+104 (2) A new subsection (c) is added to read as follows:
+105 “(c) Where a record or legal title holder is known to be deceased and no estate was
+106 opened, the purchaser may petition to open a probate proceeding under Title 20.”.
+107 (i) D.C. Official Code § 47-1374(e)(1) is amended as follows:
+108 (1) The lead-in language is amended by striking the word “later” and inserting the
+5
+
+ENGROSSED ORIGINAL
+109 word “latest” in its place.
+110 (2) Subparagraph (A) is amended to read as follows:
+111 “(A) For any unimproved real property that abuts improved real property
+112 with common ownership, or for any improved real property that is Class 1A or 1B Property or
+113 Class 2 Property on the date of the tax sale, one year following the initial scheduling conference
+114 in the foreclosure action;”.
+115 (3) New subparagraphs (A-i) and (A-ii) are added to read as follows:
+116 “(A-i) For any unimproved real property that does not abut improved real
+117 property with common ownership on the date of the tax sale, 6 months following the initial
+118 scheduling conference in the foreclosure action;
+119 “(A-ii) For any improved real property that is Class 3 or 4 Property on the
+120 date of the tax sale, one year following the initial scheduling conference in the foreclosure
+121 action; or”.
+122 (j) D.C. Official Code § 47-1376 is amended as follows:
+123 (1) The section heading is amended by striking the phrase “answer.” and inserting
+124 the phrase “answer; claim for trustee sale.” in its place.
+125 (2) The existing text is designated as subsection (a).
+126 (3) New subsections (b) and(c) are added to read as follows:
+127 “(b)(1) For any real property that is not presumptively subject to a sale by a trustee under
+128 § 47-1382.01(a), an owner or interested party may, by answer, file a claim within 180 days of
+6
+
+ENGROSSED ORIGINAL
+129 being served, or 30 days of being served in the case of real property sold under § 47-1353(b),
+130 that a trustee sale conducted pursuant to § 47-1382.01 is required by alleging facts sufficient to
+131 establish a reasonable likelihood that a sale conducted pursuant to § 47-1382.01 would result in a
+132 distribution under § 47-1382.01(d)(4).
+133 “(2)(A) The owner or interested party shall bear the burden of establishing, by a
+134 preponderance of the evidence, a reasonable likelihood that a trustee sale under § 47-1382.01
+135 would result in a distribution under § 47-1382.01(d)(4). In determining whether the burden has
+136 been satisfied, the Court may consider the most recent assessed value, an appraisal, a broker
+137 price opinion, evidence submitted by any party, and other competent evidence.
+138 “(B) If the burden in subparagraph (A) of this paragraph is not satisfied, §
+139 47-1382 shall apply to the judgment foreclosing the right of redemption.
+140 “(3) Failure to file an answer pursuant to paragraph (1) of this subsection shall not
+141 waive an owner or interested party’s right to claim any remaining surplus in the property after
+142 the purchaser pays the amounts required to obtain a deed under § 47-1382.
+143 “(c) For any real property that is presumptively subject to sale by a trustee under § 47-
+144 1382.01(a), the purchaser may, by motion, rebut the presumption by establishing through a
+145 preponderance of the evidence that a trustee sale under § 47-1382.01 would not result in a
+146 distribution under § 47-1382.01(d)(4). If the purchaser succeeds in rebutting the presumption, §
+147 47-1382 shall apply to the judgment foreclosing the right of redemption. In determining whether
+148 the burden has been satisfied, the Court may consider the most recent assessed value, an
+7
+
+ENGROSSED ORIGINAL
+149 appraisal, a broker price opinion, evidence submitted by any party, and other competent
+150 evidence.”.
+151 (k) D.C. Official Code § 47-1377(a) is amended as follows:
+152 (1) Paragraph (1) is amended as follows:
+153 (A) Subparagraph (A) is amended as follows:
+154 (i) Sub-subparagraph (i) is amended by striking the phrase “$50”
+155 and inserting the phrase “$75” in its place.
+156 (ii) Sub-subparagraph (iii) is amended by striking the phrase
+157 “$300” and inserting the phrase “$425” in its place.
+158 (B) Subparagraph (B) is amended as follows:
+159 (i) Sub-subparagraph (i) is amended as follows:
+160 “(I) The lead-in language is amended by striking the phrase
+161 “attorneys’ fees” and inserting the phrase “attorney’s fees, subject to the cost-of-living
+162 adjustment provided for in paragraph (3) of this subsection, applied as of the date of the tax sale”
+163 in its place.
+164 (II) Sub-sub-subparagraphs (I) and (II) are amended to read
+165 as follows:
+166 “(I) In a case in which the property is redeemed before the
+167 3rd status hearing, reasonable attorneys’ fees not to exceed $2,100;
+168 “(II) In a case requiring 3 or more status hearings,
+8
+
+ENGROSSED ORIGINAL
+169 reasonable attorneys’ fees not to exceed $2,100 plus $100 for the 3rd status hearing and each
+170 additional status hearing thereafter;”.
+171 (III) Sub-sub-subparagraph (III) is amended by striking the
+172 phrase “$300” and inserting the phrase “$425” in its place.
+173 (IV) New sub-sub-subparagraphs (IV) through (VI) are
+174 added to read as follows:
+175 “(IV) For each motion filed by an owner or interested party
+176 where the purchaser files an opposition and substantially prevails, additional attorneys’ fees in
+177 the amount of $425;
+178 “(V) For any foreclosure action where the purchaser
+179 substantially prevails in opposing a claim under § 47-1376(b)(1), additional attorneys’ fees in the
+180 amount of $425; and
+181 “(VI) For any foreclosure action where the purchaser files a
+182 motion under § 47-1376(c) that substantially prevails, additional attorneys’ fees in the amount of
+183 $425;”.
+184 (ii) Sub-subparagraph (ii) is amended as follows:
+185 (I) Strike the phrase “an action” and insert the phrase “a
+186 foreclosure action” in its place.
+187 (II) Strike the phrase “§ 47-1382.01(a), other” and insert
+188 the phrase “§ 47-1382.01(a) or in other court proceedings directly related to the purchaser
+9
+
+ENGROSSED ORIGINAL
+189 holding the certificate of sale or prosecuting the foreclosure action, other” in its place.
+190 (III) Strike the phrase “or where a purchaser” and insert the
+191 phrase “or if a purchaser” in its place.
+192 (IV) Strike the phrase “subsection (c)” and insert the phrase
+193 “subsection (d)” in its place.
+194 (iii) Sub-subparagraph (iii) is amended as follows:
+195 (I) The lead-in language is amended by striking the phrase
+196 “actually incurred” and inserting the phrase “actually and reasonably incurred” in its place.
+197 (II) Sub-sub-subparagraph (III) is amended by striking the
+198 phrase “$75” and inserting the phrase “$100” in its place.
+199 (III) Sub-sub-subparagraph (VII) is amended by striking
+200 the phrase “; and” and inserting a semicolon in its place.
+201 (IV) Sub-sub-subparagraph (VIII) is amended to read as
+202 follows:
+203 “(VIII) As approved by the court, expense for stabilization
+204 or conversion of, or to make safe and compliant with Chapter 31A of Title 42, the property or to
+205 comply with an action taken against the property by the Mayor in accordance with the applicable
+206 building, fire, health, or safety code;”.
+207 (V) New sub-sub-subparagraphs (IX) through (XIV) are
+208 added to read as follows:
+10
+
+ENGROSSED ORIGINAL
+209 “(IX) Filing fee charged by the Recorder of Deeds for
+210 recording a lis pendens;
+211 “(X) Fee charged to obtain a death certificate for a person
+212 named as a defendant under § 47-1371 (or who would be named if not deceased) and the
+213 person’s heirs who are deceased;
+214 “(XI) Fee for an heir search for a deceased person named as
+215 a defendant under § 47-1371 (or who would be named if not deceased) and the person’s heirs
+216 who are deceased;
+217 “(XII) Fees to comply with the Servicemembers Civil
+218 Relief Act;
+219 “(XIII) Fees for an appraisal or other property valuation
+220 obtained in connection with a claim under § 47-1376(b)(1) where the purchaser substantially
+221 prevails; and
+222 “(XIV) Fee for an appraisal or other property valuation
+223 obtained to establish a reasonable estimate of the market value of the real property in support of
+224 a motion under § 47-1376(c) that substantially prevails.”.
+225 (2) A new paragraph (3) is added to read as follows:
+226 “(3)(A) The caps on reasonable attorneys’ fees established by paragraph (1)(B)(i)
+227 of this subsection shall be increased annually, beginning on January 1, 2028, by a cost-of-living
+228 adjustment equal to the maximum reimbursable dollar amount of the reasonable attorneys’ fees,
+11
+
+ENGROSSED ORIGINAL
+229 multiplied by the difference between the Consumer Price Index for the preceding real property
+230 tax year and the Consumer Price Index for the real property tax year beginning October 1, 2025,
+231 divided by the Consumer Price Index for the real property tax year beginning October 1, 2025;
+232 provided, that if the adjustment does not result in a multiple of $25, it shall be rounded down to
+233 the next multiple of $25; provided further, that the adjustment in effect during the calendar year
+234 (before rounding down) shall not exceed 103% of the amount in effect for the prior year.
+235 “(B) For the purposes of subparagraph (A) of this paragraph, the Consumer Price
+236 Index for any real property tax year is the average of the Consumer Price Index for the
+237 Washington-Baltimore Metropolitan Statistical Area for all urban consumers published by the
+238 Department of Labor, or any successor index, as of the close of the 12-month period ending on
+239 September 30 of such real property tax year.”.
+240 (l) D.C. Official Code § 47-1379 is amended to read as follows:
+241 “§ 47–1379. Reopening judgments.
+242 “The Superior Court shall not reopen a judgment rendered in an action for foreclosure of
+243 the right of redemption, except on the grounds of lack of jurisdiction or fraud in the conduct of
+244 the action to foreclose. A motion under this section must be made within a reasonable time—and
+245 for the ground of constructive fraud in the conduct of the action to foreclose, within 6 months
+246 from the date of the judgment.”.
+247 (m) D.C. Official Code § 47-1380 is amended as follows:
+248 (1) Subsection (a) is amended to read as follows:
+12
+
+ENGROSSED ORIGINAL
+249 “(a) If the Superior Court shall set aside a sale, the amount required to redeem is the
+250 amount required by this chapter, as may be adjusted by the court.”.
+251 (2) Subsection (c) is amended as follows:
+252 (A) Paragraph (2) is amended by striking the semicolon and inserting the
+253 phrase “; and” in its place.
+254 (B) Paragraph (3) is amended by striking the phrase “; and” and inserting a
+255 period in its place.
+256 (C) Paragraph (4) is repealed.
+257 (3) A new subsection (e) is added to read as follows:
+258 “(e)(1) Except for fraud on the part of the purchaser, and subject to the limitations in
+259 paragraph (2) of this subsection, a motion to set aside a sale shall be filed no later than one year
+260 after the entry of a judgment of foreclosure of the right of redemption.
+261 “(2) Except for fraud on the part of the purchaser, a sale shall not be set aside
+262 where:
+263 “(A) The purchaser has made the payment for the deed under § 47-1382;
+264 or
+265 “(B) The trustee has a signed contract for the sale of the real property
+266 under § 47-1382.01.
+267 “(3) The purchaser shall immediately file notice in the foreclosure action upon
+268 making the payment for the deed under § 47-1382.
+13
+
+ENGROSSED ORIGINAL
+269 “(4) The trustee shall immediately file notice in the foreclosure action once there
+270 is a signed contract for the sale of the real property under § 47-1382.01. The trustee shall
+271 immediately file a second notice in the foreclosure action if the parties to the sale fail to
+272 complete it.”.
+273 (n) D.C. Official Code § 47-1382 is amended as follows:
+274 (1) Subsection (c) is amended by adding a new sentence at the end to read as
+275 follows: “The payment required by this subsection may be made no earlier than 30 days after the
+276 judgment of foreclosure of the right of redemption is entered by the Superior Court.”.
+277 (2) Subsection (d) is amended to read as follows:
+278 “(d) The deed shall be prepared and recorded by the Mayor.”.
+279 (3) Subsection (e) is amended by striking the phrase “a certified copy” and
+280 inserting the phrase “a copy” in its place.
+281 (4) Subsection (f) is amended as follows:
+282 (A) Paragraph (1) is amended by striking the phrase “30 days” and
+283 inserting the phrase “90 days” in its place.
+284 (B) Paragraph (2) is repealed.
+285 (C) A new paragraph (4) is added to read as follows:
+286 “(4) The filing of a motion under § 47-1379 or § 47-1380 shall toll the
+287 time for making the payment under this section until the motion is resolved.”.
+288 (5) Subsection (g) is amended to read as follows:
+14
+
+ENGROSSED ORIGINAL
+289 “(g)(1) Any surplus paid for a real property by a purchaser shall be applied against other
+290 taxes, interest thereon, and expenses owing on the real property for which a deed is sought if the
+291 application and timely balance payment shall result in the full payment required to obtain the
+292 deed. Any remaining surplus after the full payment required to obtain the deed shall be
+293 distributed to the person or entity entitled to the equity in the property as determined by the
+294 court.
+295 “(2) If a person entitled to a distribution under paragraph (1) of this subsection
+296 cannot be located, the funds shall be deposited into the court registry and subject to Chapter 1A
+297 of Title 41 for a period of two years, during which time the person entitled to the distribution
+298 may file a claim for the funds.”.
+299 (o) D.C. Official Code § 47-1382.01 is amended as follows:
+300 (1) Subsection (a) is amended to read as follows:
+301 “(a)(1) This section shall presumptively apply to any improved real property that is
+302 classified as Class 1A or 1B Property or Class 2 Property on the date of the tax sale; provided,
+303 that this section shall not presumptively apply to real property classified as Class 1A or 1B
+304 Property or Class 2 Property that is sold pursuant to § 47-1353(b). The purchaser shall bear the
+305 burden of establishing that this section is not applicable to the real property.
+306 (2) For all other real property, this section shall apply only if an owner or
+307 interested party asserts a claim under § 47-1376(b)(1) and the Court determines that the claimant
+308 has satisfied the burden required by that subsection.
+15
+
+ENGROSSED ORIGINAL
+309 “(a-1) This section shall not apply to real property where the purchaser rebuts the
+310 presumption under § 47-1376(c).”.
+311 (3) Subsection (d) is amended as follows:
+312 (A) Paragraph (3) is amended by striking the phrase “§ 47-1377” and
+313 inserting the phrase “§ 47-1361(a)(6A)” in its place.
+314 (B) Paragraph (4) is amended to read as follows:
+315 “(4) The remainder to the person or persons (including, when appropriate, a
+316 decedent’s estate) entitled to the balance, in proper proportion as determined by the trustee, or,
+317 when necessary, a court.”.
+318 (4) A new subsection (d-1) is added to read as follows:
+319 “(d-1) If a person entitled to a distribution under subsection (d)(4) of this section cannot
+320 be located, the funds shall be deposited into the court registry and subject to Chapter 1A of Title
+321 41 for a period of two years, during which time the person entitled to the distribution may file a
+322 claim for the funds.”.
+323 (5) Subsection (e)(2) is amended by striking the phrase “distribution or” and
+324 inserting the phrase “distribution of” in its place.
+325 (p) D.C. Official Code § 47-1383 is amended by striking the phrase “chapter is” and
+326 inserting the phrase “chapter or a trustee appointed under § 47-1382.01 is” in its place.
+327 Sec. 5. Fiscal impact statement.
+328 The Council adopts the fiscal impact statement of the in the committee report as the fiscal
+16
+
+ENGROSSED ORIGINAL
+329 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+330 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+331 Sec. 6. Effective date.
+332 This act shall take effect following approval by the Mayor (or in the event of veto by the
+333 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+334 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+335 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+17

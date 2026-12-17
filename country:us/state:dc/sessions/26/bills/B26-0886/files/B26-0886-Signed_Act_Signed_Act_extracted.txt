@@ -1,0 +1,109 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-508
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA.
+DECEMBER 23, 2026
+To amend, onan emergency basis, section 3aofthe Commercial Curbside Loading Zone
+Implementation Act of2009 to expand the definitionof“curbside space”; and to amend.
+Title 18 oftheDistrictofColumbia Municipal Regulations to establish acceptable |
+|
+payment methodsfor parking in Automated Curbside Management Enforcement System |
+zones and to make conformingamendments. |
+|
+BE ITENACTED BYTHE COUNCIL OF THE DISTRICT OF COLUMBIA, Thatthis
+act may be cited as the “Automated Curbside ManagementEnforcement System Emergency
+Amendment Act of2026”.
+Sec. 2. Section 3a(e)ofthe Commercial Curbside Loading Zone Implementation Act of
+2009, effectiveOctober2, 2026 (D.C. Law26-189; D.C. Official Code § 50-2653(e)), is
+amended to readas follows:
+“(e) Forthe purposesofthis section, theterm “curbside space” means:
+*(1) The space within astreetor road adjacent tothe curb designated forparking,
+picking up and dropping offpassengers, or loading and unloading goods; and
+“(2) Any adjacenttravel, bus, orbike lanes.”.
+Sec. 3. Title 18ofthe DistrictofColumbia Municipal Regulations (18 DCMR § 100et
+seq.), is amended as follows:
+(a) Section 2404 (18 DCMR § 2404) is amended as follows:
+(1) Subsection 2404.5 is amended by striking thephrase“Immediately after” and
+inserting the phrase “Exceptasprovided in §§ 2404.17 and 2404.18, immediately after”
+(2) Subsection 2404.7 is amended by striking thephrase“in §§ 2404.9, 2406.12,
+and 2406.18,”and inserting thephrase“in §§ 2404.9, 2404.17, 2404.18, 2406.12, and 2406.18,”
+in its place.
+(3) Newsubsections 2404.17, 2404.18, and 2404.19 are added to readasfollows:
+“2404.17Notwithstanding §§ 2404.5, 2404.6, 2404.7,and 2404.8, operatorsparking in
+an Automated Curbside ManagementEnforcement System zone shall pay forparking based on
+theamountoftime an operator is parked in the zone in oneofthe following ways:
+1
+
+ENROLLED ORIGINAL
+“(a) Online paymentafier receiving aninvoice issued by anautomatedcurbside
+managementenforcementsystem; or
+“(b)Automatic payment throughvehicle accountregistration.
+“2404.18 Ifan operatorhas chosen to pay viainvoice afterparking in anAutomated
+Curbside Management Enforcement System zone, theoperatorhas 30 days afterthe invoice’s
+mail date topay the invoice amount in full. Failure to pay the invoiceduringthis time will result
+ina Notice ofInfractionbeing issued forfailureto depositpayment and the operatorshall pay
+the corresponding fine set forth in § 2601.1.
+“2404.19Informationregarding the automatic paymentthrough vehicleaccount
+registration shal! beposted on DDOT’s website and on signage withinAutomated Curbside
+ManagementEnforcement System zone:
+(b) Subsection 9901.1 (18 DCMR § 9901.1) is amended by adding new definitions after
+thedefinition of“Autocycle”to read as follows:
+“Automated Curbside ManagementEnforcement System~a program that
+manages the use ofcurbsidespace through:
+“(a) Cameras, sensors, or othertechnology thatobtainand transmit real-time
+information regardingthe useofcurbside space;
+“(b) An automated payment system that can charge, invoice, orotherwise collect
+payment from individuals forthe lawful useofcurbside space: and
+“(c) The issuanceoffines orthe assessmentofpointsagainst individuals ortheir
+motorvehicles for the unlawful use ofcurbside space, including parking and othernon- moving
+violations.
+“Automated Curbside ManagementEnforcementSystem Zone -a blockface of
+roadway regulated inwhole orinpart byan Automated Curbside Management Enforcement
+System.”
+Sec. 4. Fiscal impact statement.
+‘The Council adopts the fiscal impact statementofthe Budget Directoras the fiscal impact
+statement required by section 4aofthe General Legislative Procedures Act of1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+Thisact shall take effectfollowing approval bythe Mayor(orin the eventofveto bythe
+Mayor, action by the Council to override the veto) and shall remain in effect for no longerthan
+90 days, as providedforemergency acts ofthe Council ofthe District ofColumbia in section
+
+ENROLLED ORIGINAL
+412(a)ofthe District of Columbia Home Rule Act, approved December24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+‘rman
+Councilofthe DistrictofColumbia
+UNSIGNED
+Mayor
+District ofColumbia
+DECEMBER 16, 2026
+
+COUNCILOFTHE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+Docket No. 825.0886
+[ ]ITEMON CONSENTCALENDAR,
+(x)ACTION FinalReading
+[X1VOTE DATE December1, 2026
+[x]voicevote Approves
+RECORDEDVOTE ON REQUEST Felder,andT.White
+ABSENT
+[ ]ROLLCALLVOTE~Resutt
+C ounc Member [aye [Nay| NV |aB [Rec|Councit Member [Aye |Nay| NV [AB [Rec| Counc Member [aye [Nay [NV [AB [Ree
+ChairmanMendelson} X Henderson x Pinto
+A llon Holtz x Silverman 4
+Bonds LewisGeorge | x T.White x
+F elder x Nadeau x
+Frumin x Parker x
+X-IndicateVote AB~ Absent NV--Present,NotVoting Roc-Recused
+CERTIFICATION RECORD
+‘SecretarytotheCounel

@@ -1,0 +1,240 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-324
+4
+5
+6 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+7
+8
+9
+10
+11 To amend Chapter 18 of Title 47 of the District of Columbia Official Code to allow a trade or
+12 business treated as a pass-through entity for federal income tax purposes and not subject
+13 to the District corporation franchise tax or unincorporated business franchise tax to elect
+14 to pay such taxes, to provide an individual income tax credit and a fiduciary income tax
+15 credit for the District corporation franchise tax or unincorporated business franchise taxes
+16 paid by such pass-through entities, to allow District residents, District trusts and District
+17 estates to claim a District income tax credit for their pro rata share of taxes paid by such
+18 pass-through entities to other taxing jurisdictions, and to require District residents
+19 claiming such credits to add-back the deduction claimed by such pass-through entities for
+20 taxes paid to the District or another taxing jurisdiction.
+21
+22 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+23 act may be cited as the “Pass-Through Entity Election and Tax Credit Amendment Act of 2026”.
+24 Sec. 2. Chapter 18 of Title 47 of the District of Columbia Official Code is amended to
+25 read as follows:
+26 The table of contents is amended as follows:
+27 (1) A new section designation is added to read as follows:
+28 “47-1807.16. Elective S corporation tax election.”.
+29 (2) A new section designation is added to read as follows:
+30 “47-1808.16. Elective unincorporated business tax election.”.
+31 (3) A new section designation is added to read as follows:
+1
+
+ENGROSSED ORIGINAL
+32 “47-1809.12. Credit for elective unincorporated business tax and elective S corporation
+33 tax paid.”.
+34 (b) Section 47-1803.02(a) is amended as follows:
+35 (1) Paragraph (1) is amended by adding a new subparagraph (D) to read as
+36 follows:
+37 “(D) For taxable years beginning after December 31, 2027, in computing
+38 District gross income, an individual who claims a credit under § 47-1806.04(h)(1) for taxes paid
+39 by an elective unincorporated business or elective S corporation on the individual’s distributive
+40 share of taxable income of an elective unincorporated business or an elective S corporation, or a
+41 resident trust or resident estate that claims a credit under § 47-1809.12 for taxes paid by an
+42 elective unincorporated business or elective S corporation on the resident trust’s or resident
+43 estate’s distributive share of taxable income of an elective unincorporated business or an elective
+44 S corporation shall add back the tax attributable to the distributive share of income paid by the
+45 elective unincorporated business or elective S corporation to the extent such tax reduced the
+46 federal taxable income of the individual, resident trust, or resident trust for the taxable year under
+47 the Internal Revenue Code of 1986.
+48 (2) Paragraph (2)(I) is amended by striking the phrase “the Mayor” both times it
+49 appears and inserting the phrase “the Chief Financial Officer.” in its place.
+50 (b) Section 47-1806.04 is amended as follows:
+51 (1) Subsection (a) is amended to read as follows:
+2
+
+ENGROSSED ORIGINAL
+52 “(a)(1)(A) The amount of tax payable under this subchapter by a resident of the District
+53 in respect to the taxable year shall be reduced by a credit equal to the amount of individual
+54 income tax such individual is required to pay and, in fact, has paid to any state, territory or
+55 possession of the United States, or political subdivision thereof, upon income attributable to such
+56 state, territory or possession of the United States, or political subdivision thereof, for such
+57 taxable year or portion thereof while concurrently a resident of the District.
+58 “(B) The credit provided under this subsection shall not exceed the
+59 proportion of the tax otherwise due under this chapter that the amount of the individual’s
+60 adjusted gross income received by the individual, or accrued to him if on an accrual basis,
+61 subject to tax in the other jurisdiction bears to his entire adjusted gross income received by the
+62 individual, or accrued to the individual, while the individual was concurrently a resident of the
+63 District.
+64 “(C) The credit provided by this subsection shall not be allowed against
+65 any tax imposed under §§ 47-1808.01 through 47-1808.06.
+66 “(2) Beginning with any taxable year after December 31, 1990, no franchise tax,
+67 license tax, excise tax, unincorporated business tax, occupation tax, or any tax characterized as
+68 such by the other taxing jurisdiction, even if applied to earned or business income, shall qualify
+69 as a credit under this section.
+3
+
+ENGROSSED ORIGINAL
+70 “(3) Notwithstanding any provision of paragraphs (1) and (2) of this subsection
+71 to the contrary, for taxable years beginning after December 31, 2027, a tax liability and payment
+72 shall qualify for the credit provided in paragraph (1) of this subsection; provided, that:
+73 “(A) The tax is paid by an unincorporated business, an S corporation, or
+74 any other entity treated as a pass-through entity for federal income tax purposes; and
+75 “(B) The resident of the District is a shareholder, member or owner of
+76 such entity and is allowed by the law of the other taxing jurisdiction to reduce the individual
+77 income tax liability of the shareholder, member or owner to that other taxing jurisdiction, either
+78 through application of:
+79 “(i) A credit for the tax paid by the entity, claimed pursuant to
+80 paragraph (4)(A) of this subsection on the pro rata share of income distributed to the shareholder,
+81 member, or owner; or
+82 “(ii) Exclusion of the income from the individual income tax base
+83 of the shareholder, member or owner to the extent the income was taxed to the entity by the other
+84 taxing jurisdiction.
+85 “(4) To qualify for the credit under this subsection, a resident must file their
+86 original or amended income tax returns in the manner and form prescribed by the Chief Financial
+87 Officer and include:
+88 “(A) With respect to any individual income tax paid in connection with a
+89 return directly filed by such individual in any state, territory or possession of the United States,
+4
+
+ENGROSSED ORIGINAL
+90 or political subdivision thereof, a copy of any tax return identifying the gross income taxed by,
+91 and the income taxes paid to, the other jurisdiction;
+92 “(B) With respect to any tax liability and payment eligible under
+93 paragraph (3) of this subsection, a schedule listing each jurisdiction in which the entity paid tax
+94 eligible for the credit under paragraph (3) of this subsection, along with the shareholder, member,
+95 or owner’s share of gross income taxed by each jurisdiction, and share of tax paid to each
+96 jurisdiction on behalf of the shareholder, member, or owner; and
+97 “(C) Any additional documents or substantiation required by the Chief
+98 Financial Officer.”
+99 (2) A new subsection (h) is added to read as follows:
+100 “(h)(1) For taxable years beginning after December 31, 2027, in the case of any
+101 individual who is a resident of the District entitled to the distributive share of trade or business
+102 net income that is from an elective unincorporated business, as defined in § 47-1808.01(b), or an
+103 elective S corporation, as defined in § 47-1807.01(1A), the amount of tax payable under this
+104 subchapter by a resident of the District in respect to the taxable year shall be reduced by a credit
+105 equal to the amount of tax imposed under subchapter VIII of this chapter, in the case of an
+106 elective unincorporated business, or subchapter VII of this chapter, in the case of an elective S
+107 corporation, on the resident’s pro rata distributive share of taxable income from the elective
+108 unincorporated business or elective S corporation.
+5
+
+ENGROSSED ORIGINAL
+109 “(2) The credit allowed under this subsection shall be nonrefundable to the
+110 resident claiming the credit.”.
+111 (d) Section 47-1807.01 is amended by adding a new paragraph (1A) to read as follows:
+112 “(1A) “Elective S corporation” means any S corporation making an election
+113 pursuant to § 47-1807.16.”.
+114 (e) A new section 47-1807.16 is added to read as follows:
+115 “§ 47-1807.16. Elective S corporation tax election.
+116 “(a) Any S corporation, not otherwise subject to tax under this subchapter, may make an
+117 election to be an elective S corporation subject to tax under this subchapter.
+118 “(b) The election shall be made in the form and manner as prescribed by the Chief
+119 Financial Officer on or before the fifteenth day of the first month after the close of the taxable
+120 year.
+121 “(c) The election shall be effective for the taxable year for which it is made and for all
+122 succeeding taxable years of the elective S corporation until the elective S corporation terminates
+123 the election. The termination must be made in form and the manner prescribed by the Chief
+124 Financial Officer and on or before the fifteenth day of the first month after the close of the last
+125 taxable year for which an election was made.
+126 “(d) Any elective S corporation shall be subject to tax as a corporation under this
+127 subchapter, except as follows:
+6
+
+ENGROSSED ORIGINAL
+128 “(1) The taxable income of an elective S corporation under this section shall only
+129 include amounts to the extent that they represent the pro rata distributive share of a resident
+130 owner’s income, income of resident estates, and income from any kind of property held in
+131 resident trusts, subject to tax under § 47-1806.03;
+132 “(2) The rate of tax imposed under this section shall be the top marginal District
+133 of Columbia tax rate for individuals under § 47-1806.03 applied to the sum of each individual
+134 resident member’s, resident estate’s, and resident trust’s distributive share or pro rata share of the
+135 elective S corporation’s taxable income; and
+136 “(3) An elective S corporation shall not be eligible for any tax credits under this
+137 chapter.”.
+138 (f) Section 47-1808.01 is amended as follows:
+139 (1) The existing text is designated as subsection (a).
+140 (2) A new subsection (b) is added to read as follows:
+141 “(b) “Elective unincorporated business” means any trade or business making an election
+142 to be taxed as an unincorporated business pursuant to § 47-1808.16.”.
+143 (g) A new section 47-1808.16 is added to read as follows:
+144 “§ 47-1808.16. Elective unincorporated business tax election.
+145 “(a) Any trade or business that would constitute an “unincorporated business” taxable
+146 under this subchapter, but for the exclusion of the trade or business from the definition of the
+147 term “unincorporated business” pursuant to § 47-1808.01(1) through (6), or any trade or business
+7
+
+ENGROSSED ORIGINAL
+148 that is otherwise not subject to tax under this subchapter, may make an election to be taxable
+149 under this section.
+150 “(b) The election shall be made in the form and manner prescribed by the Chief Financial
+151 Officer on or before the fifteenth day of the first month after the close of the taxable year.
+152 “(c) The election shall be effective for the taxable year for which it is made and for all
+153 succeeding taxable years of the elective unincorporated business, until the elective
+154 unincorporated business terminates the election. The termination must be made in the form and
+155 manner prescribed by the Chief Financial Officer and on or before the fifteenth day of the first
+156 month after the close of the last taxable year for which an election was made.
+157 “(d) Any elective unincorporated business shall be subject to tax as an unincorporated
+158 business under this subchapter, except as follows:
+159 “(1) The taxable income” of an elective unincorporated business under this
+160 section shall only include amounts to the extent that they represent the pro rata distributive share
+161 of a resident owner’s income, income of resident estates, and income from any kind of property
+162 held in resident trusts, subject to tax under § 47-1806.03;
+163 “(2) The rate of tax imposed under this section shall be the top marginal District
+164 of Columbia tax rate for residents under § 47-1806.03 applied to the sum of each individual
+165 resident member’s, resident estate’s, and resident trust’s distributive share or pro rata share of the
+166 elective unincorporated business’s taxable income; and
+8
+
+ENGROSSED ORIGINAL
+167 “(3) An elective unincorporated business shall not be eligible for any tax credits
+168 under this chapter.”.
+169 (h) A new section 47-1809.12 is added to read as follows:
+170 “§ 47-1809.12. Credit for elective unincorporated business tax and elective S corporation
+171 tax paid.
+172 “(a) For taxable years beginning after December 31, 2027, in the case of any resident
+173 estate or resident trust of the District entitled to the distributive share of trade or business net
+174 income that is from an elective unincorporated business, as defined in § 47-1808.01(b), or an
+175 elective S corporation, as defined in § 47-1808.01(1A), the amount of tax imposed under this
+176 subchapter shall be reduced by a credit equal to the amount of tax imposed under subchapter VIII
+177 of this chapter, in the case of an elective unincorporated business, or subchapter VII of this
+178 chapter, in the case of an elective S corporation, on the resident estate’s or resident trust’s pro
+179 rata distributive share of taxable income from the elective unincorporated business or elective S
+180 corporation.
+181 “(2) The credit allowed under this subsection shall be nonrefundable to the
+182 resident estate or resident trust claiming the credit.”.
+183 Sec. 3. Applicability.
+184 (a) This act shall apply upon the date of inclusion of its fiscal effect in an approved
+185 budget and financial plan.
+186 (b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal effect in
+9
+
+ENGROSSED ORIGINAL
+187 an approved budget and financial plan and provide notice to the Budget Director of the Council
+188 of the certification.
+189 (c)(1) The Budget Director shall cause the notice of the certification to be published in
+190 the District of Columbia Register.
+191 (2) The date of publication of the notice of the certification shall not affect the
+192 applicability of this act.
+193 Sec. 4. Fiscal impact statement.
+194 The Council adopts the fiscal impact statement in the committee report as the fiscal
+195 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+196 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+197 Sec. 5. Effective date.
+198 This act shall take effect following approval by the Mayor (or in the event of veto by the
+199 Mayor, action by the Council to override the veto), and a 30-day period of congressional review
+200 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+201 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+10

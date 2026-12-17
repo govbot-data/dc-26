@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-325
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7
+8
+9
+10 To amend the Board of Ethics and Government Accountability Establishment and Comprehensive
+11 Ethics Reform Amendment Act of 2011 to clarify the Board’s ability to require certain
+12 individuals to file public financial disclosures.
+13
+14 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this act
+15 may be cited as the “Board of Ethics and Government Accountability Disclosure Clarification
+16 Amendment Act of 2026”.
+17
+18 Sec. 2. The Board of Ethics and Government Accountability Establishment and Comprehensive
+19 Ethics Reform Amendment Act of 2011, effective April 12, 2012 (D.C. Law 19-124; D.C. Official
+20 Code § 1-1161.01 et seq.), is amended as follows:
+21 (a) Section 224 (D.C. Official Code § 1-1162.25) is amended by inserting new subsections (a-
+22 1), (a-2), and (a-3) to read as follows:
+23 “(a-1) A public official shall not be required to file the public report described in subsection (a)
+24 of this section, provided that:
+25 “(1) The public official is a member of a board or commission that prepares its own
+26 financial disclosure filing, provided that:
+27 “(A) The board’s or commission’s disclosure filing includes all of the questions
+28 that the Board requires of other public filers; and
+29 “(B) The Board, upon its request, may access the filing for review;
+1
+
+ENGROSSED ORIGINAL
+30 “(2) The public official is a member of a board or commission that acts solely in an
+31 advisory capacity; the Board shall determine this through consultation with the board or commission
+32 or the executive director thereof; or
+33 “(3) The public official is required already to file a public report, as described in
+34 subsection (a) of this section, and has filed said report;
+35 “(a-2) Members of any regional board or commission shall not be required to file the public
+36 report described in subsection (a) of this section by virtue of participation on the regional board or
+37 commission.
+38 Sec. 3. Section 5710 of Title 3 of the District of Columbia Municipal Regulations (3 DCMR §
+39 5710) is repealed.
+40 Sec. 4. Fiscal impact statement.
+41 The Council adopts the fiscal impact statement of the Budget Director as the fiscal impact
+42 statement required by section 4a of the General Legislative Procedures Act of 1975, approved October
+43 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+44 Sec. 5. Effective date.
+45 This act shall take effect following approval by the Mayor (or in the event of veto by the
+46 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+47 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December 24,
+48 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+2
