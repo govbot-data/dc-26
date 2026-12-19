@@ -1,0 +1,211 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-510
+IN THECOUNCIL OF THE DISTRICTOFCOLUMBIA
+DECEMBER 16, 2026
+To enactthe Uniform Unregulated Child Custody Transfer Acttoregulate thetransferofthe
+custodyof child by aparent, guardian, orcustodian tosomeone beyond family members
+orotherspecified categoriesof individuals, toprohibit the useofadvertising or
+solicitation to identify aprospectivetransfereeofthe child, toprovide the Child and
+Family ServicesAgency and Attorney General forthe DistrictofColumbia withauthority
+to investigate violationsoftheact,to provide criminal penalties forviolatingtheact,
+prosecutable by the Attomey General, and forotherpurposes.
+BEIT ENACTED BYTHE COUNCILOF THE DISTRICT OF COLUMBIA, Thatthis
+act may be citedasthe “Uniform Unregulated Child Custody Transfer Actof2026”.
+Sec. 2. Title 16ofthe DistrictofColumbia Official Code is amended asfollows:
+(a)The tableofcontents isamended by addinga newchapterdesignation toread as
+follows:
+“37. Uniform Unregulated Child Custody TransferAct.”.
+(bA)new Chapter 57 isadded to read asfollow:
+“Chapter57. Uniform Unregulated Child Custody Transfer Act.
+“SubchapterI. General Provisions.
+“16-5701.01. Shorttitle.
+“16-5701.02 Definitions.
+“16-5701.03 Limitation onapplicability.
+“Subchapter Il. ProhibitionofUnregulated Custody Transfer
+“16-5702.01. Definitions
+*16-5702.02. Applicability
+“16-5702.03. Prohibitedcustody transfer.
+“16-5702.04. Authorityand responsibility ofChild andFamily Services Agency.
+“16-5702.05. Prohibited solicitingoradvertising.
+“16-5702.06, Enforcement
+“SubchapterIII. Miscellaneous Provisions.
+1
+
+ENROLLED ORIGINAL
+“16-5703.01. Uniformityofapplicationand construction
+“16-5703.02. Relationto Electronic Signatures in Global and National Commerce Act.
+“16-5703.02 Transitional provision.
+“Subchapter I. General Provisions.
+“§ 16-5701.01. Short title.
+“Thischaptermay becitedas the Uniform Unregulated ChildCustody TransferAct.
+“§ 16-5701.02. Definitions.
+Forpurposes ofthis chapter, theterm:
+“(1) “Child”meansanunemancipated individual who is less than 18yearsofage.
+“(2) “Child-placing agency”shall have the same meaning as provided in § 4-
+1402(a)). The term“child-placingagency” doesnotinclude a parent ofthe child.
+“(3)“Custody” meansthe exerciseofphysical careand supervisionofa child.
+“(4)“District”means the District ofColumbia.
+“(5)“Intercountry adoption” means an adoptionorplacement foradoption oaf
+child who resides in aforeign country at the timeof adoption orplacement. The term
+“intercountryadoption” includes an adoptionfinalized in the child’s countryofresidence orina
+state.
+“(6) “Parent”means an individual recognized as aparent underDistrict law.
+“(7) “Person” means an individual, estate, business or nonprofitentity, public
+corporation, government orgovernmental subdivision, agency, or instrumentality, or otherlegal
+entity.
+“(8) “Record”means information:
+“(A) Inscribedon atangible medium; or
+“(B) Stored in an electronic or other medium and retrievablein
+perceivable form,
+“(9) “State”means astateofthe United States, the District ofColumbia,Puerto
+Rico, theUnited States Virgin Islands, orany otherterritory orpossession subject to the
+jurisdictionof the United States. Theterm “state” includesa federally recognized Indian tribe.
+“§ 16-5701.03. Limitation on applicability.
+“This chapterdoesnotapply to custodyofan Indianchild,as that term is defined in
+section4(4)ofthe Indian Child Welfare Act of 1978, approved November 8, 1978 (92 Stat.
+3069; 25 U.S.C. § 1903(4)), to theextent custody isgoverned by the Indian Child WelfareActof
+1978, approvedNovember 8, 1978 (92 Stat. 3069; 25 U.S.C. § 1901 efseq.).
+“SubchapterII. ProhibitionofUnregulated Custody Transfer.
+“§ 16-5702.01. Definitions.
+“Forthe purposesofthis subchapter, the term:
+“(1) “Custodian”means acustodianunderDistrict law.
+“(2) “Guardian” means aperson recognized as aguardian underDistrict Law.
+“(3) “Intermediary”means aperson that assists or facilitates a transferofcustody
+2
+
+ENROLLED ORIGINAL
+ofa child, whetheror notforcompensation.
+“§ 16-5702.02. Applicability.
+“This subtitle doesnot apply to a transferof custodyof a child bya parent, guardian, or
+custodianofthechild to:
+“(1) A parentofthe child;
+*(2) A stepparentofthe child;
+(3)An adultwho is related to the child by blood, marriage,oradoption;
+“(4) An adultwho, at the timeofthe transfer, had aclose relationship withthe
+child ortheparent, guardian, orcustodianofthe child fora substantial period, andwhom the
+parent, custodian, orguardian reasonably believes, atthetimeofthetransfer,to be a fit custodian
+ofthe child; or
+“(5) An Indian custodian ofthe child, as defined insection4(6)ofthe Indian
+Child WelfareAct of1978, approvedNovember 8, 1978 (92 Stat. 3069;25 U.S.C. § 1903(6)).
+“§ 16-5702.03. Prohibited custody transfer.
+“(a) Exceptas provided in subsection (b) ofthis section, aparent, guardian, orcustodian
+oafchild oranindividual with whom achildhad beenplaced foradoption may not transfer
+custody ofthe child to anotherperson with the intent, at the time ofthe transfer, to abandonthe
+rightsand responsibilities concerningthe child.
+“(b)A parent, guardian, orcustodianof a childoran individual with whom achild has
+beenplaced foradoption may transfercustodyofthe childto another person with the intent, at
+the time oftransfer, to abandontherights and responsibilities concerning the childonly through:
+“(1) Adoption or guardianship;
+“@) Judicial awardofcustody;
+“(3) Placement by orthrough achild-placingagency; or
+“(4) § 4-1451.01 etseq.
+“(6) A person may not receive custodyoafchild, or act as an intermediary in atransferof
+custody ofachild,ifthe person knows or reasonably should knowthe transferviolates
+subsection(a)ofthissection. Thisprohibitiondoes notapplyifthe person, as soonas practicable
+afierthe transfer, notifies the Child and Family ServicesAgency, the Metropolitan Police
+Department, orAttomey Generalofthe DistrictofColumbiaofthe transferortakesappropriate
+action to establish custody undersubsection (b) ofthis section.
+“(d) Violationofthis section shall be amisdemeanor, punishable by imprisonment for up
+to 6 months andafineofup to $10,000.
+“(e) Violationofsubsection (a) ofthis section shall not beestablished solely because a
+parent, guardian,orcustodianwho transfers custody oaf childdoes notregaincustody
+“§ 16-5703.04. Authority andresponsibility ofChild and Family Services Agency.
+“(a) Ifthe Child and Family Services Agency (“CFSA”) has areasonable basis to believe
+that apersonhas transferred orwill transfercustodyof a child in violationof § 16-5702.03(a),
+CFSA may conduct anunregulatedtransferofchild custody homevisitandtake appropriate
+3
+
+ENROLLED ORIGINAL
+action toprotectthewelfare ofthe child.
+“() IfCFSAconducts a home visitfor a child adoptedorplaced throughan intercountry
+adoption, CFSAshall:
+“(1) Prepare a report on the welfare and plan forpermanentplacement ofthe
+child; and
+“(2) Providea copy to the United States DepartmentofState,
+“(©) This chapterdoes notprevent the CFSA from taking appropriate action underother
+District law.
+“§ 16-5702.05. Prohibited soliciting or advertising.
+“(a)A personmay not solicit or advertise to:
+“(1) Identify a personto which to makea transferof custody in violationof § 16-
+5702.03(a); or
+“(2) Identify a child fora transferof custody inviolationof § 16-5702.03(c).
+“(b) Violationofthis sectionshall be a misdemeanor, punishable by imprisonment for up
+to six months and a fine ofup to $10,000.
+“§ 16-5702.6. Enforcement.
+“The Attomey GeneraloftheDistrict of Columbiamay investigate a possible violation of
+this subchapterand take legal action as provided by District law.
+“Subchapter III. Miscellaneous Provisions.
+“§ 16-5703.01. Uniformity ofapplication and construction.
+“Inapplying andconstruingthis uniform act, a courtmay considerthepromotion of
+uniformity ofthe law amongjurisdictionsthatenact it.
+“§ 16-5703.02. Relation to Electronic Signatures in Global andNational Commerce Act.
+“Thischapter modifies, limits, or supersedes the Electronic Signatures in Global and
+National Commerce Act, approved June 30, 2000 (114 Stat. 464; 15 U.S.C. § 7001 er seq.), but
+does not modify, limit, or supersede 15 U.S.C. § 7001(c)),or authorize electronic delivery of any
+ofthese noticesdescribed in 15 U.S.C. § 7003(b)).
+“§ 16-5703.03. Transitional provision.
+“Subchapter IIof thischapter applies to:
+“(1) A transferof custody onorafter the effectivedateofthis chapter; and
+“(2) Solicitingoradvertisingonoraftertheeffectivedateofthis chapter.”,
+Sec. 3. Fiscal impact statement.
+‘The Council adopts the attached fiscal impact statement in the committee reportas the
+fiscal impactstatementrequired by section4aoftheGeneral Legislative Procedures Act of1975,
+approved October 16,2006 (120 Stat. 2038; D.C. Official Code § 1-1301.47a).
+Sec. 4. Effective date.
+
+ENROLLED ORIGINAL
+This actshall take effect following approval by theMayor (orin the eventofveto by the
+Mayor, action by theCouncil to override the veto) and a30-day period ofcongressional review
+as provided in section 602(c)(1)ofthe DistrictofColumbiaHome Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+airman
+Councilofthe District ofColumbia
+DECEMBER 16, 2026
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+Docket No. 826-0074
+[DC]ITEMONCONSENTCALENDAR
+(X]ACTION FirstReading,CC
+{X]VOTEDATE November10,2026
+[X]VOICEVOTE Approved
+RECORDED VOTE ONREQUEST
+ABSENT
+{.] ROLL CALLVOTE- Result
+(Counc Member [Aye [Nay|NV [AB [Ree|Counai Member [Aye |Nay [NV [AB [Ree] CouncilMember [aye [Nay] NV. JAB [Ree
+ChairmanMendelson] X Henderson | X Pinto
+‘Alen x Hott x Siverman
+Bonds x LewisGeowse_| x T.wite
+Felder x Nadeau x
+Frumin x Parker x
+X=Indicate Voto [AB Absent NY -Present,NotVoting Rec -Recused
+CERTIFICATION RECORD
+\ ja -&:
+Searelary totheCounc Date
+DocketNo. 826-0071
+[X)FTEMON CONSENTCALENDAR
+[XTACTION FinalReading,CC
+{X]VOTE DATE December1, 2026
+[X]VOICEVOTE Approved
+RECORDEDVOTE ONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE~Result
+‘CouncilMember Aye [Nay |NV [AB|Rec |Counci!Member |Aye |Nay|NV_|AB|Rec|Council Member_|Aye |Nay |NV_|AB|Rec
+ChairmanMendelson] x Henderson |X Pito x
+‘Allen x Hott x Silverman
+Bonds x Lewis George _| x white
+Felder x Nadeau x
+Feumin x Parker x
+X IndicateVote AB Absent NV Present,Not Voting RecRecused
+CERTIFICATION RECORD
+‘Secretarytothe Council

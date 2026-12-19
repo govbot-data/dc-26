@@ -1,0 +1,92 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-495
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7
+8
+9 To amend the Condominium Act of 1976 to clarify the minimum required coverages for
+10 condominium owners in the District; to increase the deductible responsibility for
+11 individual condominium owners
+12
+13 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+14 act may be cited as “Condominium Insurance Amendment Act of 2026”.
+15 Sec. 2. Section 310 of the Condominium Act of 1976, effective March 29, 1977 (D.C.
+16 Law 1-89; D.C. Official Code § 42-1903.10), is amended as follows:
+17 (a) Subsection (d-1) is amended to read as follows:
+18 “(d-1)(1) Each unit owner shall, to the extent reasonably available, obtain and keep in full
+19 force and effect, a condominium unit owner’s insurance policy. Such policy shall include:
+20 (A) Dwelling or Building Property Coverage of not less than $25,000 or
+21 such greater limit as is sufficient to repair and replace any improvements, betterments,
+22 alterations, and additions made by the current owner or acquired from any previous owner other
+23 than the declarant, or upgrades which are part of the unit when conveyed by the declarant, and
+24 which are the responsibility of the unit owner to insure when required to do so by the
+25 condominium's declaration or bylaws;
+1
+
+ENGROSSED ORIGINAL
+26 (B) A limit of coverage adequate to repair or replace a unit owner’s
+27 existing personal property;
+28 (C) Personal liability coverage of not less than $500,000;
+29 (D) A limit of additional living expense or loss of use coverage adequate
+30 to provide alternative housing for at least 12 months in the event the unit owner cannot live in the
+31 unit following a covered casualty event;
+32 (E) Loss assessment coverage of not less than $25,000; and
+33 (F) Coverage for the unit owners’ association’s property insurance
+34 deductible or any portion thereof written in compliance with subsection (j)(2); provided, that the
+35 executive board may increase the minimum amounts required under this subsection at a meeting
+36 properly noticed under this chapter.
+37 (2) All unit owner-obtained insurance policies shall contain a waiver of
+38 subrogation with respect to the unit owners’ association and its policies.
+39 (3) Each unit owner shall furnish evidence of insurance coverage to the unit
+40 owners’ Association annually, or more frequently if requested by the unit owners’ association. If
+41 a unit owner fails to obtain and maintain individual unit owners’ coverage, the unit owners’
+42 association shall have the right to obtain a policy on behalf of the unit owner, with deductible
+43 proceeds payable to unit owners’ association, and charge the annual premium cost to the unit
+44 owner as an assessment.
+2
+
+ENGROSSED ORIGINAL
+45 (2) Subsection (j) is amended to read as follows:
+46 “(j)(1) The bylaws shall specify insurance coverage and limits with respect to any
+47 insurance policy that may be required on the common elements.
+48 “(2) If the cause of any damage to or destruction of any portion of the
+49 condominium originates from a unit, the owner of the unit where the cause of the damage or
+50 destruction originates is responsible for the unit owners’ association’s property insurance
+51 deductible, or uncovered loss, not to exceed $25,000 (either in the aggregate or per unit), unless
+52 the governing documents allow for a higher deductible amount or impose liability for a higher
+53 amount or the entirety of the loss. If the cause of any damage to or destruction of any portion of
+54 the condominium originates from the common elements or from outside the building, the
+55 association’s property insurance deductible shall be a common expense. If a unit owner is
+56 responsible for the association's property insurance deductible or an uncovered loss up to
+57 $25,000, this amount shall be assessed against the owner's unit. Regardless of loss origination, if
+58 there is loss or damage that affects one or more units where the property policy includes a per
+59 unit deductible, the owner of each damaged unit shall be responsible for the deductible applied to
+60 that unit not to exceed $25,000.
+61 Sec. 3. Applicability
+62 This act shall apply as of one year after its effective date.
+3
+
+ENGROSSED ORIGINAL
+63 Sec. 4. Fiscal impact statement.
+64 The Council adopts the fiscal impact statement in the committee report as the fiscal
+65 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+66 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+67 Sec. 5. Effective date.
+68 This act shall take effect following approval by the Mayor (or in the event of veto by the
+69 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+70 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+71 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+4
