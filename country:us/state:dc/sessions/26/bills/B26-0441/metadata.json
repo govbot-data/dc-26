@@ -121,6 +121,29 @@
       "_processing": {
         "log_file_created": "2026-12-16T01:46:27Z"
       }
+    },
+    {
+      "description": "Signed by the Mayor and Enacted with Act Number A26-0513",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law",
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T11:31:41Z"
+      }
+    },
+    {
+      "description": "Returned from Mayor",
+      "date": "2026-12-18T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T11:31:41Z"
+      }
     }
   ],
   "sponsorships": [
@@ -231,6 +254,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Signed Act",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/60565/Signed_Act/B26-0441-Signed_Act.pdf?Id=252455",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -287,7 +321,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T01:46:27Z",
+    "logs_latest_update": "2026-12-19T11:31:41Z",
     "text_extraction_latest_update": "2026-12-16T01:47:12.950542Z",
     "text_extraction_from_logs_update": "2026-12-16T01:46:27Z"
   }

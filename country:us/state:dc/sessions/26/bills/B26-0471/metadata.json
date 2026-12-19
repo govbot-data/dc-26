@@ -88,11 +88,14 @@
       "related_entities": []
     },
     {
-      "description": "Public Hearing on B26-0471",
+      "description": "Public Hearing on B26-0471 View Public Hearing Record",
       "date": "2026-12-10T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
-      "related_entities": []
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T11:31:41Z"
+      }
     }
   ],
   "sponsorships": [
@@ -146,6 +149,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Public Hearing on B26-0471 View Public Hearing Record",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/60747/Hearing_Record/B26-0471-Hearing_Record1.pdf?Id=252492",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -167,7 +181,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:46:59Z",
+    "logs_latest_update": "2026-12-19T11:31:41Z",
     "text_extraction_latest_update": "2026-12-12T16:40:45.209435Z",
     "text_extraction_from_logs_update": "2026-11-27T20:46:59Z"
   }
