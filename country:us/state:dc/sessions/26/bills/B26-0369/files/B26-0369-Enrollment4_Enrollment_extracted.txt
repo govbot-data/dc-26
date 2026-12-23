@@ -1,0 +1,405 @@
+Title: 
+Official Title: 
+Source: versions - Enrollment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+________________
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+________________
+To amend Title 25 of the District of Columbia Official Code to add definitions for the terms
+“abutting property”, “noise”, “sidewalk café”, and “summer garden”, to require a licensee
+to designate the location of a summer garden on its summer garden endorsement
+application, to modify the requirements for a group of persons and an association to have
+standing to protest a license, to confer standing to successor Advisory Neighborhood
+Commissions as a result of redistricting, to update the documents the Alcoholic Beverage
+and Cannabis Administration is to make available to include a copy of a noise complaint,
+to clarify that the Alcoholic Beverage and Cannabis Board may limit a licensee’s hours of
+operation and permitted hours for entertainment, sidewalk café, and summer garden
+endorsements, to add a new section regarding the requirements for the submission,
+assessment, compilation, and reporting of noise complaints and to clarify which
+complaints the Alcoholic Beverage and Cannabis Administration has jurisdiction to
+enforce, to modify the scope of a noise violation and codify how the Alcoholic Beverage
+and Cannabis Administration is to assess complaints for a noise violation, to require the
+Mayor to establish a nightlife noise balance plan, to update and remove expired
+provisions from the civil penalty rulemaking review process, to establish a separate fine
+schedule for noise violations, to allow the Alcoholic Beverage and Cannabis Board to
+suspend a liquor license and place restrictions on the hours of an endorsement for a 4th or
+subsequent noise violation within a 2-year period, and to establish requirements for
+licensed establishments that receive first noise violations; and to amend the Harmonious
+Living Amendment Act of 2024 to expand the term “activity area”, to update the content
+and timeline for the sound level reduction design guidelines and requirements
+rulemaking, to update when the owner of a residential property or dwelling unit located
+in an entertainment area or activity area shall make sound level disclosures, to authorize
+the Mayor to establish the soundproofing upgrades grant program, and to update the
+applicability of that act.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+act may be cited as the “Nightlife Noise Balance Amendment Act of 2026”.
+1
+
+ENROLLED ORIGINAL
+Sec. 2. Title 25 of the District of Columbia Official Code is amended as follows:
+(a) Chapter 1 is amended as follows:
+(1) Section 25-101 is amended as follows:
+(A) A new paragraph (2B) is added to read as follows:
+“(2B) “Abutting property” means a property where the property line has a
+boundary or boundary point in common with the property line of the licensed establishment.”.
+(B) A new paragraph (33A) is added to read as follows:
+“(33A) “Noise” means sound:
+“(A) Produced by:
+“(i) A mechanical device, machine, apparatus, or instrument for
+amplification of the human voice or music; or
+“(ii) A bell, horn, gong, whistle, drum, musical instrument, or other
+sound-making instrument or device; or
+“(B) That includes bass and similar sounds that are audible or generate
+vibrations or shaking even if not audible.”.
+(C) Paragraph (42) is amended to read as follows:
+“(42) “Residential district” means a district identified as residential by the zoning
+regulations and the official atlases of the Zoning Commission for the District of Columbia.”.
+(D) A new paragraph (47A) is added to read as follows:
+“(47A) “Sidewalk café” means the occupation of outdoor public space proximate
+to an establishment with an on-premises retailer’s license for the sale, service, and consumption
+of alcoholic beverages pursuant to the issuance of a sidewalk café endorsement issued by
+ABCA.”.
+(E) A new paragraph (50B) is added to read as follows:
+“(50B) “Summer garden” means the occupation of outdoor private space at the
+ground level, a mid-level, or the rooftop level, proximate to an establishment with an on-
+premises retailer’s license for the sale, service, and consumption of alcoholic beverages pursuant
+to the issuance of a summer garden endorsement issued by ABCA.”.
+(2) Section 25-113.01(c)(1) is amended by striking the phrase “or private space.”
+and inserting the phrase “or private space. The licensee shall designate on its application for a
+summer garden endorsement whether the summer garden is to be located at the ground level, a
+mid-level, or the rooftop level.” in its place.
+(b) Section 25-421(a)(5) is amended to read as follows:
+“(5) An association meeting the requirements of § 25-601(a)(3); provided, that the
+association has, at least 30 days before the Board’s receipt of the application, registered with
+ABCA by providing a copy of its charter and an e-mail or other electronic address in a form
+consistent with ABCA’s procedures.”.
+(c) Chapter 6 is amended as follows:
+(1) Section 25-601 is amended to read as follows:
+“§ 25-601. Standing to file protest against a license.
+2
+
+ENROLLED ORIGINAL
+“(a) The following persons may protest the issuance or renewal of a license, the approval
+of a substantial change in the nature of operation as determined by the Board under § 25-404, or
+the transfer of a license to a new location:
+“(1) An abutting property owner;
+“(2) A group of no fewer than 5 residents or property owners of the District who
+share common grounds for their protest and who each reside or own property within a 1,800-foot
+radius of the establishment;
+“(3) A civic, neighborhood, or citizens association incorporated under the laws of
+the District (“association”) located within the affected area; provided, that:
+“(A) The association has been certified by ABCA pursuant to subsection
+(a-1) of this section; and
+“(B) A protest resolution, documented on a form to be specified by
+ABCA, concerning the license application and specifying the person who may represent the
+interests of the association on matters related to the resolution has been duly approved in
+accordance with the association’s articles of incorporation or bylaws at a duly called meeting,
+with notice of the meeting given to the voting body and the applicant at least 7 days before the
+date of the meeting;
+“(4) An affected ANC;
+“(5) In the case of property owned by the District within a 600-foot radius of the
+establishment to be licensed, the Mayor;
+“(6) In the case of property owned by the United States within a 600-foot radius
+of the establishment to be licensed, the designated custodian of the property; or
+“(7) The Metropolitan Police Department District Commander in whose Police
+District the establishment resides, or such Commander’s designee.
+“(a-1)(1) In order to be eligible to protest under subsection (a)(3) of this section, an
+association’s standing shall be certified by ABCA upon submission of the protest resolution if it
+meets the requirements of this subsection. The association shall submit documents for
+certification in a form specified by ABCA and shall include:
+“(A) A map or written description of the boundaries of the association;
+“(B) Verification that membership in the association is open to all
+residents of the area defined in subparagraph (A) of this paragraph;
+“(C) A copy of the association’s articles of incorporation or bylaws; and
+“(D) The date of the meeting where the protest resolution was approved
+and the numbers of ayes, nays, and abstentions of the members present, certified by an
+appropriate officer of the association.
+“(2) On its own initiative, the Board may audit and suspend or revoke an
+association’s standing under this subsection.
+“(3) The Board shall publish, in a publicly accessible format, a list of all
+associations certified pursuant to this subsection.
+3
+
+ENROLLED ORIGINAL
+“(b) A person with a wholesaler’s license, manufacturer’s license, or retailer’s license
+may not protest the issuance or renewal of a license, the approval of a substantial change in the
+nature of operation, as determined by the Board under § 25-404, or the transfer of a license to a
+new location unless the person is an individual who resides in the neighborhood where the
+establishment is to be licensed and would otherwise have standing pursuant to subsection (a)(1)
+or (2) of this section.
+“(b-1) If the boundaries of an ANC are redrawn so that an applicant is located in the
+boundaries of a new ANC, the new ANC, upon the filing of a written request for standing with
+the Board, shall be entitled to standing as a party and participate as a protesting party in any
+pending protest that is active on the date that the applicant’s existing or proposed location was
+officially located within the new ANC’s boundaries unless the protest is resolved before the
+filing of the ANC’s motion for standing.
+“(c) For the purposes of this section, an application for a sidewalk café, streatery, or
+summer garden endorsement or license shall be considered to be a substantial change in
+operation.”.
+(2) Section 25-601.01 is amended to read as follows:
+“§ 25-601.01. Certain documents to be made available.
+“An ANC or an association meeting the requirements of § 25-601(a)(3) may request the
+following records from ABCA if ABCA or the Board possesses such records pursuant to this
+title:
+“(1) A copy of a contract to which a licensee is a party;
+“(2) An incident log kept by a licensee;
+“(3) A copy of a noise violation; or
+“(4) A similar document.”.
+(3) Section 25-609(b) is amended to read as follows:
+“(b) In the event that an affected ANC submits a settlement agreement to the Board on a
+protested license application, the Board, upon its approval of the settlement agreement, shall
+dismiss any protest of a group of no fewer than 5 residents or property owners meeting the
+requirements of § 25-601(a)(2). The Board shall not dismiss a protest filed by another affected
+ANC, an association meeting the requirements of § 25-601(a)(3), or an abutting property owner,
+upon the Board’s approval of an ANC’s settlement agreement submission.”.
+(d) Subchapter III of Chapter 7 is amended as follows:
+(1) The table of contents is amended as follows:
+(A) The section designation of section 25-724 is amended to read as
+follows:
+“25-724. Board authorized to further modify hours of operation, sale, service,
+consumption, and delivery.”.
+(B) A new section designation is added to read as follows:
+“25-724.01. Complaints about noise from licensed establishments.”.
+(C) The section designation of section 25-725 is amended to read
+4
+
+ENROLLED ORIGINAL
+as follows:
+“25-725. Noise from licensed establishments.”.
+(2) Section 25-724 is amended to read as follows:
+“§ 25-724. Board authorized to further modify hours of operation, sale, service,
+consumption, and delivery.
+“At the time of initial application or renewal of any class of license, the Board may
+further limit the hours of operation, sale, service, consumption, and delivery, including, as
+applicable, the hours for an entertainment, a sidewalk café, or a summer garden endorsement for
+a particular applicant:
+“(1) Based on the Board’s findings of fact, conclusions of law, and order
+following a protest hearing, or
+“(2) Under the terms of a settlement agreement.”.
+(3) A new section 25-724.01 is added to read as follows:
+“§ 25-724.01. Complaints about noise from licensed establishments.
+“(a)(1) A resident may submit a complaint to ABCA regarding noise from an
+establishment with an on-premises retailer’s license.
+“(2) ABCA shall maintain availability to receive complaints online or by phone
+until at least one hour after the end time for the legal sale of alcoholic beverages as set forth in §
+25-723.
+“(3) No later than one year after the applicability date of § 10-1185.01(d), ABCA
+shall restructure its complaint program required pursuant to paragraph (2) of this subsection to
+accommodate the submission of noise complaints through the District 311 system.
+“(b) ABCA shall have jurisdiction to enforce a noise complaint received pursuant to
+subsection (a) of this section that:
+“(1) Is made by a resident of a residential district; or
+“(2) Alleges noise by a licensed establishment that is subject to a noise-related
+provision in a settlement agreement.
+“(c) ABCA shall assess a noise complaint received pursuant to subsection (a) of this
+section as follows:
+“(1) For a noise complaint that ABCA has jurisdiction to enforce pursuant to
+subsection (b) of this section, assess whether the noise is in violation of § 25-725 or the noise is
+in violation of a noise-related provision in a settlement agreement.
+“(2) For a noise complaint that ABCA lacks jurisdiction to enforce pursuant to
+subsection (b) of this section, work in collaboration with District agencies and the Noise Task
+Force, established pursuant to § 25-725(d)(2)(A), to assess whether the noise is in violation of
+District law.
+“(d) ABCA shall maintain the following information about noise complaints that it has
+jurisdiction to enforce pursuant to subsection (b) of this section:
+“(1) The date, time, and complaint number of the complaint;
+5
+
+ENROLLED ORIGINAL
+“(2) The name, address, zone, email, and phone number of the licensed
+establishment that is the subject of the complaint;
+“(3) The name, address, zone, email, and phone number of the resident who
+submitted the complaint, if available;
+“(4) The nature of the complaint;
+“(5) Whether ABCA substantiated the complaint;
+“(6) If ABCA substantiated the complaint, whether the Board issued the licensed
+establishment a written warning or fine;
+“(7) If the licensed establishment was issued a written warning, the date that the
+Board issued the warning and the efforts that ABCA and the establishment made to mitigate the
+noise pursuant to § 25-830(l)(4);
+“(8) If the licensed establishment was issued a fine, the date that the fine was
+issued, the amount of the fine, and the date that the establishment paid the fine; and
+“(9) Whether ABCA notified the licensed establishment and the resident, if the
+resident provided its contact information, about the information provided in paragraphs (1)
+through (8) of this subsection.
+“(e) For noise complaints that ABCA has jurisdiction to enforce pursuant to subsection
+(b) of this section, ABCA shall:
+“(1) For a licensed establishment that is the subject of a noise complaint:
+“(A) Upon receipt of a noise complaint, notify the establishment and
+inform the manager on duty that a complaint has been received, provide the complaint number,
+and describe the nature of the complaint; and
+“(B) Notify the establishment of the results of any investigation that may
+result in a show cause hearing within 90 days as required by § 25-832; and
+“(2) For a resident who has submitted a non-anonymous noise complaint:
+“(A) Provide a complaint number upon receipt of the complaint; and
+“(B) Provide the disposition of the complaint within 72 hours of
+completion of its investigation.
+“(f) The following persons may access information about a noise complaint that ABCA
+has jurisdiction to enforce pursuant to subsection (b) of this section, including the issuance of a
+written warning as provided in § 25-830(l)(3):
+“(1) A licensed establishment that has received a noise complaint;
+“(2) A resident who submitted a non-anonymous complaint; and
+“(3) An affected ANC.
+“(g) Within 60 days after the effective date of this section, and each fiscal year thereafter,
+ABCA shall publish data on its website regarding the occurrence and enforcement of nightlife
+noise that it has jurisdiction to enforce pursuant to subsection (b) of this section. The data shall
+include the number of noise complaints disaggregated by:
+“(1) The number of anonymous and non-anonymous complaints;
+“(2) The ward and zone of the establishment that was the subject of the complaint;
+6
+
+ENROLLED ORIGINAL
+“(3) For non-anonymous complaints, the ward and zone of the resident who
+submitted the complaint;
+“(4) The license held by the establishment that was the subject of the complaint;
+and
+“(5) Whether the complaint resulted in a noise violation.”.
+(4) Section 25-725 is amended to read as follows:
+“§ 25-725. Noise from licensed establishments.
+“(a) The licensee under an on-premises retailer’s license shall not produce any noise of
+such intensity that it may be heard in the noise-restricted area of a resident of a residential
+district.
+“(b) In determining whether a licensed establishment is in violation of subsection (a) of
+this section, ABCA shall:
+“(1) Conduct a preliminary assessment of the noise complaint, including
+determining the licensed establishment’s hours of operation, the zone that the resident and
+establishment are located in, and whether the establishment is subject to a noise-related provision
+in a settlement agreement; and
+“(2) If ABCA has jurisdiction to enforce the noise complaint, conduct a noise
+investigation to assess whether:
+“(A) The establishment produced the noise that is the subject of the noise
+complaint;
+“(B) The noise is heard in the noise-restricted area; and
+“(C) The noise annoys or disturbs the peace, order, and quiet of a
+reasonable person.
+“(c) No later than 6 months after the effective date of this section, the Mayor shall, in
+consultation with District agencies and stakeholders, establish a nightlife noise balance plan to
+address nightlife noise throughout the District through measures including:
+“(1) Utilization of ABCA to enforce nightlife noise;
+“(2) Within 60 days after the establishment of the plan, establishment of the Noise
+Taskforce;
+“(3) Within 18 months after the establishment of the plan, a proposed rewrite of
+the District of Columbia Noise Control Act of 1977, effective March 16, 1978 (D.C. Law 2-53;
+20 DCMR passim); and
+“(4) Utilization of sound readers pursuant to § 10-1185.01(b).
+“(d) For the purposes of this section, the term “noise-restricted area” means:
+“(1) The building in which the resident who submitted the noise complaint
+resides, including a lobby, hallway, or other common area in the building; or
+“(2) If the property line of the residence of the resident who submitted the
+complaint is 50 feet or more from the property line of the establishment and the residence is a
+single-unit dwelling or other building without common areas, the property line of the residence.”.
+7
+
+ENROLLED ORIGINAL
+(e) Section 25-830 is amended as follows:
+(1) A new subsection (a-1) is added to read as follows:
+“(a-1) The Board may submit proposed amendments to the schedule of civil penalties for
+violations of this title to the Council for a 90-day period of review, including Saturdays,
+Sundays, holidays, and periods of Council recess. If the Council does not approve or disapprove,
+in whole or in part, the proposed regulations by resolution within the 90-day period of review,
+the regulations shall be deemed approved. The schedule of civil penalties, which shall be
+consistent with this title, shall replace all civil penalties, except as expressly provided in this
+title.”.
+(2) Subsection (e) is amended to read as follows:
+“(e) Except for an egregious violation, which the Board may define by rulemaking, a
+licensee shall not be found to be in violation of a first-time violation of §§ 25-725(a) or 25-781,
+unless the licensee has been given a written warning, received a citation for the violation, or had
+an enforcement proceeding before the Board, during the 4 years preceding the violation.”.
+(3) A new subsection (l) is added to read as follows:
+“(l)(1) The penalties for a violation of § 25-725(a) shall be no less than the following:
+“(A) For the first violation or a violation that occurs more than 2years
+after the most recent noise violation, which for the purposes of this subsection shall be
+considered a 1st violation, $1,000;
+“(B) For a 2nd violation that occurs within a 2-year period, $2,000;
+“(C) For a 3rd violation that occurs within a 3-year period, $4,000;
+“(D) For a 4th violation that occurs within a 4-year period, $6,000;
+“(E) For a 5th violation that occurs within a 4-year period, $8,000; and
+“(F) For a 6th or subsequent violation within a 4-year period, $10,000.
+“(2) For a 4th or subsequent violation of § 25-725(a) within a 2-year period, the
+Board may also suspend any alcoholic beverage license that the licensee holds at the premises
+for up to 10 consecutive days or place restrictions on, as applicable, the hours of the licensee’s
+entertainment endorsement, summer garden endorsement, or sidewalk café endorsement.
+“(3) Notwithstanding paragraph (1) of this subsection, a written warning shall be
+issued, in place of a fine, for a 1st violation of § 25-725(a), in which case that violation shall not
+be considered a 1st violation for the purposes of paragraph (1) of this subsection. A written
+warning shall include a description of the violation.
+“(4) A licensed establishment that receives a first violation, as provided in
+paragraph (1)(A) of this subsection, shall, within 60 days of receipt of the violation:
+“(A) Attend the new licensee and general public orientation class provided
+in § 25-212, if it has not already attended such class; and
+“(B) Engage with ABCA to mitigate the noise that was the subject of the
+first violation, including conducting sound level testing, consulting with an acoustical engineer to
+evaluate how loud sound can be played that is not in violation of subsection (a) of this section,
+hanging subwoofers, using a sound-limiting device to calibrate speakers to an appropriate level
+8
+
+ENROLLED ORIGINAL
+of sound, and assessing the establishment’s eligibility for a grant for soundproofing upgrades
+provided pursuant to § 6-1455.03.
+“(5) ABCA shall notify a resident who has made a non-anonymous complaint that
+ABCA issued a written warning to the establishment that was the subject of the complaint.
+“(6) A violation of § 25-725(a) shall be a secondary tier violation under the
+schedule of civil fines established by the Board.”.
+Sec. 3. The Harmonious Living Amendment Act of 2024 (D.C. Law 25-318, D.C.
+Official Code § 6-1455.01 et seq.) is amended as follows:
+(a) Section 2(1) (D.C. Official Code § 6-1455.01(1)) is amended to read as follows:
+“(1) “Activity area” includes:
+“(A) Any parcel or lot within, or with exterior boundaries abutting, the
+following zones as defined in Title 11 of the District of Columbia Municipal Regulations:
+“(i) ARTS-1 through ARTS-4;
+“(ii) MU-4 through MU-29;
+“(iii) NC-6 through NC-16;
+“(iv) D-1 through D-8; and
+“(v) Any Production, Distribution, and Repair (PDR) zone;
+“(B) Any successor zone district with development standards comparable
+to those established in subparagraph (A) of this paragraph, as determined by the Zoning
+Commission; and
+“(C) Any other zone districts or areas designated by the Mayor.”.
+(b) Section 3 (D.C. Official Code § 6-1455.02) is amended to read as follows:
+“Sec. 3. Sound level reduction design requirements rulemaking.
+“(a) No later than February 1, 2028, the Department of Buildings shall promulgate rules
+amending the Construction Codes to establish sound level reduction design requirements for any
+new residential property construction within an activity area or an entertainment area. Such
+requirements shall be based on the rating of building materials as set forth in the Classification
+for Rating Sound Insulation (ASTM E413), the Standard Classification for Rating Outdoor-
+Indoor Sound Attenuation (ASTM E1332), or another similar or successor standard.”.
+(c) The lead-in language of section 4(a) (D.C. Official Code § 6-1455.03(a)) is amended
+to read as follows:
+“(a) Beginning on January 1, 2028, the owner of a residential property or dwelling unit
+located in an entertainment area or activity area shall disclose to any purchaser or tenant of the
+residential property or dwelling unit:”.
+(d) Section 5(a) (D.C. Official Code § 6-1455.04(a)) is amended by striking the phrase
+“No later than one year after the applicability date of this act, the Mayor shall” and inserting the
+phrase “The Mayor is authorized to” in its place.
+(e) Section 7 is amended as follows:
+(1) Subsection (a) is amended to read as follows:
+9
+
+ENROLLED ORIGINAL
+“(a) Section 6 shall apply upon the date of inclusion of its fiscal effect in an approved
+budget and financial plan.”.
+(2) Subsection (c)(2) is amended by striking the phrase “this act” and inserting the
+phrase “the provision identified in subsection (a) of this section” in its place.
+Sec. 4. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+This act shall take effect following approval by the Mayor (or in the event of veto by the
+Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+___________________________________
+Chairman
+Council of the District of Columbia
+_________________________________
+Mayor
+District of Columbia
+10

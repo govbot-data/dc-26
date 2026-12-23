@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
@@ -48,7 +50,7 @@ Visual Markup Detected: true -- this document likely contains redline (strikethr
 40 to expand an exemption related to body-worn camera footage.
 41
 42 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
-43 act may be cited as the “Supporting Survivors of Omnibus Temporary Amendment Act of 2026”.
+43 act may be cited as the “Supporting Survivors Omnibus Temporary Amendment Act of 2026”.
 44 TITLE I. DEFINING ECONOMIC AND FINANCIAL ABUSE AND
 1
 
