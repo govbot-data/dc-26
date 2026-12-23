@@ -85,6 +85,28 @@
       "_processing": {
         "log_file_created": "2026-12-17T12:25:31Z"
       }
+    },
+    {
+      "description": "Returned from Mayor",
+      "date": "2026-12-22T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T12:53:44Z"
+      }
+    },
+    {
+      "description": "Enacted without Mayor's Signature with Act Number A26-0520",
+      "date": "2027-01-04T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T12:53:44Z"
+      }
     }
   ],
   "sponsorships": [
@@ -142,7 +164,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T12:00:02Z",
+    "logs_latest_update": "2026-12-23T12:53:44Z",
     "text_extraction_latest_update": "2026-12-18T12:00:43.644555Z",
     "text_extraction_from_logs_update": "2026-12-18T12:00:02Z"
   }

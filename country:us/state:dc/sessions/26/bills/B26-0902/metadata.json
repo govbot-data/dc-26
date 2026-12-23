@@ -36,6 +36,18 @@
       "_processing": {
         "log_file_created": "2026-12-11T22:15:10Z"
       }
+    },
+    {
+      "description": "First Reading",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-23T12:53:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -90,7 +102,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T22:15:10Z",
+    "logs_latest_update": "2026-12-23T12:53:43Z",
     "text_extraction_latest_update": "2026-12-12T17:02:47.523138Z",
     "text_extraction_from_logs_update": "2026-12-11T22:15:10Z"
   }
