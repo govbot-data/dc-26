@@ -150,6 +150,16 @@
       "_processing": {
         "log_file_created": "2026-12-19T11:31:42Z"
       }
+    },
+    {
+      "description": "Act A26-0515 Published in DC Register Vol 73 and Page 015914",
+      "date": "2026-12-25T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-28T14:30:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -263,7 +273,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T11:31:42Z",
+    "logs_latest_update": "2026-12-28T14:30:26Z",
     "text_extraction_latest_update": "2026-12-19T11:32:18.053217Z",
     "text_extraction_from_logs_update": "2026-12-19T11:31:42Z"
   }

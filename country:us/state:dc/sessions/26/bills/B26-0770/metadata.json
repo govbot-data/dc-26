@@ -139,6 +139,16 @@
       }
     },
     {
+      "description": "Act A26-0517 Published in DC Register Vol 73 and Page 015922",
+      "date": "2026-12-25T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-28T14:30:25Z"
+      }
+    },
+    {
       "description": "Enacted without Mayor's Signature with Act Number A26-0517",
       "date": "2026-12-31T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"executive\"}",
@@ -262,7 +272,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T11:31:41Z",
+    "logs_latest_update": "2026-12-28T14:30:25Z",
     "text_extraction_latest_update": "2026-12-19T11:32:47.681443Z",
     "text_extraction_from_logs_update": "2026-12-19T11:31:41Z"
   }
