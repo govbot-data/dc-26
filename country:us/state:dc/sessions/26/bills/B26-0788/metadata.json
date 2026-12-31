@@ -1,7 +1,7 @@
 {
   "legislative_session": "26",
   "identifier": "B26-0788",
-  "title": "Community Schools Grant Program Temporary Amendment Act of 2026",
+  "title": "Community Schools Task Force Temporary Amendment Act of 2026",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -134,7 +134,7 @@
       "note": "Introduction",
       "links": [
         {
-          "url": "https://lims.dccouncil.gov/downloads/LIMS/62522/Introduction/B26-0788-Introduction.pdf?Id=245879",
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62522/Introduction/B26-0788-Introduction.pdf?Id=252739",
           "media_type": "application/pdf"
         }
       ],
@@ -197,6 +197,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T21:38:41Z",
     "text_extraction_latest_update": "2026-12-12T17:03:42.500019Z",
-    "text_extraction_from_logs_update": "2026-11-27T21:38:41Z"
+    "text_extraction_from_logs_update": "2026-11-27T21:38:41Z",
+    "content_latest_update": "2026-12-31T13:41:32Z"
   }
 }
