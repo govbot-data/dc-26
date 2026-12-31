@@ -2,6 +2,8 @@ Title:
 Official Title: 
 Source: versions - Introduction
 Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 
 ================================================================================
 
@@ -26,7 +28,7 @@ Media Type: application/pdf
 19 the same.
 20
 21 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
-22 act may be cited as the “Community Schools Grant Program Emergency Amendment Act of
+22 act may be cited as the “Community Schools Task Force Emergency Amendment Act of
 23 2026”.
 24 Sec. 2. Section 403(i)(2) of the Community Schools Incentive Act of 2012, effective June
 25 19, 2012 (D.C. Law 19-142; D.C. Official Code § 38-754.03(i)(2)), is amended by striking the
