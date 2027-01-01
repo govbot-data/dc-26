@@ -48,6 +48,30 @@
       "_processing": {
         "log_file_created": "2026-12-19T11:31:41Z"
       }
+    },
+    {
+      "description": "Amendment (Pinto)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:06:01Z"
+      }
+    },
+    {
+      "description": "Amendment (Holtz)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:06:01Z"
+      }
     }
   ],
   "sponsorships": [
@@ -85,7 +109,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Amendment (Pinto)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63928/Meeting1/Amendment/B26-0893-Amendment2.pdf?Id=252775",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment (Holtz)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63928/Meeting1/Amendment/B26-0893-Amendment3.pdf?Id=252788",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -105,8 +152,9 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T11:31:41Z",
+    "logs_latest_update": "2027-01-01T14:06:01Z",
     "text_extraction_latest_update": "2026-12-19T11:33:01.028039Z",
-    "text_extraction_from_logs_update": "2026-12-19T11:31:41Z"
+    "text_extraction_from_logs_update": "2026-12-19T11:31:41Z",
+    "content_latest_update": "2027-01-01T14:06:01Z"
   }
 }

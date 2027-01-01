@@ -206,6 +206,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Committee Markup",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/60759/Committee_Report/B26-0484-Committee_Report1.pdf?Id=252765",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -229,6 +240,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-17T12:25:31Z",
     "text_extraction_latest_update": "2026-12-17T12:26:41.757365Z",
-    "text_extraction_from_logs_update": "2026-12-17T12:25:31Z"
+    "text_extraction_from_logs_update": "2026-12-17T12:25:31Z",
+    "content_latest_update": "2027-01-01T14:06:01Z"
   }
 }

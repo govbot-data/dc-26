@@ -126,6 +126,54 @@
       "_processing": {
         "log_file_created": "2026-12-19T11:31:41Z"
       }
+    },
+    {
+      "description": "Amendment in the Nature of a Substitute (Nadeau)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "substitution"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:06:01Z"
+      }
+    },
+    {
+      "description": "Amendment (Nadeau)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:06:01Z"
+      }
+    },
+    {
+      "description": "Amendment (Nadeau)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:06:01Z"
+      }
+    },
+    {
+      "description": "Amendment (Nadeau)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:06:01Z"
+      }
     }
   ],
   "sponsorships": [
@@ -181,6 +229,29 @@
         {
           "url": "https://lims.dccouncil.gov/downloads/LIMS/62588/Meeting1/Amendment/B26-0818-Amendment1.pdf?Id=251190",
           "media_type": "application/pdf"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62588/Meeting2/Amendment/B26-0818-Amendment2.pdf?Id=252783",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment (Nadeau)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62588/Meeting2/Amendment/B26-0818-Amendment3.pdf?Id=252780",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62588/Meeting2/Amendment/B26-0818-Amendment4.pdf?Id=252781",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62588/Meeting2/Amendment/B26-0818-Amendment5.pdf?Id=252782",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",
@@ -217,8 +288,9 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T11:31:41Z",
+    "logs_latest_update": "2027-01-01T14:06:01Z",
     "text_extraction_latest_update": "2026-12-19T11:32:31.824674Z",
-    "text_extraction_from_logs_update": "2026-12-19T11:31:41Z"
+    "text_extraction_from_logs_update": "2026-12-19T11:31:41Z",
+    "content_latest_update": "2027-01-01T14:06:01Z"
   }
 }

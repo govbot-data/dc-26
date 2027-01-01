@@ -352,6 +352,17 @@
       "classification": ""
     },
     {
+      "note": "Amendment (Holtz)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62622/Meeting2/Amendment/B26-0835-Amendment1.pdf?Id=252786",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Committee Markup",
       "links": [
         {
@@ -384,6 +395,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-30T13:17:31Z",
     "text_extraction_latest_update": "2026-12-30T13:18:28.069154Z",
-    "text_extraction_from_logs_update": "2026-12-30T13:17:31Z"
+    "text_extraction_from_logs_update": "2026-12-30T13:17:31Z",
+    "content_latest_update": "2027-01-01T14:06:00Z"
   }
 }

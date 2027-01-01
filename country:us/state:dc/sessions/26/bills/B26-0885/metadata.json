@@ -153,9 +153,32 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Signed Act",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63857/Signed_Act/B26-0885-Signed_Act.pdf?Id=252757",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Amendment (Bonds)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63857/Meeting2/Amendment/B26-0885-Amendment2.pdf?Id=252772",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -177,6 +200,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-23T12:53:44Z",
     "text_extraction_latest_update": "2026-12-23T12:55:25.412294Z",
-    "text_extraction_from_logs_update": "2026-12-23T12:53:44Z"
+    "text_extraction_from_logs_update": "2026-12-23T12:53:44Z",
+    "content_latest_update": "2027-01-01T14:06:01Z"
   }
 }

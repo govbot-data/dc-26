@@ -141,6 +141,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Signed Act",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/63789/Signed_Act/B26-0882-Signed_Act.pdf?Id=252758",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -165,6 +176,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-23T12:53:44Z",
     "text_extraction_latest_update": "2026-12-23T12:55:04.778135Z",
-    "text_extraction_from_logs_update": "2026-12-23T12:53:44Z"
+    "text_extraction_from_logs_update": "2026-12-23T12:53:44Z",
+    "content_latest_update": "2027-01-01T14:06:00Z"
   }
 }

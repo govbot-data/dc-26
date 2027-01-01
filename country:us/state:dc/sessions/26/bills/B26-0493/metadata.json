@@ -309,7 +309,7 @@
       "note": "Signed Act",
       "links": [
         {
-          "url": "https://lims.dccouncil.gov/downloads/LIMS/60774/Signed_Act/B26-0493-Signed_Act.pdf?Id=252438",
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/60774/Signed_Act/B26-0493-Signed_Act.pdf?Id=252759",
           "media_type": "application/pdf"
         }
       ],
@@ -384,6 +384,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-28T14:30:25Z",
     "text_extraction_latest_update": "2026-12-28T14:31:13.317364Z",
-    "text_extraction_from_logs_update": "2026-12-28T14:30:25Z"
+    "text_extraction_from_logs_update": "2026-12-28T14:30:25Z",
+    "content_latest_update": "2027-01-01T14:06:00Z"
   }
 }

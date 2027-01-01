@@ -190,6 +190,18 @@
       "_processing": {
         "log_file_created": "2026-12-19T11:31:41Z"
       }
+    },
+    {
+      "description": "Amendment (Nadeau)",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T14:06:00Z"
+      }
     }
   ],
   "sponsorships": [
@@ -285,6 +297,17 @@
       "classification": ""
     },
     {
+      "note": "Amendment (Nadeau)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/58171/Meeting2/Amendment/B26-0332-Amendment3.pdf?Id=252785",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Committee Markup",
       "links": [
         {
@@ -319,8 +342,9 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T11:31:41Z",
+    "logs_latest_update": "2027-01-01T14:06:00Z",
     "text_extraction_latest_update": "2026-12-19T11:33:00.454405Z",
-    "text_extraction_from_logs_update": "2026-12-19T11:31:41Z"
+    "text_extraction_from_logs_update": "2026-12-19T11:31:41Z",
+    "content_latest_update": "2027-01-01T14:06:00Z"
   }
 }

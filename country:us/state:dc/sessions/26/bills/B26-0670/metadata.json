@@ -250,6 +250,21 @@
         {
           "url": "https://lims.dccouncil.gov/downloads/LIMS/61738/Meeting1/Amendment/B26-0670-Amendment1.pdf?Id=251178",
           "media_type": "application/pdf"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/61738/Meeting2/Amendment/B26-0670-Amendment1.pdf?Id=252779",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment (Mendelson)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/61738/Meeting2/Amendment/B26-0670-Amendment2.pdf?Id=252773",
+          "media_type": "application/pdf"
         }
       ],
       "date": "",
@@ -288,6 +303,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-30T13:17:32Z",
     "text_extraction_latest_update": "2026-12-30T13:18:27.787127Z",
-    "text_extraction_from_logs_update": "2026-12-30T13:17:32Z"
+    "text_extraction_from_logs_update": "2026-12-30T13:17:32Z",
+    "content_latest_update": "2027-01-01T14:06:00Z"
   }
 }
