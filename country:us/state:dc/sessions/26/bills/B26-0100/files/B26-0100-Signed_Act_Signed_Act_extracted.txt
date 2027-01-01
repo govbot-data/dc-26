@@ -1,0 +1,255 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-518
+IN THE COUNCIL OF THEDISTRICTOF COLUMBIA
+DECEMBER 21, 2026
+To amend section 12ofthe Policemen and Firemen’sRetirement and Disability Act to establish
+a deferred retirementoptionprogramto allowretirement-eligibleFireand Emergency
+‘Management Services and Metropolitan PoliceDepartmentmembers to continue working
+forup to 36 months whileredirectingannuity payments to a notional account held intrust
+by the District ofColumbia Retirement Board.
+BEIT ENACTEDBY THECOUNCIL OFTHE DISTRICT OF COLUMBIA, Thatthis
+act may be cited as the “Deferred Retirement Option Program Amendment Act of2026”.
+See. 2. Section 12ofthe Policemen and Firemen’s Retirementand Disability Act,
+approved September 1, 1916 (39 Stat. 718; D.C. Official Code § 5-701 passim), is amended as
+follows:
+(a) Subsection (a) (D.C. Official Code § 5-701) isamended by adding anewparagraph
+(22)to read as follows:
+(22) The term “deferred retirement option program” means the retirement
+program established by subsection (h-1)(1) ofthis section.”.
+(b) Subsection (d) (D.C. Official Code § 5-706)isamended as follows:
+(1) Paragraph (1) is amended by striking thephrase “beginsafter October29,
+1996, In” and inserting thephrase “begins after October29, 1996;provided, that, for amember
+participating in thedeferredretirementoption program established by subsection (h-1)(1)ofthis
+section, deductions and withholdingshall be made inaccordance with paragraph (1A) ofthis
+subsection. In” in its place.
+(2) A newparagraph (1A) isadded to read as follows:
+“(1A) For eachmember participatingin thedeferred retirement option program
+established by subsection (h-1)(1) ofthis section, there shall be deducted and withheld from the
+member’s basic salary an amount equal to 4% ofsuchbasic salary. These deductions and
+withholdings shall be paid intothe DROP AdministrationFundestablished by subsection(h-
+1)Q)ofthis section.”,
+(c) Anew subsection(h-1) is added to read as follows:
+“DEFERRED RETIREMENTOPTION PROGRAM,
+1
+
+ENROLLED ORIGINAL
+“(h-1)(1) There is established adeferred retirement optionprogram (“DROP”) available
+to sworn employees ofthe Metropolitan Police Department and the Fire andEmergency Medical
+Services Departmentwho are otherwise eligible to voluntarily retire fromservice pursuant to
+subsection (h) ofthis section, Amembermay electtoparticipate inthe DROP by giving not less
+than 60 days’ written advanced notice to themember’s department stating themember's
+intention to participate in the DROP and thedate on whichthe memberintends to beginhis or
+herparticipation. During participation inthe DROP, a member shallbe consideredretired for
+purposesofcalculating the member’s annuity payment under subsection(h)ofthis section, but
+themember’s employmentshall continue until suchtime as themember’sparticipation in the
+DROP ceases.
+“(2)(A) There is established as anonlapsingfund the DROP AdministrationFund
+(“Fund”) which shall be administered by the District ofColumbia RetirementBoard in
+accordancewith subparagraph (C) ofthis paragraph.
+“(B) There shall be deposited into the Fund deductions andwithholdings
+from thebasicsalary ofmembers participatinginthe DROP asprovided in subsection (4)(1A) of
+‘this section,
+“(C) Money intheFund shall be used to pay operational costs to
+administerthe DROP, including personal services and IT infrastructure.
+“(D)(i) The money deposited into the Fundbutnotexpended ina fiscal
+year shall not revertto the unassigned fundbalanceoftheGeneral Fund ofthe District of
+Columbiaat theendof a fiscalyear, or at any other time.
+“(i) Subjectto authorization in an approvedbudget and financial
+plan, any funds appropriated in theFund shall be continually available without regard to fiscal
+year limitation.
+“(iii) Semiannually, by January 1 and July 1 ofeach year, the
+District ofColumbia Retirement Boardshallreportto the Council, the Mayor, and the Chief
+Financial Officer any funds expended or encumbered from the Fund andthe current balance of
+the Fund,
+“(3)(A) While participating inthe DROP, any annuitypayable toamember
+pursuant to subsection (h)ofthis section shall be deferred and held among theassetsofthe
+District ofColumbiaPolice Officers and Fire Fighters’ Retirement Fund established by section
+122(a) ofthe DistrictofColumbia Retirement Reform Act, approvedNovember 17, 1979 (93
+Stat. 866; D.C. Official Code§ 1-712(a)); provided, that such deferredannuity payments shall
+not accrue interest, investmentearnings, or anyotherreturn to the benefit oftheparticipant.
+Upon ceasingparticipationinthe DROP, thememberorhis orherdesignated beneficiary shall
+receive a distribution equal to the gross amountofthe deferred annuity paymentsthe member
+would have received hadthe memberseparated from service as ofthe date themember entered
+the DROP in alump sumor, atthe electionofthe member, in any othermannerconsistentwith
+Internal Revenue Service requirements,
+“(4) For DROP participants:
+
+ENROLLED ORIGINAL
+(A) The date ofseparationupon which the annuity providedpursuantto
+subsection (c)ofthis section is basedshallbe the calendar day priortothe commencementofthe
+member’sparticipation in the DROP.
+“(B) Forpurposesof determining creditableservice, the sick leave
+calculation computed pursuant to subsection (h)(4)ofthis section for a memberparticipating in
+the DROP shall becomputed asanamountequal to the total amountofthe member’s unused.
+sick leave hours as ofthe date themembercommencesparticipation in theDROP, offsetby the
+snumber ofhoursthat themembermay electto retain as sick leave duringthe duration ofthe
+member'sparticipation in the DROP. Sickleavethe member elects to retain underthis
+subparagraph shall be deducted fromthemember’s sick leavebalance as ofthedaythemember
+commencesparticipationinthe DROP; provided, that sick leavehoursshall continue to accrue
+for each subsequent bi-weekly pay periodin accordance with therates setforth in the applicable
+collective bargaining agreement, and any unused sick leaveupon themember's termination in
+the DROP shall be forfeited.
+“(C) Costofliving adjustments madepursuant to subsection (m)ofthis
+section shall beappliedto the annuity ofamemberas ifthememberhadvoluntarily retired
+pursuantto subsection (h) ofthis section as ofthe date the member beganparticipation inthe
+DROP.
+“(5) During participation in the DROP:
+“(A) A member shall be entitled to continue all existing benefits of
+employment underDistrictJaw; and
+“(B) A member shall benefit from any provision contained in acollective
+bargaining agreement enteredinto during the member’ participation in the DROP; except, that
+forthe purposes ofany retirementprovisions contained in acollective bargaining agreementthat
+were not in place as ofthedate the employee beganparticipation in the DROP,the employee
+shall betreated as having aretirement date as ofthedate the employeeenteredthe DROP.
+“(6)(A)@ A member'sparticipation intheDROP shall not exceed aperiodof36
+months, atwhichtimethe member shall cease employment with his or her employing
+department.
+“(ii) Notwithstanding sub-subparagraph (i) of this subparagraph, an
+individual who participated in the DROP may be rehired pursuant to sections 2 and 2aofthe
+RetiredPolice OfficerRedeploymentAmendment Act of1992, effective September 29, 1992
+(D.C, Law 9-163; D.C. Official Code §§ 5-761 and5-761.01), and section 2ofthe Retired Police
+Officer Public Schools Security Personnel DeploymentAmendment Act of 1994, effective July
+23, 1994 (D.C. Law 10-136; D.C. Official Code § 5-762), and, for such anindividual, theterms
+“police officer retired”, “police officerwho retired”, “retired police officer”, and “firefighter
+retired” insuch acts shall meananofficer thatceased employmentafter concludingparticipation
+inthe DROP.
+“(B)Amembermay ceaseparticipation in the DROP atany time by
+providing his orher department headwith 60 days’ advance writtennotice.
+3
+
+ENROLLED ORIGINAL
+“(C) Ifamemberparticipating in the DROP is involuntarily terminated,
+the member'sparticipationin the DROP shall cease.
+“(D) If amemberparticipating inthe DROP becomes eligible forbenefits
+due to disability undersubsection(f)ofthis section, themember’s participationintheDROP
+shall cease. Forpurposesofthe pension benefit calculatedunder subsection(f)ofthis section,
+the basic salary atthetime ofretirement is thebasic salary onthe day beforethememberbegan
+participating in the DROP.
+“(E) Ifa memberparticipating inthe DROP isretired from the service
+pursuant to subsection (h)(2)ofthis section,the member’sparticipation in the DROP shallcease
+asofthe date ofretirementunder subsection (h)(2) ofthis section.
+“(F) Ifamemberparticipating intheDROP becomeseligible for benefits
+dueto disabilityunder subsection (g)ofthis section, the member’s participation in theDROP
+shall cease. Forpurposes ofthepension benefitcalculated undersubsection(g) ofthis section,
+the basic salary atthetimeofretirementis the basic salary onthe day beforethe member began
+participating in the DROP.
+“(G) If amember dies whileparticipating inthe DROP, themembershall
+be deemedto have ceased participation in the DROP. Forpurposesof a survivor'spension
+benefitcalculated underthis section, thepay at the timeofdeath is the basic salary on the day
+beforethe memberbeganparticipating inthe DROP.
+“(H) Ifamemberparticipating in theDROP becomesentitled to medical
+leave pursuant to sections 623 and 624ofthe Fire and Police Medical Leave and Limited Duty
+Amendment Act of2004, effective September30, 2004 (D.C. Law 15-194; D.C. Official Code
+§§ 5-633 and 5-634), the member's participationinthe DROP shall cease, andthemember shall
+separate from employment aftera period of 120days on medical leave.
+“(7)(A) Anemployee eligible to participate inthe DROP shallnotapplyto
+participate in the DROP beforeJanuary 1, 2028.
+“(B) The Mayor shall coordinate implementation oftheDROP amongthe
+appropriate Districtagencies and theDistrict ofColumbiaRetirement Board to ensurethatthe
+program is operational by January 1, 2028.
+“(C)G@ As partofthe implementation required by subparagraph(B)ofthis
+paragraph, the Mayorshall review the requirementsofthe DROP and assistthe District and the
+DistrictofColumbiaRetirementBoard in developing the administrative and operational
+frameworknecessary to implementthe DROP.
+“Gi) The work conducted pursuantto sub-subparagraph (i) ofthis
+subparagraph shall include, as appropriate:
+“(D) Validationofthe program requirements established by
+this subsection and identification ofapplicable federal tax, retirement, and otherlegal
+requirements;
+“(11) Development ofprocedures governing application for,
+enrollmentin, participation in, and cessationofparticipationin the DROP;
+4
+
+ENROLLED ORIGINAL
+“(II Allocationofadministrativeresponsibilities among
+the District ofColumbiaRetirement Board, theDepartmentofHuman Resources, employing
+agencies, and other District agencies;
+“(IV) Developmentofnecessary forms, notices,payroll
+procedures, recordkeeping requirements, data exchanges, and benefit-processingprocedures; and
+“(V) Identification ofinformation-technology, accounting,
+and otheroperational changes necessary for the DistrictofColumbiaRetirement Board and
+District agencies to administertheDROP.
+“(D) Any experience study conducted by theDistrict ofColumbia
+Retirement Board concerning the actual experience and actuarial assumptions ofthe replacement
+retirement plans shall includeanevaluationofthe actuarial experience ofthe DROP and its
+effect onthe Police Officers andFire Fighters’ Retirement Fund.
+“(B)Nothing inthis paragraph shall be construed to alterthe authority of
+the DistrictofColumbia RetirementBoardto administerthe DROP orto manage and control the
+Police Officers and FireFighters’ Retirement Fund under applicablelaw.
+(@ Section 12(n)(5) (D.C. Official Code § 5-723(e)) is amendedby strikingthephrase
+“The provisions ofthis subsection shallnot apply to an annuitant employedby the District of
+Columbiagovernmentunderthe RetiredPolice Officer RedeploymentAmendment Actof1992
+ortheDetective AdviserAct of2004” and inserting the phrase “The provisions ofthis subsection
+shal! not apply to an annuitant employed by the District ofColumbia governmentunder the
+Retired Police Officer Redeployment Amendment Act of1992, the Detective AdviserActof
+2004, orpursuant tothe deferred retirement option program established by subsection(h-1) of
+this section” in itsplace.
+Sec. 3. Applicability.
+(a) This act shall apply upon thedateofinclusion ofits fiscal effect in an approved
+budget and financialplan.
+(b) The ChiefFinancial Officer shall certify the date ofthe inclusion ofthe fiscal effect in
+anapproved budgetand financial plan and provide noticeto the Budget Directorofthe Council
+ofthe certification.
+(c)(1) The Budget Directorshall causethenoticeofthe certification to be published in
+the Districtof Columbia Register.
+(2)The date ofpublicationofthe noticeofthe certification shall not affect the
+applicability ofthis act.
+Sec. 4. Fiscal impact statement,
+‘The Council adopts the fiscal impactstatement in the committee report as the fiscal
+impact statement requiredby section 4aofthe General Legislative Procedures Act of1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+
+ENROLLED ORIGINAL
+This actshall take effect following approval by the Mayor(orin the event ofveto by the i
+Mayor, action by the Council to overridetheveto) and a30-day period ofcongressional review
+as provided in section 602(c)(1)ofthe DistrictofColumbiaHomeRuleAct, approved December
+24, 1973 (87 Stat. 813; D.C. Official Cod§e 1-206.02(c)(1)).
+‘Chairman
+Council oftheDistrict ofColumbia
+APPROVED
+December 21,2026
+
+COUNCIL OFTHE DISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 826-0100
+[DG)ITEMONCONSENTCALENDAR
+[DXTACTION FirstReading,CC
+[UVOTEDATE Novemb1e0r,2026
+[VOICEvoTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE~ Resuit
+(ale iiber [ave [Nay [VIVA (|e council embet Agel Nay [NV un Nay [wv [AB [Ree
+ChairmanMendelson) x Henderson |x Pinto
+Aion x Hote x Siverman
+Bonds x Lewis George _| x T.wte
+Felder x Nadeau x
+Frain x Parker x
+X naeate Abaent ok:
+(CERTIFICATION RECORD
+DocketNo. 26-0100
+[ ITEMONCONSENTCALENDAR
+(DQACTION FinalReading
+DQVOTE DATE Decem1b,2e02r6
+[x1voiceVOTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE~Result
+| Gauncitmember iy) i lay|NV. AB
+ChairmanMendelson) X Henderson x Pinto
+x Holtz x Siverman
+x LewisGeorge |X White
+x x
+x
+CERTIFICATION RECORD

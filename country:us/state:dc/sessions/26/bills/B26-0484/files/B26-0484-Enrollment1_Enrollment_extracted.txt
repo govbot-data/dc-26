@@ -1,0 +1,90 @@
+Title: 
+Official Title: 
+Source: versions - Enrollment
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+_________________
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+_________________
+To amend Chapter 8 of Title 47 of the District of Columbia Official Code to allow taxpayers to
+opt into electronic correspondence for certain property tax communications, to limit the
+application of the 5 percent rule to real property classified as Class 1A and Class 1B
+Property, and to enable a letter of authorization to be valid for up to 3 consecutive tax
+years; and to amend Chapter 20 of Title 9 of the District of Columbia Municipal
+Regulations to clarify filing and response issuance deadlines for the Office of Tax and
+Revenue regarding cases before the Real Property Tax Appeals Commission.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+Act may be cited as the “Fairness and Accuracy in Real Property Tax Assessments Amendment
+Act of 2026”.
+Sec. 2. Chapter 8 of Title 47 of the District of Columbia Official Code is amended as
+follows:
+(a) Section 47-804 is amended to read as follows:
+“§ 47-804. Service of notice.
+“(a) Except as provided in subsection (b) of this section, notice shall be deemed to be
+properly served on the date when mailed by first class mail.
+“(b)(1) If requested by an owner or authorized representative, the Office of Tax and
+Revenue shall deliver to the owner and any authorized representative all communications
+described in this chapter electronically.
+“(2) An electronic notice sent pursuant to paragraph (1) of this subsection shall be
+deemed to be properly served on the date when sent electronically to the owner or authorized
+agent.”.
+(b) Section 47-825.01a is amended as follows:
+(1) Subsection (e) is amended as follows:
+(A) Paragraph (4)(C)(ii) is amended to read as follows:
+“(ii) The Commission shall raise or lower the estimated market
+value of any real property that is classified as Class 1A or Class 1B Property that it finds to be
+1
+
+ENROLLED ORIGINAL
+more than 5% above or below the estimated market value for any assessment appealed by an
+owner.”.
+(B) Paragraph (7)(A) is amended by striking the phrase “February 1” and
+inserting the phrase “March 1” in its place.
+(2) A new subsection (j-1) is added to read as follows:
+“(j-1)(1) An owner may sign and submit to the Office of Tax and Revenue a letter of
+agent authorization granting authority to a named individual to request and examine confidential
+records, to discuss any appeal, and to agree to and sign a binding stipulation agreement with the
+Office of Tax and Revenue regarding the ad valorem tax or assessment on a specific property at
+any time prior to filing a petition with the Tax Division of the Superior Court of the District of
+Columbia.
+“(2) A letter of authorization signed pursuant to paragraph (1) of this subsection
+may be valid for up to 3 consecutive tax years for the property in question; provided, that the
+owner may revoke the letter of agent authorization at any time by submitting written notice to the
+Office of Tax and Revenue.”.
+Sec. 3. Section 2009 of Title 9 of the District of Columbia Municipal Regulations (9
+DCMR § 2009) is amended as follows:
+(a) Subsection 2009.2 is amended to read as follows:
+“2009.2. Except as provided in § 2009.4, OTR shall file a response to the petition with
+the Commission at least seven (7) business days before the scheduled hearing or at least ten (10)
+business days before the scheduled hearing in a case involving single-family residential
+property.”.
+(b) Subsection 2009.3 is amended to read as follows:
+“2009.3. In a case involving a single-family residential property, OTR shall send the
+response electronically or by postal mail to the petitioner at least ten (10) business days before
+the hearing. In other cases, OTR shall make the response available to the petitioner for inspection
+and copying at least seven (7) business days before the hearing.”.
+Sec. 4. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+This act shall take effect following approval by the Mayor (or in the event of veto by the
+Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+2
+
+ENROLLED ORIGINAL
+as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+___________________________________
+Chairman
+Council of the District of Columbia
+_________________________________
+Mayor
+District of Columbia
+3

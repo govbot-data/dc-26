@@ -9,486 +9,526 @@ Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
 
 ENROLLED ORIGINAL
 ANACT
-ACT 26-500
-IN THECOUNCIL OF THE DISTRICTOF COLUMBIA
+D.C. ACT 26-500
+INTHE COUNCILOF THE DISTRICTOF COLUMBIA
 DECEMBER 15, 2026
-‘To amend section 106eoftheAttomey General forthe District ofColumbia Clarification and
-Elected Term AmendmentAct of2010 to removethe cap on money that may be
-deposited intothe Tenant ReceivershipAbatement Fund; to amend titleV ofthe
-Abatement and Condemnation of Nuisance Properties Omnibus AmendmentAct of2000
-to clarify grounds, notice, and proceduresforreceivership,clarify the powers and duties
-ofareceiver, establish cost recovery and lienmechanisms, and authorize tenant
-protections; to amend section 8ofthe ConstructionCodesApproval and Amendments
-‘Actof 1986to strengthen injunctive relief; and forother purposes.
-BE ITENACTED BYTHE COUNCILOF THE DISTRICTOF COLUMBIA, Thatthis
-act may be cited as the“Strengthening Tenant Receivership and Oversight for Neighborhood
-Growth (STRONG) HomesAmendmentActof2026”.
-Sec. 2. Section 106eof theAttorney General for the DistrictofColumbia Clarification
-and Elected TermAmendmentAct of2010, effectiveNovember 13, 2021 (D.C. Law24-45; D.C.
-Official Code § 1-301.86e), is amended toread as follows:
+‘To amend section 106eoftheAttorney General forthe District ofColumbia Clarificationand
+Blected TermAmendmentActof 2010toremove the cap onmoney that may be
+depositedintotheTenant Receivership AbatementFund; to amendtitle V ofthe
+Abatement and CondemnationofNuisance Properties OmnibusAmendmentActof2000
+toclarify grounds, notice, andprocedures forreceivership, clarify thepowers and duties
+ofareceiver, establish costrecovery and lien mechanisms, andauthorize tenant
+protections;to amend section 8 oftheConstruction CodesApprovalandAmendments
+Act of 1986 to strengtheninjunctive relief, and forotherpurposes.
+BEITENACTEDBYTHECOUNCILOF THE DISTRICTOFCOLUMBIA, Thatthis
+act maybecited asthe “Strengthening TenantReceivershipand OversightforNeighborhood
+Growth(STRONG) HomesAmendmentActof2026”.
+Sec. 2. Section 106e oftheAttorney GeneralfortheDistrictofColumbiaClarification
+and ElectedTermAmendmentAct of2010, effectiveNovember 13, 2021 (D.C. Law24-45; D.
+Official Code § 1-301.86e), is amended to read as follows:
 “Sec. 106e. Tenant ReceivershipAbatement Fund.
-“(a)Thereisestablished as aspecial fund theTenantReceivership Abatement Fund
-(“Fund”),which shall beadministered by theAttomey General inaccordancewith subsections
-(b) and (c)of this section.
-“(b) Funds from thefollowing sourcesshall bedeposited into the Fund:
-“(1) Funds from theAttorney General Restitution Fund, which theAttorney
-General may use to supply initial funding for,and to from time to time replenish, the Fund; and
-“(2) All funds recovered from ownersundersection 506(j)(2) oftheAbatement
-and CondemnationofNuisance PropertiesOmnibus AmendmentActof 2000, effective April 27,
-2001 (D.C. Law 13-281; D.C. Oficial Code § 42-3651.06()(2))..
-“(c) Money in the Fund shall be used to comply with orders issued by the SuperiorCourt
-oftheDistrictofColumbiaunder section 506(j)oftheAbatement and Condemnationof
-Nuisance Properties Omnibus AmendmentAct of2000, effectiveApril 27, 2001 (D.C. Law 13-
-281; D.C. Official Code § 42-3651.06())).
+“(a) There is established as aspecial fundthe ‘TenantReceivership Abatement Fund
+(“Fund”), which shall be administered by theAttorney General in accordance withsubsections
+(b) and (©) ofthis section.
+“(b) Funds from the following sourcesshall be deposited intothe Fund:
+“(1) Funds from theAttorney General RestitutionFund, which theAttomey
+General may useto supply initial funding for, and to from timeto time replenish, the Fund; and
+(2) All funds recovered from owners under section 506()(2) oftheAbatement
+and Condemnationof NuisanceProperties OmnibusAmendmentAct of2000, effectiveApril 27,
+2001 (D.C. Law 13-281; D.C. Official Code § 42-3651.06()(2))..
+“(c)Money in the Fund shall be used to comply with orders issued by the SuperiorCourt
+oftheDistrictofColumbiaunder section506(j)oftheAbatement and Condemnation of
+‘Nuisance Properties OmnibusAmendmentAct of2000, effectiveApril27, 2001 (D.C. Law 13-
+281; D.C. Official Code § 42-3651.06(j)).
 
 ENROLLED ORIGINAL
-“(@(1) The money deposited into the Fund but not expended in a fiscal year shall not
-revert to the unassigned fund balanceofthe General Fundofthe DistrictofColumbia atthe end
-ofa fiscalyear, or at any other time.
-“(2) Subjectto authorization in an approvedbudgetand financial plan, any funds
-appropriated in the Fund shall be continually available withoutregard to fiscal yearlimitation.”.
-Sec. 3. Title V oftheAbatement and CondemnationofNuisance Properties Omnibus
-AmendmentAct of2000, effectiveApril 27, 2001 (D.C. Law 13-281; D.C. Official Code § 42-
-3651.01 etseq.), is amended as follows:
-(a) Section 502 (D.C. Official Code § 42-3651.02) is amendedas follows:
-(1) Subsection (a)is amended as follows:
-(A) Paragraph (1) is amended by strikingthe phrase “Regulations orTitle
-12 ofthe DistrictofColumbia Municipal Regulations, orits equivalent,” and inserting the phrase
-“Regulations,Title 12 oftheDistrict ofColumbia Municipal Regulations, subtitle Boftitle III of
-theAirQualityAmendmentAct of2013, effective September 9, 2014 (D.C. Law20-135; D.C.
-Official Code § 8-241.01 ef seq.), and its implementing regulations, orany equivalent Districtor
-federal law orregulation,” in its place.
-(B) Paragraph (2) is amended as follows:
+“(@)(1) The money deposited into the Fund but notexpended in a fiscal year shall not
+revert to theunassigned find balance ofthe General Fundofthe District ofColumbia at the end
+ofa fiscal year, oratany other time.
+(2) Subjectto authorizationin an approved budgetand financial plan, any funds
+appropriated in the Fund shall be continually available without regard to fiscal year limitation”.
+Sec. 3. Title V ofthe Abatement andCondemnationofNuisance Properties Omnibus
+AmendmentAct of2000, effective April 27, 2001 (D.C. Law 13-281; D.C, Official Code § 42-
+3651.01 etseg.), is amended as follows:
+(a) Section $02 (D.C. Official Code § 42-3651.02) is amended as follows:
+(1) Subsection (a) is amended as follows:
+(A) Paragraph (1) is amendedby striking the phrase“Regulations or Title
+12 ofthe District ofColumbiaMunicipal Regulations, or its equivalent,” and inserting thephrase
+“Regulations,Title 12ofthe DistrictofColumbiaMunicipal Regulations, subtitleBoftitle IIT of
+theAir Quality AmendmentAct of2013, effective September 9, 2014 (D.C. Law20-135; D.C.
+Official Code § 8-241.01 erseq.), and its implementing regulations, or any equivalent District or
+federal lawor regulation,” in its place,
+(B) Paragraph (2) is amendedas follows:
 (i) Subparagraph (C) is amended by striking the phrase “; or” and
-inserting asemicolon in its place.
-(ii) Subparagraph (D) is amended by strikingthe period and
-insertingthe phrase “; or” inits place.
-(iii)A newsubparagraph (E) is added to read as follows:
-“(E) By email service on thepropertyowner, lessor, ormanager, orthe
-agent thereof, using any email address identified by thetaxrecords, business licenserecords, or
-business entity registration records, orotherwise provided orconfirmed by theproperty owner,
-lessor, or manager, or the agent thereof, to the Department ofBuildings, the Department of
-Licensing and Consumer Protection, orany other agency or instrumentality ofthe District.”.
-(2) Subsection (c)(2) isamended as follows:
-(A) Subparagraph (E) is amendedby striking the phrase “; or” and
-inserting asemicolon in its place.
-(B) New subparagraphs (E-i), (E-ii), (E-iii), (E-iv), and (E-v) are addedto
+inserting a semicolon in its place.
+(ii) Subparagraph (D) is amendedby striking theperiod and
+inserting the phrase“; or” in itsplace.
+(iii)Anew subparagraph (E) is added to read as follows:
+“(B) By email service onthe property owner, lessor, ormanager, orthe
+agentthereof, using any email address identified by thetax records, business license records, or
+business entity registrationrecords, or otherwiseprovided or confirmed by the property owner,
+lessor, ormanager, or the agentthereof,to theDepartmentofBuildings, the Department of
+Licensing and Consumer Protection, orany otheragency or instrumentalityofthe District.”.
+(2) Subsection (c)(2) is amended as follows:
+(A) Subparagraph (E) is amendedby striking thephrase “; or” and
+inserting asemicolon inits place.
+(B)Newsubparagraphs (E-i), (E-ii), (E-iii), (E-iv), and (B-v) areaddedto
 read as follows:
 “(E-i) Indoor mold contamination;
-“(E-ii) Inoperable cooking appliances or refrigerator,
-“(E-iii) Inadequate trashremoval;
-“(E-iv) Inoperableheat or air conditioning;
-“(E-v) Lackofelectric, gas, orwater service; or”
+“(B-ii) Inoperable cooking appliances or refrigerator;
+“(E-iii) Inadequate trash removal;
+“(E-iv) Inoperable heat or airconditioning:
+“(E-v) Lack ofelectric, gas, orwater service; or”.
 (b) Section 504(a)(1) (D.C. Official Code § 42-3651.04(a)(1)) is amended to read as
 follows:
 2
 
 ENROLLED ORIGINAL
-“(a)(1) After a petitionhas been filed undersection 503, the Courtshall expeditiously:
-“(A) Schedule thecase forahearingon any motion forpreliminary
-injunction filed with the petition; or
-“(B) Issue an orderrequiring theowner, agent, lessor, or manager, as
-respondent, to show cause why areceiver should not be appointed.”.
-(c) Section 505 (D.C. Official Code § 42-3651.05) isamended as follows:
-(1) Subsection(a) is amended toread as follows:
-“(a)(1)Aftera hearing, theCourtmay appointareceiver fora rental housing
-accommodationorcontinuethe appointmentofa receivermade ex parteifit finds thatthe
-petitioner hasproven, by apreponderance ofthe evidence, the existenceofthe grounds for
+“(a)(1) After apetition has been filed undersection 503, the Court shall expeditiously:
+“(A) Schedule the case forahearing onany motionforpreliminary
+injunctionfiledwith the petition; or
+“(B) Issue an order requiring theowner, agent, lessor, or manager, as
+respondent, to show cause why areceiver shouldnot be appointed.”.
+(c) Section 505 (D.C. Official Code § 42-3651.05) is amended as follows:
+(1) Subsection (a) is amendedto read as follows:
+“(a)(1) Aftera hearing, the Court may appoint areceiverfora rental housing
+accommodation or continue theappointmentof a receivermadeex parteif it finds thatthe
+petitionerhasproven, by a preponderanceofthe evidence, the existence ofthe grounds for
 receivership as set forth in section 502.
 “(2) The failureoftherespondentto comply with any preliminary injunction
-issued by the Court, or to make substantialprogressto comply withany futuredeadlinesin any
-preliminary injunction issued by the Court, shall create a rebuttable presumption in favorof
-appointmentofa receiver for therental housingaccommodation.
-“(3)Aspartof any order grantingareceivership, the Courtmay also enjoin the
-respondent from continuing any ofthe actions, practices, or patterns ofneglect atthe rental
-housing accommodation andatany otherrental accommodations owned, managed, or controlled
-by the respondent”.
-(2) Subsection(£) is amendedby adding a newparagraph (1A) to read as follows:
-“(1A)As partofany proceedingcommenced forthe appointmentof a receiver,
-the Court shall orderthat the respondent or any ownerofthe subjectrental housing
-accommodation,orboth, respond to financial disclosures requested by the petitioner to identify
-available funds to pay forthecostsofthe receivership.”.
-(3) Anew subsection (g) isaddedto read asfollows:
-“(@)(1) Inacase in which the Courthas appointed areceiver in response to a petition
-madepursuant to section 503, the Attorney General shall file for recordation a notice ofthe
-pendencyofthe action as provided by section 556a ofAn Act To establish a code oflaw forthe
-DistrictofColumbia, effective June 24, 2000 (D.C. Law 13-129; D.C. Official Code § 42-1207).
-(2) Inacase in whichthe Court hasauthorized thereceiverto sell the property or
-filea petitionto place the corporate owner into bankruptcy pursuant to section506, the notice
-shall include the order from the Court.”.
-(d) Section 506 (D.C. Official Code § 42-3651.06) is amended to readas follows:
-“Sec. 506. Powers and dutiesof a receiver.
-“(a) The Court shall issue an orderspecifying thepowers and duties ofthe receiver,
-whichmay include ordering the receiver to:
-“(1)Take charge ofthe operation andmanagementofthe rental housing
-accommodation and assumeall rightsto possess and use the building, fixtures, furnishings,
-records, and other related property andgoods that the owner or property manager would have if
-the receiverhad notbeen appointed; and
+issued by the Court, or to make substantial progressto comply with any future deadlines in any
+preliminary injunction issued by the Court, shall create a rebuttablepresumption in favor of
+appointmentof a receiver forthe rental housing accommodation.
+“(3) Aspart ofany ordergrantingareceivership, the Courtmay also enjoin the
+respondent from continuing anyofthe actions, practices, orpatternsof neglectatthe rental
+housing accommodationand atany otherrental accommodations owned, managed, or controlled
+by the respondent.”
+(2) Subsection (8) is amended by adding a newparagraph (1A) to read as follows:
+“(1A)As partofany proceeding commenced for the appointment ofareceiver,
+the Courtshall orderthatthe respondent or any ownerofthe subject rental housing
+accommodation, or both, respond to financial disclosures requested by the petitioner to identify
+available funds topay for the costsofthe receivership.”
+(3)Anewsubsection (g) is addedto read as follows:
+“(g)(1) Ina case inwhichthe Courthas appointeda receiver inresponse to apetition
+madepursuant to section 503, the Attorney General shall file for recordationa notice ofthe
+pendency oftheaction as provided by section 556a ofAnActTo establish acodeof law for the
+District ofColumbia, effectiveJune 24, 2000 (D.C. Law 13-129; D.C. Official Code § 42-1207).
+“(2) In acase in whichthe Courthas authorizedthereceiver to sellthe property or
+file a petition to place the corporate owner into bankruptcy pursuantto section 506, the notice
+shall include the order fromthe Court.”,
+(d) Section506 (D.C. Official Code § 42-3651.06) is amendedtoread as follows:
+“Sec. 506. Powers and dutiesof areceiver.
+“(a) The Court shall issue an order specifyingthe powers and duties ofthe receiver,
+whichmay include ordering the receiverto:
+“(1) Take charge oftheoperation and managementofthe rental housing
+accommodationand assume all rights topossess and use the building, fixtures, furnishings,
+records, andother related property and goods that the owneror property manager would have if
+the receiver had not been appointed; and
 3
 
 ENROLLED ORIGINAL
-“(2) Give noticeofthe receivership, in accordance with subsection (b) ofthis
-section, to the rental housing accommodation’stenants and employees, all public utility
-providers whomthe owner was responsible for paying before the appointmentofthereceiver,
-any holderofarecorded mortgage, deedoftrust, UCC security interest, or otherlien ofrecord
-againstthe property, any federal or local government agency orinstrumentality currently paying
-rents or providing otherpaymentsonbehalfofany tenant atthe rental housing accommodation,
-and any otherperson whom the Court orders shall receive notice:
-*(3) Have thepower to collect all rentsand payments for use and occupancy;
-“(4) Providethe Court, within 30 days following the issuance oftheorderof
-appointment, with aplan for therehabilitationoftherental housing accommodation, including
-the projected dateswhenall causes giving risetothe appointmentwill be abated anda financial
-forecast indicating how the rehabilitationwill bepaid for;
-“(5) Serve acopyofthe plan describedin paragraph(4)ofthis subsection upon
-‘the owner ofrecord, theAttorney General for the District ofColumbia, andthe tenantsofthe
-rental housing accommodation, or their representative;
-“(6) Report to the Court at leastonce every 3 months afterthe filingofthe report
-required under paragraph (4)ofthis subsection, describingthe progress made in abating the
-conditions giving rise to the appointment, updating the financial forecastforthe rehabilitation,
-anddescribing any changes in the condition ofthe rental housing accommodationthatmay
-change theproposed completion dates submitted underparagraph (4)ofthis subsection;
-*(7) Serve acopyofthe report described in paragraph (6)ofthis subsection upon
-the ownerofrecord, the Attorney General for the District ofColumbia, and the tenantsofthe
-rental housing accommodation, or theirrepresentative;
-“(8) Preserve all property andrecords with whichthereceiver has been entrusted;
+“(2) Give noticeofthe receivership, in accordancewith subsection (b)ofthis
+section, to the rental housing accommodation’s tenants and employees, all public utility
+providers whom the owner was responsible for paying before the appointment ofthereceiver,
+any holderof a recorded mortgage, deedoftrust, UCC security interest, orother lien ofrecord
+against the property, any federal or local governmentagency orinstrumentality currently paying
+rents or providingotherpayments on behalfofany tenantatthe rental housing accommodation,
+and any otherperson whom theCourt orders shall receivenotice;
+(3) Have the power to collect all rents andpayments for use and occupancy;
+«(4) Providethe Court, within 30 days followingthe issuance ofthe order of
+appointment, with aplanfortherehabilitationofthe rental housing accommodation, including
+theprojected dates when all causes givingriseto the appointmentwill be abatedand a financial
+forecast indicating how the rehabilitation will be paid for;
+“(5) Serve a copy oftheplan described inparagraph (4) ofthis subsection upon
+the ownerofrecord, theAttorney General for the District ofColumbia, andthetenants ofthe
+rentalhousing accommodation, ortheirrepresentative;
+“(6) Reportto the Courtat leastonce every 3 months afterthefilingofthe report
+required under paragraph (4) ofthis subsection, describing theprogress made in abating the
+conditions giving rise to the appointment, updating the financial forecast for the rehabilitation,
+and describing any changes inthecondition oftherental housing accommodationthatmay
+change the proposed completiondates submitted under paragraph (4) ofthis subsection;
+“(7) Serve a copyofthe reportdescribed in paragraph (6) ofthis subsection upon
+theowner ofrecord, theAttorney General forthe District ofColumbia, and thetenants ofthe
+rental housing accommodation, ortheirrepresentative;
+«(8) Preserve all property and records with whichthe receiverhas been entrusted;
 “(9)Assume all rights ofthe ownerto enforce oravoid termsof a lease, mortgage,
-securedtransactions, and any other contracts related to the rental housing accommodationand its
+securedtransactions, andany other contracts relatedtotherental housing accommodation and its
 operation; and
-“(10) Carry outany otherduties established by theCourt.
-“(b)The notice required by subsection (a)(2)ofthis section shall include, ataminimum,
-the following information in not less than 12-point type in both English and Spanish:
-“(1) The reasons forthe receivership;
-“(2)The identity ofthe receiver, and his orheraddress and telephone number;
-“(3)The receiver's responsibilities and duties;
-“(4)The anticipated durationofthereceivership; and
-“(5) Thatnotenant is requiredto moveas aresultofthe receivership.
-“(c) The receivershall, undertheplan described in subsection (a)(4)ofthis section, make
-payments in accordance with the following priorities:
-“(1)Asa first priority, using monthly rental income, to abate housing code
-violations ifabatementis requiredwithin 7 days ofserviceofnotice, and, afterabatementofthe
+(10) Carry out any other duties established bythe Court.
+“(b)Thenotice required by subsection (a)(2)ofthis section shall include, at a minimum,
+the following information in not less than 12-point type inboth English and Spanish:
+“(1)Thereasons forthereceivership;
+“(2)The identity ofthe receiver, andhis orher addressand telephone number;
+“(3)Thereceiver’sresponsibilitiesand duties;
+“(4) The anticipated duration ofthe receivership; and
+“(5) Thatnotenant is required to move as aresultofthe receivership.
+“(c) The receiver shall, under the plan described in subsection (a)(4)ofthis section, make
+payments in accordance withthe following priorities:
+“(1)As afirstpriority, usingmonthly rental income, to abatehousing code
+violations ifabatement is required within 7 days ofservice ofnotice, and, after abatementofthe
+4
 
 ENROLLED ORIGINAL
-conditions, to abate housing code violationsifabatement isrequired within 30 daysofservice of
+conditions,to abatehousing code violations ifabatementis required within 30 days of service of
 notice; and
-“(2) Asasecondpriority, for otherpurposes reasonably necessary in theordinary
-course ofbusiness oftheproperty, including maintenance and upkeep ofthe rental housing
-accommodation, paymentof utility bills, mortgages, and other debts,and paymentofthe
-receiver'sfee.
-“(d) The receiver shall not makecapital improvements to the property exceptthose
-necessaryto abate housing code violations.
-“(e)The receiver shall notenter into contracts thataffecttheownership oftheproperty,
-except as otherwise authorized by this section.
-“()Thereceiver, as well as any property manager orother person or entity hired by the
-receiver to assist with performing the receiver’s duties, shall be personally liableonly forhisor
-her acts ofgross negligence or intentional wrongdoing in carrying out the receivership.
-“(g)(1) Areceiver shall be entitled to a reasonable fee established by the Court and
-payable from the revenuesofthe rental housing accommodation, including any fees required to
-retaincounsel to represent the receiver in the receivershipaction.
-“(2)The receiver shall submit fee petitions to the Court for approval, either
-throughcounsel or throughtheAttorney General.
-“(3)An owner, asdefined in section 505(£)(2), shall be required to pay the
-receiver forall fees due during theperiodofthe receivership no laterthan 90 days afterthe Court
-approves each fee petition. Any fees unpaid as ofthat 90-day deadline shall incur interest at the
-rate of6% per annum during the firstyear, and 8%per annum duringany subsequentyears, until
-repaid. Thereceiver may petition the Court to convert the order intoa finaljudgment, and once
-theorder is so converted, the receivermay take actions to collect anyunpaid balance, usingall
-available collection methods authorized underDistrict orother applicable law.
-“(4)An owner's obligationtopay the receiver's feespursuant toparagraph (3) of
-this subsection shall automatically becomea lien on the owner’s real property asofthe90-day
-deadline established pursuant to paragraph(3) ofthis subsection.
-(5) A lien established pursuantto paragraph(4)ofthis subsection shall be a prior
-and preferred lienover all other liens or encumbrances on the real property, exceptliens for
-District ofColumbia taxes and District ofColumbia water charges, and a lien undersection 203
-oftheDepartment ofConsumerand RegulatoryAffairs Civil InfractionsAct of 1985, effective
-October 5, 1985 (D.C. Law 6-42; D.C. Official Code § 2-1802.03); provided, that any liens
-recorded by the District pursuant to subsection (j) ofthis sectionshallbe a priorand preferred
-lien over any lien recorded by the receiver.
-“(h) The receivermay apply forgrants, subsidies, and loans for the reolfdiistreessfed
-properties to the same extent as the owner oftherental housing accommodation.
-“()(1) Theowner, agent, manager, orlessor shall be enjoined, forthe duration ofthe
+“(2) As a secondpriority, for other purposes reasonably necessary inthe ordinary
+courseofbusinessofthe property, including maintenance and upkeepofthe rental housing
+accommodation, paymentofutility bills, mortgages, and otherdebts, and paymentofthe
+receiver's fee.
+“(d)The receiver shall notmake capital improvementsto theproperty exceptthose
+necessary to abate housingcode violations.
+“(e) Thereceiver shall not enterinto contracts that affectthe ownership oftheproperty,
+exceptas otherwise authorized by this section.
+“(©The receiver, aswell asany property manager or otherperson or entity hiredby the
+receiver to assist withperformingthe receiver’s duties, shallbepersonally liableonly for his or
+her acts ofgross negligence or intentionalwrongdoing in carryingout thereceivership.
+“(g)(1) Areceiver shall be entitled to a reasonable feeestablished by the Court and
+payable from the revenues oftherental housing accommodation, including any fees requiredto
+retain counsel to representthe receiverinthereceivership action.
+“(2) The receiver shall submit fee petitionsto theCourt forapproval, either
+through counselor through theAttorney General.
+“@) An owner, as defined in section 505(£)(2), shall be required to pay the
+receiver for all fees due during theperiodofthe receivership no later than 90 days afterthe Court
+approves each fee petition. Any fees unpaid asofthat 90-day deadline shall incur interestatthe
+rate of6% perannum duringthe firstyear, and 8% per annum during any subsequent years, until
+repaid. The receiver may petition the Court to converttheorderinto a final judgment, and once
+theorder is so converted, the receiver may take actionsto collect any unpaid balance, using all
+available collectionmethods authorizedunderDistrict orother applicable law.
+“(4)An owner'sobligationto paythereceiver's feespursuant to paragraph (3) of
+this subsection shall automatically becomea lien on the owner’s real property as ofthe 90-day
+deadline establishedpursuant to paragraph (3) ofthis subsection.
+#(5)A lienestablished pursuant to paragraph(4) ofthis subsection shall be aprior
+andpreferred lienover all other liens or encumbrances onthe realproperty, except liens for
+District ofColumbia taxes andDistrict ofColumbia watercharges, and a lienundersection 203
+ofthe DepartmentofConsumer and RegulatoryAffairs Civil InfractionsAct of 1985, effective
+October 5, 1985 (D.C. Law6-42; D.C. Official Code § 2-1802.03); provided, thatany liens
+recorded by the District pursuant to subsection (j) ofthis section shall be a prior and preferred
+lienover any lienrecorded by the receiver.
+“(b)The receivermay apply for grants, subsidies, and loans forthe reliefofdistressed
+properties to the sameextent as theownerofthe rental housing accommodation.
+“(i)(1) The owner, agent, manager, or lessor shall be enjoined, for theduration ofthe
 receivership, from:
 
-ENROLLED ORIGINAL
+ENROLLED ORIGINAL,
 “(A) Collectingrents and payments foruse and occupancy and shall
-immediately turn over any such rents and payments for use and occupancy received by the
-owner, agent, manager, lessor, orany agentthereofto the receiver; and
-“(B)Authorizing, implementing, or seeking any increase in rent charged
-for any unit at theproperty forthe durationof the receivership.
-(2) Following theterminationofthe receivership, the owner,agent, manager, or
-lessor shall not implement orseek any increase in rent charged forany unit at the property based
-on or to recover forany costsof the receivership, including the costs ofany and all repairsand
-abatements performed by the receiver.
-“@)(1) Ina case in which the courthas appointed a receiver in response to apetitionmade
+immediately turn over any such rents andpayments for use and occupancy received bythe
+‘owner, agent, manager, lessor, or any agentthereofto the receiver; and
+“(B) Authorizing, implementing, orseeking any increaseinrentcharged
+forany unitatthe property forthedurationofthe receivership.
+“(2) Following the terminationofthereceivership, theowner, agent, manager, or
+lessor shall not implementorseekany increase in rentcharged forany unitat the property based
+on or to recoverfor any costsofthe receivership, including the costs ofany and all repairs and
+abatementsperformed by the receiver.
+“@(1) Inacase in whichthe court has appointed areceiverinresponse to apetitionmade
 pursuantto section 503:
-“(A) The court may issue anorderauthorizing theAttorney General to
-supply funding to the receiver from any fundsavailable in theTenantReceivership Abatement
-Fund, established by section 106eoftheAttomey General forthe DistrictofColumbia
-Clarification and Elected TermAmendmentAct of2010, effectiveNovember 13, 2021 (D.C.
-Law 24-45; D.C. Official Code § 1-301.86e), for:
-“(i) Initial or emergency repairs;
-“(ii) Maintaining utilities, property management, security, or other
-critical services;
-“(ili) Relocating and maintaining any tenants displaced for initial
+“(A) The courtmay issue an order authorizing theAttorney General to
+supply funding to thereceiver from any funds available in the‘TenantReceivershipAbatement
+Fund, established by section 106¢ oftheAttorney General for the District ofColumbia
+Clarification and Elected TermAmendmentActof2010, effectiveNovember 13, 2021 (D.C.
+Law24-45; D.C. Official Code § 1-301.86e), for:
+“(Initial oremergency repairs;
+“(ii) Maintaining utilities,property management, security, orother
+ctitical services;
+“Gii) Relocating and maintaining any tenants displaced for initial
 or emergency repairs; or
-“(iv) Providing payment to the receiver forits reasonable fees:
-“(B) Ifthe court finds, afternotice and hearing, that theownerofrecord of
-the rental property currently lacks sufficient funds to pay forrehabilitation oftherental housing
-accommodation and that such funds cannot be feasibly and timely obtained through grants,
-subsidies, or loans, orthat the owner ofthe rental accommodation is refusing to pay for
-rehabilitationofthe rental housing accommodationorotherwise operating in bad faith, theCourt
-may extend the receivership in place under thistitle based on a showing ofdemonstrated need
-and authorize the receiver to:
-“(i Sell theproperty to an ownercapable ofmaintaining and,
+“(iv) Providing payment to thereceiverfor its reasonable fees;
+“(B)Ifthecourtfinds, afternotice and hearing, thatthe ownerofrecord of
+the rental property currently lacks sufficientfundsto pay forrehabilitation oftherental housing
+accommodationandthat such funds cannot be feasiblyandtimely obtained through grants,
+subsidies, orloans, or thatthe ownerofthe rental accommodationis refusingto pay for
+rehabilitation ofthe rental housing accommodation or otherwise operating inbad faith, theCourt
+may extend the receivership inplaceunderthistitle based on ashowing ofdemonstratedneed
+andauthorize the receiver to:
+“(i) Sell theproperty to anowner capable ofmaintaining and,
 where necessary, rehabilitating theproperty; or
-(ii)Ifthe owner is a District ofColumbia corporation orother
-entity, fle a petition inthe appropriate federal bankruptcy courtto place the corporateownerinto
-bankruptcy proceedings pursuant to, and in a manner consistent with, the federal Bankruptcy
-Code:
-“(C)Ifthe court authorizes the receiver to sell theproperty, the sale shall
-be conducted pursuant to Rule 308ofthe SuperiorCourtof the District ofColumbia Rules of
-Civil Procedure, or its equivalent; provided, that no appraisal orminimum sales price shall be
-required and the receiver shall
+“GiIftheowner is a DistrictofColumbiacorporationorother
+entity, fileapetitionintheappropriate federal bankruptcy courtto placethe corporate owner into
+bankruptey proceedings pursuant to, and in a mannerconsistentwith,thefederal Bankruptey
+Code;
+“(C)Ifthe courtauthorizes the receiver to sell theproperty, the saleshall
+be conductedpursuantto Rule 308ofthe Superior Courtofthe District ofColumbiaRulesof
+Civil Procedure, or its equivalent; provided, thatno appraisal or minimum sales price shall be
+required and the receiver shall:
 
-ENROLLED ORIGINAL
-“() Market the property and issue a request for proposals seeking
-potential purchasers;
-“(ii) Determine whether each person orentity submitting a
-proposal to purchase is capable ofmaintaining and, when necessary, rehabilitating theproperty;
+ENROLLED ORIGINAL,
+“() Market theproperty andissuea request for proposals seeking
+potentialpurchasers;
+“i) Determine whether each personorentity submitting a
+proposal to purchase is capable of maintaining and, whennecessary, rehabilitating theproperty;
 and
-“(ii) Providethe Court and theparties with the proposals from all
-qualifyingpotential purchasers;
-“(D) In orderto determine whether any potential purchaser is capable of
-maintaining and, when necessary, rehabilitating the property, thereceiver shall require each such
-individual orentity to submit, and the Court shall evaluate:
-“(i) Whetherthe potential purchaser is prepared to furnishthe
-DepartmentofBuildings with a signed andnotarized statementacknowledging the receipt ofany
-outstanding noticesofviolation ororders directing thediscontinuance ofan unlawful act or
-condition or the abatement or correction ofa violation notice, and fully accepting responsibility,
-withoutcondition, for making the corrections or repairs required by such notices or orders;
-“(i) Whether the potential purchaserhas submitted a detailed
-abatementplanto address any and all outstandingnotices ofviolations or orders to abate from
-the Departmentof Buildings, to address any and all violations ofany equivalent local orfederal
-lawor regulation, and, when necessary, to rehabilitate theproperty as recommended by the
+“(ii) Provide the Court and theparties with the proposals from all
+qualifying potential purchasers;
+“(D) Inorderto determine whether any potential purchaser is capable of
+maintainingand, whennecessary, rehabilitating theproperty, thereceiver shall require each such
+individual orentity to submit, andthe Court shall evaluate:
+“() Whetherthepotentialpurchaser is prepared to furnish the
+DepartmentofBuildings with a signed and notarized statement acknowledging thereceipt ofany
+‘outstandingnotices ofviolation ororders directing the discontinuanceofan unlawful act or
+condition ortheabatementorcorrection ofaviolation notice, and fully accepting responsibility,
+withoutcondition, formaking thecorrections orrepairsrequired by such notices ororders;
+“(ii) Whetherthepotential purchaser has submitted adetailed
+abatement plan to address any and all outstanding noticesofviolations ororders to abate from
+theDepartment ofBuildings, to address any and all violationsofany equivalent local orfederal
+law orregulation, and, when necessary, to rehabilitate the property asrecommended bythe
 receiver;
-(iii)Whether thepotential purchaserhas submitteda detailed
-fundingplan thatwill provide sufficient funds to complete the abatement plan and any necessary
-rehabilitation andto maintain theproperty in compliance with Chapters | through 16 ofTitle 14
-ofthe District ofColumbia Municipal Regulations, Title 12 of the District ofColumbia
-Municipal Regulations, subtitleBoftitle III oftheAirQualityAmendmentActof2013,
-effective September 9, 2014 (D.C. Law20-135; D.C. Official Code § 8-241.01 efseq.), and its
-implementing regulations, and anyotherapplicable laws and regulations; and
-“(vi) Whether the potential purchaseris otherwise capable of
-meeting theconditions for terminationofthe receivership pursuant to section 507; and
-“(B)Afier notice and ahearing, and upondetermining thatone or more
-potential purchasers arecapable ofmaintaining and, whennecessary, rehabilitating the property
-in accordance with applicable laws and regulations, the Court may select a purchaser and
-authorize the receiverto proceed with sale ofthe property.
-*(2)(A) If a court issuesan orderpursuant toparagraph (1)(A)ofthis subsection,
-an ownershall be required to repay the funding supplied by theAttorney General no laterthan30
-daysafterthe receiver receives those funds. Any funds unpaid as ofthat 30-day deadline shall
-incurinterestatthe rateof6% per annum during the first year, and 8% per annum during any
-subsequentyears, until repaid. The Attorney General may petition the court to convertthe order
-into a finaljudgment, and, once the order is so converted, theAttorney General may take actions
+“(ii) Whether thepotential purchaser has submitted a detailed
+funding plan that willprovide sufficient fundsto complete theabatement plan and any necessary
+rehabilitation and to maintain the property in compliance with Chapters 1 through 16ofTitle 14
+ofthe DistrictofColumbia Municipal Regulations, Title 12ofthe DistrictofColumbia
+Municipal Regulations, subtitle B oftitle IIT ofthe Air QualityAmendment Actof2013,
+effective September 9, 2014 (D.C. Law20-135; D.C. Official Code § 8-241.01 etseq.), and its
+implementing regulations, and any other applicable laws and regulations; and
+“(vi) Whether the potential purchaser is otherwisecapableof
+meeting the conditions for termination ofthe receivership pursuant to section 507; and
+“(B)Afternotice andahearing, and upon determiningthat oneormore
+potential purchasers arecapable ofmaintainingand, whennecessary, rehabilitating the property
+in accordance with applicable laws and regulations, theCourt may select a purchaserand
+authorize the receiver to proceed with sale ofthe property.
+“(2)(A)If acourt issues an orderpursuant to paragraph (1)(A) ofthis subsection,
+an owner shall be requiredto repay the funding supplied by theAttorney General no later than 30
+days afterthe receiverreceives those funds. Any funds unpaid as ofthat 30-day deadline shall
+incur interest atthe rate of6% per annum during the firstyear, and 8%perannumduring any
+subsequentyears, until repaid. The Attorney General may petitionthe courtto convert the order
+into afinaljudgment, and, once the orderis so converted, the Attorney General may take actions
 7
 
 ENROLLED ORIGINAL
-to collectany unpaid balance,using all available collectionmethodsauthorized underDistrictor
-otherapplicable law.
-“(B)Anowner's obligation torepay funding pursuant to subparagraph (A)
-ofthis paragraph shall automatically become alien on the owner’s real property asofthe date the
-Attomey General supplies funds to the receiverpursuant toparagraph (1)(A) ofthis section.
-“(C)A lien established pursuant to subparagraph(B)ofthis paragraph
-shall be a prior and preferred lien over all otherliensor encumbrancesonthe real property,
-except liens for District ofColumbiataxesand District ofColumbia watercharges, andalien
-under section 203 ofthe Department ofConsumerand RegulatoryAffairs Civil InfractionsAct
-of1985, effective October 5, 1985 (D.C. Law 6-42; D.C. Official Code § 2-1802.03).”.
-(e) Section 507 (D.C. Official Code § 42-3651.07) is amended asfollows:
-(1) Subsection (a) is amended to readasfollows:
-“(a) Except as provided in subsection (b)ofthis section, areceivership shall terminate
+to collect any unpaidbalance, using all available collection methods authorized under District or
+other applicable law.
+“(B) Anowner’s obligationto repay funding pursuant to subparagraph (A)
+ofthisparagraph shall automatically become a lienon the owner’s real property asofthedate the
+Attomey General supplies funds to thereceiver pursuantto paragraph (1)(A)ofthis section.
+“(C) Alien established pursuantto subparagraph (B) ofthis paragraph
+shall be apriorand preferredlien over all other liens or encumbrances on therealproperty,
+except liens forDistrictofColumbiataxes and DistrictofColumbiawater charges, and alien
+under section203 oftheDepartmentof Consumer and RegulatoryAfairs CivilInfractionsAct
+of 1985, effective October5, 1985 (D.C. Law6-42; D.C. Official Code § 2-1802.03).”.
+(e) Section 507 (D.C. Official Code § 42-3651.07) is amended as follows:
+(1) Subsection (a) is amended to read as follows:
+“(a) Except as provided in subsection (b) ofthissection, areceivership shail terminate
 when:
-“(1) The Courtdetermines that:
-“(A) The receivership is no longer necessary because the grounds on
-which theappointmentofthe receiver was based no longer exist;
-“(B) The receiverhasreceived propercompensationforthe services
+“(1) The Court determinesthat:
+“(A) The receivership is no longernecessary because the grounds on
+which theappointment ofthereceiverwas based no longerexist;
+“(B) The receiverhasreceivedpropercompensation forthe services
 provided;
-“(C)The District ofColumbia has been reimbursed for all expenses
-related tothe appointmentofthe receiver, including any fundsprovided from the Tenant
-ReceivershipAbatement Fund;
-“(D) The District ofColumbia has been reimbursed for all expenses
-related to abatements performed by the District or on its behalfby any third-party;
-“(E) The District has beenreimbursed for all expenses related to
-temporary oremergency relocation oftenants attheproperty; and
-“(F)All fines, infractions, andpenalties arising from code violations at the
-property to date have been paidin full to theDistrict ofColumbia; or
-“(2) The Courtdetermines onrecommendation fromthe receiver thatthe
-violations giving rise to the appointmentofthe receiver cannotbe abated and servesa copy of
-‘the orderwithin 10days onthe Director ofthe DepartmentofBuildings.”.
-(2)Anew subsection (a1) is added toread as follows:
-“(a-1)(1) Ifownershipofthe propertychanges during the pendency of any case
-maintained under thistitle, the Court shall, following notice, addthenew ownerofrecord as a
-party tothe case.
-“(2)To terminate a receivershipas to any former owneroftheproperty, the Court
-shall determine that therequirements ofsubsection(a)ofthis section aremet,
-“(3) Toterminate a receivership as to any newownerofthe property followinga
-changeinownership, the Court shall determine:
+“(©The District of Columbia hasbeen reimbursed forall expenses
+relatedto the appointment ofthereceiver, includingany funds provided from theTenant
+Receivership Abatement Fund;
+“(D)The District ofColumbia has beenreimbursed for all expenses
+relatedto abatements performed by the Districtoron its behalfby any third-party;
+“(E) The Districthas beenreimbursed forall expenses related to
+temporary or emergency relocation oftenants at theproperty; and
+“() All fines, infractions, and penaltiesarising from code violations atthe
+property to date have beenpaid in full to the District ofColumbia; or
+“(2) The Court determines on recommendationfrom thereceiver that the
+violations giving rise to theappointmentofthereceiver cannotbe abated and serves acopy of
+theorderwithin 10 days ontheDirectorofthe DepartmentofBuildings.”.
+(2)Anew subsection (a-1) isadded to read as follows:
+“(a-1)(1) Ifownership oftheproperty changes during the pendency ofany case
+maintained under this title,the Courtshall, followingnotice, add the new ownerofrecord as a
+party to the case.
+“(2) To terminate areceivership as to any formerowneroftheproperty, the Court
+shall determinethatthe requirementsofsubsection (a)ofthis section are met.
+“(3) To terminate a receivership as to any newowneroftheproperty followinga
+change in ownership, the Court shall determine:
 
-ENROLLED ORIGINAL
-(A) That the receivership is no longer necessary because the grounds on
-which the appointmentofthe receiver was based no longer exist; and
-“(B)Asto the timeperiod since thechange in ownership:
-“(j) The receiver has receivedproper compensatio n forthe services
+ENROLLED ORIGINAL,
+‘“(A) Thatthereceivership is no longernecessary because the grounds on
+which theappointment ofthe receiver was based no longerexist; and
+“(B) Asto thetimeperiod sincethe change in ownership:
+“(i) The receiver hasreceivedproper compensation forthe services
 provided;
-“Gi)The District has been reimbursed for all expenses relatedto
-theappointmentofthe receiver;
-“Gii) The District has been reimbursed forall expenses relatedto
-abatements performed by the District or on its behalfby any third-party; and
-“(iv)All fines, infractions,and penaltiesarising from code
-violations at theproperty to date have been paid in full to the District.”.
-Sec. 4, Section 8ofthe ConstructionCodesApproval and AmendmentsAct of 1986
-effective March 21, 1987 (D.C. Law 6-216; D.C. Official Code § 6-1407), is amended as
+“(ii) The Districthas beenreimbursed forall expenses related to
+the appointment ofthe receiver;
+“Gii) The Districthasbeen reimbursed forall expenses related to
+abatementsperformed by the District or on its behalf by any third-party; and
+“(iv)All fines, infractions, and penaltiesarisingfrom code
+violations atthe property to date have beenpaid in full totheDistrict.”.
+Sec. 4. Section 8ofthe Construction Codes Approval and AmendmentsAct of1986
+effective March 21, 1987 (D.C. Law6-216; D.C, Official Code § 6-1407), is amendedas
 follows:
-(a) Subsection (a) isamended by striking thephrase “for injunctive relief. Injunctive
-reliefshall be granted on a showing that it will prevent illegal construction activity in the District
-ofColumbia. A plaintiff” and inserting the phrase “forinjunctive relief. A plaintiff” in its place.
+(a) Subsection(a) is amended by striking the phrase “forinjunctive relief. Injunctive
+reliefshall be granted on a showing thatit will preventillegal construction activity in theDistrict
+ofColumbia. A plaintiff” and insertingthe phrase “for injunctiverelief. A plaintiff” inits place.
 (b) Subsection (b) is amended as follows:
-(1) Paragraph (3) is amended by striking the phrase *; or” and inserting a
+(1) Paragraph (3) is amended by striking thephrase “; or” and inserting a
 semicolon in its place.
-(2)Anew paragraph (3A) is added to read as follows:
-“(3A) Ordering any and all repairs or other workneededto comply with any
-provisionof, ororderissued underthe Construction Codes; or”.
-(©) Subsection(c) is amended by striking the phrase “without bond. The Superior Court
-ofthe District ofColumbia mayalso issue amandatory injunctioncommanding compliance with
-any provisionororder issued under the Construction Codes.” and inserting the phrase “without
-bond.” in its place.
-Sec. 5, Title 29ofthe DistrictofColumbia Official Code is amended as follows:
-(a) Section 29-708.11 is amended by adding anewsubsection (a-1) to read as follows:
-“(@-1)(1)The SuperiorCourt may dissolve a limited partnershiy
-“(1) Ina proceeding by theAttorney General forthe District ofColumbia ifitis
+(2)Anewparagraph (3A) is addedto readas follows:
+“@A) Ordering any and all repairs orother work needed to comply with any
+provision of, ororderissued underthe Construction Codes; or”.
+(c) Subsection (c) is amended by strikingthe phrase “without bond.‘The SuperiorCourt
+oftheDistrict ofColumbia may also issue amandatory injunction commanding compliance with
+any provision or orderissued under the Construction Codes.” and inserting thephrase “without
+bond.” in its place,
+Sec. 5. Title 29 ofthe District ofColumbia Official Code is amended as follows:
+(a) Section29-708. is amended by adding anew subsection (a-1) to read as follows:
+“(a-1)(1)The Superior Courtmay dissolvea limited partnershij
+“(1) Ina proceeding by theAttorney General fortheDistrictofColumbiaifit is
 established thatthe company:
-“(A) Obtained its certificateoflimited partnership throughfraud; or
-“(B) Has continued to exceed or abusethe authority conferred upon it by
+“(A) Obtained its certificateoflimited partnership through fraud; or
+“(B) Has continuedto exceed or abuse the authority conferredupon it by
 law.
-“(2)(A)If theAttomey General, in the course ofan investigation to determine
-whetherto bring a court action under this subsection, has reasonto believe that apersonmay
-have information, ormay be in possession, custody, orcontrol ofdocumentary material relevant
+“(2)(A) IftheAttorney General, in the course ofaninvestigation to determine
+whether to bring a court action under this subsection, hasreasonto believethat a personmay
+have information, ormay beinpossession, custody, orcontrol ofdocumentary material relevant
 9
 
 ENROLLED ORIGINAL
-to the investigation, theAttorney General may issue inwriting, and cause tobe served uponthe
-person, a subpoena requiringthe personto give oral testimony under oath, orto produce records,
-books, papers, contracts, electronically storeddata, and otherdocumentary material for
+to the investigation, theAttorney General may issue inwriting, andcause to be served upon the
+person, a subpoena requiring thepersonto give oral testimony under oath, or to producerecords,
+‘books,papers, contracts, electronically storeddata, and otherdocumentary material for
 inspection and copying.
-“(B) Information obtainedpursuantto this authority to subpoena shall not
-beadmissibleina latercriminal proceeding against the person who provided the information.
-“(C) The Attorney General may petition the Superior Court for an order
-compelling compliance with a subpoena issued pursuantto this authority to subpoena.
-“(3)The Superior Courtin a proceeding brought to dissolve apartnership
-pursuant to this subsection may issue injunctions, appoint a receiveror custodian pendente lite
-with all powers and duties thecourt directs, take otheraction requiredtopreservethepartnership
-assets wherever located, and carry on the businessofthe partnership until a full hearing can be
+“(B) Informationobtained pursuanttothis authority to subpoena shall not
+be admissible ina latercriminal proceeding againstthe personwho provided the information.
+“(© TheAttorney General may petition the Superior Court for an order
+compelling compliance with a subpoena issued pursuant to this authority to subpoena.
+“(3) The Superior Court inaproceeding broughtto dissolve apartnership
+pursuantto this subsectionmay issue injunctions, appointa receiveror custodian pendentelite
+with all powers and dutiesthe courtdirects, take other action required to preserve thepartnership
+assets wherever located, andcarry onthebusinessofthepartnership until a full hearing canbe
 held.
-“(4)(A)The Superior Court inajudicial proceeding brought to dissolve a
-partnership pursuanttothis subsectionmay appoint one ormore receivers to wind up and
-liquidate, orone or more custodians to manage, the activities and affairs of the partnership. The
-courtshall hold ahearing, after notifying all parties to theproceedingand any interestedpersons
-designated bythe court, before appointing a receiver orcustodian. Thecourtappointing a
-receiverorcustodian hasjurisdiction over the partnership and allofits property wherever
-located.
-“(B) The Superior Court shall describethepowers anddutiesofthe
-receiverorcustodian in its appointing order, which may be amended. Among otherpowers:
-“(i) The receivermay:
-“() Disposeofall or any partofthe assets ofthe
-partnership wherever located, at a public or privatesale,ifauthorizedby the court; and
-“(I) Sueand defend in his orher own name as receiver of
-the partnership; and
-“(ii) The custodianmay exercise allofthepowers ofthe
-partnership, throughor in place ofits partners, to theextent necessary to manage theaffairsof
-the partnership in the best interests ofits partners and creditors.
-“(C) The Superior Court duringa receivership established pursuant to this,
-paragraphmay redesignate the receiver acustodian, and during acustodianship may redesignate
-the custodianareceiver, ifdoing so is inthe best interestsofthepartnership, itspartners, and its
+“(4)(A) The Superior Court in ajudicial proceeding broughtto dissolvea
+partnership pursuantto this subsection may appoint one ormorereceivers to windup and
+liquidate, or one or more custodians to manage,the activities and affairsofthe partnership. The
+court shall hold a hearing, afternotifying all parties to the proceeding and any interested persons
+designated by thecourt, before appointing a receiver or custodian, The court appointing a
+receiver or custodian hasjurisdictionover the partnership and all ofits property wherever
+located,
+“(B)The Superior Court shall describe the powers and duties ofthe
+receiveror custodian in its appointingorder, which may beamended.Among otherpowers:
+“() The receivermay:
+“() Dispose ofallor any partoftheassetsofthe
+partnership wherever located, ata public or private sale, ifauthorized by the court; and
+“(1 Sue and defend inhis or her own name as receiver of
+thepartnership; and
+“(ii) The custodian may exercise allofthe powersofthe
+partnership, through or in place of its partners, to the extent necessary to managethe affairs of
+thepartnership in the best interests ofits partners and creditors.
+“(C) The Superior Court during areceivership established pursuant to this
+paragraphmay redesignate the receiver a custodian, and during a custodianship may redesignate
+the custodian a receiver,ifdoing so is in thebest interests ofthepartnership, itspartners, and its
 creditors.
-“(D) The Superior Court duringthereceivership or custodianship may
-ordercompensationpaid andexpenses paid orreimbursedtothe receiveror custodian from the
-assets ofthe partnership or proceeds fromthe sale ofthe assets.
-“(5) If, after ahearing, the Superior Court determinesthat oneor moregrounds
-forjudicial dissolution described in paragraph (1) ofthis subsection exist, it may entera decree
+“(D) The Superior Court during the receivership orcustodianship may
+order compensation paid and expenses paid or reimbursed to the receiver or custodian from the
+assetsofthepartnership orproceeds from the saleofthe assets.
+“(5) If, afier ahearing, the Superior Courtdeterminesthat one ormore grounds
+forjudicial dissolution described in paragraph (1) ofthis subsection exist, it may enter a decree
 10
 
 ENROLLED ORIGINAL
-dissolving thepartnership and specifying the effective dateofthedissolution, and the clerk of the
-court shall delivera certified copyofthedecree to the Mayor, who shall file it.
-“() After entering thedecreeofdissolution, the SuperiorCourtshall direct the
-notificationofclaimants and the winding-up and liquidationofthe partnership's activities and
-affairs in accordance with §§ 29-708.03, 29-708.06, and 29-708.07.”.
-(b) Section29-807.07 is amended by adding anew subsection(a-1) to read as follows:
-“(a-1)(1)The Superior Court may dissolvea limited liability company in a proceeding by
-theAttomey General for the District ofColumbiaifit is establishedthat the company:
-“(A) Obtained its certificateof organizationthrough fraud; or
-“(B) Has continued to exceed or abuse the authority conferredupon it by
+dissolving the partnership and specifying the effective date ofthe dissolution, and the clerkofthe
+court shall delivera certified copyofthe decreeto the Mayor, who shall file it,
+“(6)After entering the decreeofdissolution, the SuperiorCourtshall direct the
+notificationofclaimants andthewinding-up and liquidationofthe partnership’s activities and
+affairs in accordancewith §§ 29-708.03, 29-708.06, and 29-708.07.”.
+(b) Section29-807.07 is amendedby adding anew subsection (a-1) to read as follows:
+“(a-1)(1) The Superior Court may dissolvea limited liability company inaproceeding by
+theAttorney General for the DistrictofColumbiaifitis established thatthecompany:
+“(A) Obtained its certificate oforganization through fraud; or
+“(B) Has continued to exceedor abuse the authority conferred upon itby
 law.
-“(2)(A) IftheAttorney General, in thecourse ofan investigation to determine
-whether to bring acourtaction underthis subsection, has reasonto believe thata person may
-have information, or may be inpossession, custody, orcontrol ofdocumentary material relevant
-tothe investigation, theAttorney General may issue inwriting, and cause to be served upon the
-person, asubpoena requiring thepersonto give oral testimony under oath, orto produce records,
-books, papers, contracts, electronically storeddata, andotherdocumentary material for
+“(2)(A)IftheAttorney General, in thecourseof an investigationto determine
+whether to bring acourtactionunderthis subsection, has reasonto believe thataperson may
+have information, ormay be inpossession, custody, or control ofdocumentary material relevant
+to the investigation, theAttorney General may issue in writing, andcause to be servedupon the
+person, a subpoena requiring theperson to give oral testimony under oath, or to produce records,
+books, papers, contracts, electronically stored data, and other documentary material for
 inspection and copying.
-“(B) Information obtained pursuant to this authority to subpoena shall not
-be admissible ina later criminal proceeding against theperson who providedthe information.
-“(C) TheAttorney General may petition the SuperiorCourt foran order
-compellingcompliance with a subpoena issued pursuant to this authority to subpoena.
-“(3) The Superior Court in aproceeding broughtto dissolve a company pursuant
-to this subsection may issue injunctions, appoint areceiverorcustodian pendente lite with all
-powers andduties the courtdirects, take otheraction requiredto preservethe company assets
-wherever located, and carry onthe business ofthecompany untilafull hearingcan be held.
-“(4)(A)The SuperiorCourt in ajudicial proceeding broughtto dissolvea
-company pursuant to this subsectionmay appoint oneormore receiversto windupand liquidate,
-oroneormore custodiansto manage, the activities and affairs of thecompany. The court shall
-hold a hearing, afternotifyingall parties to the proceedingand any interested personsdesignated
-by the court, before appointinga receiveror custodian, The court appointing a receiveror
-custodian hasjurisdictionover the company andall ofits property whereverlocated.
-“(B) The Superior Court shall describe the powers and dutiesofthe
-receiver orcustodian in its appointingorder, which may be amended. Among otherpowers:
-“(j) The receivermay:
-“() Dispose ofall orany partofthe assetsofthe company
-wherever located, at apublic orprivate sale, ifauthorized by the court; and
-“(I) Sue and defend in his orherown name asreceiver of
-the company; and
-il
+“(B) Informationobtained pursuatnot this authority to subpoena shall not
+be admissible in a later criminal proceeding against thepersonwho provided theinformation.
+“(C) TheAttorney General may petition the Superior Court for an order
+compelling compliance with asubpoena issued pursuant tothis authority to subpoena.
+“(3) The Superior Courtin a proceedingbroughtto dissolve a company pursuant
+to this subsection may issue injunctions, appointa receiver or custodian pendente lite with all
+powers and duties the court directs, take otheractionrequiredto preserve the company assets
+wherever located, and carry on thebusiness ofthe company until a full hearing canbe held.
+“(4)(A)The Superior Courtinajudicial proceeding broughtto dissolve a
+company pursuantto this subsection may appointone or more receiversto wind up and liquidate,
+or one or more custodians to manage, theactivities and affairs ofthe company. The court shall
+hold ahearing, afternotifying all parties to theproceeding and any interested persons designated
+by the court, before appointingareceiver orcustodian. Thecourt appointing areceiveror
+custodian hasjurisdiction over the company and all ofitsproperty wherever located.
+“(B) The Superior Court shall describethe powers and duties ofthe
+receiver or custodianin its appointing order, which may be amended. Amongotherpowers:
+“(i)The receiver may:
+“() Dispose ofall or any partofthe assetsofthe company
+wherever located, atapublic or private sale, ifauthorizedby the court; and
+“(ID Sueanddefend inhis or her own name as receiver of
+thecompany; and
+1
 
 ENROLLED ORIGINAL
-) The custodian may exercise allofthepowersofthecompany,
-through or inplace ofits members, to the extent necessary to manage the affairsofthe company
-in thebest interests ofits members andcreditors.
-“(C) The Superior Court during a receivership established pursuant to this
-paragraph may redesignate the receiver acustodian, and during acustodianshipmay redesignate
-thecustodiana receiver, ifdoing so is in the bestinterests ofthe company, its members, and its
+“(i)The custodian may exercise all ofthepowers of the company,
+through or inplace ofits members, to theextent necessary to managethe affairs ofthe company
+in the best interestsof its membersand creditors.
+“(C) The Superior Court during areceivership established pursuantto this
+paragraphmay redesignate the receiver acustodian, and during a custodianship may redesignate
+thecustodian areceiver, ifdoing so is inthe best interestsofthe company, itsmembers, and its
 creditors.
-“(D) The SuperiorCourtduringthe receivership orcustodianship may
-order compensationpaid andexpensespaid or reimbursedto the receiver orcustodian fromthe
-assetsofthe company orproceeds from the sale ofthe assets.
-“(5) If, aftera hearing, the Superior Court determines that one or more grounds
-forjudicial dissolutiondescribed in paragraph (1)ofthis subsection exist, it may enteradecree
-dissolving the company and specifyingtheeffective dateofthe dissolution, andthe clerk ofthe
-court shall deliveracertified copyofthe decree to the Mayor, who shall file it.
-“(6) Afterentering the decreeofdissolution, the SuperiorCourt shall direct the
-notificationofclaimants and thewinding-up and liquidationofthecompany’s activities and
-affairs inaccordancewith §§ 29-807.02, 807.03, and 807.04.”.
-See. 6. Fiscal impactstatement.
-‘The Council adopts the fiscal impact statement in the committee report as the fiscal
-impact statement required by 4aoftheGeneral Legislative ProceduresAct of 1975, approved
-October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a)..
+“(D) The Superior Court during thereceivershiporcustodianshipmay
+ordercompensation paid andexpenses paid orreimbursedtothe receiverorcustodian from the
+assets ofthe company or proceeds fromthe saleofthe assets.
+“(5) If, after ahearing, the Superior Courtdetermines that one ormore grounds
+for judicialdissolution described inparagraph (1) ofthis subsectionexist, itmay enteradecree
+dissolvingthe company and specifyingthe effective date ofthedissolution, andthe clerkofthe
+court shall delivera certified copyofthe decree to the Mayor, who shallfile it.
+“(6)Afterenteringthe decree ofdissolution, the Superior Court shall direct the
+notificationofclaimants and the winding-up and liquidation ofthecompany’s activities and
+affairs in accordancewith §§ 29-807.02, 807.03, and 807.04.”.
+Sec. 6. Fiscal impact statement.
+The Council adopts the fiscal impactstatement inthe committee report asthe fiscal
+impactstatement required by 4aofthe General Legislative ProceduresActof 1975, approved
+October 16,2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
 Sec. 7. Effective date.
-‘This act shall take effect following approval by the Mayor(or in the event ofveto by the
-Mayor, action by the Council tooverridethe veto) and a 30-day periodof congressional review
+This actshall take effect following approval by the Mayor(or inthe eventofveto by the
+Mayor, action by the Council to override the veto) and a 30-day period ofcongressional review
 12
 
 ENROLLED ORIGINAL
-as provided in section 602(c)(1) ofthe District ofColumbia Home RuleAct, approved December
+as provided in section 602(c)(1)ofthe DistrictofColumbiaHome RuleAct, approved December
 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
-\irman
-Council ofthe District ofColumbia
+\ Yypll—e
+airman
+Council oftheDistrictofColumbia
 APPROVED
 DECEMBER 15, 2026
 13
+
+COUNCILOFTHE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+[DC]ITEMONCONSENTCALENDAR
+DCACTION FirstReading,CC
+D]VOTEDATE Octo20b,2e02r8
+DAVOICE voTE Approved
+RECORDEDVOTEONREQUEST
+ASSENT
+[ JROLLCALLVOTE~Result
+Cound Member Nel INV. [AB [Rec Coun Morb|eAyre[NayNUABI] Ree!
+x
+Chairman Mende'son| White
+A llen Silverman
+B onds T.White
+Felder
+Frumin
+[enon ore Wetec Voting -Recused|
+CERTIFICATIONRECORD
+‘Secretaryto ‘Count
+DocketNo. 826-0493
+[0]ITEMONCONSENTCALENDAR,
+[ACTION FinalReading,CC
+[VOTEDATE November17,2026
+[<1VOICEVOTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ JROLLCALLVOTE-Result
+G auelMeriber ]AVe[Nay|v. [Aa [Rea GounetMenibar. B|Res|Gauci Member [Aye
+CChaimanMendelson) X Henderson |X Pinto x
+Alen x Hotz x Sivernan
+Bonds x LewisGeorge |X we
+Folder x Nadeau x
+Frumin x Patkar x
+late Aine nsrosentNtvoi
+CERTIFICATIONRECORD
+Je 30°MS
+Date
